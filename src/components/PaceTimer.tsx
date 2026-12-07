@@ -44,7 +44,7 @@ export default function PaceTimer({ resetKey, active, limit = 45 }: Props) {
       </span>
       {over && (
         <p className="max-w-md rounded-xl bg-warn-soft px-4 py-3 text-right text-base leading-7 text-strong transition-colors duration-300 motion-reduce:transition-none">
-          思考超過 {limit} 秒囉!實戰中建議先憑直覺選一個、標記後往下走,把時間留給後面的題目。
+          想超過 {limit} 秒囉。考試時先憑感覺選一個、往下做,把時間留給後面的題目。
         </p>
       )}
     </div>

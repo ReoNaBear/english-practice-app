@@ -1,4 +1,5 @@
 import Dexie from 'dexie'
+import { computeEstScore } from './score'
 import { DOMAINS, SAVE_VERSION, type Domain, type UserProgress } from '../types'
 
 export function todayStr(d = new Date()): string {
@@ -19,12 +20,14 @@ export function defaultProgress(): UserProgress {
 /** 以預設值補齊缺漏欄位(含 settings 巢狀),讓舊存檔向後相容 */
 export function mergeProgress(v: Partial<UserProgress>): UserProgress {
   const d = defaultProgress()
-  return {
+  const merged = {
     ...d, ...v,
     settings: { ...d.settings, ...v.settings, speech: { ...d.settings.speech, ...v.settings?.speech } },
     typeStats: { ...d.typeStats, ...v.typeStats },
     wrongItems: { ...d.wrongItems, ...v.wrongItems },
   } as UserProgress
+  // 預估分數改為看實力:舊存檔載入時重算一次
+  return { ...merged, estScore: computeEstScore(merged) }
 }
 
 class DB extends Dexie {

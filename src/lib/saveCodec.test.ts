@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { SAVE_VERSION, type UserProgress } from '../types'
 import { defaultProgress } from './storage'
+import { compressToEncodedURIComponent } from 'lz-string'
 import { decodeShareCode, encodeShareCode, exportToJson, fileName, parseSave, summarize } from './saveCodec'
 
 function sample(): UserProgress {
@@ -14,9 +15,9 @@ function sample(): UserProgress {
     lastActiveDate: '2026-12-06',
     freezeShields: 1,
     srs: {
-      vocab_0001: { ease: 2.5, interval: 3, reps: 2, due: 1700000000000, lapses: 0, seen: 2 },
-      vocab_0002: { ease: 2.3, interval: 1, reps: 0, due: 1700000000000, lapses: 1, seen: 1 },
-      vocab_0003: { ease: 2.6, interval: 6, reps: 1, due: 1700000000000, lapses: 0, seen: 1 },
+      vocab_0001: { ease: 2.5, interval: 3, reps: 2, due: 1699999200000, lapses: 0, seen: 2 },
+      vocab_0002: { ease: 2.3, interval: 1, reps: 0, due: 1699999200000, lapses: 1, seen: 1 },
+      vocab_0003: { ease: 2.6, interval: 6, reps: 1, due: 1699999200000, lapses: 0, seen: 1 },
     },
     readingDone: { read_ch1_01: { best: 2, total: 3 } },
     part5Stats: { answered: 10, correct: 7 },
@@ -41,9 +42,21 @@ describe('encodeShareCode / decodeShareCode round trip', () => {
   it('分享碼編碼後解碼再解析,內容一致', () => {
     const p = sample()
     const code = encodeShareCode(p)
-    expect(code).toMatch(/^[A-Za-z0-9+\-$]+$/)
+    expect(code).toMatch(/^[A-Za-z0-9+$~_-]+$/)
     const result = parseSave(decodeShareCode(code))
     expect(result).toEqual({ ok: true, progress: p })
+  })
+
+  it('精簡格式比舊格式短很多,且舊存檔碼仍可匯入', () => {
+    const p = sample()
+    for (let i = 1; i <= 200; i++) {
+      p.srs[`vocab_${String(i).padStart(4, '0')}`] = { ease: 2.65, interval: 7, reps: 3, due: 1_789_999_200_000, lapses: 1, seen: 4 }
+    }
+    const oldCode = compressToEncodedURIComponent(exportToJson(p))
+    expect(encodeShareCode(p).length).toBeLessThan(oldCode.length * 0.6)
+    expect(parseSave(decodeShareCode(oldCode))).toEqual({ ok: true, progress: p })
+    const back = parseSave(decodeShareCode(encodeShareCode(p)))
+    expect(back.ok && back.progress.srs.vocab_0007.ease).toBe(2.65)
   })
 
   it('貼上時夾帶空白或換行仍可還原', () => {

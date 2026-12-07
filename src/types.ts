@@ -64,6 +64,16 @@ export interface Part5Question {
   difficulty: 1 | 2 | 3 | 4 | 5
 }
 
+/** 最近一次段考:過關才會重新估計預估分數的上限 */
+export interface ExamRecord {
+  date: string // YYYY-MM-DD
+  acc: number // 0~1
+  score: number // 段考換算分數
+  passed: boolean
+  cap: number // 預估分數上限
+  count: number // 累計考過幾次
+}
+
 export interface SpeechSettings { accent: 'en-US' | 'en-GB'; rate: 1 | 0.75 }
 
 /** SRS 單字狀態 (簡化 SM-2) */
@@ -99,4 +109,6 @@ export interface UserProgress {
   wrongItems: Record<string, number>
   settings: { theme: 'light' | 'dark' | 'system'; lockedDomain: Domain | null; speech: SpeechSettings }
   milestonesShown: number[] // 已顯示過的百字里程碑
+  /** 選填:最近一次段考;沒有代表還沒考過 */
+  exam?: ExamRecord
 }

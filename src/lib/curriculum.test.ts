@@ -292,3 +292,15 @@ describe('領域鎖定(回歸)', () => {
     expect(items.every((it) => it.vocab.domains.includes('Software_Dev'))).toBe(true)
   })
 })
+
+import { interleave } from './curriculum'
+describe('interleave', () => {
+  it('舊字與新字均勻穿插,不會舊字全在前面', () => {
+    const items = ['o1', 'o2', 'o3', 'o4', 'n1', 'n2', 'n3', 'n4']
+    const out = interleave(items, (x) => x.startsWith('o'))
+    expect(out).toEqual(['o1', 'n1', 'o2', 'n2', 'o3', 'n3', 'o4', 'n4'])
+  })
+  it('只有一類時原樣回傳', () => {
+    expect(interleave(['n1', 'n2'], (x) => x.startsWith('o'))).toEqual(['n1', 'n2'])
+  })
+})

@@ -116,12 +116,12 @@ describe('Part5Page 真實操作流程', () => {
     vi.useFakeTimers()
 
     fireEvent.click(screen.getByRole('button', { name: '開始速刷' }))
-    expect(screen.queryByText(/思考超過 45 秒/)).toBeNull()
+    expect(screen.queryByText(/想超過 45 秒/)).toBeNull()
 
     act(() => {
       vi.advanceTimersByTime(46_000)
     })
-    const hint = screen.getByText(/思考超過 45 秒/)
+    const hint = screen.getByText(/想超過 45 秒/)
     expect(hint.className).toMatch(/warn/)
     expect(hint.className).not.toMatch(/(^|\s)(text|bg|border)-red-/)
     expect(screen.getByText('已用 46 秒').className).toMatch(/warn/)
@@ -134,7 +134,7 @@ describe('Part5Page 真實操作流程', () => {
       fireEvent.keyDown(window, { key: 'Enter' })
     })
     expect(screen.getByText('已用 0 秒')).toBeInTheDocument()
-    expect(screen.queryByText(/思考超過 45 秒/)).toBeNull()
+    expect(screen.queryByText(/想超過 45 秒/)).toBeNull()
   })
 })
 

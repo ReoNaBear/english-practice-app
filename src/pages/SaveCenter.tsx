@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import type { UserProgress } from '../types'
-import { decodeShareCode, encodeShareCode, exportToJson, fileName, parseSave, summarize } from '../lib/saveCodec'
+import { decodeShareCode, collectQrPart, encodeShareCode, encodeShareUrls, exportToJson, fileName, parseQrPart, parseSave, summarize, type QrCollect } from '../lib/saveCodec'
+import { QrScan, QrShow } from '../components/SaveQr'
 
 interface Pending {
   progress: UserProgress
@@ -23,6 +24,8 @@ export default function SaveCenter({
   const [error, setError] = useState<string | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const [code, setCode] = useState('')
+  const [showQr, setShowQr] = useState(false)
+  const [scanning, setScanning] = useState(false)
   const dialogRef = useRef<HTMLDialogElement>(null)
   const fileRef = useRef<HTMLInputElement>(null)
 
@@ -99,6 +102,51 @@ export default function SaveCenter({
     stage(raw, '存檔碼')
   }
 
+  const [scanStatus, setScanStatus] = useState('')
+
+  /**
+   * 處理掃到的內容(網址或存檔碼):多張 QR 會先暫存在這台裝置,收齊後走和貼上存檔碼一樣的驗證流程。
+   * 回傳 true 代表已收齊(可停止掃描)。
+   */
+  const importFromText = (text: string, source: string): boolean => {
+    const part = parseQrPart(text)
+    let state: QrCollect | null = null
+    try {
+      state = JSON.parse(localStorage.getItem('devtoeic_qr_parts') ?? 'null') as QrCollect | null
+    } catch {
+      state = null
+    }
+    const r = collectQrPart(state, part)
+    if (r.complete === null) {
+      localStorage.setItem('devtoeic_qr_parts', JSON.stringify(r.state))
+      const got = Object.keys(r.state.parts).length
+      const msg = `已收到 ${got} / ${r.state.n} 張,再掃剩下的就好`
+      setScanStatus(msg)
+      showNotice(msg)
+      return false
+    }
+    localStorage.removeItem('devtoeic_qr_parts')
+    setScanStatus('')
+    let raw: unknown
+    try {
+      raw = decodeShareCode(r.complete)
+    } catch (err) {
+      showError(err instanceof Error ? err.message : '存檔碼無法解讀')
+      return true
+    }
+    stage(raw, source)
+    return true
+  }
+
+  // 手機用內建相機掃 QR 會開啟 #/save?c=...,自動帶入並詢問是否還原
+  useEffect(() => {
+    if (!/[#?&]c=/.test(window.location.hash)) return
+    const text = window.location.href
+    window.history.replaceState(null, '', window.location.pathname + window.location.search + '#/save')
+    importFromText(text, 'QR Code')
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
   const confirm = () => {
     if (!pending) return
     onReplace(pending.progress)
@@ -111,7 +159,7 @@ export default function SaveCenter({
     <main className="mx-auto w-full max-w-3xl space-y-6 px-4 py-8 md:py-12">
       <header className="space-y-2">
         <h1 className="text-2xl font-semibold text-strong">存檔管理中心</h1>
-        <p className="text-base">備份、還原與跨裝置同步你的學習進度。還原前一定會先讓你確認內容。</p>
+        <p className="text-base">備份進度、換手機或換電腦都在這裡。還原前會先給你看內容,確認了才會覆蓋。</p>
       </header>
 
       {notice && (
@@ -153,10 +201,39 @@ export default function SaveCenter({
         </button>
       </section>
 
+      <section className="space-y-4 rounded-xl border border-accent bg-surface p-6">
+        <div className="space-y-1">
+          <h2 className="text-lg font-semibold text-strong">用 QR Code 換裝置</h2>
+          <p className="text-base">
+            在舊裝置按「顯示 QR」,新裝置用手機相機掃,或按下面的「掃描 QR」。掃完會先問你要不要覆蓋,不會直接蓋掉。
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <button type="button" className={btnPrimary} onClick={() => { setScanning(false); setShowQr((v) => !v) }}>
+            {showQr ? '收起 QR' : '顯示 QR'}
+          </button>
+          <button type="button" className={btnSecondary} onClick={() => { setShowQr(false); setScanning((v) => !v) }}>
+            {scanning ? '取消掃描' : '掃描 QR'}
+          </button>
+        </div>
+        {showQr && <QrShow urls={encodeShareUrls(progress, window.location.href)} />}
+        {scanning && (
+          <QrScan
+            status={scanStatus}
+            onClose={() => setScanning(false)}
+            onResult={(t) => {
+              const done = importFromText(t, '掃描 QR')
+              if (done) setScanning(false)
+              return done
+            }}
+          />
+        )}
+      </section>
+
       <section className="space-y-4 rounded-xl border border-line bg-surface p-6">
         <div className="space-y-1">
           <h2 className="text-lg font-semibold text-strong">複製存檔碼</h2>
-          <p className="text-base">將進度壓縮成一串文字,方便透過 LINE 或訊息在電腦與手機之間傳送。</p>
+          <p className="text-base">把進度變成一串文字,貼到 LINE 或訊息傳給自己就能換裝置。</p>
         </div>
         <button type="button" className={btnSecondary} onClick={handleCopy}>
           複製存檔碼

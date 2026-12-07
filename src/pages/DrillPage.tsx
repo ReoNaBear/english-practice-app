@@ -132,7 +132,7 @@ function DrillSession({ weak }: { weak: WeakItem }) {
           </div>
         </dl>
         <p className="text-base leading-7 text-fg">
-          {correctCount === total ? '全部拿下,這個弱點正在變穩。' : '答錯的題目已記入錯題紀錄,之後還會再遇到它們。'}
+          {correctCount === total ? '全部答對,這個弱點越來越穩了。' : '答錯的題目會記起來,之後還會再出現讓你複習。'}
         </p>
         {backLink}
       </section>

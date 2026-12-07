@@ -1,73 +1,69 @@
 import { useProgress } from '../store/ProgressContext'
-import { estScoreFromLevel } from '../lib/gamify'
+import { Link } from 'react-router-dom'
+import { abilityParts, abilityScore, daysUntilExam, scoreCap, stableWordCount } from '../lib/score'
 import { todayStr } from '../lib/storage'
 import { DOMAINS } from '../types'
 import { DOMAIN_LABEL, DashCard } from './DashShared'
 
-const MAX_LV = 40
 const SCORE_MIN = 300
 const SCORE_MAX = 900
-const MILESTONES = [1, 10, 25, 40]
 
-// ---------- 1. 預估分數成長曲線 ----------
+// ---------- 1. 預估分數(看實力) ----------
 
-const CW = 320
-const CH = 220
-const PL = 44
-const PR = 16
-const PT = 28
-const PB = 36
+function Meter({ label, value, note }: { label: string; value: number; note: string }) {
+  const pct = Math.round(value * 100)
+  return (
+    <div>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3 text-base">
+        <span className="text-strong">{label}</span>
+        <span className="font-mono text-muted">{pct}%</span>
+      </div>
+      <div role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} className="mt-1 h-3 overflow-hidden rounded-full bg-surface2">
+        <div className="h-full rounded-full bg-accent" style={{ width: `${pct}%` }} />
+      </div>
+      <p className="mt-1 text-sm text-muted">{note}</p>
+    </div>
+  )
+}
 
 export function DashScoreCurve() {
   const { progress } = useProgress()
-  const lv = Math.min(MAX_LV, Math.max(1, progress.level))
-
-  const xOf = (l: number) => PL + ((l - 1) / (MAX_LV - 1)) * (CW - PL - PR)
-  const yOf = (s: number) => {
-    const c = Math.min(SCORE_MAX, Math.max(SCORE_MIN, s))
-    return PT + (1 - (c - SCORE_MIN) / (SCORE_MAX - SCORE_MIN)) * (CH - PT - PB)
-  }
-
-  const levels = Array.from({ length: MAX_LV }, (_, i) => i + 1)
-  const line = levels
-    .map((l, i) => `${i === 0 ? 'M' : 'L'}${xOf(l).toFixed(1)} ${yOf(estScoreFromLevel(l)).toFixed(1)}`)
-    .join(' ')
-  const area = `${line} L${xOf(MAX_LV).toFixed(1)} ${yOf(SCORE_MIN)} L${xOf(1).toFixed(1)} ${yOf(SCORE_MIN)} Z`
-
-  const cx = xOf(lv)
-  const cy = yOf(progress.estScore)
+  const parts = abilityParts(progress)
+  const ability = Math.round(abilityScore(progress))
+  const cap = scoreCap(progress)
+  const wait = daysUntilExam(progress, todayStr())
+  const exam = progress.exam
+  const capped = ability > cap
 
   return (
-    <DashCard title="預估多益分數曲線" hint={`目前 Lv.${progress.level},預估 ${progress.estScore} 分`}>
-      <svg viewBox={`0 0 ${CW} ${CH}`} className="h-auto w-full" role="img" aria-label="預估多益分數成長曲線,300 到 860">
-        {[300, 500, 700, 900].map((s) => (
-          <g key={s}>
-            <line x1={PL} x2={CW - PR} y1={yOf(s)} y2={yOf(s)} strokeDasharray="3 4" style={{ stroke: 'var(--border)' }} />
-            <text x={PL - 8} y={yOf(s)} dominantBaseline="middle" textAnchor="end" fontSize={12} style={{ fill: 'var(--fg-muted)' }}>
-              {s}
-            </text>
-          </g>
-        ))}
-        <path d={area} style={{ fill: 'var(--accent-soft)', opacity: 0.6 }} />
-        <path d={line} fill="none" strokeWidth={2.5} strokeLinejoin="round" style={{ stroke: 'var(--accent)' }} />
-        {MILESTONES.map((m) => {
-          const s = estScoreFromLevel(m)
-          const anchor = m === 1 ? 'start' : m === MAX_LV ? 'end' : 'middle'
-          return (
-            <g key={m}>
-              <circle cx={xOf(m)} cy={yOf(s)} r={3.5} style={{ fill: 'var(--surface)', stroke: 'var(--accent)' }} strokeWidth={2} />
-              <text x={xOf(m)} y={yOf(s) - 12} textAnchor={anchor} fontSize={12} style={{ fill: 'var(--fg-strong)' }}>
-                Lv.{m} · {s}
-              </text>
-            </g>
-          )
-        })}
-        <circle cx={cx} cy={cy} r={6} strokeWidth={2.5} style={{ fill: 'var(--good)', stroke: 'var(--surface)' }} />
-        <text x={cx} y={CH - 8} textAnchor="middle" fontSize={12} style={{ fill: 'var(--fg-strong)' }}>
-          你在這裡
-        </text>
-      </svg>
-      <p className="mt-2 text-base text-muted">成長路線:Lv.1 約 300 分,Lv.40 約 860 分,之後持續加分。</p>
+    <DashCard title="預估多益分數" hint={`目前預估 ${progress.estScore} 分`}>
+      <div className="space-y-4">
+        <Meter label="單字穩定度" value={parts.vocab} note={`已穩定記住 ${stableWordCount(progress)} 個字(連續答對 3 次以上)`} />
+        <Meter label="文法正確率" value={parts.grammar} note={`累計 ${progress.part5Stats.answered} 題;題數越多越準`} />
+        <Meter label="閱讀正確率" value={parts.reading} note={`已完成 ${Object.keys(progress.readingDone).length} 關;多做幾關更準`} />
+      </div>
+
+      <div className="mt-5 rounded-xl bg-surface2 p-4 text-base leading-7">
+        <p>
+          實力推算 <span className="font-mono text-strong">{ability}</span> 分
+          ・目前上限 <span className="font-mono text-strong">{cap}</span> 分
+          {capped && '(被上限擋住了,通過段考就能往上調)'}
+        </p>
+        <p className="mt-1 text-muted">
+          {exam
+            ? `上次段考:${exam.date},答對 ${Math.round(exam.acc * 100)}%,${exam.passed ? '有通過' : '沒通過'}。`
+            : '還沒考過段考。通過第一次段考,上限才會重新評估。'}
+        </p>
+        <Link
+          to="/exam"
+          className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-accent px-5 text-bg hover:opacity-90"
+        >
+          {wait === 0 ? '去考段考' : `段考 ${wait} 天後開放`}
+        </Link>
+      </div>
+      <p className="mt-2 text-sm text-muted">
+        這是用你練習的結果推算的參考值,不是真的考試成績。分數範圍 {SCORE_MIN}–{SCORE_MAX}。
+      </p>
     </DashCard>
   )
 }

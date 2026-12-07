@@ -45,7 +45,7 @@ export function DashShield() {
   const exchange = () => {
     if (!enough) return
     update((p) => buyShield(p).progress)
-    setNotice({ tone: 'good', text: '已兌換一個週末放空護盾。週末放心休息,連勝不會因此中斷。' })
+    setNotice({ tone: 'good', text: '換到一個護盾了。哪天沒練也不會斷連勝,放心休息。' })
   }
 
   return (
@@ -75,7 +75,7 @@ export function DashShield() {
             : 'cursor-not-allowed bg-surface2 text-muted'
         }`}
       >
-        兌換週末放空護盾
+        兌換護盾
       </button>
 
       {!enough && <p className="mt-3 text-base text-muted">還差 {lack} XP 就能兌換,先去練幾題吧。</p>}

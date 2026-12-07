@@ -11,6 +11,7 @@ import VocabCard, { type VocabTab } from '../components/VocabCard'
 import { DOMAIN_LABEL } from '../components/VocabLabels'
 
 const ROUND_SIZE = 20
+export const DAILY_VOCAB_SIZE = 24
 const SWIPE_MIN = 60
 
 interface Feedback { correct: boolean; boss: boolean; text: string }
@@ -29,11 +30,23 @@ interface Round {
   done: boolean
 }
 
-export default function VocabPage() {
+export interface DailyProps {
+  /** 每日任務模式:自動開始,結束後顯示「繼續」按鈕 */
+  nextLabel: string
+  onDone: () => void
+}
+
+export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const { progress, update } = useProgress()
   const [round, setRound] = useState<Round | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const touchStart = useRef<{ x: number; y: number } | null>(null)
+
+  // 每日任務:一進來就開始
+  useEffect(() => {
+    if (daily) startRound(false)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   // 每次進度更新後即時計算;有未顯示的里程碑就蓋上回顧卡片
   const milestone = milestoneDue(progress)
@@ -42,7 +55,7 @@ export default function VocabPage() {
     const session = buildSession(allVocab, progress.srs, {
       level: progress.level,
       lockedDomain: progress.settings.lockedDomain,
-      count: ROUND_SIZE,
+      count: daily ? DAILY_VOCAB_SIZE : ROUND_SIZE,
     })
     const items = survival ? survivalSet(session) : session
     if (items.length === 0) {
@@ -132,10 +145,10 @@ export default function VocabPage() {
       {milestone !== null && (
         <div role="dialog" aria-modal="true" className="fixed inset-0 z-20 flex items-center justify-center bg-bg/80 p-4">
           <div className="w-full max-w-md space-y-4 rounded-xl border border-line bg-surface p-6">
-            <div className="text-sm text-muted">階段性里程碑回顧</div>
+            <div className="text-sm text-muted">小里程碑</div>
             <h2 className="font-mono text-3xl text-strong">{milestone} 字</h2>
             <p className="text-base text-fg">
-              你已經學會 {milestone} 個單字了。回頭看看剛開始時還看不懂的那些字，現在你已經能讀懂更多技術文件與職場信件。
+              你已經學會 {milestone} 個單字了,很不錯喔!剛開始看不懂的那些字,現在都認得了。
             </p>
             <button
               onClick={() => update((p) => checkBadges(markMilestone(p, milestone)))}
@@ -247,15 +260,21 @@ export default function VocabPage() {
           {progress.level > round.startLevel && (
             <p className="rounded-xl bg-good-soft p-3 text-strong">升級了!目前 Lv.{progress.level}</p>
           )}
-          <p className="text-base text-fg">每天一點點,就是最穩的進步。</p>
-          <div className="grid gap-3 md:grid-cols-2">
-            <button onClick={() => startRound(false)} className="min-h-11 rounded-xl bg-accent px-4 text-bg">
-              再來一回合
+          <p className="text-base text-fg">今天這回合練完了,辛苦啦。</p>
+          {daily ? (
+            <button onClick={daily.onDone} className="min-h-11 w-full rounded-xl bg-accent px-4 text-bg">
+              {daily.nextLabel}
             </button>
-            <button onClick={() => setRound(null)} className="min-h-11 rounded-xl bg-surface2 px-4 text-strong">
-              回到開始
-            </button>
-          </div>
+          ) : (
+            <div className="grid gap-3 md:grid-cols-2">
+              <button onClick={() => startRound(false)} className="min-h-11 rounded-xl bg-accent px-4 text-bg">
+                再來一回合
+              </button>
+              <button onClick={() => setRound(null)} className="min-h-11 rounded-xl bg-surface2 px-4 text-strong">
+                回到開始
+              </button>
+            </div>
+          )}
         </section>
       )}
     </div>

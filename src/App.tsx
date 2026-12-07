@@ -7,10 +7,13 @@ import Part5Page from './pages/Part5Page'
 import DashboardPage from './pages/DashboardPage'
 import ShadowingPage from './pages/ShadowPage'
 import DrillPage from './pages/DrillPage'
+import ExamPage from './pages/ExamPage'
+import DailyPage from './pages/DailyPage'
 import SaveCenter from './pages/SaveCenter'
 
 const tabs = [
   { to: '/', label: '總覽', end: true },
+  { to: '/daily', label: '今日任務' },
   { to: '/vocab', label: '單字' },
   { to: '/reading', label: '閱讀' },
   { to: '/part5', label: '文法' },
@@ -47,6 +50,8 @@ function Shell() {
           <button onClick={cycle} className="md:hidden mb-3 text-sm text-muted">主題:{themeLabel}</button>
           <Routes>
             <Route path="/" element={<DashboardPage />} />
+            <Route path="/daily" element={<DailyPage />} />
+            <Route path="/exam" element={<ExamPage />} />
             <Route path="/vocab" element={<VocabPage />} />
             <Route path="/reading" element={<ReadingPage />} />
             <Route path="/part5" element={<Part5Page />} />

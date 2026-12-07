@@ -9,6 +9,8 @@ interface Props {
   reading: Reading
   onExit: () => void
   onRetry: () => void
+  /** 結束按鈕文字,預設「回地圖」(每日任務會改成「繼續下一項」) */
+  exitLabel?: string
 }
 
 const QUESTION_TYPE_LABEL: Record<QuestionType, string> = {
@@ -33,7 +35,7 @@ function fmt(sec: number): string {
   return `${m}:${String(s).padStart(2, '0')}`
 }
 
-export default function ReadingSession({ reading, onExit, onRetry }: Props) {
+export default function ReadingSession({ reading, onExit, onRetry, exitLabel = '回地圖' }: Props) {
   const { update } = useProgress()
   const [startedAt] = useState(() => Date.now())
   const [now, setNow] = useState(startedAt)
@@ -162,14 +164,14 @@ export default function ReadingSession({ reading, onExit, onRetry }: Props) {
             onClick={() => setShowHi((v) => !v)}
             className={`${toggleBase} ${showHi ? toggleOn : toggleOff}`}
           >
-            長難句主幹高亮
+            長難句主幹標示
           </button>
         )}
       </div>
       {examMode && (
         <p className="text-sm leading-6 text-muted">
           {examActive
-            ? '模擬考場中:已隱藏高亮輔助且文章無法選字,作答後自動恢復。'
+            ? '模擬考場中:已隱藏標示輔助且文章無法選字,作答後自動恢復。'
             : '作答後已恢復所有輔助。'}
         </p>
       )}
@@ -203,11 +205,11 @@ export default function ReadingSession({ reading, onExit, onRetry }: Props) {
             </div>
           </dl>
           <p className="text-base leading-7 text-fg">
-            {correctCount === total ? '全部答對,這關拿下了!' : '錯題是最好的線索,再來一次會更穩。'}
+            {correctCount === total ? '全部答對,好厲害!' : '答錯的題目再看一次解析,下次就會更穩。'}
           </p>
           <div className="flex flex-wrap gap-2">
             <button onClick={onExit} className="min-h-11 rounded-xl bg-accent-soft px-5 text-strong">
-              回地圖
+              {exitLabel}
             </button>
             <button onClick={onRetry} className="min-h-11 rounded-xl border border-line bg-surface2 px-5 text-fg">
               再玩一次

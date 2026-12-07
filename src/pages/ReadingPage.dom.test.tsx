@@ -63,7 +63,7 @@ describe('ReadingPage 真實操作流程', () => {
     await user.click(screen.getByRole('button', { name: /Fix the login bug/ }))
     expect(screen.getByText(/文中第一句 could you review/)).toBeInTheDocument()
 
-    const warn = screen.getByText(/750 分級別/)
+    const warn = screen.getByText(/很多人都會錯/)
     expect(warn.className).toMatch(/warn/)
     expect(warn.className).not.toMatch(/(^|\s)(text|bg|border)-red-/)
 
@@ -82,13 +82,13 @@ describe('ReadingPage 真實操作流程', () => {
     expect(card).toHaveTextContent('已完成 · 最佳 1 / 2')
   })
 
-  it('「長難句主幹高亮」開關會顯示高亮與主幹拆解', async () => {
+  it('「長難句主幹標示」開關會顯示標示與主幹拆解', async () => {
     const user = userEvent.setup()
     renderPage()
     await waitReady()
     await user.click(screen.getByRole('button', { name: /Quick Review Request/ }))
 
-    const toggle = screen.getByRole('button', { name: '長難句主幹高亮' })
+    const toggle = screen.getByRole('button', { name: '長難句主幹標示' })
     expect(toggle).toHaveAttribute('aria-pressed', 'false')
     await user.click(toggle)
     expect(toggle).toHaveAttribute('aria-pressed', 'true')
@@ -101,7 +101,7 @@ describe('ReadingPage 真實操作流程', () => {
     expect(screen.queryByRole('heading', { name: '長難句主幹拆解' })).toBeNull()
   })
 
-  it('模擬考場模式:隱藏高亮輔助、文章 user-select none;作答後恢復', async () => {
+  it('模擬考場模式:隱藏標示輔助、文章 user-select none;作答後恢復', async () => {
     const user = userEvent.setup()
     renderPage()
     await waitReady()
@@ -109,7 +109,7 @@ describe('ReadingPage 真實操作流程', () => {
 
     await user.click(screen.getByRole('button', { name: '模擬考場模式' }))
     expect(screen.getByRole('button', { name: '模擬考場模式' })).toHaveAttribute('aria-pressed', 'true')
-    expect(screen.queryByRole('button', { name: '長難句主幹高亮' })).toBeNull()
+    expect(screen.queryByRole('button', { name: '長難句主幹標示' })).toBeNull()
 
     const article = screen.getByText(/Hey Mike, could you review/).closest('article')!
     expect(article.className).toMatch(/select-none/)
@@ -119,7 +119,7 @@ describe('ReadingPage 真實操作流程', () => {
     // 作答後自動恢復
     await user.click(screen.getByRole('button', { name: /Review a pull request before lunch/ }))
     expect(article.className).not.toMatch(/select-none/)
-    expect(screen.getByRole('button', { name: '長難句主幹高亮' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '長難句主幹標示' })).toBeInTheDocument()
     expect(screen.getByText('作答後已恢復所有輔助。')).toBeInTheDocument()
   })
 

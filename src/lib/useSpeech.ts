@@ -17,9 +17,36 @@ const normLang = (lang: string) => lang.replace('_', '-').toLowerCase()
  */
 export function pickVoice<T extends VoiceLike>(voices: readonly T[], accent: Accent): T | null {
   const target = normLang(accent)
-  const exact = voices.find((v) => normLang(v.lang) === target)
-  if (exact) return exact
-  return voices.find((v) => normLang(v.lang).split('-')[0] === 'en') ?? null
+  const exact = voices.filter((v) => normLang(v.lang) === target)
+  if (exact.length > 0) return bestByQuality(exact)
+  const english = voices.filter((v) => normLang(v.lang).split('-')[0] === 'en')
+  return english.length > 0 ? bestByQuality(english) : null
+}
+
+/** 依名稱猜音質:神經網路/自然音 > Google/Apple 高品質 > 一般 > 老舊離線音(如 David、Zira、eSpeak) */
+function voiceScore(name: string | undefined): number {
+  const n = (name ?? '').toLowerCase()
+  let s = 0
+  if (/natural|neural|online/.test(n)) s += 100
+  if (/premium|enhanced/.test(n)) s += 80
+  if (/google/.test(n)) s += 60
+  if (/samantha|ava|allison|serena|daniel|karen|moira/.test(n)) s += 50
+  if (/aria|jenny|guy|sonia|libby|ryan/.test(n)) s += 40
+  if (/espeak|compact|david|zira|mark|hazel|george/.test(n)) s -= 30
+  return s
+}
+
+function bestByQuality<T extends VoiceLike>(list: readonly T[]): T {
+  let best = list[0]
+  let bestScore = voiceScore((best as { name?: string }).name)
+  for (const v of list.slice(1)) {
+    const sc = voiceScore((v as { name?: string }).name)
+    if (sc > bestScore) {
+      best = v
+      bestScore = sc
+    }
+  }
+  return best
 }
 
 function speechAvailable(): boolean {

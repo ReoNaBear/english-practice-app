@@ -11,13 +11,18 @@ type Phase = 'intro' | 'play' | 'done'
 
 const KEYS: Record<string, number> = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 }
 
-export default function Part5Page() {
+export default function Part5Page({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
   const { progress, update } = useProgress()
   const [phase, setPhase] = useState<Phase>('intro')
   const [questions, setQuestions] = useState<Part5Question[]>([])
   const [results, setResults] = useState<Answered[]>([])
   const [index, setIndex] = useState(0)
   const [combo, setCombo] = useState(0)
+
+  useEffect(() => {
+    if (daily && allPart5.length > 0) start()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   const answered = results[index] ?? null
   const question = questions[index]
@@ -84,12 +89,12 @@ export default function Part5Page() {
   if (phase === 'intro') {
     return (
       <section className="space-y-6 py-6">
-        <h1 className="text-2xl font-semibold text-strong">多益 Part 5 語法 Debug</h1>
+        <h1 className="text-2xl font-semibold text-strong">文法練習(多益 Part 5)</h1>
         <div className="rounded-xl border border-line bg-surface p-6 space-y-4">
           <p className="text-lg text-strong">10 題一回合,約 5 分鐘</p>
           <p className="leading-relaxed">
-            每題都附上工程師 Debug 視角的解析,直接點出空格缺哪種詞性或時態。
-            題目會依你目前的等級挑選難度。
+            每題都有解析,會告訴你空格要填哪種詞性或時態。
+            題目難度會跟著你的等級走。
           </p>
           <p className="text-sm text-muted">作答時可用鍵盤 1-4 或 A-D 選擇,Enter 進下一題。</p>
         </div>
@@ -114,6 +119,7 @@ export default function Part5Page() {
         results={results}
         total={questions.length}
         onAgain={start}
+        next={daily ? { label: daily.nextLabel, onClick: daily.onDone } : undefined}
       />
     )
   }

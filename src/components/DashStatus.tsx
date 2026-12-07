@@ -36,7 +36,7 @@ export default function DashStatus() {
   return (
     <header className="rounded-xl border border-line bg-surface p-5 md:p-8">
       <p className="text-base text-muted">{greeting(new Date().getHours())}</p>
-      <h1 className="mt-1 text-2xl text-strong md:text-3xl">今天也來練一點英文吧</h1>
+      <h1 className="mt-1 text-2xl text-strong md:text-3xl">今天來練一下英文吧</h1>
 
       <div className="mt-5 grid grid-cols-3 gap-3">
         <Stat label="連勝" value={`${progress.streak} 天`} />

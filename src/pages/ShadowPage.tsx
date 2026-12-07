@@ -240,7 +240,7 @@ export default function ShadowingPage() {
         className="flex min-h-64 flex-col items-center justify-center gap-4 rounded-xl border border-line bg-surface p-6 text-center md:p-10"
       >
         {finished ? (
-          <p className="text-2xl text-strong">播放完畢,做得好。</p>
+          <p className="text-2xl text-strong">播放完了,辛苦啦。</p>
         ) : !started || !cur ? (
           <p className="text-lg text-muted">按「開始播放」,畫面會大字顯示目前朗讀的內容。</p>
         ) : (

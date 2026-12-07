@@ -123,6 +123,25 @@ export function pickVocab(all: Vocab[], srs: Record<string, SrsState>, opts: Pic
   return result
 }
 
+/**
+ * 把「舊字(複習)」與「新字」按比例均勻穿插,避免複習字全擠在最前面。
+ * 各自保持原本的相對順序;只有一類時原樣回傳。
+ */
+export function interleave<T>(items: T[], isOld: (item: T) => boolean): T[] {
+  const olds = items.filter(isOld)
+  const news = items.filter((x) => !isOld(x))
+  if (olds.length === 0 || news.length === 0) return items
+  const out: T[] = []
+  let o = 0
+  let n = 0
+  while (o < olds.length || n < news.length) {
+    // 比較兩邊「已排出比例」,落後的一邊先出
+    if (n >= news.length || (o < olds.length && o / olds.length <= n / news.length)) out.push(olds[o++])
+    else out.push(news[n++])
+  }
+  return out
+}
+
 export interface SessionOpts extends PickOpts {
   /** 每幾張新字穿插一次錯題，預設 10 */
   weakEvery?: number
@@ -147,7 +166,7 @@ export function buildSession(all: Vocab[], srs: Record<string, SrsState>, opts: 
   const bossEnabled = opts.bossEnabled ?? true
   const rng = opts.rng ?? Math.random
 
-  const base = pickVocab(all, srs, opts)
+  const base = interleave(pickVocab(all, srs, opts), (v) => !!srs[v.id] && srs[v.id].seen > 0)
   const baseIds = new Set(base.map((v) => v.id))
   const used = new Set(baseIds)
   const baseKind = (v: Vocab): SessionKind => (srs[v.id] && srs[v.id].seen > 0 ? 'review' : 'new')

@@ -6,10 +6,12 @@ interface SummaryProps {
   results: Answered[]
   total: number
   onAgain: () => void
+  /** 每日任務模式:改顯示「繼續」按鈕 */
+  next?: { label: string; onClick: () => void }
 }
 
 /** 回合結束摘要:答對數、XP、各考點答對情況,答錯題可再看解析 */
-export default function Part5Summary({ results, total, onAgain }: SummaryProps) {
+export default function Part5Summary({ results, total, onAgain, next }: SummaryProps) {
   const correct = results.filter((r) => r.correct).length
   const xp = results.reduce((s, r) => s + r.xp, 0)
   const accuracy = results.length ? Math.round((correct / results.length) * 100) : 0
@@ -61,10 +63,10 @@ export default function Part5Summary({ results, total, onAgain }: SummaryProps) 
       <div className="flex justify-center pt-2">
         <button
           type="button"
-          onClick={onAgain}
+          onClick={next ? next.onClick : onAgain}
           className="min-h-12 rounded-xl bg-accent-soft px-8 font-semibold text-strong hover:bg-surface2"
         >
-          再來一回合
+          {next ? next.label : '再來一回合'}
         </button>
       </div>
     </section>

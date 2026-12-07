@@ -6,7 +6,6 @@ import {
   buyShield,
   checkBadges,
   comboMessage,
-  estScoreFromLevel,
   levelFromXp,
   markMilestone,
   milestoneDue,
@@ -59,15 +58,6 @@ describe('XP 與等級', () => {
     expect(levelFromXp(240)).toBe(3) // 100 + 140
   })
 
-  it('estScoreFromLevel 對應錨點並為 5 的倍數、上限 990', () => {
-    expect(estScoreFromLevel(1)).toBe(300)
-    expect(estScoreFromLevel(10)).toBe(550)
-    expect(estScoreFromLevel(25)).toBe(750)
-    expect(estScoreFromLevel(40)).toBe(860)
-    expect(estScoreFromLevel(100)).toBe(990)
-    for (let lv = 1; lv <= 80; lv++) expect(estScoreFromLevel(lv) % 5).toBe(0)
-  })
-
   it('addXp 加 XP、重算等級與分數,並回報升級', () => {
     const p = base()
     const r1 = addXp(p, 50)
@@ -78,7 +68,7 @@ describe('XP 與等級', () => {
     const r2 = addXp(r1.progress, 60)
     expect(r2.progress.xp).toBe(110)
     expect(r2.progress.level).toBe(2)
-    expect(r2.progress.estScore).toBe(estScoreFromLevel(2))
+    expect(r2.progress.estScore).toBe(300) // 只刷 XP、沒有真正的實力,分數不會動
     expect(r2.leveledUp).toBe(true)
   })
 
@@ -299,7 +289,7 @@ describe('survivalSet / 語錄', () => {
 
   it('wrongMessage 含指定風格語句且無責備字眼', () => {
     const msg = wrongMessage()
-    expect(msg).toContain('這題是 750 分級別的高頻陷阱，現在踩雷賺到了！')
+    expect(msg).toContain('這題很多人都會錯')
     for (const bad of ['錯誤', '答錯', '失敗', '笨', '糟', '不及格']) expect(msg).not.toContain(bad)
   })
 })

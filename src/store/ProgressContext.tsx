@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import type { UserProgress } from '../types'
 import { defaultProgress, loadProgress, saveProgress } from '../lib/storage'
+import { computeEstScore } from '../lib/score'
 
 interface Ctx {
   progress: UserProgress
@@ -30,7 +31,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     return () => clearTimeout(timer)
   }, [])
 
-  const replace = useCallback((p: UserProgress) => {
+  const replace = useCallback((raw: UserProgress) => {
+    // 預估分數永遠依目前實力重算,各頁不用各自維護
+    const p = { ...raw, estScore: computeEstScore(raw) }
     touchedRef.current()
     ref.current = p
     setProgress(p)

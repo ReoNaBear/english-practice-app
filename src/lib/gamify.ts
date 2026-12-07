@@ -1,5 +1,6 @@
 import type { Domain, UserProgress } from '../types'
 import { todayStr } from './storage'
+import { computeEstScore } from './score'
 
 // 純邏輯遊戲化模組:所有函式皆不可變更新,回傳新的 UserProgress,不修改輸入。
 
@@ -29,42 +30,12 @@ export function levelFromXp(xp: number): number {
   return level
 }
 
-// 分段線性錨點:Lv1=300、Lv10=550、Lv25=750、Lv40=860
-const SCORE_ANCHORS: ReadonlyArray<readonly [number, number]> = [
-  [1, 300],
-  [10, 550],
-  [25, 750],
-  [40, 860],
-]
-const SCORE_SLOPE_AFTER_40 = 3 // Lv40 之後每級 +3 分(假設值)
-const SCORE_CAP = 990
-
-/** 依等級估算多益分數,四捨五入到 5 的倍數,上限 990 */
-export function estScoreFromLevel(level: number): number {
-  const lv = Math.max(1, level)
-  let raw: number
-  if (lv >= 40) {
-    raw = 860 + (lv - 40) * SCORE_SLOPE_AFTER_40
-  } else {
-    raw = SCORE_ANCHORS[0][1]
-    for (let i = 0; i < SCORE_ANCHORS.length - 1; i++) {
-      const [x0, y0] = SCORE_ANCHORS[i]
-      const [x1, y1] = SCORE_ANCHORS[i + 1]
-      if (lv >= x0 && lv <= x1) {
-        raw = y0 + ((y1 - y0) * (lv - x0)) / (x1 - x0)
-        break
-      }
-    }
-  }
-  return Math.min(SCORE_CAP, Math.round(raw / 5) * 5)
-}
-
-/** 加 XP 並重算等級與預估分數。等級只升不降(以曾達最高為準)。 */
+/** 加 XP 並重算等級。等級只升不降(以曾達最高為準)。預估分數看實力(單字穩定度與正確率),不是看 XP。 */
 export function addXp(p: UserProgress, amount: number): { progress: UserProgress; leveledUp: boolean } {
   const xp = p.xp + Math.max(0, amount)
   const level = Math.max(p.level, levelFromXp(xp))
   return {
-    progress: { ...p, xp, level, estScore: estScoreFromLevel(level) },
+    progress: { ...p, xp, level, estScore: computeEstScore(p) },
     leveledUp: level > p.level,
   }
 }
@@ -185,14 +156,14 @@ export function survivalSet<T>(items: T[]): T[] {
 // ---------- 鼓勵語錄 ----------
 
 export function comboMessage(combo: number): string {
-  if (combo >= 10) return `連擊 ${combo}!節奏已經像熟練的工程師一樣穩了`
-  if (combo >= 5) return `連擊 ${combo}!火力全開,繼續保持`
-  if (combo >= 3) return `連擊 ${combo}!手感正在上來`
-  return '答對了!一步一步累積就是最好的進步'
+  if (combo >= 10) return `連擊 ${combo}!超穩的,繼續保持`
+  if (combo >= 5) return `連擊 ${combo}!手感很好喔`
+  if (combo >= 3) return `連擊 ${combo}!越來越順了`
+  return '答對了!'
 }
 
 export function wrongMessage(): string {
-  return '這題是 750 分級別的高頻陷阱，現在踩雷賺到了！記住它，正式考試就是你的分數。'
+  return '這題很多人都會錯,現在遇到就賺到了。看一下解析,下次就會了。'
 }
 
 // ---------- 里程碑 ----------

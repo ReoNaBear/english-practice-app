@@ -55,7 +55,7 @@ interface Props {
   passages: Passage[]
   showZh: boolean
   showHighlights: boolean
-  /** 模擬考場模式:隱藏原文高亮並禁止選字 */
+  /** 模擬考場模式:隱藏原文標示並禁止選字 */
   examMode?: boolean
 }
 

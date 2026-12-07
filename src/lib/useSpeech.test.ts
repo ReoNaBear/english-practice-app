@@ -30,4 +30,9 @@ describe('pickVoice', () => {
     expect(pickVoice([], 'en-US')).toBeNull()
     expect(pickVoice([v('德語', 'de-DE')], 'en-GB')).toBeNull()
   })
+
+  it('同口音有多個語音時,優先選自然/高品質的', () => {
+    const many = [v('Microsoft David', 'en-US'), v('Microsoft Aria Online (Natural)', 'en-US'), v('Google US English', 'en-US')]
+    expect(pickVoice(many, 'en-US')?.name).toBe('Microsoft Aria Online (Natural)')
+  })
 })
