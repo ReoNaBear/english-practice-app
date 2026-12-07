@@ -1,0 +1,833 @@
+[
+  {
+    "id": "vocab_0026",
+    "word": "deadline",
+    "phonetic": "/ˈded.laɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "截止期限、最後期限",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "dead（死）+ line（線）→ 常見說法源自美國內戰時的監獄界線，越線即遭射殺，後引申為截止期限",
+    "paraphrases": [
+      "due date",
+      "cutoff",
+      "time limit"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "All quotations must be submitted before the deadline on Friday at 5 p.m.",
+        "zh": "所有報價單必須在週五下午五點的截止期限前提交。"
+      },
+      "workplace_pro": {
+        "en": "Our sprint deadline is Thursday, so the team has to finish code review by Wednesday night.",
+        "zh": "我們的衝刺（sprint）截止日是週四，所以團隊必須在週三晚上前完成程式碼審查。"
+      },
+      "local_usage": {
+        "us_local": "Can you get me the numbers by EOD? We're down to the wire on this one.",
+        "uk_local": "I'll have the report to you by close of play tomorrow.",
+        "slang_note_zh": "美式職場常用 EOD（End of Day，當天下班前）當期限；down to the wire 指時間所剩無幾、到最後關頭。英式較常用 close of play（營業結束前）表達同樣的期限，這種說法在美式公司較少聽到。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0027",
+    "word": "delay",
+    "phonetic": "/dɪˈleɪ/",
+    "part_of_speech": "noun, verb",
+    "meaning_zh": "延誤、延遲；使延後",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "源自古法文 delaier（延後），de-（離開）+ laier（放下，源自拉丁 laxare「放鬆」）→ 把事情往後放",
+    "paraphrases": [
+      "hold-up",
+      "setback",
+      "postponement"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Due to a delay in shipping, the new office furniture will arrive next week.",
+        "zh": "由於運送延誤，新的辦公家具將於下週送達。"
+      },
+      "workplace_pro": {
+        "en": "The supplier's delay pushed our production schedule back by three days.",
+        "zh": "供應商的延誤讓我們的生產排程往後延了三天。"
+      },
+      "local_usage": {
+        "us_local": "The vendor is running behind, so we'll have to push the launch back a week.",
+        "uk_local": "Sorry, there's been a bit of a hold-up with the courier, so the parts will be late.",
+        "slang_note_zh": "美式說 run behind 與 push back 表示進度落後、往後延；英式常用 hold-up 指延誤或卡住，在英式口語中很常見，美式較少說。running behind 兩國都通用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0028",
+    "word": "feedback",
+    "phonetic": "/ˈfiːd.bæk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "回饋、意見、反映",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "feed（餵入）+ back（回送）→ 原指把輸出送回輸入端，引申為對表現或結果的回饋",
+    "paraphrases": [
+      "response",
+      "comments",
+      "input"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please send your feedback on the draft contract by Monday.",
+        "zh": "請在週一前將你對合約草稿的意見回傳給我。"
+      },
+      "workplace_pro": {
+        "en": "The QA team gave us useful feedback after the beta test, so we fixed the login bug.",
+        "zh": "測試團隊在 beta 測試後給了我們很有用的回饋，所以我們修好了登入錯誤。"
+      },
+      "local_usage": {
+        "us_local": "Can you give me your two cents on this draft before I send it to legal?",
+        "uk_local": "Have a look at this draft and let me know what you reckon.",
+        "slang_note_zh": "美式 give someone your two cents 指「提供一點意見」，常用於會議或 Slack。英式較常用 reckon（認為、覺得），what do you reckon 語氣較隨興。兩國人都聽得懂，差異主要在偏好。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0029",
+    "word": "facility",
+    "phonetic": "/fəˈsɪl.ə.ti/",
+    "part_of_speech": "noun",
+    "meaning_zh": "設施、場所；工廠、廠房",
+    "domains": [
+      "Hardware_Mfg",
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "facil（容易、便利，源自拉丁 facilis）+ -ity（名詞字尾）→ 為便利某種用途而設的場所或設備",
+    "paraphrases": [
+      "premises",
+      "plant",
+      "site"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The new training facility will open next quarter for all sales staff.",
+        "zh": "新的培訓設施將於下一季開放給所有業務人員使用。"
+      },
+      "workplace_pro": {
+        "en": "Our assembly facility in Taichung runs three shifts a day to meet the holiday demand.",
+        "zh": "我們在台中的組裝廠每天三班制運作，以因應假期期間的需求。"
+      },
+      "local_usage": {
+        "us_local": "The line is down at the Taichung facility, so we're behind on shipments.",
+        "uk_local": "The site will be shut over the bank holiday, so nobody's around until Tuesday.",
+        "slang_note_zh": "美式說 the line is down 指產線停擺，是工廠現場的常用說法。英式說 bank holiday 是英國法定假日的專有用語，美國通常說 federal holiday 或 public holiday。英式也常用 site 指工廠或施工場地。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0030",
+    "word": "guideline",
+    "phonetic": "/ˈɡaɪd.laɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "指引、準則、規範",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "guide（引導）+ line（線）→ 引導行事方向的準則",
+    "paraphrases": [
+      "rule",
+      "policy",
+      "protocol"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please follow the company guidelines when submitting travel expense reports.",
+        "zh": "提交差旅報帳時，請遵循公司的規範指引。"
+      },
+      "workplace_pro": {
+        "en": "The security guidelines require two-factor authentication for all admin accounts.",
+        "zh": "資安指引要求所有管理員帳號都必須啟用雙因素驗證。"
+      },
+      "local_usage": {
+        "us_local": "Stick to the guidelines, or we'll get dinged in the audit.",
+        "uk_local": "Make sure you follow the guidelines, or you'll get a rollicking from the boss.",
+        "slang_note_zh": "美式 get dinged 指被扣分或被挑毛病，口語且語氣較輕。英式 get a rollicking 指被主管罵一頓，是英式口語，語氣比較重。對主管或客戶使用時要注意場合，避免顯得不尊重。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0031",
+    "word": "hire",
+    "phonetic": "/haɪər/",
+    "part_of_speech": "verb",
+    "meaning_zh": "聘用、僱用、招募",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自古英文 hýr（工資、租金），原指付費雇用或租用",
+    "paraphrases": [
+      "employ",
+      "recruit",
+      "engage"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company plans to hire ten new engineers before the end of the year.",
+        "zh": "公司計畫在年底前聘用十名新工程師。"
+      },
+      "workplace_pro": {
+        "en": "We need to hire a QA engineer, because the current team is overloaded with regression testing.",
+        "zh": "我們需要聘請一名 QA 工程師，因為現有團隊的回歸測試工作量已經超載。"
+      },
+      "local_usage": {
+        "us_local": "We just brought on a new QA lead, so we're finally getting some breathing room.",
+        "uk_local": "We've just taken on a new QA lead, so things should calm down a bit.",
+        "slang_note_zh": "bring on 與 take on 兩國都能用，都表示「聘請、招募」。美式較常說 bring someone on，英式較常說 take someone on，但這只是偏好，不是嚴格規則，兩種說法在對方國家也都聽得懂。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0032",
+    "word": "invoice",
+    "phonetic": "/ˈɪn.vɔɪs/",
+    "part_of_speech": "noun",
+    "meaning_zh": "發票、請款單、帳單",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "源自法文 envoi（寄送），由 envoyer（送出）而來 → 寄給客戶的請款明細",
+    "paraphrases": [
+      "bill",
+      "statement"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please attach the original invoice when you submit your reimbursement request.",
+        "zh": "送出報帳申請時，請附上原始發票。"
+      },
+      "workplace_pro": {
+        "en": "The supplier sent the invoice for the spare parts, but the purchase order number is missing.",
+        "zh": "供應商寄來了備品的請款單，但採購單編號漏填了。"
+      },
+      "local_usage": {
+        "us_local": "We'll cut you a check once the invoice clears accounting.",
+        "uk_local": "Can you chase up that invoice? It's been sat in the queue for weeks.",
+        "slang_note_zh": "美式 cut a check 指開支票付款，美國至今仍常用支票。英國支票使用已大幅減少，英式較常說 bank transfer（銀行轉帳）與 chase up（催收）。sat 是英式用法，美式會說 sitting。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0033",
+    "word": "kickoff",
+    "phonetic": "/ˈkɪk.ɔːf/",
+    "part_of_speech": "noun",
+    "meaning_zh": "啟動、開始；啟動會議",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "kick（踢）+ off（開始）→ 原指足球或橄欖球的開球，引申為專案或會議的啟動",
+    "paraphrases": [
+      "launch",
+      "start",
+      "commencement"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The kickoff meeting for the new project is scheduled for Monday morning.",
+        "zh": "新專案的啟動會議排定在週一早上。"
+      },
+      "workplace_pro": {
+        "en": "Let's finalize the scope before the kickoff, so the developers know what to build.",
+        "zh": "我們在啟動會議前先確定範圍，讓開發人員知道要做什麼。"
+      },
+      "local_usage": {
+        "us_local": "Let's circle back after the kickoff and sort out the API ownership.",
+        "uk_local": "I'll drop you a line after the kick-off to sort out who owns the API.",
+        "slang_note_zh": "美式 circle back 是企業會議常用語，意思是「之後再回來討論」，語感偏商務。英式 drop someone a line 指「寫封短訊或短信給某人」，語氣較溫和口語。circle back 在英國也聽得到，但美式公司用得更多。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0034",
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "part_of_speech": "verb, noun",
+    "meaning_zh": "推出、上線、發表",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自古法文 lancier（投擲、射出），與 lance（長矛）同源 → 推出、射出，引申為上市或上線",
+    "paraphrases": [
+      "release",
+      "unveil",
+      "roll out"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company will launch a new product line in Europe next spring.",
+        "zh": "公司明年春天將在歐洲推出新的產品線。"
+      },
+      "workplace_pro": {
+        "en": "We plan to launch the mobile app next Tuesday, pending the final security review.",
+        "zh": "我們計畫下週二上線行動應用程式，前提是通過最後的資安審查。"
+      },
+      "local_usage": {
+        "us_local": "Let's ship it on Friday and fix the rest in the next sprint.",
+        "uk_local": "We're aiming to launch on the first, so let's get everything signed off by Thursday.",
+        "slang_note_zh": "ship 是美國科技圈很常見的俚語，指正式釋出版本，在英國工程師口中也聽得懂，但偏美式技術圈語感。英式公司較常用 launch、go live 或 get something signed off，語氣比較正式。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0035",
+    "word": "lease",
+    "phonetic": "/liːs/",
+    "part_of_speech": "noun, verb",
+    "meaning_zh": "租約；租賃",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "源自古法文 lesser（出讓、出租），與 lessor（出租人）同源 → 讓渡使用權的契約",
+    "paraphrases": [
+      "rental agreement",
+      "tenancy",
+      "rent"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The lease for our office expires in June, so we need to decide whether to renew.",
+        "zh": "我們辦公室的租約將於六月到期，因此需要決定是否續約。"
+      },
+      "workplace_pro": {
+        "en": "Our lease on the Taipei warehouse ends next year, and the landlord wants a rent increase.",
+        "zh": "我們在台北倉庫的租約明年到期，房東想要調漲租金。"
+      },
+      "local_usage": {
+        "us_local": "We're looking for a place for rent near the office, ideally on a month-to-month lease.",
+        "uk_local": "The flat is to let from September, so let's go and view it this weekend.",
+        "slang_note_zh": "美式房屋廣告多用 for rent 表示出租，公寓多稱 apartment。英式房屋廣告常見 to let（出租），住宅多稱 flat。這些是地區用字差異，聽到時不用緊張。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0036",
+    "word": "deploy",
+    "phonetic": "/dɪˈplɔɪ/",
+    "part_of_speech": "verb",
+    "meaning_zh": "部署、佈署（程式或系統上線）",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自法文 déployer（展開）：dé-（反向）+ ployer（摺疊，源自拉丁 plicare）→ 把摺疊的東西攤開使用 → 部署",
+    "paraphrases": [
+      "install",
+      "release",
+      "roll out"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The IT department will deploy the new software to all branch offices next month.",
+        "zh": "IT 部門將於下個月把新軟體部署到所有分公司。"
+      },
+      "workplace_pro": {
+        "en": "We'll deploy the hotfix to production after QA signs off, so please hold your merges until then.",
+        "zh": "QA 簽核後，我們會把熱修復部署到正式環境，在那之前請先暫停合併程式碼。"
+      },
+      "local_usage": {
+        "us_local": "We're rolling out the fix tonight, and if it breaks, we'll roll it back.",
+        "uk_local": "Let's push it live tonight, and if it falls over, we'll undo it.",
+        "slang_note_zh": "美式開發者常說 roll out 與 roll back，分別指推出與回滾。英式工程師也聽得懂 push it live，而 falls over 是英式口語裡常見的「系統當機」說法。兩國都在用，差異主要是偏好。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0037",
+    "word": "dependency",
+    "phonetic": "/dɪˈpen.dən.si/",
+    "part_of_speech": "noun",
+    "meaning_zh": "相依性、依賴項目（如相依套件）",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "depend（依賴）+ -ency（名詞字尾）→ 依附、倚賴的關係或項目",
+    "paraphrases": [
+      "reliance",
+      "prerequisite",
+      "requirement"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Each software package has several dependencies that must be installed first.",
+        "zh": "每個軟體套件都有幾項相依項目，必須先安裝。"
+      },
+      "workplace_pro": {
+        "en": "Upgrading this library may break a dependency that the payment service relies on.",
+        "zh": "升級這個函式庫可能會破壞付款服務所依賴的相依套件。"
+      },
+      "local_usage": {
+        "us_local": "Upgrading that library is dependency hell, since it pulls in a dozen transitive packages.",
+        "uk_local": "Upgrading that library is a right faff, because it drags in half a dozen other packages.",
+        "slang_note_zh": "dependency hell 是開發者俚語，形容套件互相牽扯、版本衝突難解的狀況，兩國工程師都懂。英式 a right faff 中的 faff 是英式口語，意指瞎忙、大費周章，美式較少用，美式通常會說 a pain。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0038",
+    "word": "defect",
+    "phonetic": "/ˈdiː.fekt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "瑕疵、缺陷、不良品",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 defectus（缺失、不足），由 de-（離開）+ facere（做）而來 → 有缺漏的部分",
+    "paraphrases": [
+      "flaw",
+      "fault",
+      "deficiency"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The inspector reported a defect in the batch and rejected the entire shipment.",
+        "zh": "檢驗員回報該批次有瑕疵，並退回整批出貨。"
+      },
+      "workplace_pro": {
+        "en": "The defect rate on Line 3 jumped to 2 percent last week, so the yield has dropped again.",
+        "zh": "上週三號線的不良率升到 2%，因此良率又再度下降。"
+      },
+      "local_usage": {
+        "us_local": "Line 3 is throwing a lot of scrap, so yield dropped again this week.",
+        "uk_local": "Line 3 is churning out too many rejects, so the yield's gone down again.",
+        "slang_note_zh": "美式產線常說 throw scrap（報廢很多）、scrap rate，語氣直白。英式品管常用 rejects 指不良品，搭配 churn out（大量產出）形容不良品過多。churn out 原意是大量生產，這裡帶有負面語感。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0039",
+    "word": "encryption",
+    "phonetic": "/ɪnˈkrɪp.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "加密、加密技術",
+    "domains": [
+      "Cyber_CS",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "en-（使…）+ crypt（隱藏，源自希臘文 kryptos）+ -ion（名詞字尾）→ 把資料藏起來使他人看不懂",
+    "paraphrases": [
+      "encoding",
+      "ciphering",
+      "cryptography"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "All sensitive files must be encrypted to meet company policy.",
+        "zh": "所有機密檔案都必須加密，以符合公司政策。"
+      },
+      "workplace_pro": {
+        "en": "Enable encryption on all backup drives before the audit, or we will fail the compliance check.",
+        "zh": "稽核前請替所有備份硬碟啟用加密，否則我們會沒通過合規檢查。"
+      },
+      "local_usage": {
+        "us_local": "Let's lock down the backups and encrypt them before the audit next week.",
+        "uk_local": "We need to sort out the encryption on those backups before the auditors turn up.",
+        "slang_note_zh": "美式 lock down 在資安語境中指加強鎖定、收緊防護，口語好懂。英式 sort out 意為處理、解決，也很口語。turn up 在這裡表示「到場、出現」，英式口語與美式都常用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0040",
+    "word": "firmware",
+    "phonetic": "/ˈfɜːm.wer/",
+    "part_of_speech": "noun",
+    "meaning_zh": "韌體",
+    "domains": [
+      "Hardware_Mfg",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "firm（堅固、固定）+ ware（器物、產品，同 hardware 的 ware）→ 固定寫入硬體中的軟體",
+    "paraphrases": [
+      "embedded software",
+      "microcode"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The new firmware version improves battery life and fixes several display bugs.",
+        "zh": "新版韌體改善了電池續航力，並修正了數個顯示問題。"
+      },
+      "workplace_pro": {
+        "en": "The firmware update failed halfway, so the controller is stuck in boot mode.",
+        "zh": "韌體更新中途失敗，因此控制器卡在開機模式。"
+      },
+      "local_usage": {
+        "us_local": "The firmware is bricked, so we'll have to RMA the unit back to the vendor.",
+        "uk_local": "The firmware's knackered, so we'll have to send it back under warranty.",
+        "slang_note_zh": "bricked（變成磚塊）是英美工程師都懂的科技俚語，指裝置被更新壞而無法使用。RMA 是北美常用的退貨維修縮寫。英式 knackered 原指累壞了，口語中也用來形容機器壞掉，語氣隨意，屬英式俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0041",
+    "word": "latency",
+    "phonetic": "/ˈleɪ.tən.si/",
+    "part_of_speech": "noun",
+    "meaning_zh": "延遲（時間）、反應延遲",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 latere（隱藏、潛伏）→ 訊號或回應在潛伏後才出現 → 延遲時間",
+    "paraphrases": [
+      "lag",
+      "delay",
+      "response time"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The report shows that network latency increased by 30 percent this quarter.",
+        "zh": "報告顯示，本季網路延遲增加了 30%。"
+      },
+      "workplace_pro": {
+        "en": "API latency spiked after the last release, so we rolled back the caching change.",
+        "zh": "上次發版後 API 延遲暴增，因此我們回滾了快取的變更。"
+      },
+      "local_usage": {
+        "us_local": "The app has been slow as molasses all morning, so we need to check the latency.",
+        "uk_local": "The site's been dead slow all morning, so we need to look into the latency.",
+        "slang_note_zh": "slow as molasses（慢得像糖漿）是美式口語常見的比喻。英式常用 dead slow，dead 在這裡當作「非常」的強調詞，是英式口語習慣，美式較少這樣用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0042",
+    "word": "inventory",
+    "phonetic": "/ˈɪn.vən.tɔːr.i/",
+    "part_of_speech": "noun",
+    "meaning_zh": "庫存、存貨；盤點",
+    "domains": [
+      "Hardware_Mfg",
+      "TOEIC_Core"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 inventarium（找到的東西的清單）→ 列出貨品或財產的清單 → 庫存",
+    "paraphrases": [
+      "stock",
+      "supply",
+      "stockpile"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our inventory of spare parts is low, so we need to place a new order this week.",
+        "zh": "我們的備品庫存偏低，因此本週需要下新訂單。"
+      },
+      "workplace_pro": {
+        "en": "Please make sure the inventory records match the warehouse count before month-end.",
+        "zh": "月底前請確認庫存帳與倉庫實際盤點數量一致。"
+      },
+      "local_usage": {
+        "us_local": "We're doing a full physical count on Friday, so please don't move any stock.",
+        "uk_local": "We're doing a stock take on Friday, so nobody's to move any stock until it's done.",
+        "slang_note_zh": "美式通常說 physical count 或 physical inventory 指實地盤點。英式的 stock take 是同一件事的標準說法，在美國聽得懂，但不常用。nobody's to 是英式句型，意為「不准任何人…」。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0043",
+    "word": "fixture",
+    "phonetic": "/ˈfɪk.stʃər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "治具、夾具；固定裝置",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 figere（固定）→ fixus（已固定的）→ fixture（固定好的裝置）",
+    "paraphrases": [
+      "jig",
+      "mounting",
+      "holder"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The engineers designed a new fixture to hold the circuit board during soldering.",
+        "zh": "工程師設計了一款新治具，在焊接時固定電路板。"
+      },
+      "workplace_pro": {
+        "en": "The new fixture cut setup time on Line 5 by twenty minutes, which saves us a lot of labor.",
+        "zh": "新治具讓五號線的換線準備時間縮短了二十分鐘，為我們省下不少人力。"
+      },
+      "local_usage": {
+        "us_local": "Let's get the new fixture on the floor before second shift starts.",
+        "uk_local": "The jig's on the shop floor, so ring the foreman before you touch it.",
+        "slang_note_zh": "美式工廠常說 on the floor 表示已上線、在現場使用。英式與美式都用 shop floor 指生產現場。ring 在英式口語中是「打電話」，美式通常說 call。jig 與 fixture 在英美製造業都用，但 jig 比較偏向定位或鑽孔用的工具。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0044",
+    "word": "integration",
+    "phonetic": "/ˌɪn.tɪˈɡreɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "整合、系統整合",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 integer（完整、未受損的）+ integrare（使完整）→ 把各部分合為一體 → 整合",
+    "paraphrases": [
+      "consolidation",
+      "combination",
+      "unification"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The integration of the two systems will be completed by the end of the quarter.",
+        "zh": "兩套系統的整合將於本季結束前完成。"
+      },
+      "workplace_pro": {
+        "en": "Let's wire up the payment API to the staging environment before the end-to-end tests.",
+        "zh": "在端對端測試前，我們先把付款 API 接到測試環境。"
+      },
+      "local_usage": {
+        "us_local": "Let's wire up the payment API and get staging talking to it by Thursday.",
+        "uk_local": "We're still ironing out the kinks in the payment integration.",
+        "slang_note_zh": "美式科技圈常用 wire up 指把系統接通，口語化。英式 ironing out the kinks（解決小毛病、磨合）也很常見，兩國都能用。差異主要在偏好，不是各自獨有的說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0045",
+    "word": "hemoglobin",
+    "phonetic": "/ˈhiː.mə.ɡloʊ.bɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "血紅素、血紅蛋白",
+    "domains": [
+      "Healthcare",
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "hemo-（血，源自希臘文 haima）+ globin（球蛋白，globe 球狀）→ 紅血球中運送氧氣的蛋白質",
+    "paraphrases": [
+      "Hb",
+      "red blood cell protein"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The annual health check report shows that several employees have low hemoglobin levels.",
+        "zh": "年度健康檢查報告顯示，有幾位員工的血紅素偏低。"
+      },
+      "workplace_pro": {
+        "en": "After the blood test, my doctor said my hemoglobin is a bit low, so she wants me to take iron.",
+        "zh": "抽血檢查後，醫生說我的血紅素有點低，所以要我補充鐵劑。"
+      },
+      "local_usage": {
+        "us_local": "My PCP wants me to get my hemoglobin rechecked in a month.",
+        "uk_local": "The GP says my haemoglobin is slightly low, so I need to take iron tablets.",
+        "slang_note_zh": "美式說 PCP（primary care physician，家庭醫師或初級照護醫師）；英式說 GP（general practitioner，全科醫師）。英式拼法 haemoglobin 多一個 a，美式為 hemoglobin。英式說 tablets 指藥片，美式多說 pills 或 supplements。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0046",
+    "word": "genome",
+    "phonetic": "/ˈdʒiː.noʊm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "基因體",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "由 gene（基因）與 -ome（全體，如 biome 生物群系）組合而成 → 一個生物的全部基因",
+    "paraphrases": [
+      "genetic makeup",
+      "genetic code"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The research team announced that the genome of the new strain has been fully sequenced.",
+        "zh": "研究團隊宣布，新菌株的基因體已完成全序列定序。"
+      },
+      "workplace_pro": {
+        "en": "We need the whole genome sequenced before we can file the patent for the strain.",
+        "zh": "我們必須先完成整個基因體定序，才能申請該菌株的專利。"
+      },
+      "local_usage": {
+        "us_local": "We're going to sequence the whole thing and see what pops out.",
+        "uk_local": "We'll sequence the lot and see what comes up.",
+        "slang_note_zh": "美式說 the whole thing 指「整個、全部」，口語常見。英式說 the lot 表示全部，是英式口語的地道說法，美式較少用 the lot，多說 everything 或 the whole lot。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0047",
+    "word": "incubation",
+    "phonetic": "/ˌɪŋ.kjʊˈbeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "潛伏期；（細胞或菌株的）培養、孵育",
+    "domains": [
+      "BioTech",
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "拉丁 in-（在…上）+ cubare（躺、臥）→ 如母雞伏卵孵化 → 孵育；引申為病毒潛伏期",
+    "paraphrases": [
+      "cultivation",
+      "latent period"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The health ministry issued a notice about the incubation period of the virus.",
+        "zh": "衛生主管機關發布公告，說明此病毒的潛伏期。"
+      },
+      "workplace_pro": {
+        "en": "Since the incubation period can reach two weeks, our overseas office will require a health declaration.",
+        "zh": "因為潛伏期最長可達兩週，我們的海外辦公室將要求員工填寫健康申報。"
+      },
+      "local_usage": {
+        "us_local": "Half the office is out sick, so there's a bug going around.",
+        "uk_local": "Half the office is off sick, so there's a bug going round.",
+        "slang_note_zh": "a bug going around 指某種病毒或感冒在傳染，是英美通用的口語。美式寫 going around，英式常寫 going round，意思相同。英式多說 off sick（請病假），美式多說 out sick。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0048",
+    "word": "hypertension",
+    "phonetic": "/ˌhaɪ.pərˈten.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "高血壓",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "hyper-（過度）+ tension（壓力，源自拉丁 tendere「拉伸」）→ 血壓持續過高",
+    "paraphrases": [
+      "high blood pressure",
+      "elevated blood pressure"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company's insurance plan covers treatment for chronic conditions such as hypertension.",
+        "zh": "公司的保險方案涵蓋高血壓等慢性病的治療。"
+      },
+      "workplace_pro": {
+        "en": "My doctor said my hypertension is under control, but I still need to take medication every day.",
+        "zh": "醫生說我的高血壓控制得不錯，但每天仍需服藥。"
+      },
+      "local_usage": {
+        "us_local": "My blood pressure's been high, so my doctor put me on meds for hypertension.",
+        "uk_local": "The GP has me on tablets for my blood pressure.",
+        "slang_note_zh": "put someone on meds 是美式口語，指醫師開藥給某人；英式較常說 on tablets。hypertension 是醫學正式用語，日常對話多說 high blood pressure。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0049",
+    "word": "ligand",
+    "phonetic": "/ˈlɪɡ.ənd/",
+    "part_of_speech": "noun",
+    "meaning_zh": "配體（可與受體或蛋白質結合的分子）",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "源自拉丁 ligare（綁、結合）→ 可與受體或蛋白質結合的分子",
+    "paraphrases": [
+      "binding molecule",
+      "bound compound"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The investor presentation explained how the new drug's ligand binds to its target receptor.",
+        "zh": "投資人簡報說明了這款新藥的配體如何與目標受體結合。"
+      },
+      "workplace_pro": {
+        "en": "Before we order more reagents, let's confirm the ligand concentration with the lab team.",
+        "zh": "在訂購更多試劑前，我們先和實驗室團隊確認配體濃度。"
+      },
+      "local_usage": {
+        "us_local": "Let's run it by the PI before we order more reagents.",
+        "uk_local": "Let's run it past the PI before we order any more reagents.",
+        "slang_note_zh": "ligand 是專業術語，英美口語差異很小。實驗室日常說 run it by/past the PI（PI 即 principal investigator，計畫主持人）時，兩國都通用，美式較常說 run it by，英式較常說 run it past，屬於偏好差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0050",
+    "word": "lesion",
+    "phonetic": "/ˈliː.ʒən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "病灶、病變（組織上的損傷或異常區域）",
+    "domains": [
+      "Healthcare",
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "源自拉丁 laesio（傷害、損傷），laedere（傷害）的名詞 → 組織上受損或異常的部位",
+    "paraphrases": [
+      "injury",
+      "wound",
+      "abnormality"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The insurance claim was denied because the lesion was classified as a pre-existing condition.",
+        "zh": "保險理賠因該病灶被歸類為既往症而遭拒。"
+      },
+      "workplace_pro": {
+        "en": "The radiologist found a small lesion on the scan, so she wants a biopsy next week.",
+        "zh": "放射科醫師在掃描影像中發現一處小病灶，因此希望下週進行切片檢查。"
+      },
+      "local_usage": {
+        "us_local": "The radiologist spotted a small lesion, so they scheduled a biopsy for next week.",
+        "uk_local": "The consultant spotted a small lesion, so they've booked me in for a biopsy next week.",
+        "slang_note_zh": "英式醫院中 consultant 指資深專科醫師，美式多說 specialist 或 attending。book someone in 是英式說法，表示安排某人就診；美式多說 schedule。"
+      }
+    }
+  }
+]

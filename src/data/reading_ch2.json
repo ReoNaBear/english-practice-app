@@ -1,0 +1,237 @@
+[
+  {
+    "id": "read_ch2_01",
+    "chapter": 2,
+    "title": "Shipment Delay Notice: Order HW-20417",
+    "domains": [
+      "Hardware_Mfg",
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "letter",
+        "content_en": "Dear Valued Customer, we regret to inform you that the shipment of your order HW-20417 has been delayed. A shortage of control chips from our supplier has affected the production line at our Taoyuan plant. As a result, the revised delivery date is January 18. We understand that this delay may disrupt your project schedule, and we sincerely apologize for the inconvenience. Our procurement team is working closely with alternative suppliers to recover the lost time. We will send you a tracking number as soon as the goods leave our warehouse. If you have any questions, please contact your account manager directly. Thank you for your patience and continued trust.",
+        "content_zh": "親愛的客戶您好，很遺憾通知您，您的訂單 HW-20417 出貨已經延遲。供應商的控制晶片短缺，影響了我們桃園廠的產線。因此，修訂後的交貨日期為 1 月 18 日。我們理解這次延遲可能會打亂您的專案排程，對此深感抱歉。採購團隊正與替代供應商密切合作，以彌補延誤的時間。貨物一離開倉庫，我們就會寄出追蹤編號。若有任何問題，請直接聯絡您的專屬客戶經理。感謝您的耐心與持續信任。",
+        "grammar_highlights": [
+          {
+            "sentence": "A shortage of control chips from our supplier has affected the production line at our Taoyuan plant",
+            "structure": "[S: A shortage of control chips from our supplier] [V: has affected] [O: the production line at our Taoyuan plant]"
+          },
+          {
+            "sentence": "We will send you a tracking number as soon as the goods leave our warehouse",
+            "structure": "[S: We] [V: will send] [O: you a tracking number] [Time: as soon as the goods leave our warehouse]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "question_en": "What caused the shipment delay?",
+        "options": [
+          "A transportation strike",
+          "A shortage of control chips",
+          "A mistake in the order form",
+          "A problem with the tracking system"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文中 'A shortage of control chips from our supplier has affected the production line' 指出供應商的控制晶片短缺影響產線，對應 (B) A shortage of control chips。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "vocab_in_context",
+        "paraphrase_mapping": {
+          "passage_phrase": "recover the lost time",
+          "option_phrase": "Make up for the delay"
+        },
+        "question_en": "What does 'recover the lost time' most likely mean?",
+        "options": [
+          "Make up for the delay",
+          "Lose the customer's order",
+          "Record the working hours",
+          "Ask for more payment"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文中 'Our procurement team is working closely with alternative suppliers to recover the lost time' 提到採購團隊與替代供應商合作，recover the lost time 即彌補延誤的時間，對應 (A) Make up for the delay。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "detail_scan",
+        "paraphrase_mapping": {
+          "passage_phrase": "as soon as the goods leave our warehouse",
+          "option_phrase": "After the goods leave the warehouse"
+        },
+        "question_en": "When will the customer receive a tracking number?",
+        "options": [
+          "Before the order is placed",
+          "After the goods leave the warehouse",
+          "When the payment is made",
+          "After the delivery is complete"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文中 'We will send you a tracking number as soon as the goods leave our warehouse' 指貨物一離開倉庫就會寄出追蹤編號，對應 (B) After the goods leave the warehouse。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_02",
+    "chapter": 2,
+    "title": "Release Notes: Orion API Gateway v3.2.0",
+    "domains": [
+      "Software_Dev",
+      "TOEIC_Core"
+    ],
+    "difficulty": 3,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "release_notes",
+        "content_en": "We are pleased to announce the release of version 3.2.0 of the Orion API Gateway. This update focuses on performance and security. The new caching layer reduces average response time by about 25 percent for read-heavy endpoints. We also fixed a bug that caused intermittent timeouts when handling large file uploads. In addition, the legacy v1 authentication endpoint has been deprecated and will be removed in version 4.0. Developers are advised to migrate to the OAuth 2.0 flow before the end of the next quarter. Please review the full changelog and update your configuration files accordingly. If you encounter any issues, please open a ticket in the internal tracker.",
+        "content_zh": "我們很高興宣布 Orion API Gateway 3.2.0 版正式發布。本次更新著重於效能與安全性。新的快取層可讓讀取密集型端點的平均回應時間縮短約 25%。我們也修正了處理大型檔案上傳時偶發逾時的問題。此外，舊版 v1 驗證端點已棄用，並將於 4.0 版移除。建議開發者在下一季結束前遷移至 OAuth 2.0 流程。請詳閱完整變更日誌，並據此更新您的設定檔。如遇任何問題，請至內部追蹤系統開立工單。",
+        "grammar_highlights": [
+          {
+            "sentence": "The new caching layer reduces average response time by about 25 percent for read-heavy endpoints",
+            "structure": "[S: The new caching layer] [V: reduces] [O: average response time] [Extra: by about 25 percent for read-heavy endpoints]"
+          },
+          {
+            "sentence": "the legacy v1 authentication endpoint has been deprecated and will be removed in version 4.0",
+            "structure": "[S: the legacy v1 authentication endpoint] [V: has been deprecated and will be removed] [Time: in version 4.0]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "paraphrase_mapping": {
+          "passage_phrase": "reduces average response time by about 25 percent for read-heavy endpoints",
+          "option_phrase": "Faster responses for read-heavy endpoints"
+        },
+        "question_en": "What is the main benefit of the new caching layer?",
+        "options": [
+          "Faster responses for read-heavy endpoints",
+          "Lower costs for file uploads",
+          "Automatic login for all users",
+          "Removal of the v1 endpoint"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文中 'The new caching layer reduces average response time by about 25 percent for read-heavy endpoints' 指快取層可縮短讀取密集端點的平均回應時間，對應 (A) Faster responses for read-heavy endpoints。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "vocab_in_context",
+        "paraphrase_mapping": {
+          "passage_phrase": "has been deprecated and will be removed in version 4.0",
+          "option_phrase": "Officially discouraged and scheduled for removal"
+        },
+        "question_en": "What does 'deprecated' most likely mean in this context?",
+        "options": [
+          "Completely redesigned with new features",
+          "Moved to a faster server",
+          "Officially discouraged and scheduled for removal",
+          "Fixed after a serious security breach"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "文中 'the legacy v1 authentication endpoint has been deprecated and will be removed in version 4.0' 說明 v1 端點將於 4.0 版移除，且建議開發者遷移，因此 deprecated 意為「已被棄用、不再建議使用」，對應 (C)。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "detail_scan",
+        "question_en": "What should developers do before the end of the next quarter?",
+        "options": [
+          "Delete all file uploads",
+          "Report the bug in person",
+          "Open a new cache server",
+          "Migrate to the OAuth 2.0 flow"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "文中 'Developers are advised to migrate to the OAuth 2.0 flow before the end of the next quarter' 建議開發者於下一季結束前遷移至 OAuth 2.0 流程，對應 (D) Migrate to the OAuth 2.0 flow。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_03",
+    "chapter": 2,
+    "title": "Mandatory Password Update for Corporate Accounts",
+    "domains": [
+      "Cyber_CS",
+      "TOEIC_Core"
+    ],
+    "difficulty": 3,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "notice",
+        "content_en": "Dear Employees, as part of our ongoing security review, all corporate accounts must update their passwords by December 20. Our security team detected several login attempts from unrecognized devices last week. Although no data breach has been confirmed, we are taking this step as a precaution. Your new password must contain at least 14 characters, including numbers and symbols. Please do not reuse any password from the past year. Once you change your password, you will need to sign in again on all your devices. We strongly recommend enabling multi-factor authentication if you have not done so already. If you suspect that your account has been compromised, contact the IT Service Desk immediately.",
+        "content_zh": "各位同仁您好，作為持續進行的資安檢視的一環，所有企業帳號都必須於 12 月 20 日前更新密碼。資安團隊上週偵測到多次來自未知裝置的登入嘗試。雖然目前尚未確認資料外洩，我們仍採取此步驟作為預防措施。新密碼長度至少需 14 個字元，並須包含數字與符號。請勿重複使用過去一年內用過的任何密碼。變更密碼後，您需要在所有裝置上重新登入。若您尚未啟用多因素驗證（MFA），我們強烈建議您立即啟用。若懷疑帳號遭入侵，請立即聯絡 IT 服務台。",
+        "grammar_highlights": [
+          {
+            "sentence": "Our security team detected several login attempts from unrecognized devices last week",
+            "structure": "[S: Our security team] [V: detected] [O: several login attempts from unrecognized devices] [Time: last week]"
+          },
+          {
+            "sentence": "Your new password must contain at least 14 characters, including numbers and symbols",
+            "structure": "[S: Your new password] [V: must contain] [O: at least 14 characters, including numbers and symbols]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "paraphrase_mapping": {
+          "passage_phrase": "detected several login attempts from unrecognized devices",
+          "option_phrase": "Suspicious login attempts were detected"
+        },
+        "question_en": "Why do employees need to change their passwords?",
+        "options": [
+          "A data breach has been confirmed",
+          "The company is changing its name",
+          "Suspicious login attempts were detected",
+          "The IT department is moving offices"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "文中 'Our security team detected several login attempts from unrecognized devices last week' 指資安團隊偵測到來自未知裝置的登入嘗試，對應 (C)。文中同時說明 'no data breach has been confirmed'，所以 (A) 不正確。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "vocab_in_context",
+        "paraphrase_mapping": {
+          "passage_phrase": "we are taking this step as a precaution",
+          "option_phrase": "A safety measure taken in advance"
+        },
+        "question_en": "What does 'precaution' most likely mean?",
+        "options": [
+          "A safety measure taken in advance",
+          "A formal complaint",
+          "A penalty for late payment",
+          "A technical error"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文中 'Although no data breach has been confirmed, we are taking this step as a precaution' 指公司雖未確認外洩，仍先採取此措施，precaution 意為「預防措施」，對應 (A) A safety measure taken in advance。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "paraphrase_mapping": {
+          "passage_phrase": "taking this step as a precaution",
+          "option_phrase": "taking proactive steps to protect its data"
+        },
+        "question_en": "What can be inferred about the company's attitude toward the security incident?",
+        "options": [
+          "It has proven that the accounts were hacked",
+          "It is taking proactive steps to protect its data",
+          "It wants employees to ignore the notice",
+          "It has decided to stop using passwords altogether"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文中雖然表示尚未確認資料外洩，但公司仍要求全員更新密碼並強烈建議啟用多因素驗證（'We strongly recommend enabling multi-factor authentication'），顯示公司採取主動防護，對應 (B)。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "p5_026",
+    "sentence": "The ____ of the quarterly sales data revealed a sharp drop in mobile orders across all regions.",
+    "options": ["analysis", "analyze", "analytical", "analyzed"],
+    "answer_index": 0,
+    "tested": "詞性：名詞（the ___ of 結構）",
+    "explanation_zh": "空格前有冠詞 the、後有介系詞 of，空格必須填名詞，所以選 (A) analysis。analyze 是動詞，analytical 是形容詞，analyzed 是過去分詞，都不能直接當名詞用。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_027",
+    "sentence": "The firmware update is ____ with all devices manufactured after 2022, so no hardware changes are needed.",
+    "options": ["compatibility", "compatible", "compatibly", "compatibilities"],
+    "answer_index": 1,
+    "tested": "詞性：形容詞（be 動詞 + 形容詞作補語）",
+    "explanation_zh": "is 後面需要形容詞作主詞補語，with 表示適用對象，所以選 (B) compatible。compatibility 是名詞，不能直接接在 is 後面；compatibly 是副詞，修飾動作用；compatibilities 是名詞複數，文法與語意都不對。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_028",
+    "sentence": "When the payment gateway failed at noon, the engineering team responded ____ to the outage and restored service within twenty minutes.",
+    "options": ["quick", "quickness", "quickly", "quicker"],
+    "answer_index": 2,
+    "tested": "詞性：副詞修飾動詞 responded",
+    "explanation_zh": "空格修飾動詞 responded，需要副詞，所以選 (C) quickly。quick 是形容詞，quickness 是名詞，quicker 是比較級形容詞，都不能修飾動詞。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_029",
+    "sentence": "Only staff with ____ clearance may access the production database outside of scheduled maintenance windows.",
+    "options": ["authorize", "authorization", "authorizing", "authorized"],
+    "answer_index": 3,
+    "tested": "詞性：過去分詞作形容詞修飾名詞 clearance",
+    "explanation_zh": "空格位於介系詞 with 與名詞 clearance 之間，需要形容詞，且語意是「經過授權的」，所以選 (D) authorized。authorize 是動詞，authorization 是名詞，authorizing 是現在分詞（意為「授權中的」），語意與文法都不合。",
+    "domains": ["Cyber_CS"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_030",
+    "sentence": "Since the vendor ____ its pricing model in March, our procurement costs have risen by nearly 12 percent.",
+    "options": ["changed", "has changed", "had changed", "is changing"],
+    "answer_index": 0,
+    "tested": "時態：since + 特定過去時間點，用簡單過去式",
+    "explanation_zh": "since 後接具體過去時間 in March，主要動作要用簡單過去式，所以選 (A) changed。has changed 是現在完成式，不能與明確過去時間搭配；had changed 需要另一個過去時間點作參照；is changing 是現在進行式，與 since 的過去起點不符。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_031",
+    "sentence": "By the time the auditors arrived, the lab technicians ____ all of the contaminated samples in the freezer.",
+    "options": ["destroyed", "had destroyed", "have destroyed", "were destroying"],
+    "answer_index": 1,
+    "tested": "時態：過去完成式（動作先於過去時間點）",
+    "explanation_zh": "By the time 引導的過去時間點 the auditors arrived 之前，銷毀動作已經完成，需要過去完成式，所以選 (B) had destroyed。destroyed 是單純過去式，無法表達先後順序；have destroyed 是現在完成式，與過去時間點不搭；were destroying 是過去進行式，表示未完成。",
+    "domains": ["BioTech"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_032",
+    "sentence": "The new cooling system ____ next month, so the data center will operate at reduced capacity until then.",
+    "options": ["will install", "is installing", "will be installed", "has installed"],
+    "answer_index": 2,
+    "tested": "語態：被動語態搭配未來時間",
+    "explanation_zh": "The new cooling system 是被安裝的對象，需要被動語態，next month 表示未來，所以選 (C) will be installed。will install 是主動，主詞為設備不合邏輯；is installing 是主動進行式；has installed 是主動完成式，都不符合語態與時間。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_033",
+    "sentence": "If the on-call team ____ the failover test earlier this week, the outage would have been avoided.",
+    "options": ["ran", "would run", "has run", "had run"],
+    "answer_index": 3,
+    "tested": "假設語氣：與過去事實相反（third conditional）",
+    "explanation_zh": "if 子句用過去完成式 had run，主句用 would have been avoided，屬於與過去事實相反的假設，所以選 (D) had run。ran 是簡單過去式，無法表達與過去事實相反；would run 不能放在 if 子句；has run 是現在完成式，不符合假設語氣。",
+    "domains": ["Software_Dev"],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_034",
+    "sentence": "The compliance officer insisted that every contractor ____ the security training before receiving network access.",
+    "options": ["complete", "completes", "completed", "will complete"],
+    "answer_index": 0,
+    "tested": "假設語氣：insist 之後的 that 子句用原形動詞",
+    "explanation_zh": "insist that 子句要用原形動詞（should 省略形式），所以選 (A) complete。completes 是第三人稱單數現在式，completed 是過去式，will complete 含助動詞，都違反虛擬語氣規則。",
+    "domains": ["Cyber_CS"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_035",
+    "sentence": "The disputed vendor invoices ____ by the finance team since last Tuesday, pending final approval.",
+    "options": ["were held", "have been held", "have held", "are holding"],
+    "answer_index": 1,
+    "tested": "時態與語態：since 搭配現在完成式被動",
+    "explanation_zh": "since last Tuesday 表示從過去持續到現在，且發票是被扣留，需要現在完成被動，所以選 (B) have been held。were held 是過去式，與 since 不符；have held 是主動，發票不會持有；are holding 是現在進行式，主動且與 since 不搭。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_036",
+    "sentence": "Please submit your annual lab certification ____ the end of the month to avoid a suspension of system access.",
+    "options": ["until", "during", "by", "for"],
+    "answer_index": 2,
+    "tested": "介系詞：by 表示截止期限",
+    "explanation_zh": "空格後的 the end of the month 是截止時間點，語意為「在…之前」，所以選 (C) by。until 表示持續到某時，語意不符；during 需接一段期間；for 表示時間長度，與截止點不搭。",
+    "domains": ["Healthcare"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_037",
+    "sentence": "The sales team exceeded its quarterly target ____ the sudden drop in exchange rates and rising shipping costs.",
+    "options": ["although", "however", "nevertheless", "despite"],
+    "answer_index": 3,
+    "tested": "介系詞：despite 後接名詞片語",
+    "explanation_zh": "空格後是名詞片語 the sudden drop...，不是完整子句，語意為「儘管」，需要介系詞，所以選 (D) despite。although 後要接子句；however 與 nevertheless 是副詞，不能直接接名詞片語。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_038",
+    "sentence": "Engineers must complete every security review ____ the first 30 days after a new service is deployed.",
+    "options": ["within", "beyond", "among", "besides"],
+    "answer_index": 0,
+    "tested": "介系詞：within 表示時間範圍之內",
+    "explanation_zh": "空格後是 the first 30 days 的時間範圍，語意為「在這段期間之內」，所以選 (A) within。beyond 表示超過；among 用於三者以上之間；besides 表示「除…之外」，都不符。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_039",
+    "sentence": "The firmware patch was tested thoroughly; ____, it still caused a rare crash on legacy devices.",
+    "options": ["although", "however", "despite", "because"],
+    "answer_index": 1,
+    "tested": "連接詞與副詞：分號後用連接副詞 however",
+    "explanation_zh": "分號前後都是完整子句，中間需要連接副詞表示轉折，所以選 (B) however。although 是從屬連接詞，不能在分號後單獨使用；despite 後要接名詞；because 會造成錯誤的因果關係。",
+    "domains": ["Software_Dev"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_040",
+    "sentence": "The engineer ____ designed the new sensor array received the company's annual innovation award last month.",
+    "options": ["whom", "which", "who", "whose"],
+    "answer_index": 2,
+    "tested": "關係代名詞：who 指人並作主格",
+    "explanation_zh": "空格在主詞 The engineer 之後、動詞 received 之前，需要指人且作主格的關係代名詞，所以選 (C) who。whom 作受詞，不能作主詞；which 指事物；whose 是所有格，後面需接名詞，不能直接接 designed。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_041",
+    "sentence": "The biotech startup ____ patent for its enzyme assay was granted last spring is now seeking new investors.",
+    "options": ["who", "which", "whom", "whose"],
+    "answer_index": 3,
+    "tested": "關係代名詞：whose 表示所有格，後接名詞",
+    "explanation_zh": "空格後直接接名詞 patent，表示「其專利」，需要所有格關係代名詞，所以選 (D) whose。who 與 whom 不能接名詞；which 不能直接表示所有關係。",
+    "domains": ["BioTech"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_042",
+    "sentence": "____ the server load doubled overnight, the on-call engineer kept the service running without a single timeout.",
+    "options": ["Although", "Despite", "However", "Unless"],
+    "answer_index": 0,
+    "tested": "連接詞：Although 引導讓步子句",
+    "explanation_zh": "空格後是完整子句 the server load doubled overnight，需要從屬連接詞表示讓步，所以選 (A) Although。Despite 後要接名詞；However 是副詞，不能引導子句；Unless 表示條件否定，語意不通。",
+    "domains": ["Software_Dev"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_043",
+    "sentence": "Patients must not receive the new dosage ____ the physician has reviewed the latest blood test results.",
+    "options": ["unless", "until", "since", "whereas"],
+    "answer_index": 1,
+    "tested": "連接詞：until 表示在…之前不可以",
+    "explanation_zh": "句意是醫師審閱結果之前不可給藥，需要表示時間界線的 until，所以選 (B) until。unless 會形成雙重否定且語意錯誤；since 表示自從；whereas 表示對比，都不符。",
+    "domains": ["Healthcare"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_044",
+    "sentence": "The temperature sensors ____ in the cleanroom transmit readings to the monitoring dashboard every five seconds.",
+    "options": ["install", "installing", "installed", "to install"],
+    "answer_index": 2,
+    "tested": "分詞：過去分詞修飾名詞（被動關係子句縮減）",
+    "explanation_zh": "主句的主要動詞已是 transmit，空格要縮減前面的關係子句；sensors 是被安裝，所以用過去分詞 installed 後置修飾。install 會使句子出現兩個動詞；installing 表示主動；to install 表目的，語意不通。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_045",
+    "sentence": "____ by the external auditors last week, the procedures were revised to meet the new regulatory standards.",
+    "options": ["Reviewing", "Having reviewed", "To review", "Reviewed"],
+    "answer_index": 3,
+    "tested": "分詞構句：過去分詞表被動",
+    "explanation_zh": "句首分詞片語修飾後面的 the procedures，程序是被審查，需要過去分詞表被動，所以選 (D) Reviewed。Reviewing 表主動，與程序主詞不合；Having reviewed 是主動完成式；To review 表目的，語意不符。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_046",
+    "sentence": "Management has decided ____ the legacy reporting tool next quarter, since its maintenance costs have grown too high.",
+    "options": ["to decommission", "decommission", "decommissioning", "decommissioned"],
+    "answer_index": 0,
+    "tested": "不定詞：decide + to V",
+    "explanation_zh": "decided 之後要接不定詞 to + 原形動詞，表示決定要做某事，所以選 (A) to decommission。decommission 缺少 to；decommissioning 是動名詞或現在分詞；decommissioned 是過去分詞，都不能接在 decided 之後。",
+    "domains": ["Software_Dev"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_047",
+    "sentence": "Please avoid ____ the production server without first notifying the on-call team, since active sessions may be lost.",
+    "options": ["restart", "restarting", "to restart", "restarted"],
+    "answer_index": 1,
+    "tested": "動名詞：avoid + V-ing",
+    "explanation_zh": "avoid 是後接動名詞的動詞，所以選 (B) restarting。restart 是原形、to restart 是不定詞、restarted 是過去式或過去分詞，都不能接在 avoid 之後。",
+    "domains": ["Software_Dev"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_048",
+    "sentence": "The lab ____ the contamination risk by sealing all sample containers and requiring double gloves for staff.",
+    "options": ["restricted", "assumed", "minimized", "confined"],
+    "answer_index": 2,
+    "tested": "詞彙辨析：minimize 降低（風險）",
+    "explanation_zh": "空格後的 the contamination risk 是對象，by sealing... 是做法，語意為「把污染風險降到最低」，所以選 (C) minimized。restricted 指限制存取；assumed 指假設；confined 指侷限在某範圍，語意都不符。",
+    "domains": ["BioTech"],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_049",
+    "sentence": "After inspectors found cracks in three percent of the units, the manufacturer ____ the entire batch from retail shelves.",
+    "options": ["retracted", "revoked", "repealed", "recalled"],
+    "answer_index": 3,
+    "tested": "詞彙辨析：recall 召回產品",
+    "explanation_zh": "產品有瑕疵並從零售通路撤下，正確用詞是 recall（召回），所以選 (D) recalled。retracted 指撤回聲明；revoked 用於執照或權限；repealed 用於法律條文，都不適用於產品。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_050",
+    "sentence": "Before the year-end report was finalized, the auditors ____ the inventory discrepancies with the warehouse records.",
+    "options": ["reconsidered", "reconciled", "recognized", "retained"],
+    "answer_index": 1,
+    "tested": "詞彙辨析：reconcile 核對、使（帳目）吻合",
+    "explanation_zh": "空格後的 discrepancies with the records 表示將兩組帳目比對吻合，正確用詞是 reconcile，所以選 (B) reconciled。reconsidered 指重新考慮；recognized 指承認；retained 指保留，語意都不符。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 5
+  }
+]

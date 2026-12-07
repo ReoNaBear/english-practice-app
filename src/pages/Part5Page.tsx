@@ -1,0 +1,134 @@
+import { useEffect, useState } from 'react'
+import { useProgress } from '../store/ProgressContext'
+import { allPart5 } from '../lib/data'
+import { answerXp, checkBadges, recordAnswer } from '../lib/gamify'
+import type { Part5Question } from '../types'
+import { ROUND_SIZE, pickPart5, pushRecent, readRecent } from '../components/Part5Pick'
+import Part5Quiz, { type Answered } from '../components/Part5Quiz'
+import Part5Summary from '../components/Part5Summary'
+
+type Phase = 'intro' | 'play' | 'done'
+
+const KEYS: Record<string, number> = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 }
+
+export default function Part5Page() {
+  const { progress, update } = useProgress()
+  const [phase, setPhase] = useState<Phase>('intro')
+  const [questions, setQuestions] = useState<Part5Question[]>([])
+  const [results, setResults] = useState<Answered[]>([])
+  const [index, setIndex] = useState(0)
+  const [combo, setCombo] = useState(0)
+
+  const answered = results[index] ?? null
+  const question = questions[index]
+
+  const start = () => {
+    setQuestions(pickPart5(allPart5, progress.level, readRecent(), ROUND_SIZE))
+    setResults([])
+    setIndex(0)
+    setCombo(0)
+    setPhase('play')
+  }
+
+  const pick = (i: number) => {
+    if (!question || answered) return
+    const correct = i === question.answer_index
+    const nextCombo = correct ? combo + 1 : 0
+    const ans: Answered = { q: question, chosen: i, correct, xp: answerXp({ correct, combo: nextCombo }) }
+    update((p) => {
+      const r = recordAnswer(p, {
+        correct, domains: question.domains, combo: nextCombo,
+        itemId: question.id, typeKey: question.tested,
+      })
+      return checkBadges({
+        ...r,
+        part5Stats: {
+          answered: p.part5Stats.answered + 1,
+          correct: p.part5Stats.correct + (correct ? 1 : 0),
+        },
+      })
+    })
+    pushRecent(question.id)
+    setCombo(nextCombo)
+    setResults((r) => [...r, ans])
+  }
+
+  const next = () => {
+    if (!answered) return
+    if (index + 1 < questions.length) setIndex(index + 1)
+    else setPhase('done')
+  }
+
+  // 鍵盤:1-4 / A-D 選擇,Enter 進下一題
+  useEffect(() => {
+    if (phase !== 'play') return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return
+      if (e.key === 'Enter') {
+        if (answered) {
+          e.preventDefault()
+          next()
+        }
+        return
+      }
+      const idx = KEYS[e.key.toLowerCase()]
+      if (idx !== undefined && !answered) {
+        e.preventDefault()
+        pick(idx)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
+
+  if (phase === 'intro') {
+    return (
+      <section className="space-y-6 py-6">
+        <h1 className="text-2xl font-semibold text-strong">多益 Part 5 語法 Debug</h1>
+        <div className="rounded-xl border border-line bg-surface p-6 space-y-4">
+          <p className="text-lg text-strong">10 題一回合,約 5 分鐘</p>
+          <p className="leading-relaxed">
+            每題都附上工程師 Debug 視角的解析,直接點出空格缺哪種詞性或時態。
+            題目會依你目前的等級挑選難度。
+          </p>
+          <p className="text-sm text-muted">作答時可用鍵盤 1-4 或 A-D 選擇,Enter 進下一題。</p>
+        </div>
+        {allPart5.length === 0 ? (
+          <p className="text-muted">目前沒有題庫資料</p>
+        ) : (
+          <button
+            type="button"
+            onClick={start}
+            className="min-h-12 w-full rounded-xl bg-accent-soft px-6 text-lg font-semibold text-strong hover:bg-surface2 md:w-auto"
+          >
+            開始速刷
+          </button>
+        )}
+      </section>
+    )
+  }
+
+  if (phase === 'done') {
+    return (
+      <Part5Summary
+        results={results}
+        total={questions.length}
+        onAgain={start}
+      />
+    )
+  }
+
+  if (!question) return null
+  return (
+    <Part5Quiz
+      answered={answered}
+      question={question}
+      index={index}
+      total={questions.length}
+      combo={combo}
+      onPick={pick}
+      onNext={next}
+      isLast={index + 1 >= questions.length}
+    />
+  )
+}

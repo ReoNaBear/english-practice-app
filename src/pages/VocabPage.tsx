@@ -1,0 +1,285 @@
+import { useEffect, useRef, useState, type TouchEvent } from 'react'
+import { useProgress } from '../store/ProgressContext'
+import { allVocab } from '../lib/data'
+import { buildSession, type SessionItem } from '../lib/curriculum'
+import { newSrs, review, type Grade } from '../lib/srs'
+import {
+  answerXp, checkBadges, comboMessage, markMilestone, milestoneDue, recordAnswer, survivalSet, wrongMessage,
+} from '../lib/gamify'
+import { DOMAINS, type Domain } from '../types'
+import VocabCard, { type VocabTab } from '../components/VocabCard'
+import { DOMAIN_LABEL } from '../components/VocabLabels'
+
+const ROUND_SIZE = 20
+const SWIPE_MIN = 60
+
+interface Feedback { correct: boolean; boss: boolean; text: string }
+
+interface Round {
+  items: SessionItem[]
+  idx: number
+  revealed: boolean
+  tab: VocabTab
+  combo: number
+  answered: number
+  correct: number
+  xpGained: number
+  startLevel: number
+  feedback: Feedback | null
+  done: boolean
+}
+
+export default function VocabPage() {
+  const { progress, update } = useProgress()
+  const [round, setRound] = useState<Round | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
+  const touchStart = useRef<{ x: number; y: number } | null>(null)
+
+  // 每次進度更新後即時計算;有未顯示的里程碑就蓋上回顧卡片
+  const milestone = milestoneDue(progress)
+
+  function startRound(survival: boolean) {
+    const session = buildSession(allVocab, progress.srs, {
+      level: progress.level,
+      lockedDomain: progress.settings.lockedDomain,
+      count: ROUND_SIZE,
+    })
+    const items = survival ? survivalSet(session) : session
+    if (items.length === 0) {
+      setNotice('這個領域目前沒有可學的單字，換個領域試試看。')
+      return
+    }
+    setNotice(null)
+    setRound({
+      items, idx: 0, revealed: false, tab: 'toeic', combo: 0, answered: 0, correct: 0,
+      xpGained: 0, startLevel: progress.level, feedback: null, done: false,
+    })
+  }
+
+  function flip() {
+    if (!round || round.done || round.revealed) return
+    setRound({ ...round, revealed: true })
+  }
+
+  function grade(g: Grade) {
+    if (!round || round.done || !round.revealed || milestone !== null) return
+    const item = round.items[round.idx]
+    const v = item.vocab
+    const correct = g !== 'forgot'
+    const boss = item.kind === 'boss'
+    const nextCombo = correct ? round.combo + 1 : 0
+
+    update((p) => {
+      const cur = p.srs[v.id] ?? newSrs()
+      const withSrs = { ...p, srs: { ...p.srs, [v.id]: review(cur, g) } }
+      return checkBadges(recordAnswer(withSrs, { correct, domains: v.domains, boss, combo: nextCombo, itemId: v.id }))
+    })
+
+    const last = round.idx + 1 >= round.items.length
+    setRound({
+      ...round,
+      combo: nextCombo,
+      answered: round.answered + 1,
+      correct: round.correct + (correct ? 1 : 0),
+      xpGained: round.xpGained + answerXp({ correct, boss, combo: nextCombo }),
+      feedback: { correct, boss, text: correct ? comboMessage(nextCombo) : wrongMessage() },
+      idx: last ? round.idx : round.idx + 1,
+      revealed: false,
+      tab: 'toeic',
+      done: last,
+    })
+  }
+
+  // 鍵盤:空白鍵翻牌、1/2/3 = 秒懂/想一下/忘記(每次渲染重新綁定,讀到最新狀態)
+  const roundActive = round !== null && !round.done
+  const revealed = round?.revealed ?? false
+  useEffect(() => {
+    if (!roundActive || milestone !== null) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.repeat) return
+      const t = e.target as HTMLElement | null
+      if (t && ['INPUT', 'SELECT', 'TEXTAREA'].includes(t.tagName)) return
+      if (e.code === 'Space') {
+        e.preventDefault()
+        flip()
+      } else if (revealed && e.key === '1') grade('easy')
+      else if (revealed && e.key === '2') grade('ok')
+      else if (revealed && e.key === '3') grade('forgot')
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
+
+  function onTouchStart(e: TouchEvent<HTMLDivElement>) {
+    const t = e.touches[0]
+    touchStart.current = { x: t.clientX, y: t.clientY }
+  }
+  function onTouchEnd(e: TouchEvent<HTMLDivElement>) {
+    const s = touchStart.current
+    touchStart.current = null
+    if (!s || !round || !round.revealed) return
+    const t = e.changedTouches[0]
+    const dx = t.clientX - s.x
+    const dy = t.clientY - s.y
+    if (Math.abs(dx) < SWIPE_MIN || Math.abs(dx) < Math.abs(dy)) return
+    grade(dx > 0 ? 'easy' : 'forgot')
+  }
+
+  const lockValue = progress.settings.lockedDomain ?? ''
+
+  return (
+    <div className="space-y-6">
+      {milestone !== null && (
+        <div role="dialog" aria-modal="true" className="fixed inset-0 z-20 flex items-center justify-center bg-bg/80 p-4">
+          <div className="w-full max-w-md space-y-4 rounded-xl border border-line bg-surface p-6">
+            <div className="text-sm text-muted">階段性里程碑回顧</div>
+            <h2 className="font-mono text-3xl text-strong">{milestone} 字</h2>
+            <p className="text-base text-fg">
+              你已經學會 {milestone} 個單字了。回頭看看剛開始時還看不懂的那些字，現在你已經能讀懂更多技術文件與職場信件。
+            </p>
+            <button
+              onClick={() => update((p) => checkBadges(markMilestone(p, milestone)))}
+              className="min-h-11 w-full rounded-xl bg-accent px-4 text-bg"
+            >
+              繼續學習
+            </button>
+          </div>
+        </div>
+      )}
+
+      {round === null && (
+        <section className="space-y-6 rounded-xl border border-line bg-surface p-6 md:p-8">
+          <div>
+            <h1 className="text-2xl text-strong">單字翻卡</h1>
+            <p className="text-sm text-muted">Lv.{progress.level}・預估多益 {progress.estScore} 分</p>
+          </div>
+
+          <label className="block space-y-2">
+            <span className="text-sm text-muted">領域鎖定</span>
+            <select
+              value={lockValue}
+              onChange={(e) => {
+                const val = e.target.value
+                update((p) => ({
+                  ...p,
+                  settings: { ...p.settings, lockedDomain: val === '' ? null : (val as Domain) },
+                }))
+              }}
+              className="min-h-11 w-full rounded-xl border border-line bg-surface2 px-3 text-base text-strong"
+            >
+              <option value="">全部領域</option>
+              {DOMAINS.map((d) => (
+                <option key={d} value={d}>{DOMAIN_LABEL[d]}</option>
+              ))}
+            </select>
+          </label>
+
+          <div className="grid gap-3 md:grid-cols-2">
+            <button onClick={() => startRound(false)} className="min-h-11 rounded-xl bg-accent px-4 text-bg">
+              開始學習
+            </button>
+            <button onClick={() => startRound(true)} className="min-h-11 rounded-xl bg-surface2 px-4 text-strong">
+              今天好累(5 分鐘極簡模式)
+            </button>
+          </div>
+
+          {notice && <p className="rounded-xl bg-warn-soft p-3 text-sm text-warn">{notice}</p>}
+        </section>
+      )}
+
+      {round !== null && !round.done && (
+        <section className="space-y-4">
+          <div className="flex items-center justify-between text-sm text-muted">
+            <span>第 {round.idx + 1} / {round.items.length} 題</span>
+            <span>Lv.{progress.level}</span>
+          </div>
+
+          <div className="space-y-1">
+            <div className="h-3 overflow-hidden rounded-full bg-surface2">
+              <div
+                className="h-full rounded-full bg-good transition-[width] duration-300 ease-out"
+                style={{ width: `${Math.min(round.combo, 10) * 10}%` }}
+              />
+            </div>
+            <div className="text-sm text-muted">連擊 {round.combo}</div>
+          </div>
+
+          {round.feedback && (
+            <div
+              className={`rounded-xl p-3 text-sm ${round.feedback.correct ? 'bg-good-soft text-strong' : 'bg-warn-soft text-warn'}`}
+            >
+              <p>{round.feedback.text}</p>
+              {round.feedback.correct && round.feedback.boss && (
+                <p className="mt-1 font-medium text-strong">Boss 答對!本題 3 倍 XP</p>
+              )}
+            </div>
+          )}
+
+          <div onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
+            <VocabCard
+              item={round.items[round.idx]}
+              revealed={round.revealed}
+              tab={round.tab}
+              onFlip={flip}
+              onTab={(t) => setRound((r) => (r ? { ...r, tab: t } : r))}
+            />
+          </div>
+
+          <div className="grid grid-cols-3 gap-3">
+            <GradeButton label="秒懂" hint="1" disabled={!round.revealed} onClick={() => grade('easy')} />
+            <GradeButton label="想一下" hint="2" disabled={!round.revealed} onClick={() => grade('ok')} />
+            <GradeButton label="忘記了" hint="3" disabled={!round.revealed} onClick={() => grade('forgot')} />
+          </div>
+          <p className="text-center text-xs text-muted">
+            {round.revealed ? '左滑 = 忘記、右滑 = 秒懂' : '空白鍵或點卡片翻面後再評分'}
+          </p>
+        </section>
+      )}
+
+      {round !== null && round.done && (
+        <section className="space-y-6 rounded-xl border border-line bg-surface p-6 md:p-8">
+          <h1 className="text-2xl text-strong">本回合完成</h1>
+          <dl className="grid grid-cols-3 gap-3 text-center">
+            <Stat label="答對" value={`${round.correct} / ${round.answered}`} />
+            <Stat label="獲得 XP" value={`+${round.xpGained}`} />
+            <Stat label="等級" value={`Lv.${progress.level}`} />
+          </dl>
+          {progress.level > round.startLevel && (
+            <p className="rounded-xl bg-good-soft p-3 text-strong">升級了!目前 Lv.{progress.level}</p>
+          )}
+          <p className="text-base text-fg">每天一點點,就是最穩的進步。</p>
+          <div className="grid gap-3 md:grid-cols-2">
+            <button onClick={() => startRound(false)} className="min-h-11 rounded-xl bg-accent px-4 text-bg">
+              再來一回合
+            </button>
+            <button onClick={() => setRound(null)} className="min-h-11 rounded-xl bg-surface2 px-4 text-strong">
+              回到開始
+            </button>
+          </div>
+        </section>
+      )}
+    </div>
+  )
+}
+
+function GradeButton({ label, hint, disabled, onClick }: { label: string; hint: string; disabled: boolean; onClick: () => void }) {
+  return (
+    <button
+      onClick={onClick}
+      disabled={disabled}
+      className="min-h-11 rounded-xl border border-line bg-surface px-2 text-base text-strong transition-opacity duration-200 disabled:opacity-40"
+    >
+      {label}
+      <span className="ml-1 font-mono text-xs text-muted">({hint})</span>
+    </button>
+  )
+}
+
+function Stat({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="rounded-xl bg-surface2 p-3">
+      <dt className="text-sm text-muted">{label}</dt>
+      <dd className="font-mono text-xl text-strong">{value}</dd>
+    </div>
+  )
+}

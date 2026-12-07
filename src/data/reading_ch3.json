@@ -1,0 +1,190 @@
+[
+  {
+    "id": "read_ch3_01",
+    "chapter": 3,
+    "title": "Customer Complaint: Defective Circuit Board Shipment",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "letter",
+        "content_en": "Dear Mr. Chen, I am writing to express our serious concern about the recent shipment of 5,000 circuit boards (Model KX-220) that we received on March 3. During incoming inspection, our quality team found that nearly 12 percent of the units failed the voltage test. Because these boards are used in our automotive control modules, the defect has halted production on two assembly lines for almost a day. Under the terms of our supply agreement, we expected every batch to meet the agreed tolerance of ±2 percent. The sample reports you provided before shipping showed full compliance, so we would like to understand how this discrepancy occurred. Please send your root-cause analysis and corrective action plan by Friday, March 8. Given the cost of this delay, we request a full replacement of the defective units at no charge, along with reimbursement for the expedited freight. We also ask that your team review the production process before the next order is released. We value our partnership and hope to resolve this matter quickly. Please contact me directly at extension 204 to schedule a call. Sincerely, Linda Park, Procurement Manager",
+        "content_zh": "陳先生您好，我方就貴公司近期出貨的 5,000 片電路板（型號 KX-220，於 3 月 3 日收貨）提出嚴正關切。進料檢驗時，品管團隊發現近 12% 的產品未通過電壓測試。由於這批板子用於我們的車用控制模組，此瑕疵已導致兩條組裝線停工將近一天。依據供貨合約，我方預期每批產品皆須符合約定的 ±2% 公差。貴方於出貨前提供的樣品報告顯示完全合格，因此我方希望了解此落差是如何發生的。請於 3 月 8 日（週五）前提供根本原因分析與改善行動計畫。鑑於此延誤造成的損失，我方要求免費更換所有不良品，並補償加急運費。我方也希望貴公司在下一筆訂單釋出前，檢視生產流程。我們珍惜雙方的合作關係，期望能盡快解決此事。請直接撥分機 204 與我聯絡，以安排通話時間。敬上，Linda Park，採購經理",
+        "grammar_highlights": [
+          {
+            "sentence": "Because these boards are used in our automotive control modules, the defect has halted production on two assembly lines for almost a day",
+            "structure": "[Cause: because these boards are used in our automotive control modules] [S: the defect] [V: has halted] [O: production on two assembly lines] [Time: for almost a day]"
+          },
+          {
+            "sentence": "Given the cost of this delay, we request a full replacement of the defective units at no charge, along with reimbursement for the expedited freight",
+            "structure": "[Cond: given the cost of this delay] [S: we] [V: request] [O: a full replacement of the defective units] [Manner: at no charge] [Add: along with reimbursement for the expedited freight]"
+          },
+          {
+            "sentence": "The sample reports you provided before shipping showed full compliance, so we would like to understand how this discrepancy occurred",
+            "structure": "[S: the sample reports you provided before shipping] [V: showed] [O: full compliance] [Result: so we would like to understand how this discrepancy occurred]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "question_en": "What is the main purpose of the letter?",
+        "options": [
+          "To cancel a future order",
+          "To complain about defective products and request compensation",
+          "To ask for a price discount on a new order",
+          "To announce a change in the production schedule"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "全文多處描述瑕疵與損失（如 nearly 12 percent of the units failed、we request a full replacement），主要目的是客訴並要求補償，對應選項 (B)。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "paraphrase_mapping": {
+          "passage_phrase": "has halted production on two assembly lines for almost a day",
+          "option_phrase": "They stopped production for almost a day"
+        },
+        "question_en": "According to the letter, what happened on the two assembly lines?",
+        "options": [
+          "They were moved to another factory",
+          "They were expanded to handle more orders",
+          "They stopped production for almost a day",
+          "They began testing a new model"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "文中 the defect has halted production on two assembly lines for almost a day，即兩條組裝線停工將近一天，對應選項 (C)。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "detail_scan",
+        "question_en": "Which of the following is NOT requested by the writer?",
+        "options": [
+          "A discount on the next order",
+          "A full replacement of the defective units",
+          "Reimbursement for the expedited freight",
+          "A root-cause analysis and corrective action plan"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "作者要求免費更換不良品、補償加急運費，並要求根本原因分析與改善計畫（Please send your root-cause analysis...），但全文未提到下一筆訂單的折扣，故 (A) 為正確答案（NOT 題）。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "vocab_in_context",
+        "paraphrase_mapping": {
+          "passage_phrase": "this discrepancy",
+          "option_phrase": "difference"
+        },
+        "question_en": "The word 'discrepancy' in the letter is closest in meaning to:",
+        "options": [
+          "agreement",
+          "schedule",
+          "reduction",
+          "difference"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "discrepancy 在文中 so we would like to understand how this discrepancy occurred 指樣品報告合格、實際出貨卻不合格的落差，與 difference（差異）意思最接近，對應選項 (D)。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch3_02",
+    "chapter": 3,
+    "title": "Overseas Medical Insurance Claims Guide",
+    "domains": [
+      "Healthcare",
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "guide",
+        "content_en": "Overseas Medical Insurance Claims Guide. Before you travel or relocate abroad, make sure your policy covers the care you are most likely to need. Most plans use a reimbursement model, which means you pay the provider first and then submit a claim for repayment. To avoid delays, keep every itemized receipt, the doctor's diagnosis, and any prescription records. Claims must be filed within 90 days of treatment. Claims submitted after this deadline will be rejected, regardless of the circumstances. Emergency care is covered at any licensed hospital, but routine visits require prior approval through our online portal. Once you have approval, you may visit any in-network clinic without paying a deposit. Pre-existing conditions are excluded for the first 12 months of coverage, unless you declared them when you applied. If you are unsure whether a treatment qualifies, call our 24-hour assistance line before receiving care. Our staff can confirm coverage and, in many cases, arrange direct billing with the hospital. Please note that cosmetic procedures and elective surgery are not included in any plan.",
+        "content_zh": "【海外醫療保險理賠指南】出國留學或外派前，請先確認保單是否涵蓋你最可能需要的醫療服務。多數保單採「先墊付、後申請」的模式，也就是你需先向醫療院所付費，再提出理賠申請以取回費用。為避免延誤，請保留每一張明細收據、醫師診斷書與處方籤紀錄。理賠須於就醫後 90 天內提出，逾期申請無論任何理由都會遭到拒絕。急診可於任何合法醫院就醫並享有保障，但一般門診須先透過線上服務平台取得事前核准。核准後，你即可前往任何合作診所就診，無須預付押金。投保前已存在的疾病，在保單生效後前 12 個月內不予給付，除非你在投保時已經告知。若你不確定某項治療是否符合理賠條件，請在就醫前撥打 24 小時客服專線。我們的專員可以確認保障範圍，多數情況下也能協助與醫院直接請款。請注意，醫美療程與選擇性手術不在任何保單的承保範圍內。",
+        "grammar_highlights": [
+          {
+            "sentence": "Most plans use a reimbursement model, which means you pay the provider first and then submit a claim for repayment",
+            "structure": "[S: most plans] [V: use] [O: a reimbursement model] [Apposition: which means you pay the provider first and then submit a claim for repayment]"
+          },
+          {
+            "sentence": "Claims submitted after this deadline will be rejected, regardless of the circumstances",
+            "structure": "[S: claims submitted after this deadline] [V: will be rejected] [Concession: regardless of the circumstances]"
+          },
+          {
+            "sentence": "Once you have approval, you may visit any in-network clinic without paying a deposit",
+            "structure": "[Time: once you have approval] [S: you] [V: may visit] [O: any in-network clinic] [Manner: without paying a deposit]"
+          },
+          {
+            "sentence": "Pre-existing conditions are excluded for the first 12 months of coverage, unless you declared them when you applied",
+            "structure": "[S: pre-existing conditions] [V: are excluded] [Time: for the first 12 months of coverage] [Condition: unless you declared them when you applied]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "question_en": "What is the main purpose of this guide?",
+        "options": [
+          "To compare prices among insurance companies",
+          "To advertise a new hospital network",
+          "To explain how to file overseas medical claims",
+          "To describe the history of health insurance"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "全文從墊付模式、收據保存、理賠期限到事前核准，都在說明如何申請海外醫療理賠，對應選項 (C)。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "What is the deadline for submitting a claim?",
+        "options": [
+          "Within 30 days of arrival",
+          "Within 12 months of coverage",
+          "Before the policy expires",
+          "Within 90 days of treatment"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "文中 Claims must be filed within 90 days of treatment，即就醫後 90 天內提出，對應選項 (D)。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "detail_scan",
+        "question_en": "According to the guide, which service is NOT covered?",
+        "options": [
+          "Emergency care at a licensed hospital",
+          "Cosmetic procedures",
+          "Routine visits with prior approval",
+          "Care at an in-network clinic"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文末 cosmetic procedures and elective surgery are not included in any plan 指出醫美療程不在承保範圍；其餘三項皆提及有保障或可就醫，故 (B) 為正確答案（NOT 題）。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "detail_scan",
+        "paraphrase_mapping": {
+          "passage_phrase": "routine visits require prior approval through our online portal",
+          "option_phrase": "Obtain prior approval through the online portal"
+        },
+        "question_en": "What should a policyholder do before a non-emergency visit?",
+        "options": [
+          "Obtain prior approval through the online portal",
+          "Pay a deposit at the clinic",
+          "Call the hospital to arrange payment",
+          "Submit receipts before receiving treatment"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文中 routine visits require prior approval through our online portal，一般門診須先透過線上平台取得事前核准，對應選項 (A)。"
+      }
+    ]
+  }
+]

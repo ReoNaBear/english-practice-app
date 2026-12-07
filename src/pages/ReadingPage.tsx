@@ -1,0 +1,35 @@
+import { useState } from 'react'
+import ReadingMap from '../components/ReadingMap'
+import ReadingSession from '../components/ReadingSession'
+import { allReading } from '../lib/data'
+import { useProgress } from '../store/ProgressContext'
+
+interface Active {
+  id: string
+  attempt: number
+}
+
+export default function ReadingPage() {
+  const { progress } = useProgress()
+  const [active, setActive] = useState<Active | null>(null)
+  const reading = active ? allReading.find((r) => r.id === active.id) : undefined
+
+  if (active && reading) {
+    return (
+      <ReadingSession
+        key={`${reading.id}-${active.attempt}`}
+        reading={reading}
+        onExit={() => setActive(null)}
+        onRetry={() => setActive((a) => (a ? { ...a, attempt: a.attempt + 1 } : a))}
+      />
+    )
+  }
+
+  return (
+    <ReadingMap
+      readings={allReading}
+      readingDone={progress.readingDone}
+      onOpen={(id) => setActive({ id, attempt: 0 })}
+    />
+  )
+}

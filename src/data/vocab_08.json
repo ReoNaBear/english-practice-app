@@ -1,0 +1,679 @@
+[
+  {
+    "id": "vocab_0166",
+    "word": "nozzle",
+    "phonetic": "/ˈnɒz.əl/",
+    "part_of_speech": "noun",
+    "meaning_zh": "噴嘴；噴頭",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "nose (鼻子) + -le (小型字尾) → 原意「小鼻子」，形狀像突出的小出口即「噴嘴」",
+    "paraphrases": ["spout", "jet"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The supplier will ship a replacement nozzle assembly by Friday so the line can keep running.",
+        "zh": "供應商將於週五前寄出替換用的噴嘴組，讓產線能持續運作。"
+      },
+      "workplace_pro": {
+        "en": "Did you check whether the nozzle pressure drifted after last week's calibration?",
+        "zh": "你有確認上週校正後，噴嘴壓力是否偏移嗎？"
+      },
+      "local_usage": {
+        "us_local": "Can you give the nozzle a quick look before we restart the line?",
+        "uk_local": "Could you have a quick look at the nozzle before we restart the line?",
+        "slang_note_zh": "美式較常說 give it a look，英式多說 have a look at it，意思相同，屬於用字習慣差異，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0167",
+    "word": "solder",
+    "phonetic": "/ˈsɒl.dər/",
+    "part_of_speech": "verb",
+    "meaning_zh": "焊接；焊錫（名詞為焊料）",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "源自拉丁文 solidare（使變堅固）。記憶：solid（堅固的）→ solder（用熔化的錫把金屬接成堅固接點）即「焊接」",
+    "paraphrases": ["join", "bond"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please confirm that all solder joints on the new control board pass inspection before we ship it.",
+        "zh": "出貨前請確認新控制板上所有焊點都通過檢驗。"
+      },
+      "workplace_pro": {
+        "en": "We have to solder the connectors by hand because the new fixture isn't ready yet.",
+        "zh": "因為新治具還沒準備好，我們得先用手工焊接連接器。"
+      },
+      "local_usage": {
+        "us_local": "Can you knock out the rework on that board before lunch?",
+        "uk_local": "Can you sort out the rework on that board before lunch?",
+        "slang_note_zh": "knock out 指快速做完，是美式職場常見口語；英式較常用 sort out（處理、搞定）。兩者都是口語，適合同事間使用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0168",
+    "word": "scrap",
+    "phonetic": "/skræp/",
+    "part_of_speech": "noun",
+    "meaning_zh": "廢料；報廢品",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "記憶聯想：scrape（刮除）→ 刮下來的零碎殘料即「廢料」，本字源與 scrape 同屬日耳曼語系的刮削概念，此為記憶用聯想",
+    "toeic_secondary_meaning": "（動詞）取消、作廢（scrap a plan 即撤銷計畫），多益閱讀常以此義出現",
+    "paraphrases": ["reject", "waste"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our scrap rate has dropped by two percent since the new training program began.",
+        "zh": "自新訓練計畫啟動以來，我們的廢料率下降了 2%。"
+      },
+      "workplace_pro": {
+        "en": "Can we scrap the first batch and rerun the process with the corrected settings?",
+        "zh": "能把第一批報廢，用修正後的參數重跑製程嗎？"
+      },
+      "local_usage": {
+        "us_local": "We're going to scrap that whole batch and start fresh.",
+        "uk_local": "We'll have to chuck the whole batch and start again.",
+        "slang_note_zh": "英式 chuck（丟掉）是日常口語，美式多說 toss 或 trash；scrap 在兩地正式與口語場合都能用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0169",
+    "word": "sensor",
+    "phonetic": "/ˈsen.sər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "感測器",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "sense (感覺) + -or (做…的裝置字尾) → 能感知物理量變化的裝置即「感測器」",
+    "paraphrases": ["detector", "probe"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The factory installed new temperature sensors on every oven to reduce defect rates.",
+        "zh": "工廠在每台烘箱上都裝了新的溫度感測器，以降低不良率。"
+      },
+      "workplace_pro": {
+        "en": "The vibration sensor on Line 3 keeps triggering false alarms, so we need to recalibrate it.",
+        "zh": "3 號線的振動感測器一直誤報，我們得重新校正。"
+      },
+      "local_usage": {
+        "us_local": "Can you check if the sensor's acting up again?",
+        "uk_local": "Can you check if the sensor's playing up again?",
+        "slang_note_zh": "acting up 是美式口語，指機器故障或不聽話；英式較常說 playing up，意思相同。兩者都用於描述設備壞掉，在工作群組裡很常見。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0170",
+    "word": "stamping",
+    "phonetic": "/ˈstæmp.ɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "沖壓；衝壓成形",
+    "domains": ["Hardware_Mfg"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "stamp (壓印、沖壓) + -ing (動作或結果的字尾) → 用模具施壓成形的加工方式即「沖壓」",
+    "paraphrases": ["pressing", "punching"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The stamping line will be shut down for maintenance next weekend, so some orders may be delayed.",
+        "zh": "沖壓產線下週末將停機保養，部分訂單可能會延遲。"
+      },
+      "workplace_pro": {
+        "en": "The burrs on the stamping parts are above spec, so we'll need to add a deburring step.",
+        "zh": "沖壓零件的毛邊超出規格，我們需要增加去毛邊的製程。"
+      },
+      "local_usage": {
+        "us_local": "We're seeing a ton of burrs on the stamping, so QA's pulling the whole lot.",
+        "uk_local": "We're seeing loads of burrs on the stamping, so QA's binning the whole batch.",
+        "slang_note_zh": "a ton of 與 loads of 都是「很多」的口語說法，美式較常用 a ton of，英式較常用 loads of；lot 與 batch 的差異則是美式偏批號、英式偏批次，屬用字習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0171",
+    "word": "spindle",
+    "phonetic": "/ˈspɪn.dəl/",
+    "part_of_speech": "noun",
+    "meaning_zh": "主軸；紡錘",
+    "domains": ["Hardware_Mfg"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "spin (旋轉) + -dle (小型工具或反覆動作的字尾) → 高速旋轉的軸即「主軸」",
+    "paraphrases": ["shaft", "axle"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The machine shop replaced the spindle bearings on Line 5 after the vibration alarm went off.",
+        "zh": "振動警報響起後，機台車間已更換 5 號線的主軸軸承。"
+      },
+      "workplace_pro": {
+        "en": "Spindle runout is out of tolerance, so the CNC keeps leaving rough edges on the parts.",
+        "zh": "主軸偏擺超出公差，所以 CNC 加工的零件邊緣一直很粗糙。"
+      },
+      "local_usage": {
+        "us_local": "The spindle is making a racket, so let's shut it down and take a look.",
+        "uk_local": "The spindle's making a right racket, so let's switch it off and have a look.",
+        "slang_note_zh": "英式口語常在形容詞前加 right 作加強語（a right racket，很吵的噪音），美式通常省略 right，直接說 a racket。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0172",
+    "word": "sandbox",
+    "phonetic": "/ˈsænd.bɒks/",
+    "part_of_speech": "noun",
+    "meaning_zh": "沙箱（與正式環境隔離的測試區）",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "sand (沙) + box (箱子) → 原指孩子玩沙的箱子，資訊領域借喻「與正式環境隔離、可安全測試的區域」即「沙箱」",
+    "paraphrases": ["isolated environment", "test environment"],
+    "contexts": {
+      "toeic_business": {
+        "en": "We'll test the new vendor's software in a sandbox before giving it access to customer data.",
+        "zh": "在讓新供應商的軟體接觸客戶資料前，我們會先在沙箱中測試。"
+      },
+      "workplace_pro": {
+        "en": "Please reproduce the crash in the sandbox first; I don't want to touch production until we know the root cause.",
+        "zh": "請先在沙箱重現當機問題；在查清根本原因前，我不想碰正式環境。"
+      },
+      "local_usage": {
+        "us_local": "Let's spin up a sandbox and see if the bug reproduces there.",
+        "uk_local": "Let's set up a sandbox and see if the bug reproduces there.",
+        "slang_note_zh": "spin up 是美式工程師口語，英式同事較常說 set up；兩地都聽得懂，差異屬用字習慣，不算俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0173",
+    "word": "spyware",
+    "phonetic": "/ˈspaɪ.weə/",
+    "part_of_speech": "noun",
+    "meaning_zh": "間諜軟體",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "spy (間諜) + ware (商品、軟體，同 software、hardware 的 -ware) → 偷偷蒐集使用者資料的軟體即「間諜軟體」",
+    "paraphrases": ["malware", "surveillance software"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The security team found spyware on several laptops, so all of them were quarantined last night.",
+        "zh": "資安團隊在數台筆電上發現間諜軟體，因此昨晚已將這些裝置全部隔離。"
+      },
+      "workplace_pro": {
+        "en": "The EDR alert flagged a spyware signature on a contractor's laptop, so we cut it off from the network.",
+        "zh": "EDR 警報標記出外包人員筆電上的間諜軟體特徵，因此我們已將其與網路切斷。"
+      },
+      "local_usage": {
+        "us_local": "Our IT guy says someone's laptop got infected with spyware, so we're locking it down.",
+        "uk_local": "Our IT lot reckon someone's laptop got infected with spyware, so they've locked it down.",
+        "slang_note_zh": "英式口語常用 the IT lot 指 IT 團隊、reckon 指認為；美式較常說 IT guy／IT team 與 think。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0174",
+    "word": "spoof",
+    "phonetic": "/spuːf/",
+    "part_of_speech": "verb",
+    "meaning_zh": "偽造（寄件者身分等）；冒充",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "記憶聯想：spook（嚇唬）+ goof（惡作劇）的混合，想像有人假扮成別人來騙你 → 「偽造、冒充」（此為記憶用聯想，非字源拆解）",
+    "paraphrases": ["impersonate", "fake"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Employees should be cautious of emails that spoof the CEO's address and ask for urgent wire transfers.",
+        "zh": "員工對於偽造執行長信箱、要求緊急電匯的郵件應保持警覺。"
+      },
+      "workplace_pro": {
+        "en": "The attacker spoofed our vendor's domain, so the invoice looked completely legitimate at first glance.",
+        "zh": "攻擊者偽造了我們供應商的網域，所以那張請款單乍看之下完全正常。"
+      },
+      "local_usage": {
+        "us_local": "Be careful, that email looks spoofed, so don't click anything in it.",
+        "uk_local": "Be careful, that email looks dodgy, so don't click anything in it.",
+        "slang_note_zh": "英式常用 dodgy（可疑、靠不住）形容可疑的東西，美式較常說 sketchy；spoofed 是兩地通用的技術用語，屬正式詞彙。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0175",
+    "word": "session",
+    "phonetic": "/ˈseʃ.ən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "工作階段；連線期間",
+    "domains": ["Cyber_CS", "Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "sess (坐，源自拉丁文 sedere) + -ion (名詞字尾) → 坐下來進行的一段時間，引申為登入後的「工作階段」",
+    "paraphrases": ["connection", "logon"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The data privacy training session will run from 9 to 11 a.m. in Conference Room B.",
+        "zh": "資料隱私訓練課程將於上午 9 點至 11 點在 B 會議室舉行。"
+      },
+      "workplace_pro": {
+        "en": "The session timed out after 15 minutes of inactivity, so I had to log in again.",
+        "zh": "因為閒置 15 分鐘，工作階段逾時，我只好重新登入。"
+      },
+      "local_usage": {
+        "us_local": "Your session expired, so you'll need to sign back in.",
+        "uk_local": "Your session's timed out, so you'll need to log back in.",
+        "slang_note_zh": "美式介面文字多用 sign in，英式多用 log in；兩者意思相同，屬於用字習慣差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0176",
+    "word": "specimen",
+    "phonetic": "/ˈspes.ɪ.mɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "檢體；樣本；標本",
+    "domains": ["BioTech"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "spec (看，源自拉丁文 specere) + -imen (…的東西) → 供人仔細觀察檢驗的樣本即「檢體」",
+    "paraphrases": ["sample", "tissue sample"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Each specimen must be labeled and logged before it's sent to the external lab.",
+        "zh": "每份檢體在送往外部實驗室前都必須貼標並登錄。"
+      },
+      "workplace_pro": {
+        "en": "The lab received three blood specimens with damaged seals, so we have to resubmit them.",
+        "zh": "實驗室收到三份密封損壞的血液檢體，我們得重新送件。"
+      },
+      "local_usage": {
+        "us_local": "Could you drop off the specimens at the lab before 4?",
+        "uk_local": "Could you pop the specimens into the lab before 4?",
+        "slang_note_zh": "美式常用 drop off（送去）；英式常用 pop…into（順路拿去、順手送），是偏口語的動詞用法，正式信件仍宜用 deliver。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0177",
+    "word": "serum",
+    "phonetic": "/ˈsɪə.rəm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "血清",
+    "domains": ["BioTech", "Healthcare"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁文 serum（乳清、澄清液體）。記憶：血液靜置後分出的澄清液體即「血清」",
+    "paraphrases": ["antiserum", "blood fluid"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The lab is sending the serum samples to our partner clinic by overnight courier.",
+        "zh": "實驗室將以隔夜快遞把血清樣本寄給合作診所。"
+      },
+      "workplace_pro": {
+        "en": "We need to thaw the serum aliquots slowly on ice before the assay, or the readings will drift.",
+        "zh": "測定前必須在冰上緩慢解凍血清分裝管，否則讀值會飄移。"
+      },
+      "local_usage": {
+        "us_local": "Can you grab more serum from the fridge?",
+        "uk_local": "Can you nip to the fridge and grab more serum?",
+        "slang_note_zh": "nip（快速跑一趟）是英式口語，美式較常用 run 或直接 grab；grab more 在兩地都很常見。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0178",
+    "word": "substrate",
+    "phonetic": "/ˈsʌb.streɪt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "基質；底物；基底材料",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "sub (下方) + strat (鋪平、分層，源自拉丁文 stratum) → 鋪在底下的基底即「基質」",
+    "paraphrases": ["base material", "foundation layer"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The partner company will supply the growth substrate under a three-year supply agreement.",
+        "zh": "合作公司將依三年期供貨協議提供培養基質。"
+      },
+      "workplace_pro": {
+        "en": "Make sure the substrate is sterilized before we add the cells, or the whole batch will be contaminated.",
+        "zh": "加入細胞前務必先將基質滅菌，否則整批都會受到汙染。"
+      },
+      "local_usage": {
+        "us_local": "Let's swap in a fresh lot of substrate and rerun the assay.",
+        "uk_local": "Let's swap in a fresh batch of substrate and rerun the assay.",
+        "slang_note_zh": "美式生產與品管常說 lot（批號），英式較常說 batch（批次）；在實驗室裡兩者通用，屬用字習慣而非俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0179",
+    "word": "nucleotide",
+    "phonetic": "/ˈnjuː.kli.ə.taɪd/",
+    "part_of_speech": "noun",
+    "meaning_zh": "核苷酸",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "nucle(o) (核，源自拉丁文 nucleus 核心) + -tide (化學字尾，同 peptide 胜肽) → 組成 DNA 與 RNA 的基本單位即「核苷酸」",
+    "paraphrases": ["monomer", "building block"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company's new assay detects nucleotide sequences that signal early-stage infection.",
+        "zh": "該公司的新檢測法能偵測出顯示早期感染的核苷酸序列。"
+      },
+      "workplace_pro": {
+        "en": "The labeled nucleotides need to be stored at minus 20 degrees, or the signal will degrade.",
+        "zh": "標記過的核苷酸必須保存在零下 20 度，否則訊號會衰減。"
+      },
+      "local_usage": {
+        "us_local": "I'm lost on the nucleotide stuff, so ask the lab nerds.",
+        "uk_local": "I'm lost on the nucleotide stuff, so ask the lab boffins.",
+        "slang_note_zh": "boffin（英式口語，指研究人員或學究）是英式專屬說法；美式較常說 nerd 或 egghead。兩者都帶點幽默，只適合熟人之間使用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0180",
+    "word": "scaffold",
+    "phonetic": "/ˈskæf.əld/",
+    "part_of_speech": "noun",
+    "meaning_zh": "支架；鷹架",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "記憶聯想：scaff 讓人想到 staff（撐起結構的木棍），想像工地上撐住工人的鷹架，延伸到生物學中「讓細胞附著生長的支架」（此為記憶用聯想，非字源拆解）",
+    "paraphrases": ["framework", "support structure"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The grant committee approved funding for the tissue scaffold project next year.",
+        "zh": "補助委員會已核准明年組織支架專案的經費。"
+      },
+      "workplace_pro": {
+        "en": "The scaffold kept collapsing in the bioreactor, so we're redesigning the pore structure.",
+        "zh": "支架在生物反應器中不斷塌陷，所以我們正在重新設計孔隙結構。"
+      },
+      "local_usage": {
+        "us_local": "We're still ironing out the kinks in the scaffold design.",
+        "uk_local": "We're still sorting out the teething problems in the scaffold design.",
+        "slang_note_zh": "iron out the kinks 美英通用；英式更常說 teething problems（初期的小毛病，字面指嬰兒出牙的不適）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0181",
+    "word": "symptom",
+    "phonetic": "/ˈsɪmp.təm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "症狀",
+    "domains": ["Healthcare"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "sym (一起，源自希臘文 syn) + ptom (發生、事件，源自希臘文 ptōma) → 身體同時出現的異常表現即「症狀」",
+    "paraphrases": ["sign", "indication"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Employees who show flu symptoms should stay home and notify their supervisors.",
+        "zh": "出現流感症狀的員工應在家休息，並通知主管。"
+      },
+      "workplace_pro": {
+        "en": "I've had headache and fever symptoms since Monday, so I'll work from home until my test results come back.",
+        "zh": "我從週一起就有頭痛和發燒的症狀，所以在檢驗結果出來前我會在家工作。"
+      },
+      "local_usage": {
+        "us_local": "If your symptoms get worse, head to urgent care instead of waiting it out.",
+        "uk_local": "If your symptoms get worse, ring NHS 111 rather than sitting on it.",
+        "slang_note_zh": "urgent care 是美式的非急診門診；英式通常撥打 NHS 111 諮詢。sit on it（拖著不處理）與 wait it out（硬撐等它過去）都是口語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0182",
+    "word": "nausea",
+    "phonetic": "/ˈnɔː.zi.ə/",
+    "part_of_speech": "noun",
+    "meaning_zh": "噁心；反胃",
+    "domains": ["Healthcare"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "naus (船，源自希臘文 naus) + -ea (名詞字尾) → 原指暈船的感覺，引申為「噁心、反胃」",
+    "paraphrases": ["queasiness", "upset stomach"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Some passengers felt nausea during the turbulence, so the flight attendants offered ginger candy.",
+        "zh": "氣流顛簸期間有些乘客感到反胃，空服員於是提供薑糖。"
+      },
+      "workplace_pro": {
+        "en": "The new chemical smell gave several technicians headaches and nausea, so we moved them to another room.",
+        "zh": "新的化學氣味讓幾位技術員頭痛與反胃，所以我們已把他們調到另一個房間。"
+      },
+      "local_usage": {
+        "us_local": "I feel kind of sick to my stomach, so I'll grab a ginger ale.",
+        "uk_local": "I feel a bit queasy, so I'll nip to the chemist for some travel sickness tablets.",
+        "slang_note_zh": "英式的 chemist（藥局）與 travel sickness tablets（暈車暈船藥）是英式用語，美式多說 pharmacy 與 motion sickness pills；feel sick to my stomach 是美式說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0183",
+    "word": "sprain",
+    "phonetic": "/spreɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "扭傷；拉傷（韌帶）",
+    "domains": ["Healthcare"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "記憶聯想：sprain 與 strain（拉傷）發音相近，想像韌帶被扭或拉過頭 → 「扭傷」（此為記憶用聯想，非字源拆解）",
+    "paraphrases": ["twist", "wrench"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our site visit was delayed because the driver sprained his ankle on the factory stairs.",
+        "zh": "我們的廠區參訪行程延誤，因為司機在工廠樓梯上扭傷了腳踝。"
+      },
+      "workplace_pro": {
+        "en": "The doctor diagnosed a grade-two ankle sprain and told me to avoid running for six weeks.",
+        "zh": "醫師診斷為二級腳踝扭傷，並告訴我六週內不要跑步。"
+      },
+      "local_usage": {
+        "us_local": "Got a sprained ankle? Ice it, wrap it, and get it checked if it still hurts.",
+        "uk_local": "Got a sprained ankle? Bung some ice on it and see a pharmacist if it still hurts.",
+        "slang_note_zh": "英式 bung（隨手丟上、塞上）是口語，bung some ice on it 指隨手敷冰；美式則常說 throw some ice on it，同樣偏口語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0184",
+    "word": "sedative",
+    "phonetic": "/ˈsed.ə.tɪv/",
+    "part_of_speech": "noun",
+    "meaning_zh": "鎮靜劑",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "sed (使平靜，源自拉丁文 sedare) + -ative (具…性質的字尾) → 讓人平靜、鎮定的藥即「鎮靜劑」",
+    "paraphrases": ["tranquilizer", "calming drug"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The hospital pharmacy must document every sedative dose given during overnight shifts.",
+        "zh": "醫院藥房必須記錄夜班期間給予的每一劑鎮靜劑。"
+      },
+      "workplace_pro": {
+        "en": "The nurse flagged a possible interaction between the sedative and his blood-pressure medication.",
+        "zh": "護理師標示出鎮靜劑與他的降血壓藥可能有交互作用。"
+      },
+      "local_usage": {
+        "us_local": "The doctor gave him a sedative, so he's going to be out cold for a few hours.",
+        "uk_local": "The GP gave him a sedative, so he's going to be flaked out for a few hours.",
+        "slang_note_zh": "GP（家庭醫師）是英式醫療體系的常用詞，美式多說 primary care doctor 或 family doctor；flaked out（累到癱掉或睡死）是英式口語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0185",
+    "word": "suture",
+    "phonetic": "/ˈsuː.tʃər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "縫線；縫合",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "sut (縫，源自拉丁文 suere) + -ure (名詞字尾) → 把傷口縫合起來的線或動作即「縫線、縫合」",
+    "paraphrases": ["stitch", "surgical thread"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The insurance claim covered the cost of the suture and two follow-up visits.",
+        "zh": "此保險理賠涵蓋縫合費用以及兩次回診費用。"
+      },
+      "workplace_pro": {
+        "en": "The wound needed six sutures, so he'll have to come back in ten days to get them removed.",
+        "zh": "傷口需要縫六針，所以他十天後得回來拆線。"
+      },
+      "local_usage": {
+        "us_local": "The ER doc put six stitches in my hand, and I'm supposed to get them out in ten days.",
+        "uk_local": "The A&E doctor put six stitches in my hand, and I'm meant to get them out in ten days.",
+        "slang_note_zh": "ER（急診室）是美式說法，英式用 A&E（Accident and Emergency）；supposed to 與 meant to 意思相同，meant to 較偏英式口語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0186",
+    "word": "snippet",
+    "phonetic": "/ˈsnɪp.ɪt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "程式碼片段；摘錄",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "snip (剪下) + -et (小東西字尾) → 剪下來的小片段，引申為「程式碼片段」",
+    "paraphrases": ["fragment", "excerpt"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The manager asked for a one-page snippet of the Q3 results for the investor call.",
+        "zh": "經理要求提供一頁第三季業績摘錄，供投資人電話會議使用。"
+      },
+      "workplace_pro": {
+        "en": "Could you paste the snippet that throws the null error so I can reproduce it locally?",
+        "zh": "能把造成 null 錯誤的程式碼片段貼上來嗎？我想在本機重現。"
+      },
+      "local_usage": {
+        "us_local": "Just drop the snippet in the ticket and I'll take a look.",
+        "uk_local": "Just pop the snippet in the ticket and I'll have a look.",
+        "slang_note_zh": "美式較常說 take a look，英式常說 have a look；pop…in 是英式口語，意思是順手放進去。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0187",
+    "word": "serialize",
+    "phonetic": "/ˈsɪə.ri.ə.laɪz/",
+    "part_of_speech": "verb",
+    "meaning_zh": "序列化（把資料轉成可傳輸或儲存的格式）",
+    "domains": ["Software_Dev"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "serial (連續、序列的) + -ize (使…化) → 把物件轉成連續的位元序列即「序列化」",
+    "paraphrases": ["encode", "marshal"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The vendor will confirm that the order data is serialized before it's sent to our system.",
+        "zh": "廠商將確認訂單資料在傳送到我們系統前已完成序列化。"
+      },
+      "workplace_pro": {
+        "en": "The bug is that we serialize the timestamps as local time, so the server reads the wrong date.",
+        "zh": "問題在於我們把時間戳記序列化成當地時間，所以伺服器讀到錯誤的日期。"
+      },
+      "local_usage": {
+        "us_local": "Let's serialize the payload as JSON before it hits the queue.",
+        "uk_local": "Let's serialise the payload as JSON before it hits the queue.",
+        "slang_note_zh": "美式拼 serialize、英式拼 serialise（-ize 與 -ise），發音相同，這只是拼字習慣差異，並非俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0188",
+    "word": "syntax",
+    "phonetic": "/ˈsɪn.tæks/",
+    "part_of_speech": "noun",
+    "meaning_zh": "語法；句法",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "syn (一起，源自希臘文 syn) + tax (排列，源自希臘文 taxis) → 把字詞或符號依規則排在一起即「語法、句法」",
+    "paraphrases": ["grammar", "sentence structure"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our new code review checklist will catch syntax errors before the code reaches QA.",
+        "zh": "我們新的程式碼審查清單能在程式交給 QA 前抓出語法錯誤。"
+      },
+      "workplace_pro": {
+        "en": "The build failed on a stray comma; it's a syntax error, not a logic bug.",
+        "zh": "建置失敗是因為多了一個逗號；這是語法錯誤，不是邏輯錯誤。"
+      },
+      "local_usage": {
+        "us_local": "Oh, that's just a syntax thing, I'll fix it in a sec.",
+        "uk_local": "Oh, that's just a syntax thing, I'll sort it in a mo.",
+        "slang_note_zh": "美式常說 in a sec（馬上）；英式較常說 in a mo（一下下）或 in a minute。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0189",
+    "word": "shipment",
+    "phonetic": "/ˈʃɪp.mənt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "出貨；一批貨",
+    "domains": ["TOEIC_Core"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "ship (船、運送) + -ment (名詞字尾，表行為或結果) → 運送出去的貨物即「出貨、一批貨」",
+    "paraphrases": ["delivery", "consignment"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The shipment is delayed by two days because of a customs inspection in Rotterdam.",
+        "zh": "因為鹿特丹的海關檢查，這批貨延遲了兩天。"
+      },
+      "workplace_pro": {
+        "en": "Can you confirm the tracking number for shipment 4471 before I update the client?",
+        "zh": "在我更新客戶之前，能確認 4471 號出貨單的追蹤號碼嗎？"
+      },
+      "local_usage": {
+        "us_local": "Our shipment's stuck at the port, so I'm going to call the freight forwarder.",
+        "uk_local": "Our consignment's stuck at the port, so I'll ring the freight forwarder.",
+        "slang_note_zh": "英式較常說 ring（打電話）、consignment 在英式物流文書中較常見；美式則多說 call 與 shipment。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0190",
+    "word": "subsidiary",
+    "phonetic": "/səbˈsɪd.i.ər.i/",
+    "part_of_speech": "noun",
+    "meaning_zh": "子公司；附屬機構",
+    "domains": ["TOEIC_Core"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "sub (下方) + sidi (後備、支援，源自拉丁文 subsidium) + -ary (…的) → 位於母公司之下、負責支援的公司即「子公司」",
+    "toeic_secondary_meaning": "（形容詞）次要的、輔助性的（a subsidiary role 即輔助角色），多益閱讀與文法題常以此義出現",
+    "paraphrases": ["affiliate", "branch"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our Taiwanese subsidiary will host the regional sales summit in Taipei next month.",
+        "zh": "我們的台灣子公司下個月將在台北主辦區域業務高峰會。"
+      },
+      "workplace_pro": {
+        "en": "The subsidiary's ERP was never integrated with ours, so we reconcile the accounts by hand every month.",
+        "zh": "子公司的 ERP 從未與我們整合，所以我們每月都得手動對帳。"
+      },
+      "local_usage": {
+        "us_local": "The parent company just bought a subsidiary in Ohio, so we'll be merging the finance teams.",
+        "uk_local": "The holding company has just bought a subsidiary up in Leeds, so the finance teams are getting merged.",
+        "slang_note_zh": "英式公司法與財報常用 holding company 指控股母公司，美式較常說 parent company；up in Leeds 是英式說法，指「北部某地」。"
+      }
+    }
+  }
+]

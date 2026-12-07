@@ -1,0 +1,842 @@
+[
+  {
+    "id": "vocab_0001",
+    "word": "agenda",
+    "phonetic": "/əˈdʒen.də/",
+    "part_of_speech": "noun",
+    "meaning_zh": "議程；待辦事項清單",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "拉丁文 agenda（待做之事），為 agere（做、行動）的複數中性形式 → 要處理的事項清單",
+    "paraphrases": [
+      "schedule",
+      "itinerary",
+      "program"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please review the agenda before the meeting so we can make the best use of our time.",
+        "zh": "請在會議前先看過議程，讓我們能把時間善加利用。"
+      },
+      "workplace_pro": {
+        "en": "Can you add the CI pipeline migration to the agenda for Thursday's sprint review?",
+        "zh": "能把 CI 流程遷移加到週四的 Sprint 回顧議程嗎？"
+      },
+      "local_usage": {
+        "us_local": "Let's table that for next week and stick to the agenda.",
+        "uk_local": "Can we get that tabled for discussion at the next meeting?",
+        "slang_note_zh": "同一個 table 在美式是「暫緩、擱置」，在英式是「提出來討論」，語意相反，開會時要先確認語境。這是用字習慣的差異，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0002",
+    "word": "appointment",
+    "phonetic": "/əˈpɔɪnt.mənt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "約定；預約；約診",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "appoint（安排、約定）+ -ment（名詞字尾）→ 事先安排好的會面或看診時間",
+    "paraphrases": [
+      "meeting",
+      "reservation",
+      "booking"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "I'm sorry, but I have a dental appointment at 3 p.m., so I'll need to reschedule our meeting.",
+        "zh": "很抱歉，我下午三點要看牙醫，所以得改期我們的會議。"
+      },
+      "workplace_pro": {
+        "en": "I've booked a 30-minute appointment with the QA lead to walk through the failed test report.",
+        "zh": "我已經跟品管主管預約了 30 分鐘，逐項檢視這份失敗的測試報告。"
+      },
+      "local_usage": {
+        "us_local": "Can you get us on the calendar for a quick sync on Thursday?",
+        "uk_local": "Shall I ring you to sort out a time that suits?",
+        "slang_note_zh": "美式偏好 get on the calendar、sync 這類與行事曆相關的說法；英式常用 ring（打電話）和 sort out（安排、處理），that suits 指合適的時間。兩者都偏口語，正式信件可改用 schedule。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0003",
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒ.ɪt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "預算",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自古法文 bougette（小皮袋），因錢袋裝著經費而引申為「預算」",
+    "paraphrases": [
+      "funding",
+      "allocation",
+      "appropriation"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The department's travel budget has been cut by 10 percent this year.",
+        "zh": "今年部門的差旅預算被砍了 10%。"
+      },
+      "workplace_pro": {
+        "en": "We're over budget on cloud hosting, so let's right-size the instances this quarter.",
+        "zh": "我們的雲端主機費用超出預算，本季先把執行個體的規格調小一點。"
+      },
+      "local_usage": {
+        "us_local": "We need to stretch the budget a little to get this done.",
+        "uk_local": "We'll have to watch the purse strings this quarter.",
+        "slang_note_zh": "stretch the budget 指勉強把預算撐開，美式職場常見；watch the purse strings（嚴控開支）則是英式較常用的說法。兩者都是口語，適合同事間討論，對外正式場合宜避免。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0004",
+    "word": "colleague",
+    "phonetic": "/ˈkɑː.liːɡ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "同事",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自拉丁文 collega（共同受派的人），由 com-（共同）+ legare（委派）而來 → 一起共事的人",
+    "paraphrases": [
+      "coworker",
+      "associate",
+      "teammate"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "My colleague in Osaka will join the call and present our new shipment schedule.",
+        "zh": "我在大阪的同事會加入電話會議，報告我們新的出貨時程。"
+      },
+      "workplace_pro": {
+        "en": "Please loop in your colleagues from QA before we push the release to production.",
+        "zh": "把版本推上正式環境之前，請把品管的同事拉進來一起確認。"
+      },
+      "local_usage": {
+        "us_local": "Let's touch base after stand-up to sync on the deploy.",
+        "uk_local": "Shall we have a catch-up after stand-up to go over the deploy?",
+        "slang_note_zh": "touch base 指簡短碰個面或同步進度，美式職場很常用；英式 catch-up 常指定期的進度會面或閒聊式的更新。stand-up 是 Scrum 的每日站立會議。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0005",
+    "word": "contract",
+    "phonetic": "/ˈkɑːn.trækt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "合約；契約",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "con-（一起）+ tract（拉、拖，源自 trahere）→ 雙方被拉在一起受約束 → 合約",
+    "toeic_secondary_meaning": "動詞：簽約、承包（contract out = 外包）",
+    "paraphrases": [
+      "agreement",
+      "deal",
+      "pact"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The supplier's contract will expire at the end of June, so we need to renegotiate the terms.",
+        "zh": "供應商的合約六月底到期，我們需要重新協商條件。"
+      },
+      "workplace_pro": {
+        "en": "Legal flagged a liability clause in the vendor contract, so we're holding the signature.",
+        "zh": "法務標記了供應商合約中的責任條款，所以我們暫不簽署。"
+      },
+      "local_usage": {
+        "us_local": "We're locked into a contract with them through 2027.",
+        "uk_local": "We're tied in to a contract with them until 2027.",
+        "slang_note_zh": "locked in 與 tied in 都表示「被合約綁住」，美式較常用 locked in，英式 tied in 也很自然。兩者都是口語，正式書面可改用 bound by the contract。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0006",
+    "word": "convenient",
+    "phonetic": "/kənˈviː.ni.ənt/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "方便的；便利的",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "con-（一起）+ ven（來，源自 venire）+ -ient（形容詞字尾）→ 來到身邊、剛好合適 → 方便的",
+    "paraphrases": [
+      "handy",
+      "suitable",
+      "accessible"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Would Thursday afternoon be convenient for you to review the revised budget?",
+        "zh": "你週四下午方便看一下修訂後的預算嗎？"
+      },
+      "workplace_pro": {
+        "en": "The API is convenient for batch jobs, but its rate limit is strict.",
+        "zh": "這套 API 很適合跑批次作業，但速率限制很嚴格。"
+      },
+      "local_usage": {
+        "us_local": "Do you have a sec? I need to run something by you.",
+        "uk_local": "Have you got a minute? I need to run something by you.",
+        "slang_note_zh": "句中沒有 convenient，但它是「先問對方方不方便」的常見場景。sec 是 second 的美式口語縮寫；Have you got a minute 是英式很常見的禮貌開場。兩者都適合同事間輕鬆搭話，正式信件不宜使用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0007",
+    "word": "available",
+    "phonetic": "/əˈveɪ.lə.bəl/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "可用的；有空的；可取得的",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "avail（有用、有效，源自古法文 valoir「值得」）+ -able（可…的）→ 可以被使用或取得的",
+    "paraphrases": [
+      "free",
+      "accessible",
+      "obtainable"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Are you available for a short call at 2 p.m. tomorrow to discuss the proposal?",
+        "zh": "明天下午兩點你有空簡短通話，討論這份提案嗎？"
+      },
+      "workplace_pro": {
+        "en": "The new test server will be available starting Monday, so please update your configs.",
+        "zh": "新的測試伺服器從週一起可以使用，請更新你的設定檔。"
+      },
+      "local_usage": {
+        "us_local": "I'm slammed today, so I won't be available until after lunch.",
+        "uk_local": "I'm snowed under today, so I won't be free until after lunch.",
+        "slang_note_zh": "slammed 是美式口語，意思是忙到不可開交；snowed under 是英式口語，字面是被雪蓋住，引申為被工作淹沒。兩者都屬非正式用語，跟主管說話時可改用 swamped 或 busy。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0008",
+    "word": "approve",
+    "phonetic": "/əˈpruːv/",
+    "part_of_speech": "verb",
+    "meaning_zh": "核准；批准；同意",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "ap-（向）+ prove（證明、試驗）→ 經過檢驗證明可行 → 核准",
+    "toeic_secondary_meaning": "approve of 表示「贊成、認可」某事，後接名詞或動名詞（如 approve of the plan）",
+    "paraphrases": [
+      "authorize",
+      "endorse",
+      "sanction"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The finance director has approved the purchase order, so we can place the order today.",
+        "zh": "財務總監已核准採購單，我們今天就能下單。"
+      },
+      "workplace_pro": {
+        "en": "Can you approve the pull request? The tests are passing and both reviewers have signed off.",
+        "zh": "可以幫我核准這個 Pull Request 嗎？測試都通過了，兩位審查者也都簽核了。"
+      },
+      "local_usage": {
+        "us_local": "Legal gave us the green light, so let's ship it.",
+        "uk_local": "Legal have given it the nod, so we can crack on.",
+        "slang_note_zh": "green light（開綠燈）美英都通用。英式 given the nod 表示點頭同意，crack on 指繼續做、趕快動手，語氣偏英式，美式較少這樣說。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0009",
+    "word": "client",
+    "phonetic": "/ˈklaɪ.ənt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "客戶；委託方",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自拉丁文 cliens（依附者、隨從），原指依附於羅馬貴族的人 → 委託服務的客戶",
+    "paraphrases": [
+      "customer",
+      "patron",
+      "buyer"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our client in Germany has requested a revised quote by Friday.",
+        "zh": "我們在德國的客戶要求週五前提供修正後的報價。"
+      },
+      "workplace_pro": {
+        "en": "The client reported a race condition in the checkout flow, so I'm reproducing it in staging.",
+        "zh": "客戶回報結帳流程有競態條件（race condition），我正在測試環境重現這個問題。"
+      },
+      "local_usage": {
+        "us_local": "The client's been riding us about the deadline since Monday.",
+        "uk_local": "The client has been chasing us for an update since Monday.",
+        "slang_note_zh": "ride someone 是美式口語，指一直催、一直盯；chase for an update 是英式與美式都能用的催進度說法，但在英式職場較常聽到。兩者都帶點抱怨語氣，當面說話要留意分寸。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0010",
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːrm/",
+    "part_of_speech": "verb",
+    "meaning_zh": "確認；證實；回覆確定",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "con-（完全）+ firm（堅固、確定）→ 使之確定無疑 → 確認",
+    "paraphrases": [
+      "verify",
+      "validate",
+      "reconfirm"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please confirm your attendance by replying to this email before Wednesday.",
+        "zh": "請於週三前回覆此信，確認你是否會出席。"
+      },
+      "workplace_pro": {
+        "en": "Can you confirm the migration script runs cleanly on staging before we schedule the cutover?",
+        "zh": "排定切換時間之前，能否先確認遷移腳本在測試環境能順利執行？"
+      },
+      "local_usage": {
+        "us_local": "Just circle back once you've confirmed the numbers.",
+        "uk_local": "Just come back to me once you've confirmed the figures.",
+        "slang_note_zh": "circle back 是美式職場術語，指之後再回頭處理或回報；英式較常說 come back to me 或 get back to me。都是口語，正式信件可改用 follow up。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0011",
+    "word": "accommodate",
+    "phonetic": "/əˈkɑː.mə.deɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "容納；配合；設法安排；承受（負載）",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "ac-（朝向）+ commodare（使合適，源自 commodus「方便的」）→ 使之合適、容得下 → 容納、配合",
+    "toeic_secondary_meaning": "accommodate a request/need 表示「答應、配合要求或需求」（如 accommodate a special request）",
+    "paraphrases": [
+      "house",
+      "adapt",
+      "oblige"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The new office can accommodate up to 120 employees, so we can finally consolidate the two teams.",
+        "zh": "新辦公室最多可容納 120 名員工，我們終於能把兩個團隊合併。"
+      },
+      "workplace_pro": {
+        "en": "Can the staging cluster accommodate a 40 percent increase in concurrent requests during the sale?",
+        "zh": "促銷期間，測試叢集能否承受同時請求量增加 40% 的負載？"
+      },
+      "local_usage": {
+        "us_local": "We can totally work around that.",
+        "uk_local": "Don't worry, we'll sort something out for you.",
+        "slang_note_zh": "work around 是美式口語，指找方法繞過或變通；sort something out 是英式常見說法，語氣較溫和、有替人想辦法的意味。兩者都適合同事或客戶溝通。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0012",
+    "word": "benchmark",
+    "phonetic": "/ˈbentʃ.mɑːrk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "基準；標竿；基準測試",
+    "domains": [
+      "Software_Dev",
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "bench（長凳、測量台）+ mark（記號）→ 測量時作為高程基準的刻記，引申為「基準、標竿」",
+    "paraphrases": [
+      "standard",
+      "criterion",
+      "yardstick"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our sales figures from last year are the benchmark for evaluating the regional managers.",
+        "zh": "去年的銷售數字是評估各區域經理的基準。"
+      },
+      "workplace_pro": {
+        "en": "We benchmarked the new indexing strategy against the old one, and query latency dropped by 35 percent.",
+        "zh": "我們把新的索引策略和舊版做基準測試，查詢延遲降低了 35%。"
+      },
+      "local_usage": {
+        "us_local": "Their onboarding is the gold standard, so let's just copy their playbook.",
+        "uk_local": "Their onboarding is the gold standard, so we'll nick their playbook.",
+        "slang_note_zh": "gold standard（黃金標準）美英通用。nick 是英式俚語，意思是偷、順走，這裡引申為照抄，語氣輕鬆，正式報告不宜使用。美式通常會說 copy 或 borrow。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0013",
+    "word": "compliance",
+    "phonetic": "/kəmˈplaɪ.əns/",
+    "part_of_speech": "noun",
+    "meaning_zh": "合規；遵守（法規或規範）",
+    "domains": [
+      "Hardware_Mfg",
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "comply（遵守、順從）+ -ance（名詞字尾）→ 遵守規範的狀態",
+    "toeic_secondary_meaning": "in compliance with 表示「依照、符合（法規或規定）」",
+    "paraphrases": [
+      "conformity",
+      "adherence",
+      "observance"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "All suppliers must show compliance with the safety standards before the contract is signed.",
+        "zh": "所有供應商在簽約前，都必須證明符合安全標準。"
+      },
+      "workplace_pro": {
+        "en": "The new encryption policy is required for compliance with the ISO 27001 audit next quarter.",
+        "zh": "為了下一季通過 ISO 27001 稽核，新的加密政策是必要的。"
+      },
+      "local_usage": {
+        "us_local": "Compliance has to sign off before we go live.",
+        "uk_local": "Compliance needs to tick it off before we go live.",
+        "slang_note_zh": "sign off 在美英職場都用來表示核准；英式較常用 tick off 表示勾選核可。兩者都是口語，正式文件可改用 obtain approval。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0014",
+    "word": "capacity",
+    "phonetic": "/kəˈpæs.ə.ti/",
+    "part_of_speech": "noun",
+    "meaning_zh": "產能；容量；能力",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 capax（能容納的）+ -ity（名詞字尾）→ 能容納多少 → 容量、產能；引申為能力",
+    "toeic_secondary_meaning": "in one's capacity as 表示「以…身分（職務）」，如 in her capacity as project manager",
+    "paraphrases": [
+      "output",
+      "throughput",
+      "ability"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The factory is running at full capacity, so new orders will be delayed by two weeks.",
+        "zh": "工廠目前滿載運轉，新訂單會延後兩週交貨。"
+      },
+      "workplace_pro": {
+        "en": "Our test rig has limited capacity, so we can only run two firmware builds per day.",
+        "zh": "我們的測試機台產能有限，每天只能跑兩個韌體版本。"
+      },
+      "local_usage": {
+        "us_local": "We're maxed out this quarter, so I can't take on another ticket.",
+        "uk_local": "We're flat out this quarter, so I can't take on another ticket.",
+        "slang_note_zh": "maxed out 是美式口語，指已經到達極限、滿載；flat out 是英式口語，表示忙到全力以赴。兩者都適合同事間非正式場合，主管面前可改說 at full capacity。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0015",
+    "word": "calibrate",
+    "phonetic": "/ˈkæl.ɪ.breɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "校準；校正；調整至標準",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "詞源與 caliber（口徑、尺寸）相關，原意為依標準尺寸量定 → 依標準調整儀器使其準確",
+    "paraphrases": [
+      "adjust",
+      "align",
+      "tune"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The team will calibrate the sales forecast model using last quarter's actual revenue.",
+        "zh": "團隊會用上一季的實際營收來校準銷售預測模型。"
+      },
+      "workplace_pro": {
+        "en": "Before we ship the sensor, we need to calibrate it against the reference standard.",
+        "zh": "出貨前，我們需要用參考標準校正這顆感測器。"
+      },
+      "local_usage": {
+        "us_local": "Let's dial in the settings before the customer demo.",
+        "uk_local": "Let's get the settings spot on before the customer demo.",
+        "slang_note_zh": "dial in 美式常用來表示微調到最佳狀態；spot on 是英式口語，意思是剛好、完全正確，常用來形容設定或結果很準。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0016",
+    "word": "bottleneck",
+    "phonetic": "/ˈbɑːt.l.nek/",
+    "part_of_speech": "noun",
+    "meaning_zh": "瓶頸；拖慢整體流程的環節",
+    "domains": [
+      "Software_Dev",
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "bottle（瓶）+ neck（頸）→ 瓶頸處流量受限，比喻流程中拖慢整體速度的環節",
+    "paraphrases": [
+      "constraint",
+      "obstacle",
+      "choke point"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The main bottleneck in our shipping process is the approval step, which takes three days.",
+        "zh": "出貨流程的主要瓶頸是核准步驟，要花三天時間。"
+      },
+      "workplace_pro": {
+        "en": "The database connection pool is the bottleneck, so I'm raising the max connections and adding a cache.",
+        "zh": "資料庫連線池是瓶頸，所以我會提高最大連線數並加上快取。"
+      },
+      "local_usage": {
+        "us_local": "Code review has become our choke point, so let's pair on the hard PRs.",
+        "uk_local": "Code review's the real hold-up, so let's pair up on the tricky PRs.",
+        "slang_note_zh": "choke point 是美式科技圈常用的瓶頸說法；英式 hold-up 指耽擱、延誤。注意美式 holdup 也常指搶劫，英式較常寫成 hold-up。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0017",
+    "word": "backlog",
+    "phonetic": "/ˈbæk.lɔːɡ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "待處理事項積壓；待辦清單",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "back（後面）+ log（原木）→ 原指壁爐後方的大木頭，引申為堆積在後面等待處理的事",
+    "paraphrases": [
+      "queue",
+      "pileup",
+      "workload"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "We have a backlog of 300 orders, so customers should expect slightly longer delivery times.",
+        "zh": "我們有 300 筆訂單積壓未處理，客戶的交貨時間可能會稍微拉長。"
+      },
+      "workplace_pro": {
+        "en": "We have a backlog of 60 bug tickets, so let's triage them by severity before the next sprint.",
+        "zh": "我們有 60 張待處理的 Bug 單，下個 Sprint 之前先依嚴重度分類。"
+      },
+      "local_usage": {
+        "us_local": "The backlog is getting out of hand, so let's schedule a grooming session.",
+        "uk_local": "The backlog's getting out of hand, so let's arrange a refinement session.",
+        "slang_note_zh": "grooming 是美式 Scrum 圈常用的「整理待辦」說法；refinement 是英式與歐洲團隊較常用的同義詞。兩者都是團隊內部會議用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0018",
+    "word": "credential",
+    "phonetic": "/krəˈden.ʃəl/",
+    "part_of_speech": "noun",
+    "meaning_zh": "憑證；證件；（複數）登入帳號密碼",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 credere（相信、信賴）→ 用來證明身分或資格的憑據",
+    "paraphrases": [
+      "certificate",
+      "qualification",
+      "identification"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Employees must present valid identification credentials to enter the building.",
+        "zh": "員工進入大樓必須出示有效的身分證明文件。"
+      },
+      "workplace_pro": {
+        "en": "Never paste your credentials into the chat, and rotate them right away if you do.",
+        "zh": "切勿把登入帳密貼到聊天室，如果已經貼出去，請立刻更換。"
+      },
+      "local_usage": {
+        "us_local": "Can you shoot me the creds for the staging box?",
+        "uk_local": "Could you send me the login details for the staging box?",
+        "slang_note_zh": "creds 是 credentials 的縮寫，美式科技圈口語，shoot me 則是「傳給我」的美式口語；英式較常說 login details。帳密屬敏感資料，請勿在即時通訊中隨意傳送。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0019",
+    "word": "breach",
+    "phonetic": "/briːtʃ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "資安入侵；資料外洩；違反（規定或契約）",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自古法文 breche（缺口、破口）→ 被打破的缺口，引申為違反或入侵",
+    "toeic_secondary_meaning": "breach of contract 表示「違約」，breach a rule 表示「違反規定」",
+    "paraphrases": [
+      "violation",
+      "infringement",
+      "leak"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company reported a data breach that affected thousands of customer accounts.",
+        "zh": "公司通報了一起資料外洩事件，影響數千名客戶帳號。"
+      },
+      "workplace_pro": {
+        "en": "We detected a security breach in the admin panel, so we rotated all tokens and locked the affected accounts.",
+        "zh": "我們在管理後台偵測到資安入侵，因此已更換所有權杖並鎖定受影響的帳號。"
+      },
+      "local_usage": {
+        "us_local": "This is a fire drill, so let's get everyone on a bridge call.",
+        "uk_local": "We've got a proper emergency, so I'm getting on the blower to the incident team.",
+        "slang_note_zh": "fire drill 是美式口語，指緊急突發狀況，不一定是真的演練；on the blower 是英式老派俚語，意思是打電話，美式幾乎不用。proper 在英式口語中表示「貨真價實的」。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0020",
+    "word": "biopsy",
+    "phonetic": "/ˈbaɪ.ɑːp.si/",
+    "part_of_speech": "noun",
+    "meaning_zh": "活體組織切片檢查",
+    "domains": [
+      "Healthcare",
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "bio-（生命）+ -opsy（看、檢視，源自希臘文 opsis）→ 取出組織切片來檢視",
+    "paraphrases": [
+      "tissue sample",
+      "tissue analysis"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The doctor recommended a biopsy to confirm the diagnosis before starting treatment.",
+        "zh": "醫生建議先做切片檢查確認診斷，再開始治療。"
+      },
+      "workplace_pro": {
+        "en": "Each patient in the trial will provide two biopsy samples, one before and one after treatment.",
+        "zh": "試驗中每位病人都要在治療前後各提供一份切片檢體。"
+      },
+      "local_usage": {
+        "us_local": "Let's not panic until the pathology report comes back.",
+        "uk_local": "Let's not panic until the histology results come back.",
+        "slang_note_zh": "pathology report 是美式常見的病理報告說法；histology 在英式醫療體系較常見，指組織學或組織病理檢查。這是醫療專業用語而非俚語，但地區習慣不同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0021",
+    "word": "clinical",
+    "phonetic": "/ˈklɪn.ɪ.kəl/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "臨床的；醫療實務的；客觀冷靜的",
+    "domains": [
+      "Healthcare",
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自希臘文 klinē（床）→ 原指在病床邊進行的，引申為臨床的、客觀冷靜的",
+    "paraphrases": [
+      "medical",
+      "objective",
+      "detached"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The clinical trial will last 18 months and involve 500 volunteers.",
+        "zh": "這項臨床試驗將持續 18 個月，招募 500 名志願者。"
+      },
+      "workplace_pro": {
+        "en": "Our product has passed the preclinical stage, but we still need clinical data before approval.",
+        "zh": "我們的產品已通過臨床前階段，但取得核准之前仍需要臨床數據。"
+      },
+      "local_usage": {
+        "us_local": "We'll need IRB approval before we start enrolling patients.",
+        "uk_local": "We'll need ethics committee approval before we start recruiting patients.",
+        "slang_note_zh": "IRB（institutional review board）是美式的院內審查委員會，enroll 也是美式用語；英式多稱 research ethics committee，並用 recruit。這是正式制度用語，不是俚語，但在美英研究工作中很重要。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0022",
+    "word": "cohort",
+    "phonetic": "/ˈkoʊ.hɔːrt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "同批次的一群人；研究族群；世代",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自拉丁 cohors（羅馬軍團中的一個大隊）→ 一群有共同特徵或同時進入的人",
+    "paraphrases": [
+      "group",
+      "batch",
+      "generation"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The study followed a cohort of 2,000 adults over a period of ten years.",
+        "zh": "這項研究追蹤了 2,000 名成年人組成的一個族群，為期十年。"
+      },
+      "workplace_pro": {
+        "en": "We're comparing the treatment cohort with the control group to measure the effect.",
+        "zh": "我們把治療組與對照組做比較，以評估效果。"
+      },
+      "local_usage": {
+        "us_local": "This year's new-hire cohort is the strongest we've ever had.",
+        "uk_local": "This year's intake is the strongest we've ever had.",
+        "slang_note_zh": "cohort 在美式職場與研究中都很常見，指同一批的一群人；intake 是英式常用的同批入職或入學人員說法。兩者都可用於口語，英式用 intake 較自然。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0023",
+    "word": "contraindication",
+    "phonetic": "/ˌkɑːn.trə.ɪn.dɪˈkeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "禁忌症；不宜使用的情況",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "contra-（相反）+ indicate（指示）+ -ion（名詞字尾）→ 指出不宜使用的情況",
+    "paraphrases": [
+      "precaution",
+      "restriction"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Doctors check for contraindications before prescribing the medication to elderly patients.",
+        "zh": "醫生在開立這種藥物給年長病人之前，會先檢查是否有禁忌症。"
+      },
+      "workplace_pro": {
+        "en": "The label lists several contraindications, so the device must not be used with a pacemaker.",
+        "zh": "標示上列出了數項禁忌，因此這個裝置不可與心臟節律器併用。"
+      },
+      "local_usage": {
+        "us_local": "Make sure the pharmacy has her full medical history before they fill the prescription.",
+        "uk_local": "Make sure the chemist has her full medical history before they dispense the prescription.",
+        "slang_note_zh": "美式用 pharmacy 與 fill a prescription（配藥）；英式用 chemist 指藥局或藥劑師，並用 dispense（配藥）。這是專業用語而非俚語，重點在於用藥前核對病史以排除禁忌。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0024",
+    "word": "chromatography",
+    "phonetic": "/ˌkroʊ.məˈtɑːɡ.rə.fi/",
+    "part_of_speech": "noun",
+    "meaning_zh": "層析法；色譜分析",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "chromato-（顏色，源自希臘文 chroma）+ -graphy（書寫、記錄）→ 依成分移動速度不同將其分離、記錄的方法",
+    "paraphrases": [
+      "separation",
+      "analysis"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Chromatography is one of the main methods used to separate compounds in a sample.",
+        "zh": "層析法是用來分離樣本中化合物的主要方法之一。"
+      },
+      "workplace_pro": {
+        "en": "The chromatography column needs recalibration because the retention times have drifted.",
+        "zh": "層析管柱需要重新校正，因為滯留時間已經偏移。"
+      },
+      "local_usage": {
+        "us_local": "Let's give it another shot on the column and see if the peaks line up.",
+        "uk_local": "Let's have another go on the column and see if the peaks line up.",
+        "slang_note_zh": "give it another shot 是美式口語，意思是再試一次；have another go 是英式口語，語氣較輕鬆。兩者都是實驗室同事間常見的說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0025",
+    "word": "cytotoxic",
+    "phonetic": "/ˌsaɪ.toʊˈtɑːk.sɪk/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "具細胞毒性的；對細胞有毒害作用的",
+    "domains": [
+      "BioTech",
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "cyto-（細胞）+ toxic（有毒的，源自希臘文 toxikon「毒」）→ 會傷害細胞的",
+    "paraphrases": [
+      "toxic",
+      "lethal"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The drug was tested for cytotoxic effects before it was approved for human trials.",
+        "zh": "這種藥物在核准進行人體試驗之前，已先測試其細胞毒性。"
+      },
+      "workplace_pro": {
+        "en": "Our assay flagged cytotoxic compounds in the second batch, so we're pausing the screening.",
+        "zh": "我們的檢測在第二批樣本中偵測到具細胞毒性的化合物，因此暫停篩選。"
+      },
+      "local_usage": {
+        "us_local": "If it's cytotoxic, we'll have to scrap the whole batch.",
+        "uk_local": "If it's cytotoxic, we'll have to bin the whole batch.",
+        "slang_note_zh": "scrap 美英都能用，美式口語也常說 trash 或 toss；bin 是英式口語，字面指垃圾桶，引申為丟掉。兩者都屬口語，正式報告可改用 discard。"
+      }
+    }
+  }
+]

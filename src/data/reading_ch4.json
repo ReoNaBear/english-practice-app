@@ -1,0 +1,250 @@
+[
+  {
+    "id": "read_ch4_01",
+    "chapter": 4,
+    "title": "Sync Outage: Client Email, RCA Report, and Settlement",
+    "domains": [
+      "Software_Dev",
+      "Cyber_CS",
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 420,
+    "passages": [
+      {
+        "type": "email",
+        "content_en": "Subject: Missing shipment records after Orion Sync Gateway 3.12.0\n\nDear Orion Support Team,\n\nAfter we upgraded to version 3.12.0 on October 5, our nightly sync stopped importing shipment records from the Dallas warehouse. Between October 5 and October 9, 1,284 records never reached our dashboard. Our dispatchers had to enter the missing data by hand, which delayed three customer shipments.\n\nWe need a written root cause analysis and a clear timeline for the fix. We also expect compensation for the lost records and the extra labor. Please reply by October 12. We have attached the export log for your review.\n\nRegards,\nDaniel Ruiz\nOperations Manager, Harborline Freight Co.",
+        "content_zh": "主旨：Orion Sync Gateway 3.12.0 版本後出現出貨紀錄遺失問題\n\n親愛的 Orion 客服團隊：\n\n我們於 10 月 5 日升級至 3.12.0 版後，每晚的同步作業就停止匯入 Dallas 倉庫的出貨紀錄。10 月 5 日至 10 月 9 日之間，共有 1,284 筆紀錄從未出現在我們的儀表板上。派遣人員只好手動補登資料，導致三筆客戶出貨延誤。\n\n我們需要一份書面的根本原因分析，以及明確的修復時程。我們也期望就遺失的紀錄與額外的人力成本獲得賠償。請於 10 月 12 日前回覆。我們已附上匯出紀錄供貴方檢閱。\n\n敬上\nDaniel Ruiz\nHarborline Freight Co. 營運經理",
+        "grammar_highlights": [
+          {
+            "sentence": "After we upgraded to version 3.12.0 on October 5, our nightly sync stopped importing shipment records from the Dallas warehouse.",
+            "structure": "[Time: After we upgraded to version 3.12.0 on October 5], [S: our nightly sync] [V: stopped importing] [O: shipment records from the Dallas warehouse]"
+          },
+          {
+            "sentence": "Between October 5 and October 9, 1,284 records never reached our dashboard.",
+            "structure": "[Time: Between October 5 and October 9], [S: 1,284 records] [V: never reached] [O: our dashboard]"
+          }
+        ]
+      },
+      {
+        "type": "report",
+        "content_en": "Root Cause Analysis: INC-2026-1017\n\nSummary: The sync worker converted local timestamps to UTC twice, which shifted 1,284 shipment records outside the nightly query window between October 5 and October 9. The fault was introduced in version 3.12.0.\n\nSecondary finding: The sync service API key was written to a public debug log on October 6. The security team revoked the key and issued a new one on October 7 at 2:30 PM. No unauthorized access was found in the audit logs.\n\nImpact: Dispatchers spent about 40 hours on manual entry, and three customer shipments were delayed.\n\nResolution: Version 3.12.1 was released on October 10 with a corrected timezone function. All 1,284 records were backfilled by October 12.",
+        "content_zh": "根本原因分析：INC-2026-1017\n\n摘要：同步工作程式把本地時間戳記轉換為 UTC 時重複做了兩次，導致 1,284 筆出貨紀錄在 10 月 5 日至 10 月 9 日之間被移出夜間查詢範圍。此錯誤是在 3.12.0 版引入的。\n\n次要發現：同步服務的 API 金鑰於 10 月 6 日被寫入公開的除錯日誌。資安團隊於 10 月 7 日下午 2 點 30 分撤銷該金鑰並發出新金鑰。稽核日誌中未發現未經授權的存取。\n\n影響：派遣人員花了約 40 小時手動補登，三筆客戶出貨因此延誤。\n\n修復：3.12.1 版已於 10 月 10 日發布，修正了時區轉換函式。全部 1,284 筆紀錄已於 10 月 12 日前完成回補。",
+        "grammar_highlights": [
+          {
+            "sentence": "The sync worker converted local timestamps to UTC twice, which shifted 1,284 shipment records outside the nightly query window between October 5 and October 9.",
+            "structure": "[S: The sync worker] [V: converted] [O: local timestamps to UTC] [Adv: twice], [Result: which shifted 1,284 shipment records outside the nightly query window between October 5 and October 9]"
+          },
+          {
+            "sentence": "The security team revoked the key and issued a new one on October 7 at 2:30 PM.",
+            "structure": "[S: The security team] [V: revoked and issued] [O: the key and a new one] [Time: on October 7 at 2:30 PM]"
+          }
+        ]
+      },
+      {
+        "type": "agreement",
+        "content_en": "Service Credit Agreement (Summary)\n\nThis agreement takes effect on October 14 (the \"Effective Date\").\n\n1. Facts: The Vendor acknowledges that version 3.12.0 caused the loss of 1,284 shipment records between October 5 and October 9.\n2. Service Credit: The Vendor will issue a service credit of US$8,000 within 30 days of the Effective Date.\n3. Release: Upon receipt of the credit, the Client agrees to accept this payment as full settlement of all claims related to incident INC-2026-1017.\n4. Remediation: The Vendor delivered version 3.12.1 and completed the data backfill before the Effective Date, at no additional charge.\n5. Contacts: Questions about this agreement should be sent to the Vendor's account manager before October 20.",
+        "content_zh": "服務抵用金協議（摘要）\n\n本協議自 10 月 14 日起生效（以下稱「生效日」）。\n\n1. 事實確認：廠商確認 3.12.0 版於 10 月 5 日至 10 月 9 日之間造成 1,284 筆出貨紀錄遺失。\n2. 服務抵用金：廠商將於生效日起 30 日內，發放 8,000 美元的服務抵用金。\n3. 和解條款：客戶收到抵用金後，同意以此款項作為事件 INC-2026-1017 所有索賠的完整和解。\n4. 修復義務：廠商已於生效日前交付 3.12.1 版並完成資料回補，不另收費用。\n5. 聯絡窗口：有關本協議的疑問，請於 10 月 20 日前寄給廠商的客戶經理。",
+        "grammar_highlights": [
+          {
+            "sentence": "The Vendor will issue a service credit of US$8,000 within 30 days of the Effective Date.",
+            "structure": "[S: The Vendor] [V: will issue] [O: a service credit of US$8,000] [Time: within 30 days of the Effective Date]"
+          },
+          {
+            "sentence": "Upon receipt of the credit, the Client agrees to accept this payment as full settlement of all claims related to incident INC-2026-1017.",
+            "structure": "[Time: Upon receipt of the credit], [S: the Client] [V: agrees to accept] [O: this payment as full settlement of all claims related to incident INC-2026-1017]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "question_en": "Which software version did the client upgrade to before the records went missing?",
+        "options": [
+          "Version 3.11.4",
+          "Version 3.12.0",
+          "Version 3.12.1",
+          "Version 4.0.0"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "依客戶來信第一段，10 月 5 日升級至 3.12.0 版後才出現問題，對應 (B)。3.12.1 是修復版（見 RCA 報告的修復段），不是客戶當時安裝的版本。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "cross_passage",
+        "paraphrase_mapping": {
+          "passage_phrase": "converted local timestamps to UTC twice, which shifted 1,284 shipment records outside the nightly query window",
+          "option_phrase": "A timezone conversion bug that moved records outside the query window"
+        },
+        "question_en": "What caused the missing shipment records?",
+        "options": [
+          "A hardware failure in the Dallas warehouse scanners",
+          "A ransomware attack that encrypted the database",
+          "A timezone conversion bug that moved records outside the query window",
+          "Dispatchers entering duplicate orders by hand"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "交叉比對：客戶來信指出 10 月 5 日至 9 日共 1,284 筆紀錄未出現；RCA 報告摘要則說明同步工作程式重複做了兩次時區轉換，把紀錄移出查詢範圍。對應 (C)。(D) 是客戶的補救動作，不是原因。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "detail_scan",
+        "question_en": "By what date must the Vendor issue the service credit?",
+        "options": [
+          "November 13",
+          "October 14",
+          "October 31",
+          "December 14"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "協議第 2 條規定於生效日起 30 日內發放抵用金。生效日為 10 月 14 日（協議開頭），加 30 天即 11 月 13 日，對應 (A)。(B) 是生效日本身。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "paraphrase_mapping": {
+          "passage_phrase": "accept this payment as full settlement of all claims related to incident INC-2026-1017",
+          "option_phrase": "Further compensation for the lost records and extra labor from INC-2026-1017"
+        },
+        "question_en": "Which claim will the client be unable to pursue after signing the agreement?",
+        "options": [
+          "The US$8,000 service credit",
+          "The version 3.12.1 hotfix",
+          "A future claim about an unrelated new incident",
+          "Further compensation for the lost records and extra labor from INC-2026-1017"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "交叉比對：客戶來信要求賠償遺失紀錄與額外人力；協議第 3 條規定收到抵用金後，即以此款項作為事件 INC-2026-1017 所有索賠的完整和解。對應 (D)。(C) 不屬於該事件，不受影響。"
+      },
+      {
+        "q_id": "q5",
+        "question_type": "cross_passage",
+        "question_en": "How many shipment records were missing, and how many were backfilled?",
+        "options": [
+          "About 1,200 lost and 1,000 backfilled",
+          "1,284 lost and all 1,284 backfilled by October 12",
+          "1,284 lost and 1,000 backfilled by October 10",
+          "1,248 lost and all backfilled by October 14"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "交叉比對：客戶來信、RCA 報告與協議都指向 1,284 筆；RCA 報告的修復段指出全部 1,284 筆已於 10 月 12 日前回補完成，對應 (B)。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_02",
+    "chapter": 4,
+    "title": "Overseas Claim: Hospital Notice and Insurance Reply",
+    "domains": [
+      "Healthcare",
+      "TOEIC_Core"
+    ],
+    "difficulty": 5,
+    "estimated_seconds": 420,
+    "passages": [
+      {
+        "type": "notice",
+        "content_en": "Sunrise International Hospital – Billing Office\nNotice of Discharge and Payment\nPatient reference: SIH-44017\nAdmission date: November 2, 2026\nDischarge date: November 5, 2026\n\nThe patient underwent emergency surgery for acute appendicitis on November 3. The total bill is THB 186,500 (about US$5,400). The billing office will send the itemized invoice and discharge summary to the insurer within 7 days of discharge. Payment was settled in full at discharge, so no balance remains on the account.\n\nBilling notes: The bill includes emergency room fees, three nights in a private room, surgical fees, and medication. If the insurer requests further records, please contact our medical records office at least 5 business days in advance. Please keep this notice for your records. Discharge instructions, including the medication schedule, are enclosed with the discharge summary and should be followed closely. Please quote reference SIH-44017 in all correspondence.",
+        "content_zh": "Sunrise International Hospital 帳務室｜出院與費用通知\n病人編號：SIH-44017\n入院日期：2026 年 11 月 2 日\n出院日期：2026 年 11 月 5 日\n\n病人於 11 月 3 日接受急性闌尾炎的緊急手術。總費用為泰銖 186,500 元（約合 5,400 美元）。帳務室將於出院後 7 日內，把費用明細帳單與出院摘要寄送至保險公司。費用已於出院時一次結清，帳戶沒有任何餘額。\n\n費用說明：帳單包含急診費、三晚單人病房費、手術費與藥品費。若保險公司要求補件，請至少提前 5 個工作天與病歷室聯繫。請妥善保存本通知。出院指示（包括用藥時程）已附於出院摘要中，請務必遵照執行。與本院的所有往來請註明病人編號 SIH-44017。",
+        "grammar_highlights": [
+          {
+            "sentence": "The patient underwent emergency surgery for acute appendicitis on November 3.",
+            "structure": "[S: The patient] [V: underwent] [O: emergency surgery for acute appendicitis] [Time: on November 3]"
+          },
+          {
+            "sentence": "The billing office will send the itemized invoice and discharge summary to the insurer within 7 days of discharge.",
+            "structure": "[S: The billing office] [V: will send] [O: the itemized invoice and discharge summary] [Place: to the insurer] [Time: within 7 days of discharge]"
+          }
+        ]
+      },
+      {
+        "type": "email",
+        "content_en": "From: Claims Department, Pacific Shield Insurance\nTo: Employee Benefits Liaison\nDate: December 4, 2026\nSubject: Claim CL-2026-0912 approved\n\nDear Employee,\n\nThank you for your claim for the hospital stay at Sunrise International Hospital from November 2 to November 5. We received the itemized invoice on November 12, and your claim has now been approved.\n\nThe covered amount is US$5,400. Under your policy, we reimburse 80% of covered overseas medical expenses, so the payment is US$4,320. We will transfer the funds within 10 business days.\n\nPlease note that claims for overseas treatment must be submitted within 90 days of discharge. Your claim was submitted on November 20, so it is within the limit. Any follow-up visits or physiotherapy must be submitted separately with their own receipts.\n\nYour receipts and invoice copies are stored securely for seven years. If the claim is reviewed again, we will notify you in writing within 14 days.\n\nIf you have questions, please contact us and quote claim number CL-2026-0912. We understand that this was a stressful time, and we hope your recovery is going well.\n\nKind regards,\nClaims Team",
+        "content_zh": "寄件者：Pacific Shield Insurance 理賠部\n收件者：員工福利窗口\n日期：2026 年 12 月 4 日\n主旨：理賠案 CL-2026-0912 已核准\n\n親愛的員工您好：\n\n感謝您提出 Sunrise International Hospital 住院理賠申請（住院期間為 11 月 2 日至 11 月 5 日）。我們已於 11 月 12 日收到費用明細帳單，您的理賠案目前已核准。\n\n承保金額為 5,400 美元。依您的保單，海外醫療費用以 80% 理賠，因此本次給付金額為 4,320 美元。我們將於 10 個工作天內撥款。\n\n請注意，海外就醫的理賠必須於出院後 90 天內提出。您的案件於 11 月 20 日提出，仍在期限內。後續回診或復健費用，需另外附上收據提出申請。\n\n收據與帳單影本將依保存政策安全保存七年。若本案需重新審查，我們將於 14 日內以書面通知您。\n\n如有任何疑問，請與我們聯繫，並附上理賠案號 CL-2026-0912。我們理解這段期間壓力很大，也希望您早日康復。\n\n理賠部 敬上",
+        "grammar_highlights": [
+          {
+            "sentence": "We received the itemized invoice on November 12, and your claim has now been approved.",
+            "structure": "[S: We] [V: received] [O: the itemized invoice] [Time: on November 12], and [S: your claim] [V: has now been approved]"
+          },
+          {
+            "sentence": "We will transfer the funds within 10 business days.",
+            "structure": "[S: We] [V: will transfer] [O: the funds] [Time: within 10 business days]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "question_en": "When did the patient undergo surgery?",
+        "options": [
+          "November 2",
+          "November 3",
+          "November 5",
+          "November 6"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "醫院通知第一段寫明病人於 11 月 3 日接受緊急手術，對應 (B)。11 月 2 日是入院日，11 月 5 日是出院日。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "How much will the insurer actually pay?",
+        "options": [
+          "THB 186,500",
+          "US$5,400",
+          "US$4,320",
+          "US$1,080"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "交叉比對：醫院總費用為泰銖 186,500 元，約合 5,400 美元（見醫院通知）；理賠回信以 80% 理賠比例計算，5,400 × 80% = 4,320 美元，對應 (C)。(D) 是 20% 的自付部分，並非給付金額。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "detail_scan",
+        "question_en": "What percentage of covered overseas medical expenses does the policy reimburse?",
+        "options": [
+          "80%",
+          "70%",
+          "50%",
+          "100%"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "理賠回信寫明海外醫療費用以 80% 理賠，對應 (A)。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "By when should the hospital's itemized invoice reach the insurer?",
+        "options": [
+          "November 2",
+          "November 5",
+          "December 4",
+          "November 12"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "交叉比對：醫院通知要求出院後 7 日內寄出費用明細；出院日為 11 月 5 日，加 7 日為 11 月 12 日。理賠回信也證實於 11 月 12 日收到，對應 (D)。"
+      },
+      {
+        "q_id": "q5",
+        "question_type": "detail_scan",
+        "paraphrase_mapping": {
+          "passage_phrase": "your claim has now been approved",
+          "option_phrase": "The claim was approved on December 4"
+        },
+        "question_en": "Which statement about the claim is correct?",
+        "options": [
+          "The claim was denied because the surgery was not covered",
+          "The claim was approved on December 4 after the invoice arrived on November 12",
+          "The hospital billed the employee only in US dollars",
+          "The patient was discharged on November 3"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "交叉比對：理賠回信日期為 12 月 4 日，且費用明細於 11 月 12 日已送達，因此理賠於 12 月 4 日核准，對應 (B)。(A) 與回信內容相反；醫院通知則顯示帳單以泰銖計價，出院日為 11 月 5 日。"
+      }
+    ]
+  }
+]

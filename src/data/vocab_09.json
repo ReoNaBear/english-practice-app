@@ -1,0 +1,680 @@
+[
+  {
+    "id": "vocab_0191",
+    "word": "tamper",
+    "phonetic": "/ˈtæm.pɚ/",
+    "part_of_speech": "verb",
+    "meaning_zh": "竄改；動手腳；擅自變動",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "無可靠字根拆解，改用記憶聯想：tamper 常接 with，像是用手亂弄，tamper with 即「動手腳、暗中改動」",
+    "paraphrases": ["alter", "meddle with", "falsify"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Any attempt to tamper with the sealed documents will be treated as a breach of contract.",
+        "zh": "任何竄改密封文件的行為，都會被視為違反合約。"
+      },
+      "workplace_pro": {
+        "en": "Someone may have tampered with the firmware image, so let's verify its checksum before we flash the devices.",
+        "zh": "有人可能竄改了韌體映像檔，所以在燒錄到裝置前，我們先驗證它的 checksum。"
+      },
+      "local_usage": {
+        "us_local": "Stop messing with the config, please. We don't need anyone poking around in there.",
+        "uk_local": "Stop fiddling with the config, please. We don't need anyone poking around in there.",
+        "slang_note_zh": "mess with（亂搞、招惹）是美式口語常用說法；英式更常說 fiddle with（擺弄、亂動）。兩者都是非正式用法，正式文件仍用 tamper with 或 alter。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0192",
+    "word": "tentative",
+    "phonetic": "/ˈten.tə.tɪv/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "暫定的；尚未確定的；試探性的",
+    "domains": ["TOEIC_Core"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "tent (試探，源自拉丁文 tentare「試」) + ative (形容詞字尾) → 還在試探、尚未定案即為「暫定的」",
+    "paraphrases": ["provisional", "preliminary", "pending"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The launch date is tentative and will be confirmed after the vendor's final review.",
+        "zh": "上市日期尚屬暫定，待廠商完成最終審查後才會確認。"
+      },
+      "workplace_pro": {
+        "en": "I've tentatively booked the lab for Tuesday, but I'll confirm once the test kit arrives.",
+        "zh": "我暫時先把實驗室訂在週二，等測試套件到貨後再確認。"
+      },
+      "local_usage": {
+        "us_local": "Let's pencil you in for Thursday, and we'll firm it up once I check with legal.",
+        "uk_local": "I've pencilled you in for Thursday, but I'll confirm once I've checked the diary.",
+        "slang_note_zh": "pencil in（先暫定排入）英美都用，差別在拼寫與用詞：英式 pencilled（雙 l）、常說 diary（行程本）；美式 penciled、常說 calendar。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0193",
+    "word": "thermal",
+    "phonetic": "/ˈθɝː.məl/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "熱的；熱能的；保溫的",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "therm (熱，源自希臘文 thermos) + al (形容詞字尾) → 與熱相關的",
+    "paraphrases": ["heat-related", "temperature-related", "caloric"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The energy audit flagged thermal losses in the south wing, so we should budget for new insulation.",
+        "zh": "能源稽核指出南翼有熱能流失的問題，我們應該編列預算更換隔熱材料。"
+      },
+      "workplace_pro": {
+        "en": "The board failed thermal testing at 85°C, so we need to redesign the heat sink before the pilot run.",
+        "zh": "這塊板子在 85°C 熱測試中失敗，所以試產前得重新設計散熱片。"
+      },
+      "local_usage": {
+        "us_local": "The laptop gets really hot when it's charging, so it's probably a thermal issue.",
+        "uk_local": "The laptop gets really hot when it's on charge, so it's probably a heat issue.",
+        "slang_note_zh": "美式說 charging（充電中），英式常說 on charge（接著充電器）。工程文件用 thermal 較正式，口語兩地多說 heat issue 或 overheating。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0194",
+    "word": "throttle",
+    "phonetic": "/ˈθrɑː.təl/",
+    "part_of_speech": "verb",
+    "meaning_zh": "節流；限制（速率或流量）",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自中古英語 throtel（喉嚨、氣管）；節流閥像把通道收窄，如同掐住喉嚨般限制流量 → 限流、降速",
+    "paraphrases": ["restrict", "curb", "rate-limit"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Management decided to throttle hiring until the budget review is complete.",
+        "zh": "管理層決定在預算審查完成前，先限縮招募人數。"
+      },
+      "workplace_pro": {
+        "en": "The API gateway will throttle any client that sends more than 100 requests per minute.",
+        "zh": "API 閘道會限制每分鐘超過 100 次請求的任何用戶端。"
+      },
+      "local_usage": {
+        "us_local": "Let's throttle the batch job so it stops hammering the database during business hours.",
+        "uk_local": "We need to rein in the batch job so it stops battering the database during office hours.",
+        "slang_note_zh": "美式多說 business hours，英式多說 office hours；rein in（勒住、收斂）兩地都用，比 throttle 口語，適合口頭討論。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0195",
+    "word": "thrombosis",
+    "phonetic": "/θrɑːmˈboʊ.sɪs/",
+    "part_of_speech": "noun",
+    "meaning_zh": "血栓形成",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "thromb (凝塊，源自希臘文 thrombos) + osis (病變或病況) → 血液凝結成塊的病況，即血栓形成",
+    "paraphrases": ["blood clot", "clotting disorder"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The insurer denied the claim for thrombosis treatment, classifying it as a pre-existing condition.",
+        "zh": "保險公司以既往症為由，拒絕了血栓治療的理賠申請。"
+      },
+      "workplace_pro": {
+        "en": "The doctor said my leg swelling could be a sign of thrombosis, so I need an ultrasound today.",
+        "zh": "醫生說我的小腿腫脹可能是血栓的徵兆，所以我今天得去做超音波。"
+      },
+      "local_usage": {
+        "us_local": "They wanted to rule out a clot, so the ER doc sent me for an ultrasound.",
+        "uk_local": "The A&E doctor wanted to rule out a clot, so they sent me for a scan.",
+        "slang_note_zh": "rule out（排除某種可能）是醫療英語常用語。美式說 ER（急診室），英式說 A&E（急診）；ultrasound 偏正式，英式日常口語多說 scan。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0196",
+    "word": "timeout",
+    "phonetic": "/ˈtaɪm.aʊt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "逾時；超時限制",
+    "domains": ["Software_Dev"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "time (時間) + out (超出) → 超過允許的時間範圍，即逾時",
+    "paraphrases": ["time limit", "expiration", "cutoff"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Your session will expire after a timeout of 30 minutes of inactivity.",
+        "zh": "若閒置超過 30 分鐘，您的登入階段就會逾時失效。"
+      },
+      "workplace_pro": {
+        "en": "The payment API timeout is set too low, so customers see errors during peak hours.",
+        "zh": "付款 API 的逾時設定太短，尖峰時段客戶會看到錯誤訊息。"
+      },
+      "local_usage": {
+        "us_local": "The app keeps timing out, so I'll ping the backend team.",
+        "uk_local": "The app keeps timing out, so I'll give the back-end lot a shout.",
+        "slang_note_zh": "ping 是美式工程師口語（傳訊息或通知一下）；英式較常說 give someone a shout（找人、通知一聲）。the lot 是英式口語，指一群人或一組人。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0197",
+    "word": "tinnitus",
+    "phonetic": "/ˈtɪn.ə.təs/",
+    "part_of_speech": "noun",
+    "meaning_zh": "耳鳴",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "tinn (作響，源自拉丁文 tinnire「發出鈴聲」) + itus (醫學病症字尾) → 耳中持續有聲響的症狀",
+    "paraphrases": ["ringing in the ears", "buzzing in the ears"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company's occupational health plan covers tinnitus treatment for employees who work near heavy machinery.",
+        "zh": "公司的職業健康方案，涵蓋在重機械附近工作之員工的耳鳴治療。"
+      },
+      "workplace_pro": {
+        "en": "I've had constant tinnitus since the line upgrade, so I'd like to move to a quieter station.",
+        "zh": "自從產線升級後我就一直耳鳴，想換到安靜一點的站點。"
+      },
+      "local_usage": {
+        "us_local": "I've had ringing in my ears for a week, so I'm going to call my PCP.",
+        "uk_local": "I've had ringing in my ears for a week, so I'll book an appointment with my GP.",
+        "slang_note_zh": "美式說 PCP（初級照護醫師），英式說 GP（全科醫師）；美式也常直接說 see an ENT（看耳鼻喉科）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0198",
+    "word": "tissue",
+    "phonetic": "/ˈtɪʃ.uː/",
+    "part_of_speech": "noun",
+    "meaning_zh": "組織；面紙",
+    "domains": ["BioTech"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自法文 tissu（織品），與拉丁文 texere（編織）同源，也是 text 的親戚 → 原指織物，引申為生物的細胞組織",
+    "paraphrases": ["cell layer", "specimen"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our lab can process up to 200 tissue samples per week, which is enough for this trial.",
+        "zh": "我們實驗室每週最多可處理 200 件組織檢體，足以支應這次試驗。"
+      },
+      "workplace_pro": {
+        "en": "Please label each tissue block with the donor ID and fix it in formalin before transport.",
+        "zh": "請在每個組織塊上標示捐贈者編號，運送前先以福馬林固定。"
+      },
+      "local_usage": {
+        "us_local": "Hand me a tissue, would you? I've got a runny nose from the lab fumes.",
+        "uk_local": "Pass us a tissue, will you? I've got a runny nose from the lab fumes.",
+        "slang_note_zh": "pass us 是英式口語，意思是「遞給我」；美式較常說 hand me 或 pass me。tissue 指面紙兩地都通用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0199",
+    "word": "titer",
+    "phonetic": "/ˈtaɪ.t̬ɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "效價；滴定濃度",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "源自法文 titre（標準、含量），與 title 同源 → 溶液或抗體中某物質的含量標準",
+    "paraphrases": ["concentration", "potency", "strength"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The lab sent the revised titer data to the sponsor before Monday's review meeting.",
+        "zh": "實驗室在週一審查會議前，已將修正後的效價數據寄給贊助方。"
+      },
+      "workplace_pro": {
+        "en": "The antibody titer dropped below our acceptance threshold, so we have to rerun the assay.",
+        "zh": "抗體效價低於可接受門檻，所以我們得重新做一次分析。"
+      },
+      "local_usage": {
+        "us_local": "The titer came back low, so we're going to rerun the assay tomorrow.",
+        "uk_local": "The titre came back low, so we're going to repeat the assay tomorrow.",
+        "slang_note_zh": "拼寫差異：美式 titer、英式 titre；英式實驗室口語常說 repeat，美式偏好 rerun。come back 表示結果出來，兩地通用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0200",
+    "word": "token",
+    "phonetic": "/ˈtoʊ.kən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "權杖、令牌；代幣；象徵性的小禮物",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自古英語 tācen（記號、徵兆）→ 象徵身份或權限的標記，後來引申為驗證用的令牌",
+    "toeic_secondary_meaning": "多益慣用語 a token of appreciation：象徵性的謝禮或心意，金額不一定大，並非「代幣」的意思",
+    "paraphrases": ["access key", "security key", "passcode"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please accept this gift card as a token of our appreciation for your long-term loyalty.",
+        "zh": "請收下這張禮品卡，作為我們對您長期支持的一點心意。"
+      },
+      "workplace_pro": {
+        "en": "The API token expired at midnight, so the nightly sync job failed with a 401 error.",
+        "zh": "API 權杖在午夜過期，所以夜間同步工作以 401 錯誤失敗。"
+      },
+      "local_usage": {
+        "us_local": "Our auth token expired again, so people keep getting logged out.",
+        "uk_local": "The auth token's expired again, so everyone's getting chucked out.",
+        "slang_note_zh": "chuck out（英式口語：趕出去、踢出）很常見，美式多說 kick out 或 boot。logged out 兩地都懂，是比較中性的說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0201",
+    "word": "tooling",
+    "phonetic": "/ˈtuː.lɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "工裝、治具、模具（整組工具設備）",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "tool (工具) + ing (名詞字尾，表示整組或材料) → 製造過程所用的整組工具與夾具",
+    "paraphrases": ["fixtures", "jigs", "dies"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The tooling cost for the new housing is already included in the supplier's quote and won't be billed separately.",
+        "zh": "新外殼的模具費用已包含在供應商報價中，不會另外請款。"
+      },
+      "workplace_pro": {
+        "en": "The tooling on Line 3 is worn, so dimensions drift after about 5,000 cycles.",
+        "zh": "3 號產線的治具已經磨損，所以大約運作五千次後尺寸就會漂移。"
+      },
+      "local_usage": {
+        "us_local": "Grab a cart and bring the tooling over to Line 3.",
+        "uk_local": "Grab a trolley and bring the tooling over to Line 3.",
+        "slang_note_zh": "美式說 cart（推車），英式說 trolley（推車，超市購物車也叫 trolley）。搬運棧板的堆高手推車，美式常說 pallet jack，英式常說 pallet truck。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0202",
+    "word": "torque",
+    "phonetic": "/tɔːrk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "扭力；轉矩",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "源自拉丁文 torquere（扭轉）→ 使物體繞軸轉動的力",
+    "paraphrases": ["turning force", "rotational force", "twisting force"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Engineers recommend tightening the bolts to the specified torque to prevent oil leaks.",
+        "zh": "工程師建議將螺栓鎖到規定扭力，以防止漏油。"
+      },
+      "workplace_pro": {
+        "en": "Torque readings on Station 4 drifted out of spec, so we pulled the batch for inspection.",
+        "zh": "4 號站的扭力讀數超出規格，所以我們把這批產品抽出來檢查。"
+      },
+      "local_usage": {
+        "us_local": "Grab the torque wrench, not the regular one, for those bolts.",
+        "uk_local": "Grab the torque spanner, not the normal one, for those bolts.",
+        "slang_note_zh": "美式說 wrench（扳手），英式說 spanner（扳手）；torque wrench 與 torque spanner 都是正式名稱，英式較常用後者。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0203",
+    "word": "transcription",
+    "phonetic": "/trænˈskrɪp.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "轉錄；逐字稿",
+    "domains": ["BioTech"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "trans (跨越) + script (寫) + ion (名詞字尾) → 把內容抄寫過去；生物學上指 DNA 轉寫成 RNA 的過程",
+    "toeic_secondary_meaning": "（商務）把錄音或會議內容整理成逐字稿，多益常見 transcription of the call 或 meeting 的說法",
+    "paraphrases": ["transcript", "written record"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please send me a transcription of the call so I can share it with the legal team.",
+        "zh": "請把這通電話的逐字稿寄給我，我要轉給法務團隊。"
+      },
+      "workplace_pro": {
+        "en": "Gene transcription rates rose after we added the activator, so the early data looks promising.",
+        "zh": "加入活化劑後，基因轉錄速率上升，早期數據看起來很有希望。"
+      },
+      "local_usage": {
+        "us_local": "Can you grab the transcription from the call? I want to double-check what the client said.",
+        "uk_local": "Could you grab the transcript from the call? I want to double-check what the client said.",
+        "slang_note_zh": "英式會議與通話紀錄多說 transcript；美式口語也常說 transcription，文字稿情境下幾乎可互換。生物學中的 transcription 指轉錄，不指文字稿，兩種情境不要混用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0204",
+    "word": "triage",
+    "phonetic": "/ˈtriː.ɑːʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "分診、分流；優先排序",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自法文 trier（挑選、分類），醫療上指依傷勢或病情緊急度分流處理",
+    "paraphrases": ["prioritization", "sorting", "screening"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The support team uses triage to rank customer tickets by severity, so urgent issues come first.",
+        "zh": "支援團隊依嚴重程度為客戶工單排序，讓緊急問題先處理。"
+      },
+      "workplace_pro": {
+        "en": "Let's do a quick triage of the 40 open bugs and push only the critical ones into tomorrow's release.",
+        "zh": "我們快速把 40 個未解決的 bug 分流排序，只把關鍵的幾個排進明天的發版。"
+      },
+      "local_usage": {
+        "us_local": "The triage nurse in the ER said I'd be seen in about an hour.",
+        "uk_local": "The triage nurse at A&E said I'd be seen in about an hour.",
+        "slang_note_zh": "triage nurse（分診護理師）英美通用。美式說 ER（急診室），英式說 A&E（Accident and Emergency，急診）。職場上說 triage 表示優先排序，是常見的口語用法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0205",
+    "word": "trojan",
+    "phonetic": "/ˈtroʊ.dʒən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "木馬程式",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自希臘神話的特洛伊木馬（Trojan horse）：偽裝成禮物、內藏士兵 → 偽裝成正常軟體、實際暗藏惡意功能的程式",
+    "paraphrases": ["malware", "malicious payload", "rogue program"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The email attachment looked like a routine invoice, but it was a trojan designed to steal passwords.",
+        "zh": "這封郵件附件看起來像一般發票，實際上卻是用來盜取密碼的木馬程式。"
+      },
+      "workplace_pro": {
+        "en": "The security team found a trojan hidden inside a fake PDF reader installer on two laptops.",
+        "zh": "資安團隊在兩台筆電上發現，藏在假 PDF 閱讀器安裝檔裡的木馬程式。"
+      },
+      "local_usage": {
+        "us_local": "Somebody clicked a sketchy link, and now we've got a trojan on the finance laptop.",
+        "uk_local": "Somebody clicked a dodgy link, and now we've got a trojan on the finance laptop.",
+        "slang_note_zh": "sketchy（美式口語：可疑、靠不住）與 dodgy（英式口語：可疑、不可靠）意思相近，是英美常見的口語用詞差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0206",
+    "word": "turnover",
+    "phonetic": "/ˈtɝːnˌoʊ.vɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "營業額；離職率；周轉",
+    "domains": ["TOEIC_Core"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "turn (轉) + over (翻過) → 翻轉過去，引申為資金或人員的流動量",
+    "toeic_secondary_meaning": "多益高頻第二義：employee turnover（員工離職率）或 annual turnover（年營業額），不是「翻轉」的字面意思",
+    "paraphrases": ["attrition", "revenue"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Employee turnover in the call center rose to 25 percent last year, well above the industry average.",
+        "zh": "去年客服中心的員工離職率升到 25%，遠高於產業平均。"
+      },
+      "workplace_pro": {
+        "en": "High turnover in the QA team means we keep losing people who know the legacy test suite.",
+        "zh": "品管團隊離職率偏高，我們不斷流失熟悉舊版測試套件的人。"
+      },
+      "local_usage": {
+        "us_local": "We've had a lot of people quitting the night shift, so HR is looking into it.",
+        "uk_local": "There's been a lot of people leaving the night shift, so HR's looking into it.",
+        "slang_note_zh": "美式口語 quit 或 put in one's notice（遞辭呈）很常見；英式較常說 leave 或 hand in one's notice（交辭呈）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0207",
+    "word": "ulcer",
+    "phonetic": "/ˈʌl.sɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "潰瘍",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自拉丁文 ulcus（潰瘍、傷口）→ 皮膚或黏膜表面的開放性傷口",
+    "paraphrases": ["sore", "wound", "lesion"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The insurance plan covers treatment for stomach ulcers but excludes elective cosmetic procedures.",
+        "zh": "此保險方案涵蓋胃潰瘍治療，但不包含選擇性的美容療程。"
+      },
+      "workplace_pro": {
+        "en": "I've had a painful mouth ulcer for a week, so I'm going to see a dentist on Friday.",
+        "zh": "嘴裡的潰瘍痛了一週，所以我週五要去看牙醫。"
+      },
+      "local_usage": {
+        "us_local": "I've got a canker sore that won't go away, so I'm going to call the doc.",
+        "uk_local": "I've got a mouth ulcer that won't go away, so I'm going to ring the GP.",
+        "slang_note_zh": "美式常說 canker sore（口腔潰瘍）；英式多說 mouth ulcer。call 與 ring 都是打電話，英式口語較常用 ring。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0208",
+    "word": "variant",
+    "phonetic": "/ˈver.i.ənt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "變異株；變體；版本",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "vari (變化，源自拉丁文 varius「多樣的」) + ant (名詞或形容詞字尾) → 與原型略有不同的變化型",
+    "paraphrases": ["strain", "mutant", "version"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The new model comes in three color variants, and each one has its own price tier.",
+        "zh": "新機種有三種顏色版本，每款都有各自的價格區間。"
+      },
+      "workplace_pro": {
+        "en": "The sequencing team confirmed the new variant can partly evade antibodies from the earlier vaccine.",
+        "zh": "定序團隊確認，這個新變異株能部分躲過早期疫苗產生的抗體。"
+      },
+      "local_usage": {
+        "us_local": "They're calling it a new variant, and it's spreading fast around the Bay Area.",
+        "uk_local": "They're calling it a new strain, and it's spreading fast across London.",
+        "slang_note_zh": "英式媒體與口語常說 strain（毒株、菌株）；美式新聞多用 variant（變異株）。科學文獻中 variant 較精確，新聞口語中兩者常被互換。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0209",
+    "word": "tumor",
+    "phonetic": "/ˈtuː.mɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "腫瘤",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "tum (腫脹，源自拉丁文 tumere「隆起、腫脹」) + or (名詞字尾) → 組織異常增生隆起而成的腫塊",
+    "paraphrases": ["neoplasm", "growth", "mass"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The clinical trial showed that the drug shrank the tumor in more than half of the patients.",
+        "zh": "臨床試驗顯示，此藥物使超過半數患者的腫瘤縮小。"
+      },
+      "workplace_pro": {
+        "en": "Our assay measures tumor cell viability after 72 hours of exposure to the compound.",
+        "zh": "我們的分析方法測量化合物作用 72 小時後，腫瘤細胞的存活率。"
+      },
+      "local_usage": {
+        "us_local": "The scan showed a tumor, so the oncologist scheduled a biopsy for Monday.",
+        "uk_local": "The scan showed a tumour, so the oncologist has booked a biopsy for Monday.",
+        "slang_note_zh": "拼寫差異：美式 tumor、英式 tumour。英式醫療口語較常用 booked（安排預約），美式多說 scheduled。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0210",
+    "word": "vitamin",
+    "phonetic": "/ˈvaɪ.t̬ə.mɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "維生素",
+    "domains": ["Healthcare"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "vita (生命，源自拉丁文 vita「生命」) + amin(e) (胺，化學字尾) → 早期被認為是維持生命所需的胺類，名稱沿用至今",
+    "paraphrases": ["nutrient", "micronutrient", "supplement"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The wellness program will cover the cost of vitamin supplements for employees who sign up.",
+        "zh": "健康促進方案會補助報名員工購買維生素補充劑的費用。"
+      },
+      "workplace_pro": {
+        "en": "I've been taking a vitamin D supplement since winter, because we work indoors all day.",
+        "zh": "冬天開始我每天吃維生素 D 補充劑，因為我們整天都待在室內。"
+      },
+      "local_usage": {
+        "us_local": "Take your vitamins and drink some water, or you'll be wiped out by Friday.",
+        "uk_local": "Take your vitamins and drink some water, or you'll be knackered by Friday.",
+        "slang_note_zh": "knackered（英式口語：累壞了）很常見；美式多說 wiped out 或 beat。另外發音也有差異：美式多念 VAI-tuh-min，英式多念 VIT-uh-min。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0211",
+    "word": "voltage",
+    "phonetic": "/ˈvoʊl.t̬ɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "電壓",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "volt (伏特，紀念義大利物理學家 Alessandro Volta) + age (名詞字尾，表示與…有關的量) → 電位差的量，即電壓",
+    "paraphrases": ["electric potential", "potential difference"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our supplier can provide power modules that match the local voltage in each target market.",
+        "zh": "我們的供應商可提供符合各目標市場當地電壓規格的電源模組。"
+      },
+      "workplace_pro": {
+        "en": "The voltage ripple on the test board is above spec, so the power supply needs a new capacitor.",
+        "zh": "測試板上的電壓漣波超出規格，所以電源供應器需要換一顆電容。"
+      },
+      "local_usage": {
+        "us_local": "Make sure the voltage is set to 110 before you plug it in, or you'll fry the board.",
+        "uk_local": "Check the voltage is set to 230 before you plug it in, or you'll fry the board.",
+        "slang_note_zh": "美國家用電壓約 110–120V，英國約 230V，這是實際的供電差異，出差帶電器要注意。fry（燒壞）為英美通用的口語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0212",
+    "word": "warpage",
+    "phonetic": "/ˈwɔːr.pɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "翹曲；變形量",
+    "domains": ["Hardware_Mfg"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "warp (扭曲、變形) + age (名詞字尾，表示結果或程度) → 因受熱或應力而變形的程度",
+    "paraphrases": ["distortion", "deformation", "bow"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The contractor is responsible for any warpage caused by the materials it supplied.",
+        "zh": "承包商須對其所供應材料造成的任何翹曲負責。"
+      },
+      "workplace_pro": {
+        "en": "Reflow warpage on the 12-layer board pushed yield below 80 percent last week.",
+        "zh": "上週十二層板在迴焊時的翹曲，讓良率掉到 80% 以下。"
+      },
+      "local_usage": {
+        "us_local": "The board warped again after reflow, so we've got to tweak the profile.",
+        "uk_local": "The board's gone a bit wonky again after reflow, so we need to tweak the profile.",
+        "slang_note_zh": "wonky（英式口語：歪歪的、不穩）很常見；美式較常說 off、crooked 或 janky（口語的爛、歪）。工程正式文件用 warpage，口語多用 warp。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0213",
+    "word": "wafer",
+    "phonetic": "/ˈweɪ.fɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "晶圓；薄片",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自古法文 waufre（薄脆餅）；因形狀又薄又圓，半導體業借用來指矽晶圓",
+    "paraphrases": ["silicon disc", "substrate"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The procurement team negotiated a volume discount on wafers for the next two fiscal years.",
+        "zh": "採購團隊就未來兩個會計年度的晶圓用量，談成了大量採購折扣。"
+      },
+      "workplace_pro": {
+        "en": "Scrap on the 300-millimeter wafers jumped after the new etch recipe went live.",
+        "zh": "新的蝕刻配方上線後，300 公釐晶圓的報廢率就跳高了。"
+      },
+      "local_usage": {
+        "us_local": "We lost a full lot of wafers overnight, and the fab manager is pretty ticked off.",
+        "uk_local": "We've lost a whole batch of wafers overnight, and the fab manager is cheesed off.",
+        "slang_note_zh": "lot（一批晶圓，半導體業慣用語）美式較常用；英式口語多說 batch。ticked off（美式：不爽）與 cheesed off（英式：不爽）是對應的口語說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0214",
+    "word": "webhook",
+    "phonetic": "/ˈwɛb.hʊk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "網路回呼；事件推送通知",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "web (網路) + hook (掛鉤) → 事件發生時，像掛勾一樣自動把通知推送到指定網址",
+    "paraphrases": ["callback", "event notification"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our accounting system will send a webhook alert to the vendor portal whenever an invoice is approved.",
+        "zh": "只要發票獲得核准，我們的會計系統就會透過 webhook 通知廠商入口網站。"
+      },
+      "workplace_pro": {
+        "en": "Please register the new webhook URL in the payment gateway, or order updates won't reach our server.",
+        "zh": "請在支付閘道註冊新的 webhook 網址，否則訂單更新不會送到我們的伺服器。"
+      },
+      "local_usage": {
+        "us_local": "Can you set up a webhook so we get pinged in Slack when the build fails?",
+        "uk_local": "Can you sort out a webhook so we get a ping on Slack when the build goes red?",
+        "slang_note_zh": "美式較常說 set up 與 fails；英式較常說 sort out。build goes red（建置失敗、CI 面板變紅）是工程師間的通用說法，不算俚語。ping 指通知一下，英美團隊都會用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0215",
+    "word": "whitelist",
+    "phonetic": "/ˈwaɪt.lɪst/",
+    "part_of_speech": "noun",
+    "meaning_zh": "白名單；加入白名單",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "white (白) + list (清單) → 允許名單，與 blacklist（黑名單）相對",
+    "paraphrases": ["allowlist", "trusted list"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Only vendors on the approved whitelist can access our shared drive.",
+        "zh": "只有列在核准白名單上的廠商，才能存取我們的共享雲端硬碟。"
+      },
+      "workplace_pro": {
+        "en": "Add the new office IP range to the firewall whitelist before the auditors arrive on Monday.",
+        "zh": "在週一稽核人員到來前，先把新辦公室的 IP 範圍加進防火牆白名單。"
+      },
+      "local_usage": {
+        "us_local": "Can you whitelist my laptop? I'm locked out of staging and need to hop on.",
+        "uk_local": "Could you whitelist my laptop? I'm locked out of staging and need you to sort me out.",
+        "slang_note_zh": "美式口語常說 hop on（連上、進入）；英式常說 sort someone out（幫某人搞定）。locked out（被擋在外、進不去）英美通用。"
+      }
+    }
+  }
+]

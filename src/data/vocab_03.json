@@ -1,0 +1,829 @@
+[
+  {
+    "id": "vocab_0051",
+    "word": "manager",
+    "phonetic": "/ˈmæn.ɪ.dʒər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "經理；主管",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "manage (管理) + -er (人) → 管理團隊或事務的人即「經理、主管」",
+    "paraphrases": [
+      "supervisor",
+      "director",
+      "administrator"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The manager approved the budget for the new training program.",
+        "zh": "經理核准了新訓練計畫的預算。"
+      },
+      "workplace_pro": {
+        "en": "My manager asked me to review the pull request before the sprint demo.",
+        "zh": "我的主管要我在 sprint demo 前審查這個 pull request。"
+      },
+      "local_usage": {
+        "us_local": "My manager has been on my case about the deadline all week.",
+        "uk_local": "My line manager has been chasing me about the deadline all week.",
+        "slang_note_zh": "on my case 是美式口語，意思是「一直盯著我、一直唸我」，帶點抱怨語氣。英式較常用 chase（催促、追進度）和 line manager（直屬主管）。兩者都是真實用法，但對主管或在正式場合說話時，建議改用 follow up 之類的中性說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0052",
+    "word": "meeting",
+    "phonetic": "/ˈmiː.tɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "會議",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "meet (相聚、會面) + -ing (名詞化字尾) → 相聚商議的活動即「會議」",
+    "paraphrases": [
+      "conference",
+      "session",
+      "gathering"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The meeting has been moved to Thursday afternoon because the client is traveling.",
+        "zh": "因為客戶出差，會議已改到週四下午。"
+      },
+      "workplace_pro": {
+        "en": "Let's take the debugging discussion offline so we don't derail the standup meeting.",
+        "zh": "我們把除錯的討論移到會後再說，免得打亂晨會。"
+      },
+      "local_usage": {
+        "us_local": "Let's table this and revisit it after the release.",
+        "uk_local": "Let's table this item so we can discuss it in today's meeting.",
+        "slang_note_zh": "同一個 table 在美英意思相反。美式 table 一個議題是「暫緩、擱置」；英式 table 一個議題是「提出來列入議程討論」。在英式會議說 let's table it，對方可能以為你要馬上拿出來談；美式會議則是要延後。跨國會議前最好先確認彼此的用法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0053",
+    "word": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "錯誤；失誤",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "mis- (錯誤、不當) + take (拿取、理解) → 理解錯了即「錯誤、失誤」（源自古北歐文 mistaka）",
+    "paraphrases": [
+      "error",
+      "oversight",
+      "blunder"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "I made a mistake on the invoice, so the payment was delayed by two days.",
+        "zh": "我在發票上出了錯，因此付款延後了兩天。"
+      },
+      "workplace_pro": {
+        "en": "It was my mistake. I pushed the config change to production without a review.",
+        "zh": "是我的錯，我沒經過審查就把設定變更推到了正式環境。"
+      },
+      "local_usage": {
+        "us_local": "My bad, I'll fix it before standup.",
+        "uk_local": "Sorry, that's my fault. I'll sort it out straight away.",
+        "slang_note_zh": "my bad 是非正式的美式口語，英國人也聽得懂，但較少用；英式職場更常說 my fault、sorry about that，或 sort it out（處理掉）。對主管或客戶說話時，用 my mistake 或 I apologize 比較穩妥。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0054",
+    "word": "message",
+    "phonetic": "/ˈmes.ɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "訊息；留言",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "mess / mit (送出，源自拉丁 mittere「送」) + -age (名詞字尾) → 送出去的內容即「訊息、留言」",
+    "paraphrases": [
+      "memo",
+      "note",
+      "notice"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please leave a message after the tone, and I will call you back within the hour.",
+        "zh": "嗶聲後請留言，我會在一小時內回電給您。"
+      },
+      "workplace_pro": {
+        "en": "I left a message in the team channel, but nobody has replied yet.",
+        "zh": "我在團隊頻道留了言，但還沒有人回覆。"
+      },
+      "local_usage": {
+        "us_local": "Shoot me a message when you get a sec.",
+        "uk_local": "Drop me a line when you've got a minute.",
+        "slang_note_zh": "shoot someone a message 是美式口語，語氣輕快隨意；drop someone a line 偏英式，語氣較客氣，也有點老派。英式人聽到 shoot me a message 一樣看得懂，只是比較少這樣說。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0055",
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "收據；收到的憑證",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "re- (回) + ceipt (源自拉丁 recipere「收取」，與 receive 同源) → 收回來的憑證即「收據」",
+    "paraphrases": [
+      "invoice",
+      "proof of purchase"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please attach the original receipt when you submit your travel expense claim.",
+        "zh": "提交差旅費報銷時，請附上原始收據。"
+      },
+      "workplace_pro": {
+        "en": "The vendor sent a receipt for the server parts, but the serial numbers are missing.",
+        "zh": "廠商寄來了伺服器零件的收據，但序號漏掉了。"
+      },
+      "local_usage": {
+        "us_local": "Do you have your receipt? Without it, we can only offer store credit.",
+        "uk_local": "Have you got your receipt? Without it, we can only offer you a gift voucher.",
+        "slang_note_zh": "美式多用 Do you have...，英式口語常用 Have you got...，兩者都自然。退貨情境下，美式常說 store credit（店內購物金），英式零售業較常給 gift voucher（禮券）。這是說法習慣的差異，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0056",
+    "word": "reply",
+    "phonetic": "/rɪˈplaɪ/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "回覆；回信",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "re- (回) + ply (折、摺，源自拉丁 plicare) → 原意「折回」，引申為「回覆」",
+    "paraphrases": [
+      "response",
+      "answer",
+      "acknowledgment"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please reply to this email by Friday so we can confirm the venue.",
+        "zh": "請於週五前回覆此郵件，讓我們確認會場。"
+      },
+      "workplace_pro": {
+        "en": "I'll reply to the code review comments once I finish the refactor.",
+        "zh": "等我完成重構後，就會回覆 code review 的留言。"
+      },
+      "local_usage": {
+        "us_local": "Circle back with me once you have an update.",
+        "uk_local": "Come back to me once you've got an update.",
+        "slang_note_zh": "circle back 是美式企業常用語，意思是「之後再回來討論」。英式職場也聽得懂，但使用頻率較低，英式更常說 come back to me 或 get back to me。這個說法很口語、偏空泛，寫正式信件時可以改用 follow up on this。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0057",
+    "word": "report",
+    "phonetic": "/rɪˈpɔːrt/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "報告；回報",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "re- (回) + port (搬、帶，源自拉丁 portare) → 把情況帶回來即「報告、回報」",
+    "toeic_secondary_meaning": "（片語 report to）直屬於、隸屬於某人",
+    "paraphrases": [
+      "summary",
+      "account",
+      "briefing"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The quarterly sales report shows a 12 percent increase in exports.",
+        "zh": "季度銷售報告顯示出口成長了 12%。"
+      },
+      "workplace_pro": {
+        "en": "Please report any abnormal temperature readings to the production supervisor right away.",
+        "zh": "任何異常溫度讀數，請立即回報給生產主管。"
+      },
+      "local_usage": {
+        "us_local": "What's the bottom line on this report?",
+        "uk_local": "What's the upshot of this report?",
+        "slang_note_zh": "bottom line 是美式職場高頻用語，問的是「重點結論是什麼」。upshot 英式也用，但偏書面、略正式；英國人口語上也常說 so what's the headline? 或 what does it come down to? 這裡的差異偏向慣用習慣，並非英式專屬的俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0058",
+    "word": "reschedule",
+    "phonetic": "/ˌriːˈskedʒ.uːl/",
+    "part_of_speech": "verb",
+    "meaning_zh": "改期；重新排程",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "re- (再、重新) + schedule (時間表) → 重新排定時間即「改期」",
+    "paraphrases": [
+      "postpone",
+      "delay",
+      "defer"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "We need to reschedule the interview because the candidate has a flight on Monday.",
+        "zh": "因為應徵者週一有班機，我們必須更改面試時間。"
+      },
+      "workplace_pro": {
+        "en": "The release was rescheduled for next Tuesday after QA found a regression.",
+        "zh": "QA 發現回歸問題後，發布日期已改到下週二。"
+      },
+      "local_usage": {
+        "us_local": "Sorry, I'll have to do a rain check on lunch today.",
+        "uk_local": "Sorry, I'm snowed under this week, so can we push it back a bit?",
+        "slang_note_zh": "rain check 是美式口語，指「改天再約」，邀約被婉拒時很常用。snowed under 是英式（英澳）口語，意思是「忙到焦頭爛額、工作堆成山」。兩者語意不同：前者是改約，後者是說自己太忙。push it back 則是英美都通用的說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0059",
+    "word": "reimburse",
+    "phonetic": "/ˌriː.ɪmˈbɜːrs/",
+    "part_of_speech": "verb",
+    "meaning_zh": "償還；報銷",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "re- (回) + im- (在、使) + burse (錢包，源自拉丁 bursa「錢袋」) → 把錢放回原處即「償還、報銷」",
+    "paraphrases": [
+      "repay",
+      "compensate",
+      "refund"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company will reimburse you for the taxi fare if you attach the receipt.",
+        "zh": "只要附上收據，公司就會補償你計程車車資。"
+      },
+      "workplace_pro": {
+        "en": "The company will reimburse our hotel costs for the on-site audit at the factory.",
+        "zh": "公司會報銷我們在工廠進行現場稽核期間的飯店費用。"
+      },
+      "local_usage": {
+        "us_local": "Just expense it, and you'll get reimbursed in the next payroll.",
+        "uk_local": "Just claim it back on expenses, and it'll come through with payroll.",
+        "slang_note_zh": "expense it（拿去報帳）是美式職場口語，動詞用法很普遍。英式較常說 claim it back 或 put it through expenses。報帳相關用語英美差異明顯，跨國出差時請留意公司內部表單用字。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0060",
+    "word": "refund",
+    "phonetic": "/ˈriː.fʌnd/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "退款；退還款項",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "re- (回) + fund (資金，源自拉丁 fundere「倒出、注入」) → 把錢退回去即「退款」",
+    "paraphrases": [
+      "reimburse",
+      "repay",
+      "return"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The supplier agreed to issue a full refund for the defective components.",
+        "zh": "供應商同意全額退還不良零件的款項。"
+      },
+      "workplace_pro": {
+        "en": "If the license is not activated by Friday, we will ask the vendor for a refund.",
+        "zh": "若授權到週五仍未啟用，我們就會向廠商申請退款。"
+      },
+      "local_usage": {
+        "us_local": "They hooked me up with a full refund, no hassle.",
+        "uk_local": "They sorted me out with a full refund, no fuss.",
+        "slang_note_zh": "hook someone up 在美式口語是「幫某人一把、給人方便」，但 hook up 也可指約會或發生關係，要看語境。英式 sort someone out 是「幫忙解決某人的問題」，語氣輕鬆，常用於日常對話。兩者都適合口語場合，寫正式郵件時請改用 process a refund。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0061",
+    "word": "migrate",
+    "phonetic": "/ˈmaɪ.ɡreɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "遷移（系統或資料）；移轉",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "migr (移動，源自拉丁 migrare「遷移」) + -ate (動詞字尾) → 從一處移到另一處即「遷移」",
+    "paraphrases": [
+      "relocate",
+      "move",
+      "transfer"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company plans to migrate its payroll system to a cloud platform next year.",
+        "zh": "公司計畫明年把薪資系統遷移到雲端平台。"
+      },
+      "workplace_pro": {
+        "en": "We migrated the legacy database to PostgreSQL without any downtime.",
+        "zh": "我們把舊資料庫遷移到 PostgreSQL，過程中沒有停機。"
+      },
+      "local_usage": {
+        "us_local": "Let's rip the Band-Aid off and cut over this weekend.",
+        "uk_local": "Let's get the migration over the line this weekend.",
+        "slang_note_zh": "rip the Band-Aid off 是美式口語，意思是「一次做完、不拖拖拉拉」。cut over 是 IT 用語，指切換到新系統。get something over the line 在英式與澳洲口語較常見，意思是「順利完成、過關」。兩者語氣都偏非正式，適合團隊內部溝通。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0062",
+    "word": "merge",
+    "phonetic": "/mɜːrdʒ/",
+    "part_of_speech": "verb",
+    "meaning_zh": "合併；合併程式碼",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 mergere「浸入、沉入」→ 兩者沉入同一處、融為一體即「合併」",
+    "paraphrases": [
+      "combine",
+      "consolidate",
+      "integrate"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The two companies agreed to merge their Asia-Pacific operations next year.",
+        "zh": "兩家公司同意明年合併其亞太地區的營運。"
+      },
+      "workplace_pro": {
+        "en": "Please don't merge the feature branch until the integration tests pass.",
+        "zh": "在整合測試通過前，請不要合併功能分支。"
+      },
+      "local_usage": {
+        "us_local": "Let's merge this tonight and call it a day.",
+        "uk_local": "Let's get this merged tonight, then knock off.",
+        "slang_note_zh": "call it a day 是美式口語，表示「今天到此為止」。knock off 在英式與澳洲口語中是「下班、收工」，例如 what time do you knock off? 美式較少這樣用。兩者都很自然，依團隊的語感選擇即可。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0063",
+    "word": "module",
+    "phonetic": "/ˈmɑː.dʒuːl/",
+    "part_of_speech": "noun",
+    "meaning_zh": "模組；單元；（大學）課程單元",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "modul (尺度、小單位，源自拉丁 modulus，modus「尺度」的縮小形) → 可獨立拆裝的小單元即「模組、單元」",
+    "paraphrases": [
+      "component",
+      "unit",
+      "section"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The online training course is divided into five modules, and each one takes about two hours.",
+        "zh": "這門線上培訓課程分為五個模組，每個約需兩小時。"
+      },
+      "workplace_pro": {
+        "en": "The payment module throws a timeout error whenever the traffic spikes.",
+        "zh": "每當流量暴增，付款模組就會丟出逾時錯誤。"
+      },
+      "local_usage": {
+        "us_local": "I'm finishing an online course on Kubernetes before I apply for the cloud role.",
+        "uk_local": "I'm doing a module on Kubernetes before I apply for the cloud role.",
+        "slang_note_zh": "軟體的 module（模組）英美通用，這裡的差異在教育場景。英式大學常把一門課稱為 module（相當於美式的 course 或 class），美式大學則多說 course。這不是俚語，只是用語習慣，看到英國學校的課程表時要留意。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0064",
+    "word": "malfunction",
+    "phonetic": "/ˌmæl.ˈfʌŋk.ʃən/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "故障；失靈",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "mal- (壞、不良) + function (功能) → 功能不良即「故障、失靈」",
+    "paraphrases": [
+      "failure",
+      "breakdown",
+      "fault"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The office printer had a malfunction, so the monthly report was delayed.",
+        "zh": "辦公室印表機故障，因此月報延遲了。"
+      },
+      "workplace_pro": {
+        "en": "A sensor malfunction on the conveyor caused a line stop of almost three hours.",
+        "zh": "輸送帶的感測器故障，導致產線停機將近三小時。"
+      },
+      "local_usage": {
+        "us_local": "The machine's on the fritz again.",
+        "uk_local": "The kit's on the blink again.",
+        "slang_note_zh": "on the fritz 是美式口語，指機器壞掉、運作不正常。on the blink 是英式口語，意思相近，kit 在英式口語中指設備或工具。兩者都是非正式用語，寫報告或與客戶溝通時請改用 malfunction 或 out of service。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0065",
+    "word": "manufacturing",
+    "phonetic": "/ˌmæn.jəˈfæk.tʃər.ɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "製造業；製造",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "manu (手，源自拉丁 manus) + fact (做，源自 facere) + -ure + -ing → 原意「用手做」，引申為「製造」",
+    "paraphrases": [
+      "production",
+      "fabrication",
+      "assembly"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company is expanding its manufacturing capacity in Vietnam to meet rising demand.",
+        "zh": "為了因應持續增加的需求，公司正在越南擴增製造產能。"
+      },
+      "workplace_pro": {
+        "en": "Our manufacturing yield dropped to 92 percent after we switched to the new solder paste.",
+        "zh": "改用新錫膏後，我們的製造良率降到 92%。"
+      },
+      "local_usage": {
+        "us_local": "Half the plant is down for maintenance this weekend.",
+        "uk_local": "The works is closed for maintenance this weekend.",
+        "slang_note_zh": "美式通常用 plant 指工廠廠區。英式老派口語常用 works 指工廠，例如 the works manager（廠長）。works 在英式文件中偏口語、略帶傳統工業感，正式文件仍多用 factory 或 site。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0066",
+    "word": "malware",
+    "phonetic": "/ˈmæl.wer/",
+    "part_of_speech": "noun",
+    "meaning_zh": "惡意軟體",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "mal- (壞、惡意) + ware (軟體、器物) → 惡意軟體即「惡意程式、病毒」",
+    "paraphrases": [
+      "virus",
+      "spyware",
+      "ransomware"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Employees should avoid opening unknown email attachments, since they may contain malware.",
+        "zh": "員工應避免開啟來歷不明的電子郵件附件，因為它們可能含有惡意軟體。"
+      },
+      "workplace_pro": {
+        "en": "After the malware scan, IT quarantined three laptops from the finance team.",
+        "zh": "惡意軟體掃描後，資訊部門隔離了財務部的三台筆電。"
+      },
+      "local_usage": {
+        "us_local": "Someone clicked a sketchy link, and now the whole network is compromised.",
+        "uk_local": "Someone clicked a dodgy link, and now half the office is locked out.",
+        "slang_note_zh": "sketchy 是美式口語，指「可疑、不太可靠」；dodgy 是英式口語，意思相近，語感上也偏向「不太安全」。兩者在資安對話中都很自然，但正式的事件通報請改用 suspicious 或 unauthorized access 等用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0067",
+    "word": "retrieve",
+    "phonetic": "/rɪˈtriːv/",
+    "part_of_speech": "verb",
+    "meaning_zh": "取回；檢索；讀取",
+    "domains": [
+      "Software_Dev",
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "re- (回) + trieve (找，源自古法文 trouver「找到」) → 找回來即「取回、檢索」",
+    "paraphrases": [
+      "recover",
+      "fetch",
+      "extract"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please retrieve the signed contract from the shared folder before the meeting.",
+        "zh": "會議前請從共用資料夾取回已簽署的合約。"
+      },
+      "workplace_pro": {
+        "en": "If the API call fails, the app retrieves cached data from local storage.",
+        "zh": "如果 API 呼叫失敗，應用程式會從本地儲存空間讀取快取資料。"
+      },
+      "local_usage": {
+        "us_local": "Can you pull up last night's logs for me?",
+        "uk_local": "Can you dig out last night's logs for me?",
+        "slang_note_zh": "pull up 是美式常用語，意思是「調出、打開」，例如 pull up a file。dig out 是英式口語，意思是「翻找出來」，語感偏向要花一點時間去找。兩者在工程對話中都自然，依語境選擇即可。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0068",
+    "word": "rollback",
+    "phonetic": "/ˈroʊl.bæk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "回滾；還原到先前版本",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "roll (滾動) + back (往回) → 把版本滾回去即「回滾、還原到先前版本」",
+    "paraphrases": [
+      "reversal",
+      "restoration"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The team decided on a rollback after the update caused a 20 percent drop in sales.",
+        "zh": "更新後造成銷售額下滑 20%，團隊決定回滾版本。"
+      },
+      "workplace_pro": {
+        "en": "Roll it back now, and we can debug the failed migration in staging later.",
+        "zh": "現在立刻回滾，之後再到測試環境除錯失敗的遷移。"
+      },
+      "local_usage": {
+        "us_local": "Let's roll it back and regroup tomorrow.",
+        "uk_local": "Let's bin the release and start again on Monday.",
+        "slang_note_zh": "bin it 是英式口語，意思是「丟掉、作廢」，常用於整個推翻失敗的成果。美式通常說 trash it 或 scrap it。roll back 則是英美通用的技術用語，寫文件時用 rollback 或 revert 即可。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0069",
+    "word": "recall",
+    "phonetic": "/ˈriː.kɔːl/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "召回；回想",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "re- (回) + call (呼喚) → 把東西或記憶叫回來即「召回、回想」",
+    "paraphrases": [
+      "withdrawal",
+      "retraction"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The supplier issued a recall for battery packs after several units overheated.",
+        "zh": "多個電池組過熱後，供應商宣布召回電池組。"
+      },
+      "workplace_pro": {
+        "en": "We started a recall on the firmware after a defect was found on the power board.",
+        "zh": "電源板發現缺陷後，我們啟動了韌體的召回程序。"
+      },
+      "local_usage": {
+        "us_local": "We need to pull the whole batch off store shelves.",
+        "uk_local": "We need to pull the whole batch from the shops.",
+        "slang_note_zh": "這是用語習慣的差異，不是俚語。美式多說 store shelves 或 stores，英式習慣說 shops。產品召回這個字兩地通用，正式召回通知中都會用 recall。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0070",
+    "word": "mutation",
+    "phonetic": "/mjuːˈteɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "突變；變異",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "mut (改變，源自拉丁 mutare「改變」) + -ation (名詞字尾) → 改變的結果即「突變」",
+    "paraphrases": [
+      "variation",
+      "alteration",
+      "change"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The lab found a rare genetic mutation in several samples, which may delay the drug trial.",
+        "zh": "實驗室在多份檢體中發現一種罕見的基因突變，這可能會延誤藥物試驗。"
+      },
+      "workplace_pro": {
+        "en": "The sequencing report flagged a point mutation in the target gene, so we need to revalidate the assay.",
+        "zh": "定序報告標示目標基因出現點突變，因此我們必須重新驗證檢測方法。"
+      },
+      "local_usage": {
+        "us_local": "That's a total curveball for the whole project.",
+        "uk_local": "That was a bolt from the blue for the whole team.",
+        "slang_note_zh": "curveball 是美式口語，指「出乎意料的變數」，源自棒球。bolt from the blue 是英式用語，字面意思是「晴天霹靂」，語氣偏文學、略誇張，用來形容突發的壞消息或變化。兩者在職場都可以用，但 bolt from the blue 在英式語感中較正式一點。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0071",
+    "word": "microbiome",
+    "phonetic": "/ˈmaɪ.kroʊ.baɪ.oʊm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "微生物相；微生物群落",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "micro (微小) + bio (生命) + -ome (全體、總和，如 genome) → 微生物的整體即「微生物相」",
+    "paraphrases": [
+      "microbiota",
+      "microflora"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The research team is studying how the gut microbiome affects a patient's drug response.",
+        "zh": "研究團隊正在探討腸道微生物相如何影響病人的藥物反應。"
+      },
+      "workplace_pro": {
+        "en": "We need to control for the microbiome before we compare the two patient cohorts.",
+        "zh": "比較兩組受試者之前，我們必須先控制微生物相的影響。"
+      },
+      "local_usage": {
+        "us_local": "Honestly, this trial result is a real gut check for the team.",
+        "uk_local": "Honestly, this trial result is make-or-break for the team.",
+        "slang_note_zh": "gut check 是美式口語，指「考驗真本事或勇氣的時刻」，多用於團隊或業務情境。make-or-break 英美都通用，英式新聞與商業文章較常見，是比較中性的說法。gut check 與 microbiome 本身無關，只是借用的口語比喻。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0072",
+    "word": "monoclonal",
+    "phonetic": "/ˌmɑː.noʊˈkloʊ.nəl/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "單株的；單純系的（用於單株抗體）",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "mono (單一) + clon (複製，源自希臘文 klōn「嫩枝」) + -al (形容詞字尾) → 源自單一細胞複製的",
+    "paraphrases": [
+      "clonal",
+      "homogeneous"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company licensed a monoclonal antibody for treating a rare autoimmune disease.",
+        "zh": "公司取得了一種單株抗體的授權，用於治療罕見的自體免疫疾病。"
+      },
+      "workplace_pro": {
+        "en": "Our monoclonal antibody candidate failed its phase 2 trial, so we are pivoting to a new target.",
+        "zh": "我們的單株抗體候選藥物未通過第二期試驗，因此正轉向新的標靶。"
+      },
+      "local_usage": {
+        "us_local": "Our lab is kind of a hot mess right now.",
+        "uk_local": "Our lab is in a bit of a pickle right now.",
+        "slang_note_zh": "hot mess 是美式口語，指「一團亂、狀況很糟」，有時帶點自嘲或幽默。in a pickle 是英式口語，意思是「陷入困境、進退兩難」，語感比較溫和。兩者都適合非正式場合，正式報告中請改用 facing challenges 或 under pressure 等說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0073",
+    "word": "medication",
+    "phonetic": "/ˌmed.ɪˈkeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "藥物；藥品",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "medic (醫治，源自拉丁 medicus「醫生」) + -ation (名詞字尾) → 用來治療的東西即「藥物」",
+    "paraphrases": [
+      "drug",
+      "medicine",
+      "pharmaceutical"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please bring a list of your current medication to the clinic before your appointment.",
+        "zh": "回診前，請帶著您目前服用的藥物清單到診所。"
+      },
+      "workplace_pro": {
+        "en": "I need to pick up my medication at the pharmacy after my flight lands.",
+        "zh": "班機降落後，我需要到藥局領藥。"
+      },
+      "local_usage": {
+        "us_local": "I need to pick up my meds at the pharmacy after the appointment.",
+        "uk_local": "I need to pop to the chemist's for my meds after the appointment.",
+        "slang_note_zh": "meds 是 medications 的口語縮寫，英美都常用。最明顯的差異在「藥局」：美式說 pharmacy，英式常說 chemist's；pop to 是英式口語，意思是「順路去一下」。注意英式 chemist 指藥局，與美式指「化學家」的 chemist 不同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0074",
+    "word": "rehabilitation",
+    "phonetic": "/ˌriː.ə.bɪl.ɪˈteɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "復健；康復治療",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "re- (再、恢復) + habil (能力，源自拉丁 habilis「能幹的」) + -itate + -ion → 恢復能力即「復健」",
+    "paraphrases": [
+      "recovery",
+      "therapy",
+      "restoration"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The insurance policy covers up to thirty sessions of rehabilitation after surgery.",
+        "zh": "此保險方案涵蓋手術後最多三十次的復健療程。"
+      },
+      "workplace_pro": {
+        "en": "He has been going to rehabilitation for his knee since the surgery in March.",
+        "zh": "自三月手術後，他一直在接受膝蓋復健。"
+      },
+      "local_usage": {
+        "us_local": "He's been going to PT for his knee since the surgery.",
+        "uk_local": "He's been going to physio for his knee since the surgery.",
+        "slang_note_zh": "PT 是 physical therapy（物理治療）的縮寫，美式醫療與健身圈很常用；英式幾乎都說 physio（物理治療，或指治療師）。注意美式口語的 rehab 幾乎等同戒癮治療，不要用它指膝蓋復健。在海外就醫填表或與保險公司溝通時，宜用完整的 physical therapy 或 physiotherapy。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0075",
+    "word": "regimen",
+    "phonetic": "/ˈredʒ.ə.mən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "療程；規律的治療或保健計畫",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "源自拉丁 regere「統治、管理」→ 依規定安排的治療或保健方案即「療程」",
+    "paraphrases": [
+      "protocol",
+      "program",
+      "therapy"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The doctor prescribed a strict medication regimen, and the patient must follow it closely.",
+        "zh": "醫師開立了嚴格的用藥療程，病人必須嚴格遵守。"
+      },
+      "workplace_pro": {
+        "en": "Because my blood pressure was high, my doctor put me on a strict regimen of medication and daily checks.",
+        "zh": "因為血壓偏高，醫師讓我開始嚴格服藥，並每天量測。"
+      },
+      "local_usage": {
+        "us_local": "My PCP put me on a strict regimen, so no more coffee for me.",
+        "uk_local": "My GP has put me on a strict regimen, so no more coffee for me.",
+        "slang_note_zh": "PCP（primary care physician）是美國健保體系中的家庭醫師，通常要先找他看診。GP（general practitioner）是英國全科醫師，是國民保健服務（NHS）的第一線。兩者功能相近，但制度不同，跟海外醫療人員溝通時要先確認對應角色。"
+      }
+    }
+  }
+]

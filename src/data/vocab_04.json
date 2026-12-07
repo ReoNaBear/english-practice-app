@@ -1,0 +1,835 @@
+[
+  {
+    "id": "vocab_0076",
+    "word": "schedule",
+    "phonetic": "/ˈskedʒ.uːl/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "行程、排程；安排、排定",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自希臘文 schedē「紙片」→ 把事項寫在紙上排定即「行程、排程」",
+    "paraphrases": [
+      "timetable",
+      "agenda",
+      "calendar"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The meeting has been rescheduled to next Tuesday afternoon, so please update your calendar.",
+        "zh": "會議已改期到下週二下午，請更新您的行事曆。"
+      },
+      "workplace_pro": {
+        "en": "QA is trying to fit the firmware regression tests into tomorrow's release schedule.",
+        "zh": "QA 團隊正努力把韌體回歸測試塞進明天的發版排程。"
+      },
+      "local_usage": {
+        "us_local": "We're behind schedule, so let's table this until next week.",
+        "uk_local": "We're behind schedule, so let's get stuck in and sort this out this afternoon.",
+        "slang_note_zh": "美式 table 是「暫緩、擱置」，英式 table 則是「提出來討論」，兩者意思相反，跨國開會時要留意。英式 get stuck in 指「全力投入去做」。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0077",
+    "word": "submit",
+    "phonetic": "/səbˈmɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "提交、呈交；提出（申請、報告等）",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "sub- (下、向下) + mit (送、放，源自拉丁 mittere) → 放到對方面前即「提交、呈交」",
+    "toeic_secondary_meaning": "（片語 submit to）服從、接受（檢查、審查）",
+    "paraphrases": [
+      "hand in",
+      "present",
+      "file"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please submit your expense reports to the finance department by the end of the month.",
+        "zh": "請在月底前將您的費用報告提交給財務部。"
+      },
+      "workplace_pro": {
+        "en": "Please include reproduction steps when you submit a bug report, so the team can reproduce the crash.",
+        "zh": "提交錯誤回報時請附上重現步驟，讓團隊能重現當機狀況。"
+      },
+      "local_usage": {
+        "us_local": "Go ahead and open a ticket, and IT will take it from there.",
+        "uk_local": "Just raise a ticket with the service desk and they'll sort it out.",
+        "slang_note_zh": "美式多說 open a ticket，英式多說 raise a ticket，都是「開立工單」。submit 偏正式，口語中較少直接用來講開工單。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0078",
+    "word": "status",
+    "phonetic": "/ˈsteɪ.təs/",
+    "part_of_speech": "noun",
+    "meaning_zh": "狀態、進度；現況",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自拉丁 status「站立、狀態」（stare「站立」）→ 目前所處的情況即「狀態、進度」",
+    "paraphrases": [
+      "progress",
+      "condition",
+      "state"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Could you give me a quick status update on the vendor contract before the afternoon meeting?",
+        "zh": "可以在下午會議前給我一份供應商合約的簡要進度更新嗎？"
+      },
+      "workplace_pro": {
+        "en": "The build status is red, so please don't merge anything into main until the CI pipeline passes.",
+        "zh": "建置狀態為紅燈，在 CI 流程通過之前請不要把任何程式合併到 main。"
+      },
+      "local_usage": {
+        "us_local": "Hit me up when you have an update on the login bug, and I'll get the release notes out.",
+        "uk_local": "Could you drop me a line once you've had a look at the login bug?",
+        "slang_note_zh": "hit me up 是美式口語，像是傳訊息給同事，較隨性。drop me a line 是英式用語，語氣較客氣，常用於 email 或留言。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0079",
+    "word": "timeline",
+    "phonetic": "/ˈtaɪm.laɪn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "時間表、時程；事件發展順序",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "time (時間) + line (線) → 沿時間排列的線即「時間表、時程」",
+    "paraphrases": [
+      "schedule",
+      "time frame"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The project timeline has been extended by two weeks because of the supplier delay.",
+        "zh": "由於供應商延遲，專案時程延長了兩週。"
+      },
+      "workplace_pro": {
+        "en": "We need to tighten the timeline for the firmware rollout, or we'll miss the trade show.",
+        "zh": "韌體上線的時程必須壓縮，否則會趕不上展覽。"
+      },
+      "local_usage": {
+        "us_local": "We're cutting it close on the timeline, but I think we can still make the launch.",
+        "uk_local": "We're cutting it fine on the timeline, but I reckon we can still make it.",
+        "slang_note_zh": "cut it close（美式）與 cut it fine（英式）都表示「時間很趕、差點來不及」。I reckon 是英式口語，等於 I think。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0080",
+    "word": "update",
+    "phonetic": "/ˈʌp.deɪt/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "更新；最新進度；（軟體）更新版本",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "up- (向上) + date (日期，源自拉丁 datum「給出的」) → 把日期拉到最新即「更新」",
+    "toeic_secondary_meaning": "（片語 update sb on）向某人告知最新進度",
+    "paraphrases": [
+      "revision",
+      "upgrade",
+      "refresh"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please send me an update on the budget proposal by Friday.",
+        "zh": "請在週五前寄給我預算提案的最新進度。"
+      },
+      "workplace_pro": {
+        "en": "The security update will restart the servers, so please schedule it outside business hours.",
+        "zh": "這個資安更新會重新啟動伺服器，請安排在非上班時段進行。"
+      },
+      "local_usage": {
+        "us_local": "Go ahead and push the update to prod, and let me know if anything breaks.",
+        "uk_local": "Crack on and deploy the update, and give us a shout if anything goes pear-shaped.",
+        "slang_note_zh": "push to prod 是美式工程師口語，prod 是 production（正式環境）的縮寫。英式 give us a shout 是「叫我們一聲、聯絡我們」，go pear-shaped 則是「出狀況、搞砸」。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0081",
+    "word": "vendor",
+    "phonetic": "/ˈven.dɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "供應商、廠商（提供產品或服務者）",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "源自拉丁 vendere「賣」→ 賣東西的一方即「供應商、廠商」",
+    "paraphrases": [
+      "supplier",
+      "provider"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The vendor has agreed to a 5 percent discount if we sign the contract before March.",
+        "zh": "若我們在三月前簽約，供應商同意給予 5% 折扣。"
+      },
+      "workplace_pro": {
+        "en": "Our vendor in Shenzhen can supply the sensor modules, but the lead time is six weeks.",
+        "zh": "深圳的供應商可以供應感測器模組，但交期需要六週。"
+      },
+      "local_usage": {
+        "us_local": "Getting anything approved by this vendor is a pain in the neck.",
+        "uk_local": "Getting the paperwork sorted with this supplier is a bit of a faff.",
+        "slang_note_zh": "美式較常用 vendor，英式較常用 supplier。a pain in the neck 美英皆可，表示「很麻煩的人或事」；faff 是英式口語，指瞎忙、拖拖拉拉浪費時間。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0082",
+    "word": "warranty",
+    "phonetic": "/ˈwɔːr.ən.ti/",
+    "part_of_speech": "noun",
+    "meaning_zh": "保固、保修（期限與範圍）",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "與 guarantee 同源，源自古法文 garantie「保證」→ 廠商的保證即「保固」",
+    "paraphrases": [
+      "guarantee",
+      "coverage",
+      "assurance"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The laptop comes with a two-year warranty that covers parts and labor.",
+        "zh": "這台筆電附有兩年保固，涵蓋零件與人工。"
+      },
+      "workplace_pro": {
+        "en": "Please check whether the server is still under warranty before we pay for the repair.",
+        "zh": "付費維修前，請先確認伺服器是否仍在保固期內。"
+      },
+      "local_usage": {
+        "us_local": "It's still under warranty, so get the vendor to replace it for free.",
+        "uk_local": "It's still under guarantee, so make the supplier sort it out for free.",
+        "slang_note_zh": "英式口語常用 under guarantee 表示產品還在保固期內，美式則多用 under warranty。sort it out 是英式口語，指「處理掉、搞定」。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0083",
+    "word": "workload",
+    "phonetic": "/ˈwɝːk.loʊd/",
+    "part_of_speech": "noun",
+    "meaning_zh": "工作量、工作負荷",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "work (工作) + load (負載、負擔) → 工作的負擔即「工作量」",
+    "paraphrases": [
+      "caseload",
+      "burden",
+      "responsibilities"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "My workload has increased significantly since the new product launched.",
+        "zh": "新產品上市後，我的工作量明顯增加。"
+      },
+      "workplace_pro": {
+        "en": "The QA team is short-staffed, so the testing workload needs to be split across two shifts.",
+        "zh": "QA 團隊人手不足，測試工作量必須分配到兩個班次。"
+      },
+      "local_usage": {
+        "us_local": "I'm swamped this week, so I can't take on anything new.",
+        "uk_local": "I'm snowed under this week, so I can't take anything else on.",
+        "slang_note_zh": "swamped 是美式口語，形容忙到爆。snowed under 是英式慣用語，同樣指工作堆積如山、忙不過來。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0084",
+    "word": "vacation",
+    "phonetic": "/veɪˈkeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "假期、休假",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "源自拉丁 vacare「空著、閒置」→ 工作之外空出來的時間即「假期」",
+    "paraphrases": [
+      "holiday",
+      "leave",
+      "time off"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Employees who have worked here for five years are entitled to three weeks of vacation.",
+        "zh": "在公司任職滿五年的員工，可享有三週的假期。"
+      },
+      "workplace_pro": {
+        "en": "I'm on vacation next week, so please contact my backup for urgent server issues.",
+        "zh": "我下週休假，若有緊急伺服器問題，請聯絡我的代理人。"
+      },
+      "local_usage": {
+        "us_local": "I'm taking vacation next month, so could you cover my on-call rotation?",
+        "uk_local": "I'm off on holiday next month, so could you cover my on-call rota?",
+        "slang_note_zh": "美式說 vacation，英式說 holiday 或 annual leave；英式 on holiday 是「去度假中」。美式職場常縮寫為 PTO（帶薪休假）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0085",
+    "word": "truck",
+    "phonetic": "/trʌk/",
+    "part_of_speech": "noun",
+    "meaning_zh": "卡車、貨車",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "詞源說明不確定（一般認為源自中古英文，與拖曳有關）。記憶聯想：truck 也可作動詞「用卡車運送」",
+    "paraphrases": [
+      "lorry",
+      "pickup truck"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The truck will arrive at dock three at 9 a.m., so please have the crew ready.",
+        "zh": "卡車會於早上 9 點抵達三號碼頭，請讓工作人員先做好準備。"
+      },
+      "workplace_pro": {
+        "en": "The plant needs two more trucks to move the finished goods to the port before Friday.",
+        "zh": "工廠需要再兩輛卡車，才能在週五前把成品運到港口。"
+      },
+      "local_usage": {
+        "us_local": "The truck's already booked for dock three, so let's get the pallets ready.",
+        "uk_local": "The lorry's booked in for dock three, so let's get the pallets ready.",
+        "slang_note_zh": "美式 truck 泛指貨車、卡車；英式多說 lorry。英式 truck 反而指鐵路貨車或手推車，跨國溝通時要留意。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0086",
+    "word": "throughput",
+    "phonetic": "/ˈθruː.pʊt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "產出量、吞吐量（單位時間可處理的量）",
+    "domains": [
+      "Hardware_Mfg",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "through (穿過) + put (放、送) → 單位時間內穿過系統的量即「產出量、吞吐量」",
+    "paraphrases": [
+      "capacity",
+      "output",
+      "productivity"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The new production line has increased throughput by 15 percent this quarter.",
+        "zh": "新產線本季將產能提升了 15%。"
+      },
+      "workplace_pro": {
+        "en": "Reducing the database query latency should boost the API throughput significantly.",
+        "zh": "降低資料庫查詢延遲，應能大幅提升 API 的吞吐量。"
+      },
+      "local_usage": {
+        "us_local": "We need to crank out more units to keep up with the orders.",
+        "uk_local": "We need to up our output to keep up with the orders.",
+        "slang_note_zh": "crank out 是美式口語，指快速大量產出；英式較常說 up the output，語氣比較平實。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0087",
+    "word": "tolerance",
+    "phonetic": "/ˈtɑː.lɚ.əns/",
+    "part_of_speech": "noun",
+    "meaning_zh": "公差、容許誤差；容忍度",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自拉丁 tolerare「忍受、承受」→ 能承受的誤差範圍即「公差、容許誤差」",
+    "paraphrases": [
+      "allowance",
+      "margin"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The inspector confirmed that all the parts fall within the required tolerance.",
+        "zh": "檢驗員確認所有零件都在規定的公差範圍內。"
+      },
+      "workplace_pro": {
+        "en": "The bracket is out of tolerance by 0.05 mm, so we have to scrap the whole batch.",
+        "zh": "這個支架超出公差 0.05 毫米，我們必須報廢整批貨。"
+      },
+      "local_usage": {
+        "us_local": "The gap's a bit wide, but it's close enough for government work.",
+        "uk_local": "The gap's a bit wide, but near enough is good enough for this job.",
+        "slang_note_zh": "close enough for government work 是美式幽默說法，意思是「夠用就好，不必完美」。英式較常說 near enough is good enough。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0088",
+    "word": "validate",
+    "phonetic": "/ˈvæl.ə.deɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "驗證、核對；使有效",
+    "domains": [
+      "Software_Dev",
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "valid (有效，源自拉丁 validus「強壯的」) + -ate (動詞字尾) → 使其確認有效即「驗證、核對」",
+    "paraphrases": [
+      "verify",
+      "confirm",
+      "authenticate"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please validate all the invoices before submitting them for payment.",
+        "zh": "請先核對所有發票，再送出付款。"
+      },
+      "workplace_pro": {
+        "en": "The API should validate all user input before it reaches the database, to prevent injection attacks.",
+        "zh": "API 應在使用者輸入到達資料庫前先加以驗證，以防止注入攻擊。"
+      },
+      "local_usage": {
+        "us_local": "Did anyone sanity-check the numbers before this went out to the client?",
+        "uk_local": "Has anyone had a proper look at the numbers before it went to the client?",
+        "slang_note_zh": "sanity check 美英都用。美式多直接說 sanity-check；英式較常說 have a proper look at 或 double-check。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0089",
+    "word": "scalable",
+    "phonetic": "/ˈskeɪ.lə.bəl/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "可擴充的、可擴展的（能隨規模成長）",
+    "domains": [
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "scale (規模，源自拉丁 scala「梯子」) + -able (能…的) → 能隨規模調整的",
+    "paraphrases": [
+      "expandable",
+      "flexible",
+      "adaptable"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company wants a scalable system that can handle more customers next year.",
+        "zh": "公司希望找到可擴充的系統，以應付明年增加的客戶。"
+      },
+      "workplace_pro": {
+        "en": "We chose a serverless architecture because it is more scalable during traffic spikes.",
+        "zh": "我們選擇無伺服器架構，因為它在流量暴增時較能擴充。"
+      },
+      "local_usage": {
+        "us_local": "If the scaling works out, we'll get a lot more bang for our buck.",
+        "uk_local": "If the scaling works out, we'll get far better value for money.",
+        "slang_note_zh": "bang for your buck 是美式口語，指「划算、物超所值」。英式較常說 value for money，語氣比較平實。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0090",
+    "word": "specification",
+    "phonetic": "/ˌspes.ɪ.fɪˈkeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "規格、規範；（技術）規格書",
+    "domains": [
+      "Hardware_Mfg",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "spec (看、種類，源自拉丁 specere「看」) + -ify + -ation → 寫明細節的文件即「規格、規範」",
+    "paraphrases": [
+      "requirement",
+      "standard"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The product specifications were updated, so please review the new document before the meeting.",
+        "zh": "產品規格已更新，請在會議前審閱新文件。"
+      },
+      "workplace_pro": {
+        "en": "The supplier's chip doesn't meet our power specification, so we need an alternative part.",
+        "zh": "供應商的晶片不符合我們的功耗規格，我們需要替代零件。"
+      },
+      "local_usage": {
+        "us_local": "The spec sheet says five volts, so we're good to go.",
+        "uk_local": "The spec says five volts, so we're sorted.",
+        "slang_note_zh": "spec 是 specification 的口語縮寫，美英都用。good to go 是美式常見說法；sorted 是英式口語，表示「搞定了」。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0091",
+    "word": "yield",
+    "phonetic": "/jiːld/",
+    "part_of_speech": "noun",
+    "meaning_zh": "良率、產出率；產量",
+    "domains": [
+      "Hardware_Mfg"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自古英文 gieldan「支付、歸還」→ 產出的回報即「良率、產量」",
+    "toeic_secondary_meaning": "（片語 yield to）讓步、讓路（如讓行車）",
+    "paraphrases": [
+      "output",
+      "production",
+      "return"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The factory's yield rose to 92 percent after the new equipment was installed.",
+        "zh": "新設備安裝後，工廠的良率提升到 92%。"
+      },
+      "workplace_pro": {
+        "en": "Yield dropped sharply on the 5-nanometer wafers, so engineers are investigating the root cause.",
+        "zh": "5 奈米晶圓的良率大幅下滑，工程師正在調查根本原因。"
+      },
+      "local_usage": {
+        "us_local": "Our yield is in the tank again, so let's pull the scrap report.",
+        "uk_local": "Our yield's gone right down the pan again, so let's pull the scrap report.",
+        "slang_note_zh": "in the tank 是美式口語，形容表現慘澹、一蹶不振。go down the pan 是英式口語，指事情搞砸、變糟。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0092",
+    "word": "sanitize",
+    "phonetic": "/ˈsæn.ɪ.taɪz/",
+    "part_of_speech": "verb",
+    "meaning_zh": "清除敏感資料；過濾（輸入）；消毒",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "sanit (健康，源自拉丁 sanitas「健康」) + -ize (使成為) → 使其乾淨、無害即「消毒、清除敏感資料」",
+    "paraphrases": [
+      "disinfect",
+      "purify",
+      "cleanse"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please sanitize the sensitive data from the report before sending it to the client.",
+        "zh": "寄給客戶前，請先清除報告中的敏感資料。"
+      },
+      "workplace_pro": {
+        "en": "Make sure all user input is sanitized before it is stored in the database.",
+        "zh": "使用者輸入在存入資料庫前，務必先經過過濾與清理。"
+      },
+      "local_usage": {
+        "us_local": "Scrub the logs of any PII before we send them to the vendor.",
+        "uk_local": "Make sure you sanitise the logs of any personal details before they go to the supplier.",
+        "slang_note_zh": "scrub 是美式技術圈口語，指清除敏感資訊；PII 是 personally identifiable information（可識別個人身分的資訊）。英式拼寫為 sanitise。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0093",
+    "word": "supplier",
+    "phonetic": "/səˈplaɪ.ɚ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "供應商、供貨商",
+    "domains": [
+      "Hardware_Mfg",
+      "TOEIC_Core"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "supply (供應，源自拉丁 supplere「補足、填滿」) + -er (人、事物) → 供應貨品的人即「供應商」",
+    "paraphrases": [
+      "vendor",
+      "provider",
+      "distributor"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The supplier agreed to deliver the parts two weeks earlier than planned.",
+        "zh": "供應商同意提早兩週交付零件。"
+      },
+      "workplace_pro": {
+        "en": "We're switching to a second supplier to reduce the risk of shortages on the assembly line.",
+        "zh": "為降低組裝線缺料的風險，我們正改用第二家供應商。"
+      },
+      "local_usage": {
+        "us_local": "That supplier's been dragging their feet on the parts, so let's keep the pressure on.",
+        "uk_local": "That supplier's been in no rush with the parts, so let's chase them up.",
+        "slang_note_zh": "keep the pressure on 美英皆用，表示持續施壓催促。英式 chase up 是「催促、追蹤進度」，美式較常說 follow up。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0094",
+    "word": "workaround",
+    "phonetic": "/ˈwɝːk.ə.raʊnd/",
+    "part_of_speech": "noun",
+    "meaning_zh": "暫時解法、變通方法",
+    "domains": [
+      "Software_Dev",
+      "TOEIC_Core"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "work (運作) + around (繞過) → 繞過問題仍能運作即「暫時解法、變通方法」",
+    "paraphrases": [
+      "stopgap",
+      "temporary fix",
+      "alternative"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "We found a workaround for the bug, but a permanent fix will come in the next release.",
+        "zh": "我們找到了該錯誤的暫時解法，但永久修正將在下一版推出。"
+      },
+      "workplace_pro": {
+        "en": "The team applied a workaround to the payment API while the root cause is being fixed.",
+        "zh": "在修正根本原因的同時，團隊先對付款 API 套用了暫時解法。"
+      },
+      "local_usage": {
+        "us_local": "It's kind of a hack, but it'll do for now.",
+        "uk_local": "It's a bit of a bodge, but it'll hold for now.",
+        "slang_note_zh": "hack 在美式工程圈指取巧的暫時解法。bodge 是英式口語，指粗糙、臨時拼湊的修補，帶有貶意。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0095",
+    "word": "sterile",
+    "phonetic": "/ˈster.əl/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "無菌的；不孕的；缺乏新意的",
+    "domains": [
+      "BioTech",
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自拉丁 sterilis「不能生育的、貧瘠的」→ 引申為「無菌的」",
+    "paraphrases": [
+      "aseptic",
+      "germ-free"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "All medical supplies must be stored in a sterile environment to meet regulatory standards.",
+        "zh": "所有醫療耗材都必須存放在無菌環境中，以符合法規標準。"
+      },
+      "workplace_pro": {
+        "en": "The cleanroom must stay sterile before the cell culture begins, or we'll lose the whole batch.",
+        "zh": "細胞培養開始前，潔淨室必須保持無菌，否則我們會損失整批樣本。"
+      },
+      "local_usage": {
+        "us_local": "If anything touches the sample without gloves, we're starting the whole batch over.",
+        "uk_local": "If anything touches the sample without gloves, we're starting again from scratch.",
+        "slang_note_zh": "start over 較偏美式，start again 較偏英式，兩者都指「從頭來過」。此處差異不大，主要是用詞習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0096",
+    "word": "titrate",
+    "phonetic": "/ˈtaɪ.treɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "滴定；逐滴加入以測定濃度",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "詞源與法文 titre（標準、含量）相關。記憶聯想：titrate 是「一滴一滴慢慢加，直到量出濃度」",
+    "paraphrases": [
+      "calibrate",
+      "adjust gradually"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The compliance team asked us to document every step of how the samples were titrated.",
+        "zh": "法遵團隊要求我們記錄樣本滴定過程中的每一個步驟。"
+      },
+      "workplace_pro": {
+        "en": "Dr. Chen titrated the buffer to pH 7.4 before adding the enzyme.",
+        "zh": "陳博士在加入酵素前，先把緩衝液滴定至 pH 7.4。"
+      },
+      "local_usage": {
+        "us_local": "The numbers are all over the map, so let's rerun the titrations.",
+        "uk_local": "The results are all over the shop, so let's run the titrations again.",
+        "slang_note_zh": "all over the map 是美式口語，形容亂七八糟、毫無章法。英式 all over the shop 意思相同。titrate 本身是實驗室專業用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0097",
+    "word": "transplant",
+    "phonetic": "/trænsˈplænt/",
+    "part_of_speech": "noun / verb",
+    "meaning_zh": "移植（器官、組織）；移植、移栽",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "trans- (越過、移到別處) + plant (植物、栽種，源自拉丁 planta) → 移到另一處栽種或移植即「移植」",
+    "paraphrases": [
+      "graft",
+      "implant"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The government has approved the hospital's request to expand its transplant program.",
+        "zh": "政府已核准醫院擴大移植計畫的申請。"
+      },
+      "workplace_pro": {
+        "en": "Her father has been waiting for a kidney transplant for two years, so she needs flexible leave.",
+        "zh": "她的父親已等待腎臟移植兩年，因此她需要彈性請假。"
+      },
+      "local_usage": {
+        "us_local": "Her dad's been on the transplant list for two years, and they still haven't found a match.",
+        "uk_local": "Her dad's been stuck on the transplant waiting list for two years, and they still haven't found a match.",
+        "slang_note_zh": "美式常直接說 on the list，英式（尤其 NHS 制度下）慣說 on the waiting list。差異主要在用詞習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0098",
+    "word": "sequencing",
+    "phonetic": "/ˈsiː.kwən.sɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "定序（基因、DNA 排列順序的分析）；排序",
+    "domains": [
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "sequ (跟隨，源自拉丁 sequi「跟隨」) + -ence + -ing → 依先後順序排列即「排序、定序」",
+    "paraphrases": [
+      "ordering",
+      "arrangement"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The client asked for a faster turnaround on the DNA sequencing reports for its new products.",
+        "zh": "客戶要求加快新產品 DNA 定序報告的交付速度。"
+      },
+      "workplace_pro": {
+        "en": "Next-generation sequencing revealed a mutation in the tumor sample, so the team is retesting it.",
+        "zh": "次世代定序在腫瘤樣本中發現突變，團隊正在重新檢測。"
+      },
+      "local_usage": {
+        "us_local": "The sequencer's been on the fritz all week, so we're behind on everything.",
+        "uk_local": "The sequencer's been knackered all week, so we're behind on everything.",
+        "slang_note_zh": "on the fritz 是美式口語，指機器壞掉、故障。knackered 是英式口語，可指設備壞掉，也可指人累到不行。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0099",
+    "word": "tachycardia",
+    "phonetic": "/ˌtæk.ɪˈkɑːr.di.ə/",
+    "part_of_speech": "noun",
+    "meaning_zh": "心搏過速（心跳異常快速）",
+    "domains": [
+      "Healthcare"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "希臘文 tachy- (快) + kardia (心) + -ia (病症) → 心跳過快的病症",
+    "paraphrases": [
+      "rapid heartbeat",
+      "arrhythmia"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The safety report listed tachycardia as a rare side effect of the new drug.",
+        "zh": "安全性報告將心搏過速列為這款新藥的罕見副作用。"
+      },
+      "workplace_pro": {
+        "en": "The medical team reported tachycardia in three patients, so the clinical trial has been paused.",
+        "zh": "醫療團隊回報三名病人出現心搏過速，因此臨床試驗已暫停。"
+      },
+      "local_usage": {
+        "us_local": "My heart was pounding like crazy when they called my name.",
+        "uk_local": "My heart was going nineteen to the dozen when they called my name.",
+        "slang_note_zh": "nineteen to the dozen 是英式口語，形容心跳或說話速度非常快；美式較常說 pounding like crazy。此句為一般口語描述，與醫學用語 tachycardia 不同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0100",
+    "word": "vaccine",
+    "phonetic": "/vækˈsiːn/",
+    "part_of_speech": "noun",
+    "meaning_zh": "疫苗",
+    "domains": [
+      "Healthcare",
+      "BioTech"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "源自拉丁 vaccinus「與母牛有關的」（vacca「母牛」）→ 詹納用牛痘病毒開發的疫苗典故",
+    "paraphrases": [
+      "immunization",
+      "inoculation",
+      "shot"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company will reimburse employees for the cost of travel vaccines.",
+        "zh": "公司將補助員工出國所需的疫苗費用。"
+      },
+      "workplace_pro": {
+        "en": "Before the overseas assignment, our engineers need proof of their yellow fever vaccine.",
+        "zh": "出國外派前，我們的工程師需要黃熱病疫苗的接種證明。"
+      },
+      "local_usage": {
+        "us_local": "Did you get your flu shot yet?",
+        "uk_local": "Have you had your flu jab yet?",
+        "slang_note_zh": "美式說 shot，英式口語常說 jab，兩者都指打針、注射，是很典型的美英用詞差異。"
+      }
+    }
+  }
+]

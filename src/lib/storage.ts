@@ -1,0 +1,45 @@
+import Dexie from 'dexie'
+import { DOMAINS, SAVE_VERSION, type Domain, type UserProgress } from '../types'
+
+export function todayStr(d = new Date()): string {
+  const p = (n: number) => String(n).padStart(2, '0')
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`
+}
+
+export function defaultProgress(): UserProgress {
+  const domainStats = Object.fromEntries(DOMAINS.map((d) => [d, { right: 0, total: 0 }])) as Record<Domain, { right: number; total: number }>
+  return {
+    version: SAVE_VERSION, xp: 0, level: 1, estScore: 300, streak: 0, lastActiveDate: '',
+    freezeShields: 0, srs: {}, readingDone: {}, part5Stats: { answered: 0, correct: 0 },
+    heatmap: {}, domainStats, badges: [], typeStats: {}, wrongItems: {},
+    settings: { theme: 'system', lockedDomain: null, speech: { accent: 'en-US', rate: 1 } }, milestonesShown: [],
+  }
+}
+
+/** 以預設值補齊缺漏欄位(含 settings 巢狀),讓舊存檔向後相容 */
+export function mergeProgress(v: Partial<UserProgress>): UserProgress {
+  const d = defaultProgress()
+  return {
+    ...d, ...v,
+    settings: { ...d.settings, ...v.settings, speech: { ...d.settings.speech, ...v.settings?.speech } },
+    typeStats: { ...d.typeStats, ...v.typeStats },
+    wrongItems: { ...d.wrongItems, ...v.wrongItems },
+  } as UserProgress
+}
+
+class DB extends Dexie {
+  kv!: Dexie.Table<{ key: string; value: unknown }, string>
+  constructor() {
+    super('devtoeic')
+    this.version(1).stores({ kv: 'key' })
+  }
+}
+const db = new DB()
+
+export async function loadProgress(): Promise<UserProgress> {
+  const row = await db.kv.get('progress')
+  return row ? mergeProgress(row.value as Partial<UserProgress>) : defaultProgress()
+}
+export async function saveProgress(p: UserProgress): Promise<void> {
+  await db.kv.put({ key: 'progress', value: p })
+}

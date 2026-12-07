@@ -1,0 +1,252 @@
+[
+  {
+    "id": "p5_001",
+    "sentence": "The new ____ of the warehouse will reduce shipping delays by nearly twenty percent.",
+    "options": ["expansion", "expand", "expanded", "expansive"],
+    "answer_index": 0,
+    "tested": "詞性:名詞",
+    "explanation_zh": "空格前有冠詞 the 與形容詞 new，後面接介系詞 of，空格必須填名詞作中心語，所以選 (A) expansion。(B) expand 是動詞，無法接在冠詞加形容詞之後；(C) expanded 是過去分詞，不能當名詞中心語；(D) expansive 是形容詞（寬廣的），同樣無法取代名詞。",
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_002",
+    "sentence": "The software license remains ____ for three years from the date of purchase.",
+    "options": ["validity", "validate", "valid", "validly"],
+    "answer_index": 2,
+    "tested": "詞性:形容詞",
+    "explanation_zh": "remains 是連綴動詞，後面要接形容詞作主詞補語，空格必須填形容詞，所以選 (C) valid。(A) validity 是名詞，(B) validate 是動詞，(D) validly 是副詞，都無法當補語。",
+    "domains": ["Software_Dev", "TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_003",
+    "sentence": "The quarterly report was ____ reviewed by the finance team before it reached the board.",
+    "options": ["careful", "carefulness", "carefully", "care"],
+    "answer_index": 2,
+    "tested": "詞性:副詞",
+    "explanation_zh": "was 與過去分詞 reviewed 之間的空格是在修飾動詞，必須填副詞，所以選 (C) carefully。(A) careful 是形容詞，不能修飾動詞；(B) carefulness 是名詞；(D) care 是名詞或動詞，都不符合位置。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_004",
+    "sentence": "Employees must report each suspicious login ____ to the IT security desk within one hour.",
+    "options": ["attempts", "attempted", "attempting", "attempt"],
+    "answer_index": 3,
+    "tested": "詞性:名詞（單數可數）",
+    "explanation_zh": "each 後面必須接單數可數名詞，前面的形容詞 suspicious 修飾 login，所以空格要填單數名詞中心語，選 (D) attempt。(A) attempts 是複數，與 each 衝突；(B) attempted 是過去分詞，不能當名詞；(C) attempting 是現在分詞，無法當名詞中心語。",
+    "domains": ["Cyber_CS", "TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_005",
+    "sentence": "Nurses must ____ every medication dosage in the electronic chart before administering it.",
+    "options": ["verifiable", "verification", "verify", "verifiably"],
+    "answer_index": 2,
+    "tested": "詞性:動詞原形（助動詞後）",
+    "explanation_zh": "助動詞 must 後面必須接動詞原形，空格就是句子的動詞位置，所以選 (C) verify。(A) verifiable 是形容詞、(B) verification 是名詞、(D) verifiably 是副詞，都不能接在 must 之後。",
+    "domains": ["Healthcare", "TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_006",
+    "sentence": "The laboratory's ____ of the enzyme's structure took nearly two years and three independent teams.",
+    "options": ["characterized", "characterize", "characteristically", "characterization"],
+    "answer_index": 3,
+    "tested": "詞性:名詞（所有格後）",
+    "explanation_zh": "所有格 's 後面必須接名詞作中心語，後面又接介系詞 of 片語，空格要填名詞，所以選 (D) characterization（特性鑑定）。(A) characterized 是過去分詞；(B) characterize 是動詞；(C) characteristically 是副詞，都不能放在所有格之後。",
+    "domains": ["BioTech"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_007",
+    "sentence": "Since the merger in March, the two companies ____ three joint product launches.",
+    "options": ["have completed", "will complete", "are completing", "complete"],
+    "answer_index": 0,
+    "tested": "時態:現在完成式",
+    "explanation_zh": "Since 引導從過去某時點延續到現在的期間，主句要用現在完成式表示「到目前為止已完成」，所以選 (A) have completed。(B) will complete 是未來式；(C) are completing 是現在進行式，無法表達 since 的累積語意；(D) complete 缺少助動詞，主詞也無法配合。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_008",
+    "sentence": "The defective circuit boards ____ before shipment, so no faulty units reached customers.",
+    "options": ["caught", "catching", "had caught", "were caught"],
+    "answer_index": 3,
+    "tested": "語態:被動語態（過去）",
+    "explanation_zh": "電路板是被「攔截」的對象，主詞與動作是被動關係，而且是過去發生的事，要用 were + 過去分詞，所以選 (D) were caught。(A) caught 缺少 be 動詞，無法當主要動詞；(B) catching 是現在分詞；(C) had caught 是主動語態，等於電路板去抓別人，語意不通。",
+    "domains": ["Hardware_Mfg", "TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_009",
+    "sentence": "The engineers ____ the legacy billing system for the past six months and still haven't finished the migration.",
+    "options": ["maintained", "maintain", "have been maintaining", "were maintaining"],
+    "answer_index": 2,
+    "tested": "時態:現在完成進行式",
+    "explanation_zh": "for the past six months 加上 still haven't finished，表示動作從過去持續到現在且仍在進行，要用 have been + V-ing，所以選 (C) have been maintaining。(A) maintained 是過去式，與 still 的現在狀態矛盾；(B) maintain 是簡單現在式，無法表達期間；(D) were maintaining 是過去進行式，與現在仍未完成的狀態接不上。",
+    "domains": ["Software_Dev"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_010",
+    "sentence": "The new tax regulations are ____ to take effect at the beginning of next fiscal year.",
+    "options": ["expect", "expecting", "expected", "have expected"],
+    "answer_index": 2,
+    "tested": "語態:be expected to（被動）",
+    "explanation_zh": "are 後面接過去分詞構成被動 be expected to（預期會），所以選 (C) expected。(A) expect 是原形；(B) expecting 不能接在 are 之後表被動；(D) have expected 與 are 同時出現，文法衝突，且主詞是法規本身，不能主動預期。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_011",
+    "sentence": "The clinic will not accept new patients until the renovation ____.",
+    "options": ["finishes", "will finish", "finished", "finishing"],
+    "answer_index": 0,
+    "tested": "時態:時間副詞子句用現在式",
+    "explanation_zh": "until 引導的時間副詞子句，即使講的是未來，也要用現在式代替未來式，空格在子句內，所以選 (A) finishes。(B) will finish 不能出現在時間子句中；(C) finished 是過去式，與未來語境不符；(D) finishing 是現在分詞，無法單獨當子句的動詞。",
+    "domains": ["Healthcare", "TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_012",
+    "sentence": "Please submit your expense reports ____ Friday to ensure reimbursement in this pay cycle.",
+    "options": ["at", "by", "from", "in"],
+    "answer_index": 1,
+    "tested": "介系詞:by（最後期限）",
+    "explanation_zh": "空格後是 Friday，語意是截止時間「不晚於週五」，要用 by。(A) at 多接具體時刻；(C) from 表起點，與截止語意相反；(D) in 表示某段時間之內，不用於星期幾作截止點。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_013",
+    "sentence": "The assembly line was shut down ____ a power outage that lasted nearly six hours.",
+    "options": ["due to", "because", "although", "whereas"],
+    "answer_index": 0,
+    "tested": "介系詞 vs 連接詞:due to",
+    "explanation_zh": "空格後直接接名詞片語 a power outage，沒有主詞加動詞，所以要用介系詞片語，選 (A) due to。(B) because 是連接詞，後面必須接完整子句；(C) although 與 (D) whereas 同樣是連接詞，且語意不表因果。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_014",
+    "sentence": "Attendance at the security workshop is mandatory ____ all engineers in the platform division.",
+    "options": ["to", "by", "for", "with"],
+    "answer_index": 2,
+    "tested": "介系詞:mandatory for（固定搭配）",
+    "explanation_zh": "mandatory 的固定搭配是 mandatory for + 對象，表示強制適用於某群人，所以選 (C) for。(A) to、(B) by、(D) with 都不是 mandatory 的搭配介系詞。",
+    "domains": ["Cyber_CS"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_015",
+    "sentence": "The conference room is located ____ the third floor, next to the elevator bank.",
+    "options": ["in", "at", "over", "on"],
+    "answer_index": 3,
+    "tested": "介系詞:on（樓層）",
+    "explanation_zh": "表示「在某樓層」的固定用法是 on the third floor，所以選 (D) on。(A) in 不用於樓層；(B) at 用於點狀地點；(C) over 表「在上方」，與位置語意不符。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_016",
+    "sentence": "____ the shipment was delayed by customs, the sales team still met its quarterly target.",
+    "options": ["Once", "Because", "Unless", "Although"],
+    "answer_index": 3,
+    "tested": "連接詞:讓步關係 Although",
+    "explanation_zh": "空格後是完整子句，需要從屬連接詞；主句 still met 表示「仍然」，前後是讓步關係，所以選 (D) Although。(A) Once 是「一旦」，語意不通；(B) Because 表因果，與 still 矛盾；(C) Unless 表條件否定，也不通。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_017",
+    "sentence": "The engineer ____ wrote the parser module has moved to the cloud infrastructure team.",
+    "options": ["whose", "who", "which", "where"],
+    "answer_index": 1,
+    "tested": "關係代名詞:人（主格）",
+    "explanation_zh": "先行詞 engineer 是人，而且空格在子句中作主詞（後面直接接動詞 wrote），所以選 (B) who。(A) whose 後面必須接名詞，這裡卻接動詞，文法不通；(C) which 不用於指人；(D) where 用於地點。",
+    "domains": ["Software_Dev"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_018",
+    "sentence": "The supplier ____ factory in Penang was audited last month has reduced its defect rate significantly.",
+    "options": ["which", "who", "where", "whose"],
+    "answer_index": 3,
+    "tested": "關係代名詞:所有格 whose",
+    "explanation_zh": "空格後直接接名詞 factory，語意是「供應商的工廠」，需要所有格關係代名詞 whose，所以選 (D) whose。(A) which 與 (B) who 後面不能直接接名詞 factory；(C) where 是關係副詞，不能表示所有關係。",
+    "domains": ["Hardware_Mfg", "TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_019",
+    "sentence": "____ the new scanner reduces wait times, it requires staff to complete a two-hour training session.",
+    "options": ["Despite", "While", "Unless", "Whether"],
+    "answer_index": 1,
+    "tested": "連接詞 vs 介系詞:While（對比）",
+    "explanation_zh": "空格後是完整子句，Despite 是介系詞，後面只能接名詞，不能接子句；語意是「優點 vs 缺點」的對比，所以選 (B) While。(C) Unless 表條件否定，語意不通；(D) Whether 表「是否」，不表對比。",
+    "domains": ["Healthcare"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_020",
+    "sentence": "Please make sure ____ badges are visible at all times while you are on the production floor.",
+    "options": ["yours", "your", "yourself", "you"],
+    "answer_index": 1,
+    "tested": "代名詞:所有格限定詞 vs 所有格代名詞",
+    "explanation_zh": "空格後直接接名詞 badges，需要所有格限定詞 your 修飾名詞，所以選 (B) your。(A) yours 是獨立所有格代名詞，後面不能再接名詞；(C) yourself 是反身代名詞；(D) you 是主格或受格，無法修飾 badges。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_021",
+    "sentence": "The auditors reviewed the vendor's invoices, but ____ found no discrepancies in the payment records.",
+    "options": ["they", "them", "their", "themselves"],
+    "answer_index": 0,
+    "tested": "代名詞:主格",
+    "explanation_zh": "空格位於 but 之後，要作句子主詞（後面直接接動詞 found），所以選 (A) they。(B) them 是受格；(C) their 是所有格，不能單獨作主詞；(D) themselves 是反身代名詞，不能作主詞。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_022",
+    "sentence": "The warehouse has ____ forklifts left, so we cannot handle the extra orders this week.",
+    "options": ["a little", "few", "a few", "little"],
+    "answer_index": 1,
+    "tested": "數量詞:few（否定，幾乎沒有）",
+    "explanation_zh": "forklifts 是可數名詞複數，後面的 so 子句說明「無法處理」，所以要表達否定的「很少」，選 (B) few。(A) a little 與 (D) little 只用於不可數名詞；(C) a few 是肯定的「有一些」，與無法處理的因果矛盾。",
+    "domains": ["Hardware_Mfg"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_023",
+    "sentence": "The new server design is far more ____ than the previous model, saving nearly 30 percent on power.",
+    "options": ["economy", "economize", "economically", "economical"],
+    "answer_index": 3,
+    "tested": "詞彙辨析:economical（省錢、省電的）",
+    "explanation_zh": "is 後面需要形容詞作主詞補語，more ... than 是比較結構，所以選 (D) economical（省資源的）。(A) economy 是名詞；(B) economize 是動詞；(C) economically 是副詞，都不能作補語。注意 economic 是「經濟的」，不等於省錢，是常見混淆。",
+    "domains": ["Software_Dev"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_024",
+    "sentence": "Our new software ____ the existing hardware perfectly, so no additional drivers are needed.",
+    "options": ["completes", "complements", "compliments", "comprises"],
+    "answer_index": 1,
+    "tested": "詞彙辨析:complement vs compliment",
+    "explanation_zh": "complement 是及物動詞，表示「與…互補、搭配良好」，語意符合，所以選 (B) complements。(C) compliments 是「稱讚」，語意不通，是最常見的拼字混淆；(A) completes 是「完成」；(D) comprises 是「包含」，都不符合。",
+    "domains": ["Software_Dev", "Hardware_Mfg"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_025",
+    "sentence": "The ____ investigator on the clinical trial must approve every change to the study protocol.",
+    "options": ["principal", "principle", "principled", "principally"],
+    "answer_index": 0,
+    "tested": "詞彙辨析:principal vs principle",
+    "explanation_zh": "空格前有冠詞 The，後面接名詞 investigator，所以空格要填形容詞修飾名詞。principal 作形容詞是「主要的」，principal investigator 是固定用法（主持研究的負責人），所以選 (A)。(B) principle 是名詞「原則」，不能修飾名詞；(C) principled 是「有原則的」；(D) principally 是副詞。",
+    "domains": ["Healthcare", "BioTech"],
+    "difficulty": 3
+  }
+]

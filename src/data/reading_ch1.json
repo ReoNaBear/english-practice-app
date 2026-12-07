@@ -1,0 +1,170 @@
+[
+  {
+    "id": "read_ch1_01",
+    "chapter": 1,
+    "title": "Quick Review Request",
+    "domains": [
+      "Software_Dev",
+      "TOEIC_Core"
+    ],
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "passages": [
+      {
+        "type": "chat",
+        "content_en": "Hey Mike, could you review my pull request before lunch? I already fixed the login bug, and all the unit tests are passing now. Let me know if you find any issues. Thanks a lot!",
+        "content_zh": "嘿 Mike，你能在午餐前幫我審查一下 pull request 嗎？我已經修好登入的 bug 了，而且所有單元測試現在都通過了。如果你發現任何問題，請告訴我。非常感謝！",
+        "grammar_highlights": [
+          {
+            "sentence": "I already fixed the login bug",
+            "structure": "[S: I] [Adv: already] [V: fixed] [O: the login bug]"
+          },
+          {
+            "sentence": "all the unit tests are passing now",
+            "structure": "[S: all the unit tests] [V: are passing] [Time: now]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "question_en": "What is the writer asking Mike to do?",
+        "options": [
+          "Fix the login bug",
+          "Review a pull request before lunch",
+          "Write more unit tests",
+          "Deploy the code to production"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文中第一句 could you review my pull request before lunch 請 Mike 在午餐前審查 pull request，對應選項 (B)。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "What is the current status of the unit tests?",
+        "options": [
+          "They are failing",
+          "They have not been written yet",
+          "They are all passing",
+          "Mike is reviewing them"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "文中 all the unit tests are passing now（所有單元測試現在都通過）對應選項 (C)，其他選項都與文意不符。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch1_02",
+    "chapter": 1,
+    "title": "Out of Office Notice",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "passages": [
+      {
+        "type": "message",
+        "content_en": "Hi everyone, I will be out of the office next Monday and Tuesday for a family event. Sarah has kindly agreed to cover my client calls. For urgent matters, please contact her directly. I will be back on Wednesday morning.",
+        "content_zh": "大家好，下週一和週二我要因家庭活動請假，不在辦公室。Sarah 很貼心地答應幫我接手客戶電話。如有緊急事務，請直接聯絡她。我週三早上就會回來。",
+        "grammar_highlights": [
+          {
+            "sentence": "Sarah has kindly agreed to cover my client calls",
+            "structure": "[S: Sarah] [V: has kindly agreed] [O: to cover my client calls]"
+          },
+          {
+            "sentence": "I will be back on Wednesday morning",
+            "structure": "[S: I] [V: will be back] [Time: on Wednesday morning]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "question_en": "Who will handle the writer's client calls?",
+        "options": [
+          "The writer's manager",
+          "Sarah",
+          "The IT department",
+          "A new intern"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文中 Sarah has kindly agreed to cover my client calls 表示由 Sarah 代為接聽客戶電話，對應選項 (B)。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "When will the writer return to the office?",
+        "options": [
+          "Monday morning",
+          "Tuesday afternoon",
+          "Next Friday",
+          "Wednesday morning"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "文中 I will be back on Wednesday morning 指出作者週三早上回來，對應選項 (D)。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch1_03",
+    "chapter": 1,
+    "title": "Scheduled Ticket System Maintenance",
+    "domains": [
+      "Software_Dev",
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "passages": [
+      {
+        "type": "notice",
+        "content_en": "Attention all users: the internal ticket system will be unavailable on Saturday from 2 AM to 6 AM for routine maintenance. Your open tickets will not be lost. Please save your work before the downtime begins.",
+        "content_zh": "所有使用者請注意：內部工單系統將於週六凌晨 2 點至 6 點進行例行維護，期間無法使用。您尚未結案的工單不會遺失。停機開始前，請先儲存您的工作內容。",
+        "grammar_highlights": [
+          {
+            "sentence": "the internal ticket system will be unavailable on Saturday from 2 AM to 6 AM",
+            "structure": "[S: the internal ticket system] [V: will be] [C: unavailable] [Time: on Saturday from 2 AM to 6 AM]"
+          },
+          {
+            "sentence": "Your open tickets will not be lost",
+            "structure": "[S: Your open tickets] [V: will not be lost]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "detail_scan",
+        "question_en": "When will the ticket system be unavailable?",
+        "options": [
+          "Friday night",
+          "Saturday from 2 AM to 6 AM",
+          "Sunday all day",
+          "Saturday after 6 PM"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "文中 on Saturday from 2 AM to 6 AM 指出工單系統於週六凌晨 2 點到 6 點無法使用，對應選項 (B)。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "What should users do before the downtime begins?",
+        "options": [
+          "Save their work",
+          "Delete old tickets",
+          "Restart their computers",
+          "Contact the IT manager"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文中 Please save your work before the downtime begins 要求使用者在停機前儲存工作，對應選項 (A)。"
+      }
+    ]
+  }
+]

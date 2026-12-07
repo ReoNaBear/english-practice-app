@@ -1,0 +1,680 @@
+[
+  {
+    "id": "vocab_0141",
+    "word": "inquiry",
+    "phonetic": "/ɪnˈkwaɪ.ə.ri/",
+    "part_of_speech": "noun",
+    "meaning_zh": "詢問；查詢",
+    "domains": ["TOEIC_Core"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "in (向內) + quir (尋求、詢問，源自拉丁 quaerere) + y (名詞字尾) → 向對方追問資訊即為「詢問、查詢」",
+    "toeic_secondary_meaning": "（正式）調查、審查，如 an inquiry into the accident（對該意外的調查）",
+    "paraphrases": ["query", "question", "request"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Thank you for your inquiry about our bulk pricing; I've attached the full catalog.",
+        "zh": "感謝您詢問我們的大量採購價格，我已附上完整產品目錄。"
+      },
+      "workplace_pro": {
+        "en": "I've forwarded the vendor's inquiry about lead times to procurement so they can answer today.",
+        "zh": "我已把供應商詢問交期的問題轉給採購部，請他們今天內回覆。"
+      },
+      "local_usage": {
+        "us_local": "Drop me a line if you have any questions about the quote.",
+        "uk_local": "Drop us a line if you've any queries about the quote.",
+        "slang_note_zh": "drop me a line（寫信給我）英美都用。差異在用字：美式多說 questions，英式較常說 queries；英式行政文件也常見 enquiry 拼法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0142",
+    "word": "itinerary",
+    "phonetic": "/aɪˈtɪn.ə.rer.i/",
+    "part_of_speech": "noun",
+    "meaning_zh": "行程表；旅程規劃",
+    "domains": ["TOEIC_Core"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "iter (路，源自拉丁文「旅程」) + ary (…的東西) → 沿著路線規劃好的安排即為「行程表」",
+    "paraphrases": ["travel plan", "schedule", "route"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please send me the final itinerary for the Singapore trip so I can book the hotel.",
+        "zh": "請把新加坡出差的最終行程表寄給我，我好去訂飯店。"
+      },
+      "workplace_pro": {
+        "en": "The client changed its itinerary at the last minute, so we need to rebook both flights.",
+        "zh": "客戶臨時更改行程，我們得重新訂兩班機票。"
+      },
+      "local_usage": {
+        "us_local": "Could you send me the itinerary before Monday so I can block my calendar?",
+        "uk_local": "Could you send me the itinerary before Monday so I can check my diary?",
+        "slang_note_zh": "美式多說 block my calendar（在行事曆上先佔時段）；英式常用 diary 指行事曆、日程，check my diary 是很自然的英式說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0143",
+    "word": "inspection",
+    "phonetic": "/ɪnˈspek.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "檢查；檢驗；巡視",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "in (向內) + spect (看) + ion (名詞字尾) → 仔細看進去檢驗即為「檢查、檢驗」",
+    "paraphrases": ["examination", "check", "testing"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The city inspection of the new office building is scheduled for next Tuesday.",
+        "zh": "新辦公大樓的市政府檢查排定在下週二進行。"
+      },
+      "workplace_pro": {
+        "en": "Incoming inspection flagged three cracked housings, so we're holding the whole lot.",
+        "zh": "進料檢驗發現三個外殼有裂痕，所以整批先扣留。"
+      },
+      "local_usage": {
+        "us_local": "Our line passed the inspection with flying colors, so we're good to go.",
+        "uk_local": "The line got a clean bill of health from the inspector, so we're good to go.",
+        "slang_note_zh": "with flying colors（非常順利地通過）偏美式口語；clean bill of health（健康證明、通過檢查）英式新聞與工程報告較常見。屬用語偏好差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0144",
+    "word": "maintenance",
+    "phonetic": "/ˈmeɪn.tən.əns/",
+    "part_of_speech": "noun",
+    "meaning_zh": "維護；保養；維修",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "manu (手，源自拉丁文) + ten/tain (握住、保持) + ance (名詞字尾) → 用手持續照顧設備運作即為「維護、保養」",
+    "paraphrases": ["upkeep", "servicing", "repair"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Routine maintenance on the elevators will take place this Saturday from 8 a.m. to noon.",
+        "zh": "電梯例行維護將於本週六上午八點至中午進行。"
+      },
+      "workplace_pro": {
+        "en": "Preventive maintenance on the SMT line cut unplanned downtime by nearly a fifth last quarter.",
+        "zh": "SMT 產線的預防性維護讓上季非計畫停機時間減少了近兩成。"
+      },
+      "local_usage": {
+        "us_local": "Call the super and tell him the heater's still busted.",
+        "uk_local": "Ring the caretaker, he'll sort the boiler out.",
+        "slang_note_zh": "super 是美式對大樓管理員或維修負責人的口語稱呼；英式公寓常說 caretaker。兩者都是生活用語，正式報告仍用 maintenance team。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0145",
+    "word": "gauge",
+    "phonetic": "/ɡeɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "量規；量具；儀表",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "無可靠字根拆解；記憶聯想：想像工程師拿 gauge（量規）量零件尺寸，合格才放行，即為「量具、規格測量」",
+    "toeic_secondary_meaning": "動詞：估計、評估，如 gauge customer interest（評估客戶興趣）",
+    "paraphrases": ["meter", "measure", "caliper"],
+    "contexts": {
+      "toeic_business": {
+        "en": "We need a better gauge of customer interest before we commit to the budget.",
+        "zh": "在投入預算之前，我們需要更準確地掌握客戶的興趣。"
+      },
+      "workplace_pro": {
+        "en": "Use a go/no-go gauge to check the bore diameter before the part goes to assembly.",
+        "zh": "零件進入組裝前，請用通止規檢查孔徑。"
+      },
+      "local_usage": {
+        "us_local": "Can you get a gauge on whether the client's still interested?",
+        "uk_local": "Can you sound out the client on whether they're still keen?",
+        "slang_note_zh": "get a gauge on（摸個底、估一下）是美式口語；英式較常說 sound out（試探）與 keen（有興趣）。屬用語習慣差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0146",
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊr.əns/",
+    "part_of_speech": "noun",
+    "meaning_zh": "保險；保險費；保險範圍",
+    "domains": ["Healthcare"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "in (使) + sure (確定、安心) + ance (名詞字尾) → 事先讓人安心、損失有人承擔即為「保險」",
+    "paraphrases": ["coverage", "policy", "protection"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our company-sponsored health insurance now covers dental care for all full-time staff.",
+        "zh": "公司提供的團體健康保險現在涵蓋所有全職員工的牙科治療。"
+      },
+      "workplace_pro": {
+        "en": "The insurer needs prior authorization before we can schedule the MRI.",
+        "zh": "排定核磁共振前，保險公司需要事前授權。"
+      },
+      "local_usage": {
+        "us_local": "Check whether your insurance covers out-of-network visits before you book.",
+        "uk_local": "Check whether your cover includes private treatment before you book.",
+        "slang_note_zh": "美式多說 insurance、out-of-network（非合約醫療院所）；英式較常說 cover（保障範圍）與 private treatment（私人醫療）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0147",
+    "word": "motherboard",
+    "phonetic": "/ˈmʌð.ər.bɔːrd/",
+    "part_of_speech": "noun",
+    "meaning_zh": "主機板",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "mother (母) + board (板子) → 其他電路板所依附的主要電路板即為「主機板」",
+    "paraphrases": ["mainboard", "system board"],
+    "contexts": {
+      "toeic_business": {
+        "en": "We're sourcing a second motherboard supplier to reduce our dependence on one vendor.",
+        "zh": "我們正在尋找第二家主機板供應商，以降低對單一廠商的依賴。"
+      },
+      "workplace_pro": {
+        "en": "Two motherboards failed burn-in testing, so we've quarantined the batch for root-cause analysis.",
+        "zh": "有兩片主機板未通過老化測試，我們已隔離該批次進行根本原因分析。"
+      },
+      "local_usage": {
+        "us_local": "If the board's fried, we'll just swap out the motherboard.",
+        "uk_local": "If the board's knackered, we'll just bin it and fit a new one.",
+        "slang_note_zh": "fried（燒壞）在美式電子圈較常見；英式 knackered（壞掉、報廢）、bin it（丟掉）、fit（安裝）則是英式日常用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0148",
+    "word": "machining",
+    "phonetic": "/məˈʃiː.nɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "機械加工；切削加工",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "machine (機器) + ing (動作名詞字尾) → 用機器切削成形即為「機械加工」",
+    "paraphrases": ["fabrication", "metalworking", "milling"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our new contract covers precision machining and final assembly for the Taiwanese client.",
+        "zh": "我們的新合約涵蓋為這家台灣客戶進行精密機械加工與最終組裝。"
+      },
+      "workplace_pro": {
+        "en": "CNC machining tolerances drifted after the coolant change, so we recalibrated the spindle.",
+        "zh": "更換冷卻液後，CNC 加工公差出現偏移，所以我們重新校正了主軸。"
+      },
+      "local_usage": {
+        "us_local": "The shop floor's been running machining jobs non-stop, and the guys are wiped.",
+        "uk_local": "The shop floor's been run ragged with machining jobs, and the lads are knackered.",
+        "slang_note_zh": "wiped（累壞了）是美式口語；run ragged（被操到筋疲力盡）與 lads（小夥子們）、knackered 則偏英式日常用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0149",
+    "word": "jig",
+    "phonetic": "/dʒɪɡ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "治具；夾具（用於定位與加工）",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "無可靠字根拆解；記憶聯想：jig 把工件卡在正確位置，讓每次加工都一致，即為「治具、定位夾具」",
+    "paraphrases": ["fixture", "clamp", "template"],
+    "contexts": {
+      "toeic_business": {
+        "en": "We'll order two new jigs so the second shift can keep running the same parts.",
+        "zh": "我們會再訂兩套治具，讓第二班也能加工同樣的零件。"
+      },
+      "workplace_pro": {
+        "en": "The welding jig was misaligned, so every bracket came out a few millimeters off.",
+        "zh": "焊接治具位置偏移，導致每個支架都偏了幾毫米。"
+      },
+      "local_usage": {
+        "us_local": "We're tooling up for the new run, so the line will be down until Friday.",
+        "uk_local": "We're kitting out the line for the new run, so it'll be down till Friday.",
+        "slang_note_zh": "tooling up（準備治具與工模）在美式製造業很常見；英式較常說 kitting out（配備齊全），兩者都指換線前的準備。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0150",
+    "word": "intrusion",
+    "phonetic": "/ɪnˈtruː.ʒən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "入侵；闖入",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "in (向內) + trud/trus (推、擠，源自拉丁 trudere) + ion (名詞字尾) → 硬擠進來即為「入侵、闖入」",
+    "paraphrases": ["breach", "infiltration", "attack"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The security team reported an intrusion on the sales server last Friday.",
+        "zh": "資安團隊回報上週五銷售伺服器遭到入侵。"
+      },
+      "workplace_pro": {
+        "en": "The IDS flagged an unusual login pattern, so we'll treat it as a possible intrusion until proven otherwise.",
+        "zh": "入侵偵測系統標記出異常登入模式，在證實之前，我們先當作可能遭入侵來處理。"
+      },
+      "local_usage": {
+        "us_local": "Get the SOC on it ASAP, we might have someone inside the network.",
+        "uk_local": "Get the SOC onto it straight away, we might have someone inside the network.",
+        "slang_note_zh": "ASAP 是美式職場常用縮寫；英式較常說 straight away 或 at once。SOC（資安營運中心）兩地都用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0151",
+    "word": "hash",
+    "phonetic": "/hæʃ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "雜湊值；雜湊演算法的輸出",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自法文 hacher（切碎）→ 把資料切碎、打散重組成固定長度的數值即為「雜湊值」",
+    "paraphrases": ["digest", "checksum", "fingerprint"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Before we accept the revised contract, please check that the file hash matches the version we approved.",
+        "zh": "在接受修訂後的合約前，請先確認檔案的雜湊值與我們核准的版本相符。"
+      },
+      "workplace_pro": {
+        "en": "Our CI job now stores a SHA-256 hash for every release artifact so customers can verify downloads.",
+        "zh": "我們的 CI 流程現在會為每個發佈產物存放 SHA-256 雜湊值，讓客戶可以驗證下載的檔案。"
+      },
+      "local_usage": {
+        "us_local": "Hit the pound sign, then enter the code.",
+        "uk_local": "Press the hash key, then enter the code.",
+        "slang_note_zh": "美式把 # 叫 pound sign，英式則叫 hash（hash key 即 # 鍵）。資安語境的「雜湊」兩地用法一致，不要混用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0152",
+    "word": "genomics",
+    "phonetic": "/dʒiːˈnɒm.ɪks/",
+    "part_of_speech": "noun",
+    "meaning_zh": "基因體學",
+    "domains": ["BioTech"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "gen(e) (基因) + -om(e) (整體、全部，源自 genome) + -ics (學科字尾) → 研究整套基因組的學問即為「基因體學」",
+    "paraphrases": ["genetics", "genetic analysis"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our genomics division has just secured a three-year research grant from the government.",
+        "zh": "我們的基因體學部門剛取得政府為期三年的研究補助。"
+      },
+      "workplace_pro": {
+        "en": "The genomics team needs a high-depth sequencing run before the sample batch expires.",
+        "zh": "基因體學團隊需要在樣本批次過期前完成高深度定序。"
+      },
+      "local_usage": {
+        "us_local": "Their genomics lab got a big funding round, so they're hiring like crazy.",
+        "uk_local": "Their genomics lab's had a big funding injection, so they're recruiting like mad.",
+        "slang_note_zh": "like crazy 是美式口語，like mad 是英式口語；英式較常說 recruiting（招募）。funding round 與 funding injection 兩地都可見，前者較偏創投用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0153",
+    "word": "histology",
+    "phonetic": "/hɪˈstɒl.ə.dʒi/",
+    "part_of_speech": "noun",
+    "meaning_zh": "組織學；組織切片分析",
+    "domains": ["BioTech"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "histo (組織，源自希臘文 histos) + logy (學問) → 研究組織結構的學問即為「組織學」",
+    "paraphrases": ["tissue analysis", "microscopy"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please allow five business days for the histology results from the outside lab.",
+        "zh": "外部實驗室的組織學結果需要五個工作天，請預留時間。"
+      },
+      "workplace_pro": {
+        "en": "Our histology team flagged inflammation in the liver sections, so we're re-staining the slides.",
+        "zh": "組織學團隊在肝臟切片中發現發炎跡象，因此我們重新染色這批玻片。"
+      },
+      "local_usage": {
+        "us_local": "The pathology report came back, and the lab says it's nothing to worry about.",
+        "uk_local": "The path report's come back, and the lab's given the all-clear.",
+        "slang_note_zh": "path 是 pathology 的口語縮寫，英國醫院與 NHS 相關場合很常見；美式醫療較常說全名 pathology 或 lab。given the all-clear 則是英式較常用的說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0154",
+    "word": "middleware",
+    "phonetic": "/ˈmɪd.əl.wer/",
+    "part_of_speech": "noun",
+    "meaning_zh": "中介軟體；中介層",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "middle (中間) + ware (軟體、製品，源自 software 的 ware) → 夾在應用程式與底層系統之間的軟體即為「中介軟體」",
+    "paraphrases": ["integration layer", "connector"],
+    "contexts": {
+      "toeic_business": {
+        "en": "We're paying extra for the middleware license, so let's confirm the renewal terms first.",
+        "zh": "中介軟體的授權費另外收費，我們先確認續約條款。"
+      },
+      "workplace_pro": {
+        "en": "The message queue middleware dropped packets during peak hours, so we added retries and dead-letter handling.",
+        "zh": "尖峰時段時，訊息佇列中介軟體遺失了封包，所以我們加入了重試與死信處理機制。"
+      },
+      "local_usage": {
+        "us_local": "It's basically duct tape between the two systems, but it works.",
+        "uk_local": "It's basically a bodge between the two systems, but it works.",
+        "slang_note_zh": "duct tape（用膠帶臨時拼湊）是美式技術圈常見的比喻；英式較常說 bodge（粗糙的臨時修補），gaffer tape 則是英式的布基膠帶。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0155",
+    "word": "interface",
+    "phonetic": "/ˈɪn.tə.feɪs/",
+    "part_of_speech": "noun",
+    "meaning_zh": "介面；接口；交接面",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "inter (之間) + face (表面，源自拉丁 facies) → 兩個系統之間的交接面即為「介面」",
+    "toeic_secondary_meaning": "動詞：與…介接、對接，如 interface with the client's team（與客戶團隊對接）",
+    "paraphrases": ["connection", "link", "gateway"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The new user interface is easier for the sales team to use during client visits.",
+        "zh": "新的使用者介面讓業務團隊在拜訪客戶時更容易操作。"
+      },
+      "workplace_pro": {
+        "en": "The API contract defines the interface between the mobile app and the payment service.",
+        "zh": "API 合約定義了行動應用程式與付款服務之間的介面。"
+      },
+      "local_usage": {
+        "us_local": "Can you hook the new UI up to the backend before Friday?",
+        "uk_local": "Can you get the new UI plugged into the backend before Friday?",
+        "slang_note_zh": "hook up 偏美式口語，plug into 英式也常用，兩者都是非正式說法，差異主要在用字習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0156",
+    "word": "identity",
+    "phonetic": "/aɪˈden.tə.ti/",
+    "part_of_speech": "noun",
+    "meaning_zh": "身分；身分認證",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "ident (同一，源自拉丁 idem「相同的」) + ity (名詞字尾) → 與他人「同一」、可被辨認的狀態即為「身分」",
+    "paraphrases": ["identification", "profile", "ID"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please bring a valid photo identity card when you pick up your badge at reception.",
+        "zh": "到櫃檯領取識別證時，請攜帶有效的附照片身分證件。"
+      },
+      "workplace_pro": {
+        "en": "Enable multi-factor authentication so that a stolen password alone can't establish a user's identity.",
+        "zh": "啟用多因素驗證，讓單靠被竊的密碼無法冒用使用者身分。"
+      },
+      "local_usage": {
+        "us_local": "Got your ID handy? They'll ask for it at the gate.",
+        "uk_local": "Have you got some ID on you? They'll ask at the gate.",
+        "slang_note_zh": "美式常說 Got your ID handy?（證件帶著嗎？）；英式較常說 ID on you 或 proof of ID。identity card 通常指實體身分證件。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0157",
+    "word": "honeypot",
+    "phonetic": "/ˈhʌn.i.pɑːt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "蜜罐（誘捕攻擊者的假系統）",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "honey (蜂蜜、甜頭) + pot (罐子) → 用甜頭引誘攻擊者上鉤，即為「蜜罐、誘捕型假系統」",
+    "paraphrases": ["decoy system", "trap server"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The security vendor offered a honeypot service, but we decided the cost was too high for now.",
+        "zh": "資安廠商提供蜜罐服務，但我們認為目前成本太高，決定暫不採用。"
+      },
+      "workplace_pro": {
+        "en": "We deployed a honeypot in the DMZ to log scans and collect attacker techniques for the SOC.",
+        "zh": "我們在 DMZ 部署了一個蜜罐，記錄掃描行為並為資安營運中心收集攻擊手法。"
+      },
+      "local_usage": {
+        "us_local": "The SOC set up a honeypot, and it caught the scanner within an hour.",
+        "uk_local": "The SOC put a honeypot in place, and it caught the scanner within an hour.",
+        "slang_note_zh": "兩地在資安語境中都用 honeypot，屬標準術語。set up 與 put in place 的差異只是用字習慣，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0158",
+    "word": "immunotherapy",
+    "phonetic": "/ˌɪm.jə.noʊˈθer.ə.pi/",
+    "part_of_speech": "noun",
+    "meaning_zh": "免疫療法",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "immun(e) (免疫的，源自拉丁 immunis「豁免」) + o + therapy (治療，源自希臘 therapeia「照料」) → 借助免疫系統來治療即為「免疫療法」",
+    "paraphrases": ["immune therapy", "biological therapy"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The biotech firm signed a licensing deal for its immunotherapy candidate with a major pharmaceutical company.",
+        "zh": "這家生技公司已與大型製藥商簽訂其免疫療法候選藥物的授權合約。"
+      },
+      "workplace_pro": {
+        "en": "The immunotherapy trial's interim data look promising, but we still need a larger cohort to confirm it.",
+        "zh": "免疫療法試驗的期中數據看起來不錯，但仍需要更大的受試族群來證實。"
+      },
+      "local_usage": {
+        "us_local": "It's not covered by most insurance plans yet, so patients pay out of pocket.",
+        "uk_local": "It's not on the NHS yet, so patients have to pay privately for it.",
+        "slang_note_zh": "美式多說 covered by insurance、out of pocket（自付）；英式較常說 on the NHS（納入國民保健體系）與 pay privately（自費私人治療）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0159",
+    "word": "hybridization",
+    "phonetic": "/ˌhaɪ.brɪ.daɪˈzeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "雜交；核酸雜交；融合",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "hybrid (混種，源自拉丁 hybrida) + iz(e) (使…化) + ation (名詞字尾) → 使不同來源的基因或核酸股鏈結合的過程即為「雜交」",
+    "paraphrases": ["crossbreeding", "annealing"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The hybridization of our two product lines gave us a cheaper model that sells well.",
+        "zh": "我們兩條產品線的融合，推出了一款成本較低、銷售良好的新機型。"
+      },
+      "workplace_pro": {
+        "en": "Fluorescence in situ hybridization confirmed the chromosomal deletion in all three patient samples.",
+        "zh": "螢光原位雜交（FISH）在三份患者檢體中都證實了染色體缺失。"
+      },
+      "local_usage": {
+        "us_local": "Let's run a FISH on the sample, and we'll know by Wednesday.",
+        "uk_local": "Let's do the FISH on the sample, and we'll know by Wednesday.",
+        "slang_note_zh": "美式實驗室常說 run（跑一組實驗），英式較常說 do；hybridisation 在英式拼法中多用 -is- 字母組合。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0160",
+    "word": "metabolism",
+    "phonetic": "/məˈtæb.ə.lɪz.əm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "新陳代謝；代謝",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "meta (改變，源自希臘文) + bol (投擲、分解，源自希臘 ballein) + ism (過程字尾) → 把物質分解、轉換的過程即為「代謝」",
+    "paraphrases": ["metabolic activity", "biochemical processing"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The regulator asked for more data on how the drug is absorbed and metabolized before approval.",
+        "zh": "主管機關在核准前要求提供更多藥物吸收與代謝的數據。"
+      },
+      "workplace_pro": {
+        "en": "The metabolism assay shows the compound breaks down too fast in liver microsomes.",
+        "zh": "代謝試驗顯示，這個化合物在肝微粒體中分解得太快。"
+      },
+      "local_usage": {
+        "us_local": "I've got a fast metabolism, so I can eat anything and not gain weight.",
+        "uk_local": "I've got a fast metabolism, so I can eat what I like and not put weight on.",
+        "slang_note_zh": "美式多說 gain weight，英式常說 put weight on（長肉、變胖）。metabolism 在兩地都是日常用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0161",
+    "word": "inhaler",
+    "phonetic": "/ɪnˈhel.ər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "吸入器",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "in (向內) + hal (呼吸，源自拉丁 halare) + er (器具字尾) → 讓人吸入藥物的器具即為「吸入器」",
+    "paraphrases": ["breathing device", "puffer"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please keep an inhaler in the first-aid kit for employees with asthma.",
+        "zh": "請在急救箱中放一個吸入器，供有氣喘的員工使用。"
+      },
+      "workplace_pro": {
+        "en": "The nurse asked him to bring his inhaler to the safety briefing in case of an asthma flare.",
+        "zh": "護理師請他把吸入器帶到安全講習，以防氣喘發作。"
+      },
+      "local_usage": {
+        "us_local": "Grab my rescue inhaler, I'm wheezing.",
+        "uk_local": "Grab my reliever inhaler, I'm wheezing.",
+        "slang_note_zh": "美式常說 rescue inhaler（急救型吸入器）；英國 NHS 與藥局多說 reliever inhaler。puffer 是英式口語，指吸入器。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0162",
+    "word": "mammogram",
+    "phonetic": "/ˈmæm.ə.ɡræm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "乳房 X 光攝影；乳房攝影檢查",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "mamma (乳房，源自拉丁文) + gram (影像、記錄，源自希臘 gramma) → 乳房的影像記錄即為「乳房攝影」",
+    "paraphrases": ["breast X-ray", "breast scan"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our corporate wellness program now reimburses one mammogram per year for eligible employees.",
+        "zh": "公司的員工健康計畫現在為符合資格的員工，每年補助一次乳房攝影檢查費用。"
+      },
+      "workplace_pro": {
+        "en": "The clinic asked her to come back in six months for a follow-up mammogram.",
+        "zh": "診所請她六個月後回診，進行追蹤的乳房攝影檢查。"
+      },
+      "local_usage": {
+        "us_local": "Did you get your mammo done this year?",
+        "uk_local": "Have you been for your breast screening yet?",
+        "slang_note_zh": "美式口語常縮寫為 mammo；英式較少用 mammo，多說 breast screening（乳房篩檢計畫）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0163",
+    "word": "hypoglycemia",
+    "phonetic": "/ˌhaɪ.poʊ.ɡlaɪˈsiː.mi.ə/",
+    "part_of_speech": "noun",
+    "meaning_zh": "低血糖",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "hypo (低於，源自希臘文) + glyc (甜、糖，源自希臘 glykys) + emia (血液中的狀態，源自希臘 haima「血」) → 血糖低於正常即為「低血糖」",
+    "paraphrases": ["low blood sugar", "hypo"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please remind the team to bring snacks on the hike in case anyone experiences hypoglycemia.",
+        "zh": "請提醒團隊健行時帶點零食，以防有人出現低血糖。"
+      },
+      "workplace_pro": {
+        "en": "The nurse checked his glucose and treated the hypoglycemia with juice before he collapsed.",
+        "zh": "護理師測了他的血糖，並在他昏倒前先用果汁處理低血糖。"
+      },
+      "local_usage": {
+        "us_local": "I'm shaky and sweating, I think my blood sugar's crashing, grab me some juice.",
+        "uk_local": "I'm all shaky and sweaty, I think I'm having a hypo, grab me some juice.",
+        "slang_note_zh": "美式較常說 blood sugar crashing（血糖暴跌）；英式糖尿病患者日常口語常說 hypo，指一次低血糖發作。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0164",
+    "word": "immunization",
+    "phonetic": "/ˌɪm.jə.naɪˈzeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "免疫接種；預防接種",
+    "domains": ["Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "immun(e) (免疫，源自拉丁 immunis) + iz(e) (使…化) + ation (名詞字尾) → 使身體獲得免疫力的過程即為「免疫接種」",
+    "paraphrases": ["vaccination", "inoculation"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Proof of immunization is required for all employees traveling to the Southeast Asian site.",
+        "zh": "所有前往東南亞廠區的員工都須提供免疫接種證明。"
+      },
+      "workplace_pro": {
+        "en": "The plant's safety officer confirmed that everyone on the night shift has up-to-date immunization records.",
+        "zh": "廠區安全主管確認夜班人員的免疫接種紀錄都已更新。"
+      },
+      "local_usage": {
+        "us_local": "Can you send me his shot records? The daycare wants them by Friday.",
+        "uk_local": "Have you got his red book? The nursery wants to see his jabs.",
+        "slang_note_zh": "美式常說 shot records（疫苗紀錄）；英式寶寶的健康手冊稱 red book，打針則常說 jabs。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0165",
+    "word": "idempotent",
+    "phonetic": "/ˌaɪ.dəmˈpoʊ.tənt/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "冪等的（重複執行結果不變）",
+    "domains": ["Software_Dev"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "idem (同樣的，源自拉丁文「相同」) + potent (有效力的，源自拉丁 potens) → 重複執行仍產生同樣效力與結果即為「冪等」",
+    "paraphrases": ["repeatable", "consistent"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The billing system must be idempotent, so a retry never charges a customer twice.",
+        "zh": "帳務系統必須具備冪等性，確保重試時不會對客戶重複扣款。"
+      },
+      "workplace_pro": {
+        "en": "Make the webhook handler idempotent, because the payment provider may deliver the same event twice.",
+        "zh": "請讓 webhook 處理程式具備冪等性，因為付款服務商可能會重複送出同一事件。"
+      },
+      "local_usage": {
+        "us_local": "Put it in the sprint, and make sure the job is idempotent so we don't double-bill.",
+        "uk_local": "Pop it on the sprint board, and make sure the job's idempotent so we don't double-charge anyone.",
+        "slang_note_zh": "put it in the sprint（排進衝刺）是美式常用說法；英式常說 pop it on the board（放到看板上），double-charge 也比 double-bill 常見。"
+      }
+    }
+  }
+]

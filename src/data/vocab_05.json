@@ -1,0 +1,509 @@
+[
+  {
+    "id": "vocab_0101",
+    "word": "password",
+    "phonetic": "/ˈpæsˌwɝd/",
+    "part_of_speech": "noun",
+    "meaning_zh": "密碼",
+    "domains": [
+      "Cyber_CS",
+      "TOEIC_Core"
+    ],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "pass (通過) + word (字、口令) → 進入系統時要說出的那個字，即「密碼」",
+    "paraphrases": [
+      "passcode",
+      "passphrase",
+      "access code"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please change your password before you log in to the new expense system.",
+        "zh": "登入新的報帳系統前，請先更換您的密碼。"
+      },
+      "workplace_pro": {
+        "en": "After the vendor audit flagged weak credentials, operations required everyone to rotate their passwords this week.",
+        "zh": "廠商稽核指出部分帳號憑證過弱後，維運團隊要求所有人本週都要更換密碼。"
+      },
+      "local_usage": {
+        "us_local": "Forgot my password again? Just ping IT and they'll reset it for you.",
+        "uk_local": "I've locked myself out again, so I'll ring the helpdesk to get it sorted.",
+        "slang_note_zh": "美式科技圈常說 ping IT（傳訊息請 IT 處理），英式較常說 ring the helpdesk（打電話給服務台）和 get it sorted（處理好）。兩地都聽得懂，屬用字習慣，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0102",
+    "word": "backup",
+    "phonetic": "/ˈbækˌʌp/",
+    "part_of_speech": "noun",
+    "meaning_zh": "備份；後備",
+    "domains": [
+      "Software_Dev",
+      "Cyber_CS"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "back (後方、後備) + up (完整、保存) → 事先存好一份後備的資料",
+    "paraphrases": [
+      "duplicate",
+      "spare",
+      "fallback"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please keep a backup copy of the signed contract in case the original gets lost.",
+        "zh": "請保留一份簽署合約的備份，以防原本的文件遺失。"
+      },
+      "workplace_pro": {
+        "en": "We run a full database backup every night at 2 a.m., so we can roll back if the migration fails.",
+        "zh": "我們每晚凌晨兩點執行完整資料庫備份，如果遷移失敗就能回滾。"
+      },
+      "local_usage": {
+        "us_local": "Did we take a backup before we push this to prod?",
+        "uk_local": "Have we taken a backup before we go live with this?",
+        "slang_note_zh": "prod（production，正式環境）是美式工程師的縮寫，push to prod 非常普遍；英式團隊也聽得懂，但更常說 go live（正式上線）。差異偏向用字習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0103",
+    "word": "outage",
+    "phonetic": "/ˈaʊt.ɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "停機；服務中斷",
+    "domains": [
+      "Software_Dev",
+      "Cyber_CS"
+    ],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "out (向外、離開) + age (名詞字尾) → 電力或服務「向外斷掉」，即停機",
+    "paraphrases": [
+      "downtime",
+      "interruption",
+      "blackout"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "A power outage in our building lasted about two hours, so the team worked from home.",
+        "zh": "大樓停電約兩小時，團隊因此改在家工作。"
+      },
+      "workplace_pro": {
+        "en": "A regional outage at our cloud provider took the login service down for about 40 minutes.",
+        "zh": "雲端供應商的區域性故障，讓登入服務停擺約 40 分鐘。"
+      },
+      "local_usage": {
+        "us_local": "Looks like we're down again. Is anyone else seeing errors?",
+        "uk_local": "Looks like we've had a blip. Is anyone else getting errors?",
+        "slang_note_zh": "blip 指短暫、不嚴重的小故障，英式常用來輕描淡寫；美式工程師多直接說 we're down（系統掛了）。兩者都自然，但語氣輕重不同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0104",
+    "word": "vulnerability",
+    "phonetic": "/ˌvʌl.nɚ.əˈbɪl.ə.ti/",
+    "part_of_speech": "noun",
+    "meaning_zh": "漏洞；弱點",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "vulner (傷害，源自拉丁文 vulnus 傷口) + able (能…的) + ity (名詞字尾) → 容易被傷害的狀態，即「弱點、漏洞」",
+    "paraphrases": [
+      "weakness",
+      "security flaw",
+      "loophole"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The audit report identified several vulnerabilities in our office network that need urgent attention.",
+        "zh": "稽核報告指出辦公室網路有幾處漏洞需要立即處理。"
+      },
+      "workplace_pro": {
+        "en": "The security team found a vulnerability in an open-source login library we depend on, so we need to patch it this week.",
+        "zh": "資安團隊發現我們依賴的一個開源登入套件有漏洞，因此本週要完成修補。"
+      },
+      "local_usage": {
+        "us_local": "Heads up, there's a nasty vuln in the login library, so we need to patch it ASAP.",
+        "uk_local": "Heads up, there's a serious security hole in the login library, so we need to patch it as soon as possible.",
+        "slang_note_zh": "vuln 是資安圈常見的縮寫，美式工程師說得很自然；英式同事較常用 security hole，ASAP 在美式職場也比較普遍。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0105",
+    "word": "phishing",
+    "phonetic": "/ˈfɪʃ.ɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "網路釣魚（以假信件或假網站騙取帳密）",
+    "domains": [
+      "Cyber_CS",
+      "TOEIC_Core"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自 fishing（釣魚）：以假餌引誘目標上鉤。拼寫用 ph 一般認為受駭客俚語 phreaking 影響",
+    "paraphrases": [
+      "scam",
+      "spoofing",
+      "fraud"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Never click on links in unexpected emails, because phishing is a common way hackers steal passwords.",
+        "zh": "不要點擊來路不明信件中的連結，因為網路釣魚是駭客竊取密碼的常見手法。"
+      },
+      "workplace_pro": {
+        "en": "IT flagged a phishing email that impersonated our payroll system, so please report it instead of replying.",
+        "zh": "IT 標記了一封冒充薪資系統的釣魚信，請直接通報而不要回覆。"
+      },
+      "local_usage": {
+        "us_local": "Got a weird invoice email? Don't click it. It's probably a phish.",
+        "uk_local": "Got a dodgy invoice email? Don't click it, it could be phishing.",
+        "slang_note_zh": "美式資安圈常把釣魚信直接叫 phish（名詞），口語非常普遍；英式較常用 dodgy（可疑、靠不住的）這類形容詞，再接 phishing email。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0106",
+    "word": "incident",
+    "phonetic": "/ˈɪn.sɪ.dənt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "事件；資安事件；系統故障事件",
+    "domains": [
+      "Cyber_CS",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "in (在…上) + cid (落下，源自拉丁文 cadere) + ent (名詞字尾) → 突然落在身上的事件",
+    "paraphrases": [
+      "event",
+      "occurrence",
+      "disruption"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The incident report must be submitted within 24 hours, so please include the timeline and the affected customers.",
+        "zh": "事件報告須於 24 小時內提交，請附上時間軸與受影響的客戶。"
+      },
+      "workplace_pro": {
+        "en": "We have a major incident on the checkout service, so everyone please join the call bridge now.",
+        "zh": "結帳服務發生重大事件，請大家立即加入緊急通話會議。"
+      },
+      "local_usage": {
+        "us_local": "We've got a Sev 1 on checkout, so it's all hands on deck.",
+        "uk_local": "We've got a major incident on checkout, so can everyone dial into the bridge?",
+        "slang_note_zh": "Sev 1（Severity 1，最高嚴重等級）是美式 SRE 與 DevOps 團隊的常用說法；英式團隊受 ITIL 框架影響，較常說 major incident。all hands on deck 兩地都用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0107",
+    "word": "authentication",
+    "phonetic": "/ɔːˌθen.tɪˈkeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "身分驗證；認證",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "authent (真實、權威，源自希臘文 authentes) + ic (形容詞) + ate (動詞字尾) + ion (名詞字尾) → 證明「你就是你」的過程，即「身分驗證」",
+    "paraphrases": [
+      "verification",
+      "validation",
+      "identification"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Authentication is required before you can access the shared drive, so please check your phone for the code.",
+        "zh": "存取共用雲端硬碟前需要完成身分驗證，請查看手機上的驗證碼。"
+      },
+      "workplace_pro": {
+        "en": "Please turn on multi-factor authentication for your account, because a password alone is no longer enough.",
+        "zh": "請為你的帳號開啟多因素驗證，因為只靠密碼已經不夠安全。"
+      },
+      "local_usage": {
+        "us_local": "Turn on MFA for your account so nobody can get in with just your password.",
+        "uk_local": "Make sure two-step verification is switched on, so nobody can get in with just your password.",
+        "slang_note_zh": "美式資安與 IT 文件多用 MFA（多因素驗證）或 2FA；英式服務介面與銀行常說 two-step verification（兩步驟驗證）。指的是同一件事，屬用字習慣差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0108",
+    "word": "patch",
+    "phonetic": "/pætʃ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "修補程式；修補（漏洞）",
+    "domains": [
+      "Cyber_CS",
+      "Software_Dev"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "源自中古英文 pacche（布片）：原指縫補在破洞上的補釘，引申為修補程式",
+    "paraphrases": [
+      "fix",
+      "update",
+      "hotfix"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The vendor has released a patch for the printer firmware, so please install it before Friday.",
+        "zh": "廠商已釋出印表機韌體的修補程式，請在週五前安裝。"
+      },
+      "workplace_pro": {
+        "en": "We'll push the security patch to production tonight during the maintenance window.",
+        "zh": "我們今晚會在維護時段把資安修補程式推上正式環境。"
+      },
+      "local_usage": {
+        "us_local": "We need to push the patch to prod tonight, so let's get the change ticket approved.",
+        "uk_local": "We need to roll out the patch tonight, so let's get the change request approved.",
+        "slang_note_zh": "push 與 prod 是美式工程師的口語說法；英式較常說 roll out，變更單也常叫 change request。兩地都能理解，屬用語習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0109",
+    "word": "escalation",
+    "phonetic": "/ˌes.kəˈleɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "升級處理（把問題交給更高層級）",
+    "domains": [
+      "Software_Dev",
+      "Cyber_CS"
+    ],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "es (向上，源自 ex) + scal (階梯，源自拉丁文 scala 梯子) + ate + ion → 沿著階梯往上送 → 升級處理",
+    "paraphrases": [
+      "referral",
+      "increase",
+      "intensification"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "If the customer is still unhappy, please send the complaint for escalation to the regional manager by Monday.",
+        "zh": "若客戶仍不滿意，請於週一前把客訴升級給區域經理處理。"
+      },
+      "workplace_pro": {
+        "en": "The ticket was escalated to tier 2 support after the first-line team couldn't reproduce the bug.",
+        "zh": "第一線團隊無法重現這個 bug 後，工單已升級給二線支援處理。"
+      },
+      "local_usage": {
+        "us_local": "I'm escalating this to tier 2, since we can't reproduce it on our end.",
+        "uk_local": "I'm passing this up to second line, since we can't reproduce it on our side.",
+        "slang_note_zh": "美式支援體系多用 tier 1、tier 2 分級；英式 IT 服務台較常說 first line、second line。escalate 本身在兩地都通用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0110",
+    "word": "zero-day",
+    "phonetic": "/ˈzɪr.oʊ.deɪ/",
+    "part_of_speech": "adjective",
+    "meaning_zh": "零日的（尚未公開或尚無修補程式的）",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "zero (零) + day (天) → 廠商「零天」可應對，即漏洞公開當天就遭攻擊、尚無修補時間",
+    "paraphrases": [
+      "unpatched",
+      "undisclosed",
+      "newly discovered"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The zero-day vulnerability was announced yesterday, so we are waiting for the vendor's update.",
+        "zh": "這個零日漏洞昨天才公布，所以我們正在等待廠商更新。"
+      },
+      "workplace_pro": {
+        "en": "We need a hotfix today, because a zero-day exploit is already circulating online.",
+        "zh": "今天就需要熱修補，因為零日攻擊程式已經在網路上流傳。"
+      },
+      "local_usage": {
+        "us_local": "We need a hotfix today, since there's a zero-day going around.",
+        "uk_local": "We need a hotfix today, there's a zero-day doing the rounds.",
+        "slang_note_zh": "doing the rounds（流傳開來）是英式常見的慣用語；美式較常說 going around 或 circulating。語意相同，差別在慣用說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0111",
+    "word": "exploit",
+    "phonetic": "/ɪkˈsplɔɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "利用（漏洞）進行攻擊；善加利用",
+    "domains": [
+      "Cyber_CS",
+      "Software_Dev"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "ex (出) + ploit（源自拉丁文 explicare 展開、完成）→ 原指完成的功績，引申為「利用」",
+    "paraphrases": [
+      "take advantage of",
+      "abuse",
+      "leverage"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Hackers can exploit weak passwords to gain access to confidential files.",
+        "zh": "駭客可能利用弱密碼取得機密檔案的存取權。"
+      },
+      "workplace_pro": {
+        "en": "Attackers are already exploiting a bug in the old API, so we need to patch it before the weekend.",
+        "zh": "攻擊者已經在利用舊版 API 的漏洞，所以我們要在週末前修補。"
+      },
+      "local_usage": {
+        "us_local": "Attackers are actively exploiting it, so we need to patch today.",
+        "uk_local": "It's being actively exploited, so the patch needs to go out today.",
+        "slang_note_zh": "美式工程師常直接以主動語態說 attackers are exploiting it；英式較常改用被動語態（it's being exploited）。句型習慣不同，語意相同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0112",
+    "word": "backdoor",
+    "phonetic": "/ˈbækˌdɔːr/",
+    "part_of_speech": "noun",
+    "meaning_zh": "後門（繞過正常驗證的隱藏入口）",
+    "domains": [
+      "Cyber_CS",
+      "Software_Dev"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "back (後面) + door (門) → 不走正門、從後面繞進去的隱藏入口",
+    "paraphrases": [
+      "trapdoor",
+      "back entrance",
+      "hidden entry"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The auditor discovered a backdoor that allowed unauthorized access to the old server.",
+        "zh": "稽核人員發現舊伺服器上有一個能讓未授權人員進入的後門。"
+      },
+      "workplace_pro": {
+        "en": "Someone left a backdoor in the legacy admin panel, so we are removing it this sprint.",
+        "zh": "有人在舊版管理後台留下了後門，所以我們這個 Sprint 會把它移除。"
+      },
+      "local_usage": {
+        "us_local": "Someone planted a backdoor in the legacy admin panel, so we need to kill it this sprint.",
+        "uk_local": "Someone's left a backdoor in the old admin panel, so it needs pulling out this sprint.",
+        "slang_note_zh": "美式工程對話常用 kill（停用、砍掉）某個功能或入口；英式較常說 pull out 或 get rid of。這是用字習慣差異，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0113",
+    "word": "privilege",
+    "phonetic": "/ˈprɪv.əl.ɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "權限；特權",
+    "domains": [
+      "Cyber_CS",
+      "TOEIC_Core"
+    ],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "privi (私人的，源自拉丁文 privus) + leg (法律，源自 lex) → 只為特定人訂立的法律，即「特權」",
+    "toeic_secondary_meaning": "（多益高頻）片語 It is a privilege to + 動詞原形 表示「很榮幸能…」（致詞、介紹人時常見），不是權限的意思",
+    "paraphrases": [
+      "right",
+      "entitlement",
+      "permission"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Only managers have the privilege to approve expense reports over five thousand dollars.",
+        "zh": "只有主管有權核准超過五千美元的報帳單。"
+      },
+      "workplace_pro": {
+        "en": "Please follow the least-privilege principle and remove admin rights from accounts that no longer need them.",
+        "zh": "請遵循最小權限原則，並移除已不需要管理員權限的帳號。"
+      },
+      "local_usage": {
+        "us_local": "Let's pull his admin rights until the access review wraps up.",
+        "uk_local": "Let's take away his admin rights until the access review's finished.",
+        "slang_note_zh": "wrap up（收尾）在美式職場更常見，英式較常用 finished 或 done。語意相同，差異偏口語習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0114",
+    "word": "containment",
+    "phonetic": "/kənˈteɪn.mənt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "遏止；控制（將事件影響範圍限制住）",
+    "domains": [
+      "Cyber_CS",
+      "Software_Dev"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "con (一起) + tain (握住，源自拉丁文 tenere) + ment (名詞字尾) → 把範圍握在一起、限制住 → 遏止",
+    "paraphrases": [
+      "control",
+      "restraint",
+      "isolation"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "The company took immediate action to contain the damage after the data leak was discovered.",
+        "zh": "發現資料外洩後，公司立即採取行動控制損害範圍。"
+      },
+      "workplace_pro": {
+        "en": "First, isolate the infected hosts to achieve containment before we start the forensic analysis.",
+        "zh": "在開始鑑識分析之前，先隔離受感染主機以遏止事件擴散。"
+      },
+      "local_usage": {
+        "us_local": "Let's isolate the affected hosts first, so we keep the blast radius small.",
+        "uk_local": "First we need to limit the damage by isolating the affected hosts.",
+        "slang_note_zh": "blast radius（影響範圍）是美式工程與 SRE 圈常用的比喻；英式團隊較直接說 limit the damage（限制損害）。語意相同，用語習慣不同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0115",
+    "word": "reconnaissance",
+    "phonetic": "/rɪˈkɑː.nɪ.səns/",
+    "part_of_speech": "noun",
+    "meaning_zh": "偵察；情蒐（攻擊前收集目標資訊）",
+    "domains": [
+      "Cyber_CS"
+    ],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "re (再) + connais (認識，源自拉丁文 cognoscere) + sance (名詞字尾) → 再次摸清對方底細 → 偵察、情蒐",
+    "paraphrases": [
+      "scouting",
+      "surveying",
+      "information gathering"
+    ],
+    "contexts": {
+      "toeic_business": {
+        "en": "Reconnaissance of the company website is often the first step in a cyberattack.",
+        "zh": "偵察公司網站通常是網路攻擊的第一步。"
+      },
+      "workplace_pro": {
+        "en": "The red team spent two days on reconnaissance before attempting the penetration test.",
+        "zh": "紅隊在嘗試滲透測試前，花了兩天進行情蒐。"
+      },
+      "local_usage": {
+        "us_local": "The red team did some recon on our subdomains before the actual test.",
+        "uk_local": "The red team did a bit of recce on our subdomains before the actual test.",
+        "slang_note_zh": "美式資安圈常用縮寫 recon；英式較常聽到 recce（源自軍事用語），但 recon 在英式資安圈也很常見。這是用字習慣差異。"
+      }
+    }
+  }
+]

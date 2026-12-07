@@ -1,0 +1,683 @@
+[
+  {
+    "id": "vocab_0116",
+    "word": "algorithm",
+    "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+    "part_of_speech": "noun",
+    "meaning_zh": "演算法",
+    "domains": ["Software_Dev"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "al-Khwārizmī（9 世紀波斯數學家之名的變形，拼法受希臘文 arithmos「數」影響）→ 一步一步照著算的計算程序即為「演算法」",
+    "paraphrases": ["procedure", "method", "routine"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The online store uses an algorithm to recommend products based on customers' past purchases.",
+        "zh": "這家線上商店運用演算法，依據顧客過去的購買紀錄推薦商品。"
+      },
+      "workplace_pro": {
+        "en": "The new sorting algorithm cut query time from 800 milliseconds to 90, so we can ship it on Friday.",
+        "zh": "新的排序演算法把查詢時間從 800 毫秒降到 90 毫秒，所以我們週五可以上線。"
+      },
+      "local_usage": {
+        "us_local": "Honestly, the recommendation algorithm is a black box, and I have no clue why it picked that.",
+        "uk_local": "Honestly, the recommendation algorithm's a black box, and I'm none the wiser why it picked that.",
+        "slang_note_zh": "no clue（美式口語）與 none the wiser（英式）都表示完全不知道，兩者都是道地說法；none the wiser 語氣略帶英式書面感。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0117",
+    "word": "allergy",
+    "phonetic": "/ˈæl.ə.dʒi/",
+    "part_of_speech": "noun",
+    "meaning_zh": "過敏",
+    "domains": ["Healthcare"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "all- (= allo-，其他、不同) + erg (作用、反應，源自希臘文 ergon 工作) + y (名詞字尾) → 身體對其他物質產生反應即為「過敏」",
+    "paraphrases": ["sensitivity", "hypersensitivity", "intolerance"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Please tell the caterer about any food allergies before we confirm the lunch order.",
+        "zh": "在確認午餐訂單前，請先告訴外燴業者是否有人對食物過敏。"
+      },
+      "workplace_pro": {
+        "en": "If you have a latex allergy, please note it on the visitor form, since the clean room requires nitrile gloves.",
+        "zh": "若您對乳膠過敏，請在訪客表格上註明，因為無塵室需要配戴丁腈手套。"
+      },
+      "local_usage": {
+        "us_local": "Heads up, Sam has a peanut allergy, so no nut snacks in the break room.",
+        "uk_local": "Heads up, Sam's allergic to nuts, so please keep any nut snacks out of the tea room.",
+        "slang_note_zh": "美式辦公室常說 break room，英式較常說 tea room 指茶水間；過敏的說法兩地都用 allergy，差異屬用字習慣，不是俚語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0118",
+    "word": "ambulance",
+    "phonetic": "/ˈæm.bjə.ləns/",
+    "part_of_speech": "noun",
+    "meaning_zh": "救護車",
+    "domains": ["Healthcare"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "ambul (行走，源自拉丁文 ambulare「四處走動」) + ance (名詞字尾) → 能四處移動救人的車即為「救護車」",
+    "paraphrases": ["emergency vehicle", "medical transport"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Staff must follow the evacuation plan and wait at the main gate until the ambulance arrives.",
+        "zh": "員工必須遵照疏散計畫，在大門口等候救護車抵達。"
+      },
+      "workplace_pro": {
+        "en": "Our plant nurse estimates the ambulance will need about twenty minutes to reach the loading dock.",
+        "zh": "工廠護理師估計救護車大約要二十分鐘才能抵達裝卸月台。"
+      },
+      "local_usage": {
+        "us_local": "Somebody call 911 and get an ambulance over to the shop floor.",
+        "uk_local": "Somebody ring 999 and get an ambulance over to the shop floor.",
+        "slang_note_zh": "美國緊急電話是 911，英國是 999（或 112）；英式說 ring 是打電話的道地說法，美式多說 call。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0119",
+    "word": "antibody",
+    "phonetic": "/ˈæn.tiˌbɑː.di/",
+    "part_of_speech": "noun",
+    "meaning_zh": "抗體",
+    "domains": ["BioTech", "Healthcare"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "anti- (對抗) + body (物體、物質) → 專門對抗外來病原的蛋白質即為「抗體」",
+    "paraphrases": ["immunoglobulin", "immune protein"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The lab's new antibody test is expected to receive regulatory approval by the end of the year.",
+        "zh": "實驗室的新抗體檢測預計於年底前取得法規核准。"
+      },
+      "workplace_pro": {
+        "en": "The antibody lot failed cross-reactivity testing, so QA has put the whole batch on hold.",
+        "zh": "這批抗體未通過交叉反應測試，品管已將整批暫停放行。"
+      },
+      "local_usage": {
+        "us_local": "We've got a bad lot of antibodies, so we'll have to reorder.",
+        "uk_local": "We've got a dodgy batch of antibodies, so we'll have to reorder.",
+        "slang_note_zh": "dodgy 是英式口語，意為有問題、靠不住；美式較常說 sketchy 或 bad，此處 bad lot 也很自然。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0120",
+    "word": "assay",
+    "phonetic": "/əˈseɪ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "化驗；檢測（成分或效價分析）",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "與 essay（短文）同源，源自古法文 essai（嘗試、試驗）→ 把樣本拿去試一試、驗出成分即為「化驗」",
+    "paraphrases": ["test", "analysis", "examination"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The client requested an independent assay of the sample before signing the agreement.",
+        "zh": "客戶要求在簽約前，對樣本進行獨立檢測。"
+      },
+      "workplace_pro": {
+        "en": "The potency assay came back at 92 percent, which is below our release threshold of 95 percent.",
+        "zh": "效價檢測結果為 92%，低於我們 95% 的放行門檻。"
+      },
+      "local_usage": {
+        "us_local": "The assay came back low, so we're re-running it before anyone signs off.",
+        "uk_local": "The assay's come back low, so we'll rerun it before anyone signs off.",
+        "slang_note_zh": "come back（出結果）與 sign off（簽核）兩地皆可說；英式較常寫 rerun，美式多寫 re-run，屬拼寫與用字習慣差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0121",
+    "word": "assembly",
+    "phonetic": "/əˈsem.bli/",
+    "part_of_speech": "noun",
+    "meaning_zh": "組裝；組裝件",
+    "domains": ["Hardware_Mfg"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "as- (= ad-，向、靠近) + sembl (源自拉丁文 simul「一起」) + y (名詞字尾) → 把零件湊在一起即為「組裝」",
+    "paraphrases": ["build", "installation", "construction"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The furniture ships in flat packs, and assembly takes about an hour.",
+        "zh": "這款家具採平板包裝出貨，組裝大約需要一小時。"
+      },
+      "workplace_pro": {
+        "en": "The assembly line sat idle for two hours because station 4 was missing a fixture.",
+        "zh": "因為第 4 站缺少治具，組裝線閒置了兩個小時。"
+      },
+      "local_usage": {
+        "us_local": "We're behind on the assembly schedule, so let's add a second shift this week.",
+        "uk_local": "We're behind on the build, so the supervisor's asked for some overtime on the line.",
+        "slang_note_zh": "美式常說 add a second shift（加開一班）；英式工廠口語常用 the build 指正在生產的產品，on the line 指生產線上的工作。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0122",
+    "word": "attendee",
+    "phonetic": "/əˌten.ˈdiː/",
+    "part_of_speech": "noun",
+    "meaning_zh": "與會者；出席者",
+    "domains": ["TOEIC_Core"],
+    "phase": 1,
+    "difficulty": 1,
+    "etymology": "at- (= ad-，向) + tend (伸、去，源自拉丁文 tendere) + ee (人，指參與者) → 朝某個場合前去的人即為「與會者」",
+    "paraphrases": ["participant", "delegate", "invitee"],
+    "contexts": {
+      "toeic_business": {
+        "en": "All attendees are asked to arrive ten minutes early for the safety briefing.",
+        "zh": "所有與會者請提早十分鐘到場，參加安全簡報。"
+      },
+      "workplace_pro": {
+        "en": "We have 120 attendees registered for the webinar, so I'll set up a second Zoom room.",
+        "zh": "研討會已有 120 位與會者報名，我會再開一間 Zoom 會議室。"
+      },
+      "local_usage": {
+        "us_local": "We've got sixty attendees, so let's book the bigger room.",
+        "uk_local": "We've got sixty delegates, so let's book the bigger room.",
+        "slang_note_zh": "英式會議場合常用 delegate 指與會代表，美式多用 attendee；兩者在多數情境可互換，屬用字習慣差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0123",
+    "word": "audit",
+    "phonetic": "/ˈɔː.dɪt/",
+    "part_of_speech": "noun",
+    "meaning_zh": "稽核；審計",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "audi (聽，源自拉丁文 audire) + t (字尾) → 原指當面聽取帳目報告，後引申為「稽核、審計」",
+    "paraphrases": ["review", "examination", "assessment"],
+    "contexts": {
+      "toeic_business": {
+        "en": "External auditors will review our financial records next month.",
+        "zh": "外部審計人員下個月會審閱我們的財務紀錄。"
+      },
+      "workplace_pro": {
+        "en": "The security audit found that three build servers still use default passwords.",
+        "zh": "資安稽核發現有三台建置伺服器仍在使用預設密碼。"
+      },
+      "local_usage": {
+        "us_local": "We're getting audited next quarter, so let's clean up the access logs now.",
+        "uk_local": "We've got an audit next quarter, so let's sort out the access logs now.",
+        "slang_note_zh": "英美在稽核用語上幾乎一致，差異只在口語：美式偏好 clean up，英式較常說 sort out。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0124",
+    "word": "biomarker",
+    "phonetic": "/ˈbaɪ.oʊˌmɑːr.kər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "生物標記",
+    "domains": ["BioTech", "Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "bio- (生命) + marker (標記、標誌物) → 能標示生理狀態的指標即為「生物標記」",
+    "paraphrases": ["indicator", "biological signal", "clinical marker"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our team is developing a biomarker that could help doctors detect the disease earlier.",
+        "zh": "我們的團隊正在開發一種生物標記，可協助醫師更早偵測出這種疾病。"
+      },
+      "workplace_pro": {
+        "en": "The biomarker panel showed a clear difference between the treatment and control groups by week six.",
+        "zh": "到第六週時，生物標記組合已顯示治療組與對照組之間有明顯差異。"
+      },
+      "local_usage": {
+        "us_local": "The biomarker numbers look promising, so let's loop in the clinical team.",
+        "uk_local": "The biomarker figures look promising, so let's bring the clinical team in.",
+        "slang_note_zh": "loop someone in（讓某人知情、加入）是美式職場很常見的說法；英式較常說 bring someone in。numbers（美）與 figures（英）也是常見的用字差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0125",
+    "word": "casting",
+    "phonetic": "/ˈkɑːs.tɪŋ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "鑄造；鑄件",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "cast (投、澆鑄，源自古北歐文 kasta「投擲」) + ing (名詞字尾) → 把熔融金屬澆進模具即為「鑄造」",
+    "paraphrases": ["molding", "foundry work", "metal forming"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The supplier's casting plant has held ISO 9001 certification since 2019.",
+        "zh": "該供應商的鑄造廠自 2019 年起持有 ISO 9001 認證。"
+      },
+      "workplace_pro": {
+        "en": "We're seeing porosity in the aluminum castings, so the die temperature needs a review.",
+        "zh": "鋁件鑄造出現氣孔，所以需要重新檢視模具溫度。"
+      },
+      "local_usage": {
+        "us_local": "The castings came back with porosity, so we're scrapping the whole lot.",
+        "uk_local": "The castings came back with porosity, so we're binning the whole lot.",
+        "slang_note_zh": "scrap（報廢）是美式製造業的正式用語；英式口語更常說 bin（丟掉），兩者語意相近但語域不同。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0126",
+    "word": "culture",
+    "phonetic": "/ˈkʌl.tʃər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "培養（細胞、菌株）；文化",
+    "domains": ["BioTech"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "cult (耕作、照料，源自拉丁文 colere) + ure (名詞字尾) → 悉心照料使其生長即為「培養」，引申為「文化」",
+    "paraphrases": ["cultivation", "incubation", "propagation"],
+    "toeic_secondary_meaning": "（多益常考第二義）企業文化、組織風氣，如 company culture",
+    "contexts": {
+      "toeic_business": {
+        "en": "Our company culture values open communication across departments.",
+        "zh": "我們的企業文化重視跨部門的開放溝通。"
+      },
+      "workplace_pro": {
+        "en": "The cell culture was contaminated with mycoplasma, so we had to discard the whole flask.",
+        "zh": "細胞培養液遭黴漿菌汙染，我們只好把整瓶丟棄。"
+      },
+      "local_usage": {
+        "us_local": "The culture went sideways overnight, so we're starting over with a fresh vial.",
+        "uk_local": "The culture's gone off overnight, so we're starting again with a fresh vial.",
+        "slang_note_zh": "go sideways 是美式口語，指事情走偏、失控；gone off 是英式說法，指變質、壞掉。兩者都是道地用語。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0127",
+    "word": "debug",
+    "phonetic": "/ˌdiːˈbʌɡ/",
+    "part_of_speech": "verb",
+    "meaning_zh": "除錯；找出並修正錯誤",
+    "domains": ["Software_Dev"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "de- (去除) + bug (蟲；引申為程式錯誤) → 把程式裡的 bug 揪出來即為「除錯」",
+    "paraphrases": ["troubleshoot", "fix", "investigate"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The engineers spent the whole weekend trying to debug the payment error before the launch.",
+        "zh": "工程師整個週末都在試圖除錯，趕在上線前修好付款錯誤。"
+      },
+      "workplace_pro": {
+        "en": "I can't debug this without the server logs, so could you send them over?",
+        "zh": "沒有伺服器日誌我沒辦法除錯，能麻煩你傳給我嗎？"
+      },
+      "local_usage": {
+        "us_local": "I'm stuck trying to debug this thing, so can you walk me through the logs?",
+        "uk_local": "I'm stuck trying to find the fault, so can you talk me through the logs?",
+        "slang_note_zh": "英式工程口語較常用 fault 指故障，美式偏好 bug 或 debug；walk someone through 與 talk someone through 都是逐步帶人看的說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0128",
+    "word": "deductible",
+    "phonetic": "/dɪˈdʌk.tə.bəl/",
+    "part_of_speech": "noun",
+    "meaning_zh": "自負額（保險理賠中由被保險人自付的金額）",
+    "domains": ["Healthcare", "TOEIC_Core"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "de- (減去、往下) + duct (引導、拉，源自拉丁文 ducere) + ible (可…的) → 從理賠金額中先扣掉的部分即為「自負額」",
+    "paraphrases": ["out-of-pocket cost", "excess"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Our new health plan has a lower deductible, so employees pay less out of pocket for surgery.",
+        "zh": "我們新的健康保險方案自負額較低，員工動手術時的自付費用會減少。"
+      },
+      "workplace_pro": {
+        "en": "Before you travel abroad, check whether your deductible applies to emergency room visits.",
+        "zh": "出國前，請確認您的自負額是否適用於急診就醫。"
+      },
+      "local_usage": {
+        "us_local": "I'll hit my deductible by March, so the rest of the year should be cheaper.",
+        "uk_local": "I've got to pay the excess first, then the insurer picks up the rest.",
+        "slang_note_zh": "美式保險用 deductible，英式保險多用 excess 指自付額；hit your deductible（自付額已付滿）是美式常見說法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0129",
+    "word": "decrypt",
+    "phonetic": "/ˌdiːˈkrɪpt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "解密",
+    "domains": ["Cyber_CS"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "de- (反向、還原) + crypt (隱藏，源自希臘文 kryptos「隱藏的」) → 把藏起來的內容還原即為「解密」",
+    "paraphrases": ["decode", "unscramble", "crack"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Only authorized finance staff can decrypt the payroll files stored on the shared drive.",
+        "zh": "只有獲授權的財務人員才能解密存放在共用磁碟機上的薪資檔案。"
+      },
+      "workplace_pro": {
+        "en": "The backup is encrypted with AES-256, so we need key vault access before we can decrypt it for recovery.",
+        "zh": "備份檔採用 AES-256 加密，所以必須先取得金鑰庫權限，才能解密進行復原。"
+      },
+      "local_usage": {
+        "us_local": "We can't decrypt the old archive, so we'll have to rebuild it from scratch.",
+        "uk_local": "We can't get into the old archive, so we'll have to rebuild it from scratch.",
+        "slang_note_zh": "decrypt 是英美通用的技術正式用字；口語中 can't get into 描述打不開檔案，兩地皆可說，此處差異僅是用字習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0130",
+    "word": "deprecate",
+    "phonetic": "/ˈdep.rə.keɪt/",
+    "part_of_speech": "verb",
+    "meaning_zh": "棄用（不再建議使用）；貶低、表示反對",
+    "domains": ["Software_Dev"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "de- (遠離) + prec (祈求，同 pray，源自拉丁文 precari) → 原指祈求避開災禍，後引申為「表示反對、貶低」；軟體業借用為「不再建議使用」",
+    "paraphrases": ["phase out", "sunset", "retire"],
+    "toeic_secondary_meaning": "（多益第二義）貶低、表示反對，如 deprecate the idea（反對這個想法）",
+    "contexts": {
+      "toeic_business": {
+        "en": "The board decided to deprecate the legacy reporting tool at the end of the fiscal year.",
+        "zh": "董事會決定在會計年度結束時淘汰舊版報表工具。"
+      },
+      "workplace_pro": {
+        "en": "We'll deprecate the v1 API next quarter, so please migrate to v2 before the cutoff date.",
+        "zh": "我們下一季會淘汰 v1 API，請在截止日前遷移到 v2。"
+      },
+      "local_usage": {
+        "us_local": "We're going to sunset the v1 endpoint, so start migrating now.",
+        "uk_local": "We're going to switch off the v1 endpoint, so start moving over now.",
+        "slang_note_zh": "sunset（日落，引申為停用）是美式科技圈非常慣用的說法；英式科技業也用，但 switch off 更直白，英式口語較常見。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0131",
+    "word": "deviation",
+    "phonetic": "/ˌdiː.viˈeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "偏差；偏離（標準或規格）",
+    "domains": ["Hardware_Mfg"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "de- (離開) + vi (路，源自拉丁文 via「道路」) + ate (動詞字尾) + ion (名詞字尾) → 偏離原本的路線即為「偏差」",
+    "paraphrases": ["variance", "discrepancy", "drift"],
+    "contexts": {
+      "toeic_business": {
+        "en": "Any deviation from the approved budget must be reported to the finance team within 48 hours.",
+        "zh": "任何偏離已核准預算的情況，都必須在 48 小時內通報財務團隊。"
+      },
+      "workplace_pro": {
+        "en": "The temperature deviation on the reflow oven is still within spec, but the trend is worth watching.",
+        "zh": "迴焊爐的溫度偏差仍在規格內，但趨勢值得持續觀察。"
+      },
+      "local_usage": {
+        "us_local": "We've got a deviation on Line 2, so QA is writing it up before we restart.",
+        "uk_local": "We've got a deviation on Line 2, so QA are writing it up before we restart.",
+        "slang_note_zh": "英式常把 QA、team 等集合名詞當複數（QA are），美式多視為單數（QA is）；這是文法習慣差異，兩者都合乎各自的用法。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0132",
+    "word": "diagnosis",
+    "phonetic": "/ˌdaɪ.əɡˈnoʊ.sɪs/",
+    "part_of_speech": "noun",
+    "meaning_zh": "診斷；判斷問題成因",
+    "domains": ["Healthcare"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "dia- (通過、徹底) + gnos (知道、認識，源自希臘文 gignōskein) + is (名詞字尾) → 徹底認識症狀後下的結論即為「診斷」",
+    "paraphrases": ["assessment", "identification", "evaluation"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The insurance company requested a written diagnosis before approving the claim.",
+        "zh": "保險公司在核准理賠前，要求提供書面診斷。"
+      },
+      "workplace_pro": {
+        "en": "The on-site engineer's preliminary diagnosis points to a faulty sensor, not the software.",
+        "zh": "現場工程師的初步診斷指向感測器故障，而不是軟體問題。"
+      },
+      "local_usage": {
+        "us_local": "The doc gave him a diagnosis on the spot, so he didn't have to wait for the lab.",
+        "uk_local": "The GP gave him a diagnosis straight away, so he didn't have to wait for the lab results.",
+        "slang_note_zh": "美式口語常說 doc 與 on the spot（當場）；英式較常說 GP（家庭醫師）與 straight away（馬上）。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0133",
+    "word": "dimension",
+    "phonetic": "/dɪˈmen.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "尺寸；維度；面向",
+    "domains": ["Hardware_Mfg"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "dis- (分開) + metr (測量，同 meter) + ion (名詞字尾) → 分開量測各個方向即為「尺寸；維度」",
+    "paraphrases": ["measurement", "size", "aspect"],
+    "toeic_secondary_meaning": "（多益第二義）面向、層面，如 add a new dimension to the problem（為問題增添新面向）",
+    "contexts": {
+      "toeic_business": {
+        "en": "Please confirm the overall dimensions on the drawing before we place the sheet metal order.",
+        "zh": "下鈑金訂單前，請先確認圖面上的整體尺寸。"
+      },
+      "workplace_pro": {
+        "en": "The housing came back with mounting holes that are 0.2 millimeters out of spec in one dimension.",
+        "zh": "這批機殼的安裝孔在某一個尺寸上超出規格 0.2 毫米。"
+      },
+      "local_usage": {
+        "us_local": "Can you double-check the dimensions on the drawing? The fit looks off at the mounts.",
+        "uk_local": "Can you have a look at the measurements on the drawing? The fit looks off at the mounts.",
+        "slang_note_zh": "英式日常較常用 measurements 指尺寸，美式在工程語境多用 dimensions；兩者在圖面與規格討論中可互換。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0134",
+    "word": "dosage",
+    "phonetic": "/ˈdoʊ.sɪdʒ/",
+    "part_of_speech": "noun",
+    "meaning_zh": "劑量",
+    "domains": ["Healthcare", "BioTech"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "dose (劑量，源自希臘文 dosis「給予、分配」) + age (名詞字尾) → 每次給予的分量即為「劑量」",
+    "paraphrases": ["dose", "quantity", "amount"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The pharmacy will adjust the dosage if the pharmacist spots a possible drug interaction.",
+        "zh": "若藥師發現可能有藥物交互作用，藥局會調整劑量。"
+      },
+      "workplace_pro": {
+        "en": "The lab must verify the dosage on every vial before we ship the samples to the partner clinic.",
+        "zh": "在將樣本寄到合作診所前，實驗室必須核對每一支小瓶的劑量。"
+      },
+      "local_usage": {
+        "us_local": "Double-check the dosage on the label before you hand it over.",
+        "uk_local": "Double-check the dose on the label before you hand it over.",
+        "slang_note_zh": "英式日常口語較常說 dose，美式較常用 dosage；醫療單據與標示上兩者皆正式可用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0135",
+    "word": "efficacy",
+    "phonetic": "/ˈef.ɪ.kə.si/",
+    "part_of_speech": "noun",
+    "meaning_zh": "療效；效能",
+    "domains": ["BioTech", "Healthcare"],
+    "phase": 3,
+    "difficulty": 4,
+    "etymology": "ef- (= ex-，出、完全) + fic (做，源自拉丁文 facere) + acy (名詞字尾) → 能確實做出預期效果即為「療效」",
+    "paraphrases": ["effectiveness", "potency", "benefit"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The clinical trial showed the drug's efficacy in reducing symptoms within eight weeks.",
+        "zh": "臨床試驗顯示，這種藥物可在八週內有效減輕症狀。"
+      },
+      "workplace_pro": {
+        "en": "Regulators will expect efficacy data from at least two independent cohorts before approval.",
+        "zh": "主管機關核准前，預期我們至少要提出兩個獨立世代的療效數據。"
+      },
+      "local_usage": {
+        "us_local": "The efficacy numbers look solid, so we're moving on to the next stage.",
+        "uk_local": "The efficacy figures look solid, so we're moving on to the next phase.",
+        "slang_note_zh": "英式較常用 figures 指數據，美式多說 numbers；這是用字習慣差異，兩者在臨床與研發文件中都正式可用。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0136",
+    "word": "exposure",
+    "phonetic": "/ɪkˈspoʊ.ʒər/",
+    "part_of_speech": "noun",
+    "meaning_zh": "曝險；暴露；曝光",
+    "domains": ["Cyber_CS"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "ex- (出) + pos (放置，源自拉丁文 ponere「放」) + ure (名詞字尾) → 把東西擺到外面，讓風險暴露出來即為「曝險」",
+    "paraphrases": ["risk", "vulnerability", "attack surface"],
+    "toeic_secondary_meaning": "（多益第二義）媒體曝光、露出度，如 media exposure（媒體曝光）",
+    "contexts": {
+      "toeic_business": {
+        "en": "The marketing team secured wide media exposure for the product launch.",
+        "zh": "行銷團隊為這次新品上市爭取到大量媒體曝光。"
+      },
+      "workplace_pro": {
+        "en": "The penetration test found that the admin panel had public exposure, so we restricted it to the VPN.",
+        "zh": "滲透測試發現管理後台對外暴露，所以我們把它限制在 VPN 內。"
+      },
+      "local_usage": {
+        "us_local": "We need to cut our exposure to that vendor before the audit.",
+        "uk_local": "We need to limit our exposure to that supplier before the audit.",
+        "slang_note_zh": "exposure 在財務與資安語境中指風險暴露，英美通用；vendor 與 supplier 的選擇只是英美用字習慣的差異。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0137",
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "part_of_speech": "noun",
+    "meaning_zh": "費用；開銷",
+    "domains": ["TOEIC_Core"],
+    "phase": 2,
+    "difficulty": 3,
+    "etymology": "ex- (出去) + pens (支付、秤，源自拉丁文 expendere「秤出、付出」) + e → 把錢付出去即為「費用」",
+    "paraphrases": ["cost", "outlay", "disbursement"],
+    "toeic_secondary_meaning": "（多益常考）複數 expenses 指可申請報銷的費用，如 travel expenses（差旅費）",
+    "contexts": {
+      "toeic_business": {
+        "en": "Please submit your travel expenses by the fifth of the month so they can be reimbursed with payroll.",
+        "zh": "請於每月 5 日前提交差旅費用，以便隨薪資一併報銷。"
+      },
+      "workplace_pro": {
+        "en": "Our overseas audit added a significant expense to this quarter's budget, so we need to justify it.",
+        "zh": "海外稽核讓本季預算多出一筆可觀的支出，我們必須提出合理說明。"
+      },
+      "local_usage": {
+        "us_local": "Save your receipts, because finance won't reimburse expenses without them.",
+        "uk_local": "Keep your receipts, because accounts won't reimburse you without them.",
+        "slang_note_zh": "英式公司多用 accounts 指財務或會計部門，美式多說 finance；save 與 keep 收據的差異屬用字習慣。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0138",
+    "word": "extrusion",
+    "phonetic": "/ɪkˈstruː.ʒən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "擠出成型；擠型件",
+    "domains": ["Hardware_Mfg"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "ex- (出) + trus (推擠，源自拉丁文 trudere「推」) + ion (名詞字尾) → 把材料推擠出模頭即為「擠出成型」",
+    "paraphrases": ["molding", "shaping", "forming"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The aluminum extrusion supplier can deliver the frames within three weeks of receiving our purchase order.",
+        "zh": "鋁擠型供應商可於收到採購單後三週內交貨。"
+      },
+      "workplace_pro": {
+        "en": "The extrusion die is worn, so the profile is coming out about half a millimeter too thick.",
+        "zh": "擠型模具已經磨損，所以型材厚度大約多出半毫米。"
+      },
+      "local_usage": {
+        "us_local": "The die's shot, so we're pulling it out for a rebuild.",
+        "uk_local": "The die's knackered, so we're pulling it out for a rebuild.",
+        "slang_note_zh": "shot（壞掉、用盡）是美式口語，如 the car's shot；knackered 是英式俚語，指累壞或壞掉，語氣較隨意，正式場合宜改用 worn out。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0139",
+    "word": "fabrication",
+    "phonetic": "/ˌfæb.rɪˈkeɪ.ʃən/",
+    "part_of_speech": "noun",
+    "meaning_zh": "製造；加工；捏造",
+    "domains": ["Hardware_Mfg"],
+    "phase": 3,
+    "difficulty": 5,
+    "etymology": "fabri (工匠、製作，源自拉丁文 faber「工匠」) + ate (動詞字尾) + ion (名詞字尾) → 把材料做成成品即為「製造、加工」，引申為無中生有的「捏造」",
+    "paraphrases": ["manufacturing", "production", "machining"],
+    "toeic_secondary_meaning": "（多益第二義）捏造、虛構，如 fabrication of evidence（偽造證據）",
+    "contexts": {
+      "toeic_business": {
+        "en": "Fabrication of the new prototype will take about six weeks, so the launch may slip to July.",
+        "zh": "新原型的製作約需六週，因此上市時程可能延到七月。"
+      },
+      "workplace_pro": {
+        "en": "The sheet-metal fabrication shop can cut the brackets within 48 hours if we send the revised drawings today.",
+        "zh": "如果我們今天寄出修訂後的圖面，鈑金加工廠可以在 48 小時內切完支架。"
+      },
+      "local_usage": {
+        "us_local": "Fab's backed up, so we're sending the brackets out to a vendor.",
+        "uk_local": "The workshop's swamped, so we're farming the brackets out to a subcontractor.",
+        "slang_note_zh": "fab 是半導體與製造業的口語縮寫，英美工程師都會用；英式較常說 workshop 與 subcontractor，美式多說 vendor。"
+      }
+    }
+  },
+  {
+    "id": "vocab_0140",
+    "word": "firewall",
+    "phonetic": "/ˈfaɪər.wɔːl/",
+    "part_of_speech": "noun",
+    "meaning_zh": "防火牆",
+    "domains": ["Cyber_CS"],
+    "phase": 1,
+    "difficulty": 2,
+    "etymology": "fire (火) + wall (牆) → 原指阻隔火勢的防火牆，借用為阻隔網路攻擊與不當連線的「防火牆」",
+    "paraphrases": ["gateway", "security barrier", "filter"],
+    "contexts": {
+      "toeic_business": {
+        "en": "The IT department installed a new firewall to protect our network from outside attacks.",
+        "zh": "資訊部門安裝了新的防火牆，保護我們的網路免於外部攻擊。"
+      },
+      "workplace_pro": {
+        "en": "Please open port 443 on the firewall so the staging app can reach the payment API.",
+        "zh": "請在防火牆開放 443 埠，讓測試環境的應用程式能連到付款 API。"
+      },
+      "local_usage": {
+        "us_local": "IT says the firewall is blocking the new vendor, so let's put in a ticket.",
+        "uk_local": "IT reckons the firewall's blocking the new supplier, so let's raise a ticket.",
+        "slang_note_zh": "put in a ticket 是美式常見說法，raise a ticket 英式較常見；reckon（認為）是英式用語，美式多說 think 或 figure。"
+      }
+    }
+  }
+]
