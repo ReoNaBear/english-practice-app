@@ -13,6 +13,7 @@ export function defaultProgress(): UserProgress {
     version: SAVE_VERSION, xp: 0, level: 1, estScore: 300, streak: 0, lastActiveDate: '',
     freezeShields: 0, srs: {}, readingDone: {}, part5Stats: { answered: 0, correct: 0 },
     listeningStats: { answered: 0, correct: 0 }, part6Done: {}, grammarLessonsDone: [],
+    companion: { name: '小橘', spent: 0, unlocked: [], equipped: [], pets: 0 },
     heatmap: {}, domainStats, badges: [], typeStats: {}, wrongItems: {},
     settings: { theme: 'system', lockedDomain: null, speech: { accent: 'en-US', rate: 1 } }, milestonesShown: [],
   }
@@ -26,6 +27,7 @@ export function mergeProgress(v: Partial<UserProgress>): UserProgress {
     listeningStats: { ...d.listeningStats!, ...v.listeningStats },
     part6Done: { ...d.part6Done, ...v.part6Done },
     grammarLessonsDone: Array.isArray(v.grammarLessonsDone) ? v.grammarLessonsDone : d.grammarLessonsDone,
+    companion: { ...d.companion!, ...v.companion },
     settings: { ...d.settings, ...v.settings, speech: { ...d.settings.speech, ...v.settings?.speech } },
     typeStats: { ...d.typeStats, ...v.typeStats },
     wrongItems: { ...d.wrongItems, ...v.wrongItems },

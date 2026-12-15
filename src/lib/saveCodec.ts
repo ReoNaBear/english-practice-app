@@ -49,6 +49,13 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
     isNum(v.count) &&
     (v.listeningScore === undefined || isNum(v.listeningScore)) &&
     (v.readingScore === undefined || isNum(v.readingScore)),
+  companion: (v) =>
+    isObj(v) &&
+    isStr(v.name) &&
+    isNum(v.spent) &&
+    isStrArr(v.unlocked) &&
+    isStrArr(v.equipped) &&
+    isNum(v.pets),
 }
 
 /** 匯出為格式化 JSON 字串 */
@@ -67,7 +74,21 @@ export function fileName(): string {
  * 舊格式(純壓縮 JSON)仍可匯入。
  */
 export function encodeShareCode(p: UserProgress): string {
-  const { srs, wrongItems, ...rest } = p
+  const { srs, wrongItems, listeningStats, part6Done, grammarLessonsDone, companion, ...rest } = p
+  const extra: Record<string, unknown> = {}
+  if (listeningStats && (listeningStats.answered > 0 || listeningStats.correct > 0)) extra.listeningStats = listeningStats
+  if (part6Done && Object.keys(part6Done).length > 0) extra.part6Done = part6Done
+  if (grammarLessonsDone && grammarLessonsDone.length > 0) extra.grammarLessonsDone = grammarLessonsDone
+  if (
+    companion &&
+    (companion.name !== '小橘' ||
+      companion.spent > 0 ||
+      companion.unlocked.length > 0 ||
+      companion.equipped.length > 0 ||
+      companion.pets > 0)
+  ) {
+    extra.companion = companion
+  }
   const wrongPacked: [number, number][] = []
   const wrongOther: Record<string, number> = {}
   for (const [id, n] of Object.entries(wrongItems)) {
@@ -84,7 +105,7 @@ export function encodeShareCode(p: UserProgress): string {
     else other[id] = s
   }
   packed.sort((x, y) => x[0] - y[0])
-  const json = JSON.stringify({ ...rest, srs: other, wrongItems: wrongOther })
+  const json = JSON.stringify({ ...rest, ...extra, srs: other, wrongItems: wrongOther })
   return `~${compressToEncodedURIComponent(json)}~${bytesToB64(packSrs(packed, wrongPacked))}`
 }
 

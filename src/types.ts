@@ -146,6 +146,14 @@ export interface SrsState {
 }
 
 export const SAVE_VERSION = 1
+export interface CompanionState {
+  name: string
+  spent: number
+  unlocked: string[]
+  equipped: string[]
+  pets: number
+}
+
 export interface UserProgress {
   version: number
   xp: number
@@ -174,4 +182,6 @@ export interface UserProgress {
   milestonesShown: number[] // 已顯示過的百字里程碑
   /** 選填:最近一次段考;沒有代表還沒考過 */
   exam?: ExamRecord
+  /** 選填:小貓咪養成夥伴狀態 */
+  companion?: CompanionState
 }
