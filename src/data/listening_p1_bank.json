@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "l1_005",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_005.mp3",
+    "image": "images/part1/office_meeting.svg",
+    "image_alt": "會議室簡報場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. All lights in the building have been turned off.",
+        "zh": "(A) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(B) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. People are boarding a train on an outdoor platform.",
+        "zh": "(C) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. Colleagues are seated around a conference table with laptops.",
+        "zh": "(D) 同事們帶著筆電圍坐在會議桌旁。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "All lights in the building have been turned off.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "People are boarding a train on an outdoor platform.",
+          "Colleagues are seated around a conference table with laptops."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "畫面顯示「同事們帶著筆電圍坐在會議桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_006",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_006.mp3",
+    "image": "images/part1/warehouse_boxes.svg",
+    "image_alt": "倉庫貨架與搬運場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. The entire room is completely unoccupied.",
+        "zh": "(A) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Workers are repainting the exterior wall.",
+        "zh": "(B) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Cardboard boxes are stacked neatly on warehouse shelves.",
+        "zh": "(C) 紙箱整齊地堆疊在倉庫貨架上。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. People are boarding a train on an outdoor platform.",
+        "zh": "(D) 人們正在戶外月台登車。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "The entire room is completely unoccupied.",
+          "Workers are repainting the exterior wall.",
+          "Cardboard boxes are stacked neatly on warehouse shelves.",
+          "People are boarding a train on an outdoor platform."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「紙箱整齊地堆疊在倉庫貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_007",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_007.mp3",
+    "image": "images/part1/cafe_laptop.svg",
+    "image_alt": "咖啡桌使用筆電場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(A) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. A potted plant sits near the corner of the table.",
+        "zh": "(B) 一盆盆栽擺放在桌子角落附近。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Workers are repainting the exterior wall.",
+        "zh": "(C) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "D. The entire room is completely unoccupied.",
+        "zh": "(D) 整個房間完全沒有人。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A delivery truck is being unloaded in heavy rain.",
+          "A potted plant sits near the corner of the table.",
+          "Workers are repainting the exterior wall.",
+          "The entire room is completely unoccupied."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「一盆盆栽擺放在桌子角落附近。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_008",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_008.mp3",
+    "image": "images/part1/lab_inspection.svg",
+    "image_alt": "實驗室檢驗場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. All lights in the building have been turned off.",
+        "zh": "(A) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. People are boarding a train on an outdoor platform.",
+        "zh": "(B) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. A technician in a lab coat is inspecting a microscope.",
+        "zh": "(C) 一名身穿實驗袍的技術人員正在檢視顯微鏡。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "D. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(D) 一輛貨車正在大雨中卸貨。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "All lights in the building have been turned off.",
+          "People are boarding a train on an outdoor platform.",
+          "A technician in a lab coat is inspecting a microscope.",
+          "A delivery truck is being unloaded in heavy rain."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「一名身穿實驗袍的技術人員正在檢視顯微鏡。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_009",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_009.mp3",
+    "image": "images/part1/airport_gate.svg",
+    "image_alt": "機場登機門候機場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. An attendant is stationed behind the boarding counter.",
+        "zh": "(A) 一名服務人員站在登機櫃檯後方。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(B) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Workers are repainting the exterior wall.",
+        "zh": "(C) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. The entire room is completely unoccupied.",
+        "zh": "(D) 整個房間完全沒有人。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "An attendant is stationed behind the boarding counter.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "Workers are repainting the exterior wall.",
+          "The entire room is completely unoccupied."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「一名服務人員站在登機櫃檯後方。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_010",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_010.mp3",
+    "image": "images/part1/restaurant_dining.svg",
+    "image_alt": "餐廳用餐場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. All lights in the building have been turned off.",
+        "zh": "(A) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Two guests are seated across from each other at a round table.",
+        "zh": "(B) 兩位賓客面對面坐在圓桌旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(C) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. People are boarding a train on an outdoor platform.",
+        "zh": "(D) 人們正在戶外月台登車。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "All lights in the building have been turned off.",
+          "Two guests are seated across from each other at a round table.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "People are boarding a train on an outdoor platform."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「兩位賓客面對面坐在圓桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_011",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_011.mp3",
+    "image": "images/part1/construction_site.svg",
+    "image_alt": "工地現場場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Construction materials are staged beside a building frame.",
+        "zh": "(A) 建材堆放在建築結構旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. All lights in the building have been turned off.",
+        "zh": "(B) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. The entire room is completely unoccupied.",
+        "zh": "(C) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "D. People are boarding a train on an outdoor platform.",
+        "zh": "(D) 人們正在戶外月台登車。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Construction materials are staged beside a building frame.",
+          "All lights in the building have been turned off.",
+          "The entire room is completely unoccupied.",
+          "People are boarding a train on an outdoor platform."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「建材堆放在建築結構旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_012",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_012.mp3",
+    "image": "images/part1/retail_store.svg",
+    "image_alt": "零售門市陳列場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Merchandise is displayed on shelves inside a retail shop.",
+        "zh": "(A) 商品陳列在零售商店內的貨架上。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. The entire room is completely unoccupied.",
+        "zh": "(B) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. People are boarding a train on an outdoor platform.",
+        "zh": "(C) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "D. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(D) 一輛貨車正在大雨中卸貨。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Merchandise is displayed on shelves inside a retail shop.",
+          "The entire room is completely unoccupied.",
+          "People are boarding a train on an outdoor platform.",
+          "A delivery truck is being unloaded in heavy rain."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「商品陳列在零售商店內的貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_013",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_013.mp3",
+    "image": "images/part1/office_meeting.svg",
+    "image_alt": "會議室簡報場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. People are boarding a train on an outdoor platform.",
+        "zh": "(A) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. The entire room is completely unoccupied.",
+        "zh": "(B) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. All lights in the building have been turned off.",
+        "zh": "(C) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. Colleagues are seated around a conference table with laptops.",
+        "zh": "(D) 同事們帶著筆電圍坐在會議桌旁。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "People are boarding a train on an outdoor platform.",
+          "The entire room is completely unoccupied.",
+          "All lights in the building have been turned off.",
+          "Colleagues are seated around a conference table with laptops."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "畫面顯示「同事們帶著筆電圍坐在會議桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_014",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_014.mp3",
+    "image": "images/part1/warehouse_boxes.svg",
+    "image_alt": "倉庫貨架與搬運場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Workers are repainting the exterior wall.",
+        "zh": "(A) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. All lights in the building have been turned off.",
+        "zh": "(B) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Cardboard boxes are stacked neatly on warehouse shelves.",
+        "zh": "(C) 紙箱整齊地堆疊在倉庫貨架上。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. People are boarding a train on an outdoor platform.",
+        "zh": "(D) 人們正在戶外月台登車。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Workers are repainting the exterior wall.",
+          "All lights in the building have been turned off.",
+          "Cardboard boxes are stacked neatly on warehouse shelves.",
+          "People are boarding a train on an outdoor platform."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「紙箱整齊地堆疊在倉庫貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_015",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_015.mp3",
+    "image": "images/part1/cafe_laptop.svg",
+    "image_alt": "咖啡桌使用筆電場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Workers are repainting the exterior wall.",
+        "zh": "(A) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. The entire room is completely unoccupied.",
+        "zh": "(B) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. People are boarding a train on an outdoor platform.",
+        "zh": "(C) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "D. A potted plant sits near the corner of the table.",
+        "zh": "(D) 一盆盆栽擺放在桌子角落附近。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Workers are repainting the exterior wall.",
+          "The entire room is completely unoccupied.",
+          "People are boarding a train on an outdoor platform.",
+          "A potted plant sits near the corner of the table."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "畫面顯示「一盆盆栽擺放在桌子角落附近。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_016",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_016.mp3",
+    "image": "images/part1/lab_inspection.svg",
+    "image_alt": "實驗室檢驗場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. All lights in the building have been turned off.",
+        "zh": "(A) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. The entire room is completely unoccupied.",
+        "zh": "(B) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. A technician in a lab coat is inspecting a microscope.",
+        "zh": "(C) 一名身穿實驗袍的技術人員正在檢視顯微鏡。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "D. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(D) 一輛貨車正在大雨中卸貨。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "All lights in the building have been turned off.",
+          "The entire room is completely unoccupied.",
+          "A technician in a lab coat is inspecting a microscope.",
+          "A delivery truck is being unloaded in heavy rain."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「一名身穿實驗袍的技術人員正在檢視顯微鏡。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_017",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_017.mp3",
+    "image": "images/part1/airport_gate.svg",
+    "image_alt": "機場登機門候機場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. An attendant is stationed behind the boarding counter.",
+        "zh": "(A) 一名服務人員站在登機櫃檯後方。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. People are boarding a train on an outdoor platform.",
+        "zh": "(B) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(C) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. Workers are repainting the exterior wall.",
+        "zh": "(D) 工人正在重新粉刷外牆。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "An attendant is stationed behind the boarding counter.",
+          "People are boarding a train on an outdoor platform.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "Workers are repainting the exterior wall."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「一名服務人員站在登機櫃檯後方。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_018",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_018.mp3",
+    "image": "images/part1/restaurant_dining.svg",
+    "image_alt": "餐廳用餐場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Two guests are seated across from each other at a round table.",
+        "zh": "(A) 兩位賓客面對面坐在圓桌旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. All lights in the building have been turned off.",
+        "zh": "(B) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. People are boarding a train on an outdoor platform.",
+        "zh": "(C) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. The entire room is completely unoccupied.",
+        "zh": "(D) 整個房間完全沒有人。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Two guests are seated across from each other at a round table.",
+          "All lights in the building have been turned off.",
+          "People are boarding a train on an outdoor platform.",
+          "The entire room is completely unoccupied."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「兩位賓客面對面坐在圓桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_019",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_019.mp3",
+    "image": "images/part1/construction_site.svg",
+    "image_alt": "工地現場場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Workers are repainting the exterior wall.",
+        "zh": "(A) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. People are boarding a train on an outdoor platform.",
+        "zh": "(B) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. All lights in the building have been turned off.",
+        "zh": "(C) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "D. Construction materials are staged beside a building frame.",
+        "zh": "(D) 建材堆放在建築結構旁。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Workers are repainting the exterior wall.",
+          "People are boarding a train on an outdoor platform.",
+          "All lights in the building have been turned off.",
+          "Construction materials are staged beside a building frame."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "畫面顯示「建材堆放在建築結構旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_020",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_020.mp3",
+    "image": "images/part1/retail_store.svg",
+    "image_alt": "零售門市陳列場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(A) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. People are boarding a train on an outdoor platform.",
+        "zh": "(B) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Workers are repainting the exterior wall.",
+        "zh": "(C) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "D. Merchandise is displayed on shelves inside a retail shop.",
+        "zh": "(D) 商品陳列在零售商店內的貨架上。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A delivery truck is being unloaded in heavy rain.",
+          "People are boarding a train on an outdoor platform.",
+          "Workers are repainting the exterior wall.",
+          "Merchandise is displayed on shelves inside a retail shop."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "畫面顯示「商品陳列在零售商店內的貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_021",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_021.mp3",
+    "image": "images/part1/office_meeting.svg",
+    "image_alt": "會議室簡報場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. The entire room is completely unoccupied.",
+        "zh": "(A) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Colleagues are seated around a conference table with laptops.",
+        "zh": "(B) 同事們帶著筆電圍坐在會議桌旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(C) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. People are boarding a train on an outdoor platform.",
+        "zh": "(D) 人們正在戶外月台登車。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "The entire room is completely unoccupied.",
+          "Colleagues are seated around a conference table with laptops.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "People are boarding a train on an outdoor platform."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「同事們帶著筆電圍坐在會議桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_022",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_022.mp3",
+    "image": "images/part1/warehouse_boxes.svg",
+    "image_alt": "倉庫貨架與搬運場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Workers are repainting the exterior wall.",
+        "zh": "(A) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Cardboard boxes are stacked neatly on warehouse shelves.",
+        "zh": "(B) 紙箱整齊地堆疊在倉庫貨架上。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. People are boarding a train on an outdoor platform.",
+        "zh": "(C) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(D) 一輛貨車正在大雨中卸貨。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Workers are repainting the exterior wall.",
+          "Cardboard boxes are stacked neatly on warehouse shelves.",
+          "People are boarding a train on an outdoor platform.",
+          "A delivery truck is being unloaded in heavy rain."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「紙箱整齊地堆疊在倉庫貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_023",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_023.mp3",
+    "image": "images/part1/cafe_laptop.svg",
+    "image_alt": "咖啡桌使用筆電場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. The entire room is completely unoccupied.",
+        "zh": "(A) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Workers are repainting the exterior wall.",
+        "zh": "(B) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. A potted plant sits near the corner of the table.",
+        "zh": "(C) 一盆盆栽擺放在桌子角落附近。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "D. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(D) 一輛貨車正在大雨中卸貨。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "The entire room is completely unoccupied.",
+          "Workers are repainting the exterior wall.",
+          "A potted plant sits near the corner of the table.",
+          "A delivery truck is being unloaded in heavy rain."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「一盆盆栽擺放在桌子角落附近。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_024",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_024.mp3",
+    "image": "images/part1/lab_inspection.svg",
+    "image_alt": "實驗室檢驗場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. A technician in a lab coat is inspecting a microscope.",
+        "zh": "(A) 一名身穿實驗袍的技術人員正在檢視顯微鏡。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Workers are repainting the exterior wall.",
+        "zh": "(B) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. All lights in the building have been turned off.",
+        "zh": "(C) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "D. The entire room is completely unoccupied.",
+        "zh": "(D) 整個房間完全沒有人。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A technician in a lab coat is inspecting a microscope.",
+          "Workers are repainting the exterior wall.",
+          "All lights in the building have been turned off.",
+          "The entire room is completely unoccupied."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「一名身穿實驗袍的技術人員正在檢視顯微鏡。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_025",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_025.mp3",
+    "image": "images/part1/airport_gate.svg",
+    "image_alt": "機場登機門候機場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. An attendant is stationed behind the boarding counter.",
+        "zh": "(A) 一名服務人員站在登機櫃檯後方。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. The entire room is completely unoccupied.",
+        "zh": "(B) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Workers are repainting the exterior wall.",
+        "zh": "(C) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. All lights in the building have been turned off.",
+        "zh": "(D) 大樓內所有燈光都已關閉。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "An attendant is stationed behind the boarding counter.",
+          "The entire room is completely unoccupied.",
+          "Workers are repainting the exterior wall.",
+          "All lights in the building have been turned off."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面顯示「一名服務人員站在登機櫃檯後方。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_026",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_026.mp3",
+    "image": "images/part1/restaurant_dining.svg",
+    "image_alt": "餐廳用餐場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. All lights in the building have been turned off.",
+        "zh": "(A) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(B) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Two guests are seated across from each other at a round table.",
+        "zh": "(C) 兩位賓客面對面坐在圓桌旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. People are boarding a train on an outdoor platform.",
+        "zh": "(D) 人們正在戶外月台登車。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "All lights in the building have been turned off.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "Two guests are seated across from each other at a round table.",
+          "People are boarding a train on an outdoor platform."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「兩位賓客面對面坐在圓桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_027",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_027.mp3",
+    "image": "images/part1/construction_site.svg",
+    "image_alt": "工地現場場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Workers are repainting the exterior wall.",
+        "zh": "(A) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Construction materials are staged beside a building frame.",
+        "zh": "(B) 建材堆放在建築結構旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. People are boarding a train on an outdoor platform.",
+        "zh": "(C) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "D. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(D) 一輛貨車正在大雨中卸貨。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Workers are repainting the exterior wall.",
+          "Construction materials are staged beside a building frame.",
+          "People are boarding a train on an outdoor platform.",
+          "A delivery truck is being unloaded in heavy rain."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「建材堆放在建築結構旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_028",
+    "part": 1,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_028.mp3",
+    "image": "images/part1/retail_store.svg",
+    "image_alt": "零售門市陳列場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. The entire room is completely unoccupied.",
+        "zh": "(A) 整個房間完全沒有人。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Merchandise is displayed on shelves inside a retail shop.",
+        "zh": "(B) 商品陳列在零售商店內的貨架上。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. All lights in the building have been turned off.",
+        "zh": "(C) 大樓內所有燈光都已關閉。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "D. Workers are repainting the exterior wall.",
+        "zh": "(D) 工人正在重新粉刷外牆。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "The entire room is completely unoccupied.",
+          "Merchandise is displayed on shelves inside a retail shop.",
+          "All lights in the building have been turned off.",
+          "Workers are repainting the exterior wall."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「商品陳列在零售商店內的貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_029",
+    "part": 1,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_029.mp3",
+    "image": "images/part1/office_meeting.svg",
+    "image_alt": "會議室簡報場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(A) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Workers are repainting the exterior wall.",
+        "zh": "(B) 工人正在重新粉刷外牆。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Colleagues are seated around a conference table with laptops.",
+        "zh": "(C) 同事們帶著筆電圍坐在會議桌旁。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "D. All lights in the building have been turned off.",
+        "zh": "(D) 大樓內所有燈光都已關閉。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A delivery truck is being unloaded in heavy rain.",
+          "Workers are repainting the exterior wall.",
+          "Colleagues are seated around a conference table with laptops.",
+          "All lights in the building have been turned off."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "畫面顯示「同事們帶著筆電圍坐在會議桌旁。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  },
+  {
+    "id": "l1_030",
+    "part": 1,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l1_030.mp3",
+    "image": "images/part1/warehouse_boxes.svg",
+    "image_alt": "倉庫貨架與搬運場景",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. People are boarding a train on an outdoor platform.",
+        "zh": "(A) 人們正在戶外月台登車。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Cardboard boxes are stacked neatly on warehouse shelves.",
+        "zh": "(B) 紙箱整齊地堆疊在倉庫貨架上。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. A delivery truck is being unloaded in heavy rain.",
+        "zh": "(C) 一輛貨車正在大雨中卸貨。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "D. Workers are repainting the exterior wall.",
+        "zh": "(D) 工人正在重新粉刷外牆。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "People are boarding a train on an outdoor platform.",
+          "Cardboard boxes are stacked neatly on warehouse shelves.",
+          "A delivery truck is being unloaded in heavy rain.",
+          "Workers are repainting the exterior wall."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "畫面顯示「紙箱整齊地堆疊在倉庫貨架上。」，其餘選項皆與圖片不符。"
+      }
+    ]
+  }
+]

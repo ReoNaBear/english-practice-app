@@ -10,6 +10,27 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
+      workbox: {
+        globIgnores: ['**/audio/**', '**/data/**'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/audio\/.*\.(mp3|opus|ogg|wav)$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'devtoeic-audio',
+              expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 90 },
+            },
+          },
+          {
+            urlPattern: /\/data\/.*\.json$/i,
+            handler: 'StaleWhileRevalidate',
+            options: {
+              cacheName: 'devtoeic-data',
+              expiration: { maxEntries: 100, maxAgeSeconds: 60 * 60 * 24 * 30 },
+            },
+          },
+        ],
+      },
       manifest: {
         name: 'DevTOEIC',
         short_name: 'DevTOEIC',

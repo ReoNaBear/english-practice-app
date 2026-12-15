@@ -1,15 +1,21 @@
+import { Suspense, lazy } from 'react'
 import { HashRouter, NavLink, Route, Routes } from 'react-router-dom'
 import { ProgressProvider, useProgress } from './store/ProgressContext'
 import { useApplyTheme } from './store/useTheme'
-import VocabPage from './pages/VocabPage'
-import ReadingPage from './pages/ReadingPage'
-import Part5Page from './pages/Part5Page'
 import DashboardPage from './pages/DashboardPage'
-import ShadowingPage from './pages/ShadowPage'
-import DrillPage from './pages/DrillPage'
-import ExamPage from './pages/ExamPage'
-import DailyPage from './pages/DailyPage'
-import SaveCenter from './pages/SaveCenter'
+
+const VocabPage = lazy(() => import('./pages/VocabPage'))
+const ReadingPage = lazy(() => import('./pages/ReadingPage'))
+const Part5Page = lazy(() => import('./pages/Part5Page'))
+const Part6Page = lazy(() => import('./pages/Part6Page'))
+const ListeningPage = lazy(() => import('./pages/ListeningPage'))
+const ShadowingPage = lazy(() => import('./pages/ShadowPage'))
+const DrillPage = lazy(() => import('./pages/DrillPage'))
+const ExamPage = lazy(() => import('./pages/ExamPage'))
+const DailyPage = lazy(() => import('./pages/DailyPage'))
+const SaveCenter = lazy(() => import('./pages/SaveCenter'))
+const PhonicsPage = lazy(() => import('./pages/PhonicsPage'))
+const GrammarLessonsPage = lazy(() => import('./pages/GrammarLessonsPage'))
 
 const tabs = [
   { to: '/', label: '總覽', end: true },
@@ -48,17 +54,23 @@ function Shell() {
       <main className="flex-1 p-4 pb-24 md:p-8">
         <div className="mx-auto max-w-3xl">
           <button onClick={cycle} className="md:hidden mb-3 text-sm text-muted">主題:{themeLabel}</button>
-          <Routes>
-            <Route path="/" element={<DashboardPage />} />
-            <Route path="/daily" element={<DailyPage />} />
-            <Route path="/exam" element={<ExamPage />} />
-            <Route path="/vocab" element={<VocabPage />} />
-            <Route path="/reading" element={<ReadingPage />} />
-            <Route path="/part5" element={<Part5Page />} />
-            <Route path="/shadow" element={<ShadowingPage />} />
-            <Route path="/drill" element={<DrillPage />} />
-            <Route path="/save" element={<SaveCenter progress={progress} onReplace={replace} />} />
-          </Routes>
+          <Suspense fallback={<div className="p-6 text-muted">頁面載入中…</div>}>
+            <Routes>
+              <Route path="/" element={<DashboardPage />} />
+              <Route path="/daily" element={<DailyPage />} />
+              <Route path="/exam" element={<ExamPage />} />
+              <Route path="/vocab" element={<VocabPage />} />
+              <Route path="/reading" element={<ReadingPage />} />
+              <Route path="/part5" element={<Part5Page />} />
+              <Route path="/shadow" element={<ShadowingPage />} />
+              <Route path="/drill" element={<DrillPage />} />
+              <Route path="/phonics" element={<PhonicsPage />} />
+              <Route path="/grammar" element={<GrammarLessonsPage />} />
+              <Route path="/listening" element={<ListeningPage />} />
+              <Route path="/part6" element={<Part6Page />} />
+              <Route path="/save" element={<SaveCenter progress={progress} onReplace={replace} />} />
+            </Routes>
+          </Suspense>
         </div>
       </main>
     </div>

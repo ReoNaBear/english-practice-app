@@ -94,7 +94,7 @@
       "local_usage": {
         "us_local": "We need to stretch the budget a little to get this done.",
         "uk_local": "We'll have to watch the purse strings this quarter.",
-        "slang_note_zh": "stretch the budget 指勉強把預算撐開，美式職場常見；watch the purse strings（嚴控開支）則是英式較常用的說法。兩者都是口語，適合同事間討論，對外正式場合宜避免。"
+        "slang_note_zh": "stretch the budget 指勉強把預算撐開，美式職場常見；watch the purse strings（嚴控開支）則是英式較常用的說法。兩者都是口語，適合約事間討論，對外正式場合宜避免。"
       }
     }
   },
@@ -196,7 +196,7 @@
       "local_usage": {
         "us_local": "Do you have a sec? I need to run something by you.",
         "uk_local": "Have you got a minute? I need to run something by you.",
-        "slang_note_zh": "句中沒有 convenient，但它是「先問對方方不方便」的常見場景。sec 是 second 的美式口語縮寫；Have you got a minute 是英式很常見的禮貌開場。兩者都適合同事間輕鬆搭話，正式信件不宜使用。"
+        "slang_note_zh": "句中沒有 convenient，但它是「先問對方方不方便」的常見場景。sec 是 second 的美式口語縮寫；Have you got a minute 是英式很常見的禮貌開場。兩者都適合約事間輕鬆搭話，正式信件不宜使用。"
       }
     }
   },
@@ -368,7 +368,7 @@
       "local_usage": {
         "us_local": "We can totally work around that.",
         "uk_local": "Don't worry, we'll sort something out for you.",
-        "slang_note_zh": "work around 是美式口語，指找方法繞過或變通；sort something out 是英式常見說法，語氣較溫和、有替人想辦法的意味。兩者都適合同事或客戶溝通。"
+        "slang_note_zh": "work around 是美式口語，指找方法繞過或變通；sort something out 是英式常見說法，語氣較溫和、有替人想辦法的意味。兩者都適合約事或客戶溝通。"
       }
     }
   },
@@ -471,7 +471,7 @@
       "local_usage": {
         "us_local": "We're maxed out this quarter, so I can't take on another ticket.",
         "uk_local": "We're flat out this quarter, so I can't take on another ticket.",
-        "slang_note_zh": "maxed out 是美式口語，指已經到達極限、滿載；flat out 是英式口語，表示忙到全力以赴。兩者都適合同事間非正式場合，主管面前可改說 at full capacity。"
+        "slang_note_zh": "maxed out 是美式口語，指已經到達極限、滿載；flat out 是英式口語，表示忙到全力以赴。兩者都適合約事間非正式場合，主管面前可改說 at full capacity。"
       }
     }
   },
@@ -700,7 +700,7 @@
       },
       "workplace_pro": {
         "en": "Our product has passed the preclinical stage, but we still need clinical data before approval.",
-        "zh": "我們的產品已通過臨床前階段，但取得核准之前仍需要臨床數據。"
+        "zh": "我們的產品已通過臨床前階段，但取得核准之前仍需要臨床資料。"
       },
       "local_usage": {
         "us_local": "We'll need IRB approval before we start enrolling patients.",

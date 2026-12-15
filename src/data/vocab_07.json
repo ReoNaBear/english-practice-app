@@ -384,7 +384,7 @@
     "word": "interface",
     "phonetic": "/ˈɪn.tə.feɪs/",
     "part_of_speech": "noun",
-    "meaning_zh": "介面；接口；交接面",
+    "meaning_zh": "介面；介面；交接面",
     "domains": ["Software_Dev"],
     "phase": 2,
     "difficulty": 3,
@@ -479,7 +479,7 @@
       },
       "workplace_pro": {
         "en": "The immunotherapy trial's interim data look promising, but we still need a larger cohort to confirm it.",
-        "zh": "免疫療法試驗的期中數據看起來不錯，但仍需要更大的受試族群來證實。"
+        "zh": "免疫療法試驗的期中資料看起來不錯，但仍需要更大的受試族群來證實。"
       },
       "local_usage": {
         "us_local": "It's not covered by most insurance plans yet, so patients pay out of pocket.",
@@ -529,7 +529,7 @@
     "contexts": {
       "toeic_business": {
         "en": "The regulator asked for more data on how the drug is absorbed and metabolized before approval.",
-        "zh": "主管機關在核准前要求提供更多藥物吸收與代謝的數據。"
+        "zh": "主管機關在核准前要求提供更多藥物吸收與代謝的資料。"
       },
       "workplace_pro": {
         "en": "The metabolism assay shows the compound breaks down too fast in liver microsomes.",

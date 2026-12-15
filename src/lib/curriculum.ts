@@ -5,6 +5,15 @@ export type Rng = () => number
 export type SessionKind = 'new' | 'review' | 'weak' | 'boss'
 export interface SessionItem { vocab: Vocab; kind: SessionKind }
 
+/** 依等級回傳字庫分級(0=零基礎, 1=核心, 2=商務, 3=進階, 4=900+衝刺) */
+export function stageOf(level: number): 0 | 1 | 2 | 3 | 4 {
+  if (level <= 3) return 0
+  if (level <= 10) return 1
+  if (level <= 20) return 2
+  if (level <= 30) return 3
+  return 4
+}
+
 /** 依等級回傳階段：Lv1-10 → 1，Lv11-25 → 2，Lv26+ → 3 */
 export function phaseOf(level: number): 1 | 2 | 3 {
   if (level <= 10) return 1
@@ -78,13 +87,16 @@ export function pickVocab(all: Vocab[], srs: Record<string, SrsState>, opts: Pic
 
   // 2. 新字
   const phase = phaseOf(level)
+  const maxStage = stageOf(level)
   const weights = domainWeights(phase)
   const pools = new Map<Domain, Vocab[]>()
   const domainsToUse: Domain[] = lockedDomain ? [lockedDomain] : DOMAINS
   for (const d of domainsToUse) {
     const candidates = all.filter((v) => !used.has(v.id) && isUnseen(v.id, srs) && v.domains.includes(d))
-    const preferred = candidates.filter((v) => v.phase <= phase)
-    pools.set(d, preferred.length > 0 ? preferred : candidates)
+    const byStage = candidates.filter((v) => v.stage === undefined || v.stage <= maxStage)
+    const stagePool = byStage.length > 0 ? byStage : candidates
+    const preferred = stagePool.filter((v) => v.phase <= phase)
+    pools.set(d, preferred.length > 0 ? preferred : stagePool)
   }
 
   while (result.length < count) {

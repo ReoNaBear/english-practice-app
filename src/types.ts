@@ -9,6 +9,8 @@ export interface Vocab {
   meaning_zh: string
   domains: Domain[]
   phase: 1 | 2 | 3
+  /** 選填:零基礎→900+ 分級(0=零基礎1000字, 1=核心3000, 2=商務6000, 3=進階9000, 4=衝刺12000+) */
+  stage?: 0 | 1 | 2 | 3 | 4
   difficulty: 1 | 2 | 3 | 4 | 5
   /** 選填:字根字首拆解 */
   etymology?: string
@@ -64,6 +66,58 @@ export interface Part5Question {
   difficulty: 1 | 2 | 3 | 4 | 5
 }
 
+export interface Part6Question {
+  q_id: string
+  blank_num: number // 1~4，對應 content_en 中的 [1]..[4]
+  kind: 'grammar' | 'vocab' | 'sentence_insertion'
+  options: [string, string, string, string]
+  answer_index: number
+  explanation_zh: string
+}
+
+export interface Part6Passage {
+  id: string // p6_001
+  title: string
+  doc_type: string
+  domains: Domain[]
+  difficulty: 1 | 2 | 3 | 4 | 5
+  content_en: string
+  content_zh: string
+  questions: Part6Question[]
+}
+
+export type ListeningPart = 1 | 2 | 3 | 4
+export type ListeningAccent = 'en-US' | 'en-GB' | 'en-AU' | 'en-CA'
+
+export interface ListeningLine {
+  speaker: 'A' | 'B' | 'C' | 'narrator'
+  accent: ListeningAccent
+  text: string
+  zh: string
+}
+
+export interface ListeningQuestion {
+  q_id: string
+  question_en: string
+  options: string[]
+  answer_index: number
+  explanation_zh: string
+  paraphrase_note?: string
+}
+
+export interface ListeningSet {
+  id: string // l1_001, l2_001, l3_001, l4_001
+  part: ListeningPart
+  difficulty: 1 | 2 | 3 | 4 | 5
+  domains: Domain[]
+  audio: string // 相對於 public/ 的路徑，例如 audio/l1_001.mp3
+  image?: string
+  image_alt?: string
+  chart?: { title: string; headers: string[]; rows: string[][] }
+  script: ListeningLine[]
+  questions: ListeningQuestion[]
+}
+
 /** 最近一次段考:過關才會重新估計預估分數的上限 */
 export interface ExamRecord {
   date: string // YYYY-MM-DD
@@ -72,6 +126,9 @@ export interface ExamRecord {
   passed: boolean
   cap: number // 預估分數上限
   count: number // 累計考過幾次
+  /** 選填:雙科分項成績(5~495) */
+  listeningScore?: number
+  readingScore?: number
 }
 
 export interface SpeechSettings { accent: 'en-US' | 'en-GB'; rate: 1 | 0.75 }
@@ -100,6 +157,12 @@ export interface UserProgress {
   srs: Record<string, SrsState>
   readingDone: Record<string, { best: number; total: number }> // 答對題數
   part5Stats: { answered: number; correct: number }
+  /** 選填:聽力(Part 1-4)作答統計 */
+  listeningStats?: { answered: number; correct: number }
+  /** 選填:Part 6 段落填空完成紀錄 */
+  part6Done?: Record<string, { best: number; total: number }>
+  /** 選填:已完成之基礎文法單元 ID */
+  grammarLessonsDone?: string[]
   heatmap: Record<string, number> // YYYY-MM-DD -> 當日完成題數
   domainStats: Record<Domain, { right: number; total: number }>
   badges: string[]

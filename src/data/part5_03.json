@@ -1,0 +1,252 @@
+[
+  {
+    "id": "p5_051",
+    "sentence": "The marketing team submitted its quarterly budget proposal ____ the deadline.",
+    "options": ["ahead of", "across from", "instead", "despite of"],
+    "answer_index": 0,
+    "tested": "介系詞片語：ahead of（提前於）",
+    "explanation_zh": "ahead of the deadline 表示「在截止日期前提前完成」，despite 後面不可加 of，instead 為副詞不能直接接名詞。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_052",
+    "sentence": "Customers who purchase a warranty extension will receive ____ technical support.",
+    "options": ["priority", "prioritize", "prior", "prioritized"],
+    "answer_index": 0,
+    "tested": "複合名詞：priority support",
+    "explanation_zh": "priority 可作名詞修飾語，priority technical support 指「優先技術支援」，為商務常見搭配。",
+    "domains": ["TOEIC_Core", "Software_Dev"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_053",
+    "sentence": "The conference hall can ____ up to 400 attendees comfortably.",
+    "options": ["accommodate", "accommodation", "accommodating", "accommodated"],
+    "answer_index": 0,
+    "tested": "詞性：助動詞後接原形動詞",
+    "explanation_zh": "助動詞 can 後面必須接原形動詞 accommodate（容納）。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_054",
+    "sentence": "Mr. Sato spoke so ____ during the briefing that everyone in the back row heard him clearly.",
+    "options": ["distinct", "distinctly", "distinctive", "distinction"],
+    "answer_index": 1,
+    "tested": "詞性：副詞修飾動詞 spoke",
+    "explanation_zh": "空格修飾前面的動詞 spoke，需填入副詞 distinctly（清晰地）。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_055",
+    "sentence": "Please retain your itemized receipt ____ you need to request a reimbursement later.",
+    "options": ["in case", "in spite of", "as a result of", "prior to"],
+    "answer_index": 0,
+    "tested": "連接詞：in case（以防萬一）",
+    "explanation_zh": "空格後接完整子句 you need to...，故選連接詞片語 in case（萬一需要報帳）。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_056",
+    "sentence": "Neither the regional manager nor the branch supervisors ____ aware of the policy change.",
+    "options": ["was", "were", "is", "has been"],
+    "answer_index": 1,
+    "tested": "主詞動詞一致：Neither A nor B 依靠近主詞 B 決定",
+    "explanation_zh": "Neither A nor B 作主詞時，動詞單複數依靠近動詞的 B（supervisors，複數）決定，故選 were。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_057",
+    "sentence": "The factory implemented automated quality checks to reduce ____ defects.",
+    "options": ["produce", "product", "production", "productively"],
+    "answer_index": 2,
+    "tested": "詞彙搭配：production defects（生產瑕疵）",
+    "explanation_zh": "production defects 指「生產過程中的瑕疵」，為製造業高頻複合名詞。",
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_058",
+    "sentence": "All visitors must sign in at the reception desk ____ entering the research wing.",
+    "options": ["before", "until", "since", "unless"],
+    "answer_index": 0,
+    "tested": "介系詞／連接詞：before + V-ing",
+    "explanation_zh": "entering 為動名詞，before entering 表示「進入之前須先簽到」。",
+    "domains": ["TOEIC_Core", "BioTech"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_059",
+    "sentence": "The revised employee handbook will take ____ on the first day of next month.",
+    "options": ["affect", "effect", "effective", "effectively"],
+    "answer_index": 1,
+    "tested": "固定搭配：take effect（生效）",
+    "explanation_zh": "take effect 為固定片語「正式生效」，不可與動詞 affect 混淆。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_060",
+    "sentence": "Had the shipping label been printed correctly, the parcel ____ on time.",
+    "options": ["will arrive", "would arrive", "would have arrived", "arrives"],
+    "answer_index": 2,
+    "tested": "假設語氣倒裝：Had S + p.p., S + would have p.p.",
+    "explanation_zh": "Had the shipping label been... 為 If the shipping label had been... 的倒裝（與過去事實相反），主要子句用 would have arrived。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_061",
+    "sentence": "The board commended Ms. Park for her ____ leadership during the merger.",
+    "options": ["exception", "exceptional", "exceptionally", "except"],
+    "answer_index": 1,
+    "tested": "詞性：形容詞修飾名詞 leadership",
+    "explanation_zh": "all/her 等所有格與名詞 leadership 之間需填入形容詞 exceptional（傑出的）。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_062",
+    "sentence": "Subscribers may cancel their membership online at any time ____ penalty.",
+    "options": ["without", "except", "beside", "against"],
+    "answer_index": 0,
+    "tested": "介系詞：without penalty（無須罰金／違約金）",
+    "explanation_zh": "without penalty 表示「沒有違約金」，符合線上隨時取消會員的語境。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_063",
+    "sentence": "The prototype performs ____ better under high temperatures than the earlier version.",
+    "options": ["very", "considerably", "many", "too"],
+    "answer_index": 1,
+    "tested": "比較級修飾語：considerably + 比較級",
+    "explanation_zh": "不可用 very 修飾比較級 better，應使用副詞 considerably（相當多地）。",
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_064",
+    "sentence": "We apologize for the ____ in responding to your inquiry about bulk pricing.",
+    "options": ["delay", "delayed", "delaying", "delayer"],
+    "answer_index": 0,
+    "tested": "詞性：定冠詞 the + 名詞",
+    "explanation_zh": "定冠詞 the 後面且在介系詞 in 前面，需填入名詞 delay（延遲）。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_065",
+    "sentence": "The clinic requires that every patient ____ a medical history form before the consultation.",
+    "options": ["completes", "complete", "completed", "completing"],
+    "answer_index": 1,
+    "tested": "假設語氣：require that + S + 原形動詞",
+    "explanation_zh": "require 引導的 that 子句須使用 (should) + 原形動詞，即使主詞是單數 every patient 也選 complete。",
+    "domains": ["TOEIC_Core", "Healthcare"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_066",
+    "sentence": "A detailed map of the exhibition booths can be found ____ the back of the brochure.",
+    "options": ["at", "into", "among", "between"],
+    "answer_index": 0,
+    "tested": "介系詞：at the back of（在…背面／後方）",
+    "explanation_zh": "at the back of 為固定介系詞片語，指「在手冊的最後面／背面」。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_067",
+    "sentence": "____ the server migration finishes early, the engineering team will run extra load tests.",
+    "options": ["Provided that", "Owing to", "Regardless of", "Even"],
+    "answer_index": 0,
+    "tested": "條件連接詞：Provided that（倘若、只要）",
+    "explanation_zh": "空格後接完整子句，Provided that 等同於 If（只要伺服器遷移提早完成）。",
+    "domains": ["TOEIC_Core", "Software_Dev"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_068",
+    "sentence": "Employees seeking reimbursement must attach original receipts to ____ expense reports.",
+    "options": ["they", "them", "their", "theirs"],
+    "answer_index": 2,
+    "tested": "代名詞：所有格限定詞 their",
+    "explanation_zh": "後面有名詞片語 expense reports，需用所有格限定詞 their 修飾。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_069",
+    "sentence": "Not only ____ the security audit, but the department also reduced cloud costs by 18 percent.",
+    "options": ["it passed", "did it pass", "passed it", "has it pass"],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + 原形 V",
+    "explanation_zh": "否定片語 Not only 放句首，後方子句必須倒裝，過去式動詞對應助動詞 did + it + pass。",
+    "domains": ["TOEIC_Core", "Cyber_CS"],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_070",
+    "sentence": "Ms. Chen was promoted to vice president because of her proven ____ to close major deals.",
+    "options": ["able", "ably", "ability", "enable"],
+    "answer_index": 2,
+    "tested": "詞性：形容詞 proven 後接名詞",
+    "explanation_zh": "所有格 her 與形容詞 proven 後面必須填入名詞 ability（能力）。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_071",
+    "sentence": "The pharmaceutical lab follows strict protocols to prevent samples from ____.",
+    "options": ["contaminate", "contaminated", "being contaminated", "contamination of"],
+    "answer_index": 2,
+    "tested": "固定搭配：prevent A from being + p.p.",
+    "explanation_zh": "prevent + 受詞 + from + V-ing，且樣本是「被汙染」，故用被動動名詞 being contaminated。",
+    "domains": ["TOEIC_Core", "BioTech"],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_072",
+    "sentence": "Attendance at Friday's town hall is ____, though all staff are strongly encouraged to join.",
+    "options": ["mandatory", "optional", "urgent", "permanent"],
+    "answer_index": 1,
+    "tested": "詞彙辨析：optional（選修的、非強制的）",
+    "explanation_zh": "後半句說 though all staff are strongly encouraged（雖然強烈鼓勵參加），轉折顯示前半句為「非強制（optional）」。",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_073",
+    "sentence": "The new accounting software is compatible ____ all major spreadsheet formats.",
+    "options": ["with", "at", "for", "from"],
+    "answer_index": 0,
+    "tested": "固定搭配：be compatible with（與…相容）",
+    "explanation_zh": "compatible 固定搭配介系詞 with。",
+    "domains": ["TOEIC_Core", "Software_Dev"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_074",
+    "sentence": "____ its compact size, the portable scanner delivers high-resolution images.",
+    "options": ["Although", "Whereas", "Despite", "Unless"],
+    "answer_index": 2,
+    "tested": "介系詞 vs 連接詞：Despite + 名詞片語",
+    "explanation_zh": "空格後是名詞片語 its compact size（無動詞），須用介系詞 Despite。",
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_075",
+    "sentence": "Please ensure that all confidential files are stored ____ in the locked cabinet.",
+    "options": ["secure", "securely", "security", "securing"],
+    "answer_index": 1,
+    "tested": "詞性：副詞修飾過去分詞動詞 stored",
+    "explanation_zh": "空格修飾被動動詞 are stored（安全地存放），需填入副詞 securely。",
+    "domains": ["TOEIC_Core", "Cyber_CS"],
+    "difficulty": 2
+  }
+]

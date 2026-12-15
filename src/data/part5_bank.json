@@ -1,0 +1,5787 @@
+[
+  {
+    "id": "p5_076",
+    "sentence": "The board granted final ____ for the Taipei expansion.",
+    "options": [
+      "approving",
+      "approval",
+      "approve",
+      "approved"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：the/your ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 approval（核准）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_077",
+    "sentence": "The it helpdesk confirmed that the board granted final ____ for the Taipei expansion.",
+    "options": [
+      "approve",
+      "approval",
+      "approving",
+      "approved"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：the/your ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 approval（核准）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_078",
+    "sentence": "According to the memo, the board granted final ____ for the Taipei expansion.",
+    "options": [
+      "approving",
+      "approved",
+      "approve",
+      "approval"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：the/your ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 approval（核准）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_079",
+    "sentence": "Effective next month, the board granted final ____ for the Taipei expansion.",
+    "options": [
+      "approving",
+      "approval",
+      "approve",
+      "approved"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：the/your ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 approval（核准）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_080",
+    "sentence": "To meet quarterly goals, the board granted final ____ for the Taipei expansion.",
+    "options": [
+      "approval",
+      "approved",
+      "approving",
+      "approve"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：the/your ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 approval（核准）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_081",
+    "sentence": "During the review, the board granted final ____ for the Taipei expansion.",
+    "options": [
+      "approved",
+      "approve",
+      "approval",
+      "approving"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：the/your ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 approval（核准）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_082",
+    "sentence": "Please send written ____ of your flight itinerary.",
+    "options": [
+      "confirm",
+      "confirmed",
+      "confirmation",
+      "confirming"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：your ____ of",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 confirmation（確認）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_083",
+    "sentence": "The hr director confirmed that please send written ____ of your flight itinerary.",
+    "options": [
+      "confirmation",
+      "confirming",
+      "confirmed",
+      "confirm"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：your ____ of",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 confirmation（確認）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_084",
+    "sentence": "According to the memo, please send written ____ of your flight itinerary.",
+    "options": [
+      "confirm",
+      "confirmed",
+      "confirming",
+      "confirmation"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：your ____ of",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 confirmation（確認）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_085",
+    "sentence": "Effective next month, please send written ____ of your flight itinerary.",
+    "options": [
+      "confirmation",
+      "confirm",
+      "confirmed",
+      "confirming"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：your ____ of",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 confirmation（確認）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_086",
+    "sentence": "To meet quarterly goals, please send written ____ of your flight itinerary.",
+    "options": [
+      "confirmed",
+      "confirm",
+      "confirmation",
+      "confirming"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：your ____ of",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 confirmation（確認）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_087",
+    "sentence": "During the review, please send written ____ of your flight itinerary.",
+    "options": [
+      "confirmation",
+      "confirm",
+      "confirmed",
+      "confirming"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：your ____ of",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 confirmation（確認）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_088",
+    "sentence": "We appreciate your active ____ in the annual survey.",
+    "options": [
+      "participated",
+      "participate",
+      "participating",
+      "participation"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：active ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 participation（參與）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_089",
+    "sentence": "The manufacturing plant confirmed that we appreciate your active ____ in the annual survey.",
+    "options": [
+      "participating",
+      "participate",
+      "participated",
+      "participation"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：active ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 participation（參與）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_090",
+    "sentence": "According to the memo, we appreciate your active ____ in the annual survey.",
+    "options": [
+      "participate",
+      "participating",
+      "participation",
+      "participated"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：active ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 participation（參與）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_091",
+    "sentence": "Effective next month, we appreciate your active ____ in the annual survey.",
+    "options": [
+      "participated",
+      "participation",
+      "participating",
+      "participate"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：active ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 participation（參與）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_092",
+    "sentence": "To meet quarterly goals, we appreciate your active ____ in the annual survey.",
+    "options": [
+      "participating",
+      "participation",
+      "participated",
+      "participate"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：active ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 participation（參與）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_093",
+    "sentence": "During the review, we appreciate your active ____ in the annual survey.",
+    "options": [
+      "participation",
+      "participate",
+      "participated",
+      "participating"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：active ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 participation（參與）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_094",
+    "sentence": "The CEO praised the team's quarterly ____.",
+    "options": [
+      "performed",
+      "performance",
+      "perform",
+      "performing"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：quarterly ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 performance（表現／效能）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_095",
+    "sentence": "The regional office confirmed that the CEO praised the team's quarterly ____.",
+    "options": [
+      "performed",
+      "perform",
+      "performance",
+      "performing"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：quarterly ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 performance（表現／效能）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_096",
+    "sentence": "According to the memo, the CEO praised the team's quarterly ____.",
+    "options": [
+      "performance",
+      "performing",
+      "perform",
+      "performed"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：quarterly ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 performance（表現／效能）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_097",
+    "sentence": "Effective next month, the CEO praised the team's quarterly ____.",
+    "options": [
+      "perform",
+      "performance",
+      "performing",
+      "performed"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：quarterly ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 performance（表現／效能）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_098",
+    "sentence": "To meet quarterly goals, the CEO praised the team's quarterly ____.",
+    "options": [
+      "performed",
+      "performance",
+      "perform",
+      "performing"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：quarterly ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 performance（表現／效能）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_099",
+    "sentence": "During the review, the CEO praised the team's quarterly ____.",
+    "options": [
+      "performed",
+      "perform",
+      "performance",
+      "performing"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：quarterly ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 performance（表現／效能）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_100",
+    "sentence": "Rapid ____ into Southeast Asia boosted revenue.",
+    "options": [
+      "expanding",
+      "expansion",
+      "expand",
+      "expanded"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：rapid ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 expansion（擴張）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_101",
+    "sentence": "The quality assurance lead confirmed that rapid ____ into Southeast Asia boosted revenue.",
+    "options": [
+      "expanding",
+      "expansion",
+      "expanded",
+      "expand"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：rapid ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 expansion（擴張）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_102",
+    "sentence": "According to the memo, rapid ____ into Southeast Asia boosted revenue.",
+    "options": [
+      "expand",
+      "expanding",
+      "expanded",
+      "expansion"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：rapid ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 expansion（擴張）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_103",
+    "sentence": "Effective next month, rapid ____ into Southeast Asia boosted revenue.",
+    "options": [
+      "expanded",
+      "expand",
+      "expansion",
+      "expanding"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：rapid ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 expansion（擴張）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_104",
+    "sentence": "To meet quarterly goals, rapid ____ into Southeast Asia boosted revenue.",
+    "options": [
+      "expanded",
+      "expand",
+      "expanding",
+      "expansion"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：rapid ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 expansion（擴張）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_105",
+    "sentence": "During the review, rapid ____ into Southeast Asia boosted revenue.",
+    "options": [
+      "expansion",
+      "expand",
+      "expanded",
+      "expanding"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：rapid ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 expansion（擴張）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_106",
+    "sentence": "Every employee receives an annual ____ in December.",
+    "options": [
+      "evaluating",
+      "evaluated",
+      "evaluate",
+      "evaluation"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：annual ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 evaluation（評估）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_107",
+    "sentence": "The sales representative confirmed that every employee receives an annual ____ in December.",
+    "options": [
+      "evaluation",
+      "evaluate",
+      "evaluated",
+      "evaluating"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：annual ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 evaluation（評估）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_108",
+    "sentence": "According to the memo, every employee receives an annual ____ in December.",
+    "options": [
+      "evaluate",
+      "evaluated",
+      "evaluation",
+      "evaluating"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：annual ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 evaluation（評估）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_109",
+    "sentence": "Effective next month, every employee receives an annual ____ in December.",
+    "options": [
+      "evaluated",
+      "evaluation",
+      "evaluating",
+      "evaluate"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：annual ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 evaluation（評估）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_110",
+    "sentence": "To meet quarterly goals, every employee receives an annual ____ in December.",
+    "options": [
+      "evaluate",
+      "evaluating",
+      "evaluated",
+      "evaluation"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：annual ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 evaluation（評估）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_111",
+    "sentence": "During the review, every employee receives an annual ____ in December.",
+    "options": [
+      "evaluating",
+      "evaluated",
+      "evaluation",
+      "evaluate"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：annual ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 evaluation（評估）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_112",
+    "sentence": "The plant passed the safety ____ without any violations.",
+    "options": [
+      "inspect",
+      "inspecting",
+      "inspected",
+      "inspection"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：safety ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 inspection（檢查）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_113",
+    "sentence": "The engineering division confirmed that the plant passed the safety ____ without any violations.",
+    "options": [
+      "inspect",
+      "inspection",
+      "inspected",
+      "inspecting"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：safety ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 inspection（檢查）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_114",
+    "sentence": "According to the memo, the plant passed the safety ____ without any violations.",
+    "options": [
+      "inspecting",
+      "inspection",
+      "inspect",
+      "inspected"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：safety ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 inspection（檢查）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_115",
+    "sentence": "Effective next month, the plant passed the safety ____ without any violations.",
+    "options": [
+      "inspection",
+      "inspected",
+      "inspect",
+      "inspecting"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：safety ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 inspection（檢查）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_116",
+    "sentence": "To meet quarterly goals, the plant passed the safety ____ without any violations.",
+    "options": [
+      "inspecting",
+      "inspect",
+      "inspected",
+      "inspection"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：safety ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 inspection（檢查）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_117",
+    "sentence": "During the review, the plant passed the safety ____ without any violations.",
+    "options": [
+      "inspected",
+      "inspection",
+      "inspecting",
+      "inspect"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：safety ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 inspection（檢查）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_118",
+    "sentence": "Successful contract ____ saved 12 percent on shipping.",
+    "options": [
+      "negotiated",
+      "negotiate",
+      "negotiation",
+      "negotiating"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：contract ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 negotiation（談判／協商）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_119",
+    "sentence": "The finance committee confirmed that successful contract ____ saved 12 percent on shipping.",
+    "options": [
+      "negotiated",
+      "negotiation",
+      "negotiate",
+      "negotiating"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：contract ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 negotiation（談判／協商）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_120",
+    "sentence": "According to the memo, successful contract ____ saved 12 percent on shipping.",
+    "options": [
+      "negotiating",
+      "negotiate",
+      "negotiation",
+      "negotiated"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：contract ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 negotiation（談判／協商）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_121",
+    "sentence": "Effective next month, successful contract ____ saved 12 percent on shipping.",
+    "options": [
+      "negotiating",
+      "negotiation",
+      "negotiate",
+      "negotiated"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：contract ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 negotiation（談判／協商）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_122",
+    "sentence": "To meet quarterly goals, successful contract ____ saved 12 percent on shipping.",
+    "options": [
+      "negotiation",
+      "negotiating",
+      "negotiated",
+      "negotiate"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：contract ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 negotiation（談判／協商）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_123",
+    "sentence": "During the review, successful contract ____ saved 12 percent on shipping.",
+    "options": [
+      "negotiated",
+      "negotiate",
+      "negotiating",
+      "negotiation"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：contract ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 negotiation（談判／協商）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_124",
+    "sentence": "The elevator will be closed for routine ____.",
+    "options": [
+      "maintenance",
+      "maintain",
+      "maintaining",
+      "maintained"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：routine ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 maintenance（維護）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_125",
+    "sentence": "The it helpdesk confirmed that the elevator will be closed for routine ____.",
+    "options": [
+      "maintain",
+      "maintaining",
+      "maintenance",
+      "maintained"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：routine ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 maintenance（維護）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_126",
+    "sentence": "According to the memo, the elevator will be closed for routine ____.",
+    "options": [
+      "maintain",
+      "maintaining",
+      "maintenance",
+      "maintained"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：routine ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 maintenance（維護）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_127",
+    "sentence": "Effective next month, the elevator will be closed for routine ____.",
+    "options": [
+      "maintained",
+      "maintaining",
+      "maintenance",
+      "maintain"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：routine ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 maintenance（維護）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_128",
+    "sentence": "To meet quarterly goals, the elevator will be closed for routine ____.",
+    "options": [
+      "maintained",
+      "maintaining",
+      "maintain",
+      "maintenance"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：routine ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 maintenance（維護）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_129",
+    "sentence": "During the review, the elevator will be closed for routine ____.",
+    "options": [
+      "maintaining",
+      "maintained",
+      "maintain",
+      "maintenance"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：routine ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 maintenance（維護）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_130",
+    "sentence": "The firm made a major ____ in solar energy.",
+    "options": [
+      "investing",
+      "invested",
+      "invest",
+      "investment"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：major ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 investment（投資）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_131",
+    "sentence": "The hr director confirmed that the firm made a major ____ in solar energy.",
+    "options": [
+      "invested",
+      "investment",
+      "investing",
+      "invest"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：名詞：major ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 investment（投資）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_132",
+    "sentence": "According to the memo, the firm made a major ____ in solar energy.",
+    "options": [
+      "invested",
+      "invest",
+      "investment",
+      "investing"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：major ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 investment（投資）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_133",
+    "sentence": "Effective next month, the firm made a major ____ in solar energy.",
+    "options": [
+      "invest",
+      "investing",
+      "investment",
+      "invested"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：名詞：major ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 investment（投資）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_134",
+    "sentence": "To meet quarterly goals, the firm made a major ____ in solar energy.",
+    "options": [
+      "investment",
+      "investing",
+      "invested",
+      "invest"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：名詞：major ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 investment（投資）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_135",
+    "sentence": "During the review, the firm made a major ____ in solar energy.",
+    "options": [
+      "invested",
+      "invest",
+      "investing",
+      "investment"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：名詞：major ____",
+    "explanation_zh": "依句子結構判斷，空格應填入名詞 investment（投資）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_136",
+    "sentence": "The new workflow allows staff to process orders ____.",
+    "options": [
+      "efficiencies",
+      "efficiently",
+      "efficient",
+      "efficiency"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：work ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 efficiently（有效率地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_137",
+    "sentence": "The manufacturing plant confirmed that the new workflow allows staff to process orders ____.",
+    "options": [
+      "efficiently",
+      "efficient",
+      "efficiency",
+      "efficiencies"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：副詞：work ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 efficiently（有效率地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_138",
+    "sentence": "According to the memo, the new workflow allows staff to process orders ____.",
+    "options": [
+      "efficiencies",
+      "efficiently",
+      "efficiency",
+      "efficient"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：work ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 efficiently（有效率地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_139",
+    "sentence": "Effective next month, the new workflow allows staff to process orders ____.",
+    "options": [
+      "efficient",
+      "efficiencies",
+      "efficiently",
+      "efficiency"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：副詞：work ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 efficiently（有效率地）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_140",
+    "sentence": "To meet quarterly goals, the new workflow allows staff to process orders ____.",
+    "options": [
+      "efficiencies",
+      "efficient",
+      "efficiency",
+      "efficiently"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：work ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 efficiently（有效率地）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_141",
+    "sentence": "During the review, the new workflow allows staff to process orders ____.",
+    "options": [
+      "efficiencies",
+      "efficiently",
+      "efficiency",
+      "efficient"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：work ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 efficiently（有效率地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_142",
+    "sentence": "Customer service must respond ____ to urgent inquiries.",
+    "options": [
+      "promptness",
+      "promptly",
+      "prompted",
+      "prompt"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：respond ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 promptly（迅速地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_143",
+    "sentence": "The regional office confirmed that customer service must respond ____ to urgent inquiries.",
+    "options": [
+      "prompted",
+      "prompt",
+      "promptly",
+      "promptness"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：副詞：respond ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 promptly（迅速地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_144",
+    "sentence": "According to the memo, customer service must respond ____ to urgent inquiries.",
+    "options": [
+      "promptness",
+      "prompted",
+      "prompt",
+      "promptly"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：respond ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 promptly（迅速地）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_145",
+    "sentence": "Effective next month, customer service must respond ____ to urgent inquiries.",
+    "options": [
+      "prompt",
+      "promptness",
+      "promptly",
+      "prompted"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：副詞：respond ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 promptly（迅速地）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_146",
+    "sentence": "To meet quarterly goals, customer service must respond ____ to urgent inquiries.",
+    "options": [
+      "promptness",
+      "prompted",
+      "prompt",
+      "promptly"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：respond ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 promptly（迅速地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_147",
+    "sentence": "During the review, customer service must respond ____ to urgent inquiries.",
+    "options": [
+      "prompted",
+      "promptly",
+      "promptness",
+      "prompt"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：respond ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 promptly（迅速地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_148",
+    "sentence": "Automated testing reduced deployment errors ____.",
+    "options": [
+      "signify",
+      "significant",
+      "significance",
+      "significantly"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：____ + 比較級",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 significantly（顯著地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_149",
+    "sentence": "The quality assurance lead confirmed that automated testing reduced deployment errors ____.",
+    "options": [
+      "significantly",
+      "signify",
+      "significant",
+      "significance"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：副詞：____ + 比較級",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 significantly（顯著地）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_150",
+    "sentence": "According to the memo, automated testing reduced deployment errors ____.",
+    "options": [
+      "significantly",
+      "significance",
+      "significant",
+      "signify"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：副詞：____ + 比較級",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 significantly（顯著地）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_151",
+    "sentence": "Effective next month, automated testing reduced deployment errors ____.",
+    "options": [
+      "signify",
+      "significance",
+      "significant",
+      "significantly"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：____ + 比較級",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 significantly（顯著地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_152",
+    "sentence": "To meet quarterly goals, automated testing reduced deployment errors ____.",
+    "options": [
+      "significance",
+      "significant",
+      "significantly",
+      "signify"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：副詞：____ + 比較級",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 significantly（顯著地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_153",
+    "sentence": "During the review, automated testing reduced deployment errors ____.",
+    "options": [
+      "signify",
+      "significantly",
+      "significance",
+      "significant"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：____ + 比較級",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 significantly（顯著地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_154",
+    "sentence": "Sensors must measure temperature ____ at all times.",
+    "options": [
+      "accuracies",
+      "accurate",
+      "accuracy",
+      "accurately"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：record ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 accurately（精確地）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_155",
+    "sentence": "The sales representative confirmed that sensors must measure temperature ____ at all times.",
+    "options": [
+      "accurate",
+      "accuracies",
+      "accuracy",
+      "accurately"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：record ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 accurately（精確地）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_156",
+    "sentence": "According to the memo, sensors must measure temperature ____ at all times.",
+    "options": [
+      "accuracies",
+      "accurate",
+      "accuracy",
+      "accurately"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：record ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 accurately（精確地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_157",
+    "sentence": "Effective next month, sensors must measure temperature ____ at all times.",
+    "options": [
+      "accurately",
+      "accuracies",
+      "accurate",
+      "accuracy"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：副詞：record ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 accurately（精確地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_158",
+    "sentence": "To meet quarterly goals, sensors must measure temperature ____ at all times.",
+    "options": [
+      "accuracies",
+      "accuracy",
+      "accurate",
+      "accurately"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：副詞：record ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 accurately（精確地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_159",
+    "sentence": "During the review, sensors must measure temperature ____ at all times.",
+    "options": [
+      "accurately",
+      "accurate",
+      "accuracy",
+      "accuracies"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：副詞：record ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 accurately（精確地）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_160",
+    "sentence": "Please back up project files ____ to avoid loss.",
+    "options": [
+      "regular",
+      "regularly",
+      "regulate",
+      "regularity"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：update ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 regularly（定期地）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_161",
+    "sentence": "The engineering division confirmed that please back up project files ____ to avoid loss.",
+    "options": [
+      "regularity",
+      "regularly",
+      "regulate",
+      "regular"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：update ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 regularly（定期地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_162",
+    "sentence": "According to the memo, please back up project files ____ to avoid loss.",
+    "options": [
+      "regularity",
+      "regularly",
+      "regulate",
+      "regular"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：update ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 regularly（定期地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_163",
+    "sentence": "Effective next month, please back up project files ____ to avoid loss.",
+    "options": [
+      "regular",
+      "regularity",
+      "regularly",
+      "regulate"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：副詞：update ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 regularly（定期地）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_164",
+    "sentence": "To meet quarterly goals, please back up project files ____ to avoid loss.",
+    "options": [
+      "regulate",
+      "regularly",
+      "regular",
+      "regularity"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：副詞：update ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 regularly（定期地）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_165",
+    "sentence": "During the review, please back up project files ____ to avoid loss.",
+    "options": [
+      "regularly",
+      "regulate",
+      "regular",
+      "regularity"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：副詞：update ____",
+    "explanation_zh": "依句子結構判斷，空格應填入副詞 regularly（定期地）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_166",
+    "sentence": "We need a ____ courier for overnight deliveries.",
+    "options": [
+      "dependence",
+      "dependable",
+      "dependably",
+      "depend"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 dependable（可靠的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_167",
+    "sentence": "The finance committee confirmed that we need a ____ courier for overnight deliveries.",
+    "options": [
+      "dependably",
+      "dependence",
+      "dependable",
+      "depend"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 dependable（可靠的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_168",
+    "sentence": "According to the memo, we need a ____ courier for overnight deliveries.",
+    "options": [
+      "dependence",
+      "depend",
+      "dependably",
+      "dependable"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 dependable（可靠的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_169",
+    "sentence": "Effective next month, we need a ____ courier for overnight deliveries.",
+    "options": [
+      "dependably",
+      "depend",
+      "dependable",
+      "dependence"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 dependable（可靠的）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_170",
+    "sentence": "To meet quarterly goals, we need a ____ courier for overnight deliveries.",
+    "options": [
+      "dependable",
+      "dependence",
+      "dependably",
+      "depend"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 dependable（可靠的）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_171",
+    "sentence": "During the review, we need a ____ courier for overnight deliveries.",
+    "options": [
+      "dependably",
+      "depend",
+      "dependence",
+      "dependable"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 dependable（可靠的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_172",
+    "sentence": "The startup offers ____ cloud storage for small teams.",
+    "options": [
+      "affordably",
+      "afford",
+      "affordable",
+      "affordability"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 affordable（負擔得起的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_173",
+    "sentence": "The it helpdesk confirmed that the startup offers ____ cloud storage for small teams.",
+    "options": [
+      "affordability",
+      "affordable",
+      "afford",
+      "affordably"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 affordable（負擔得起的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_174",
+    "sentence": "According to the memo, the startup offers ____ cloud storage for small teams.",
+    "options": [
+      "affordably",
+      "afford",
+      "affordable",
+      "affordability"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 affordable（負擔得起的）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_175",
+    "sentence": "Effective next month, the startup offers ____ cloud storage for small teams.",
+    "options": [
+      "afford",
+      "affordably",
+      "affordable",
+      "affordability"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 affordable（負擔得起的）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_176",
+    "sentence": "To meet quarterly goals, the startup offers ____ cloud storage for small teams.",
+    "options": [
+      "affordably",
+      "affordability",
+      "afford",
+      "affordable"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 affordable（負擔得起的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_177",
+    "sentence": "During the review, the startup offers ____ cloud storage for small teams.",
+    "options": [
+      "affordable",
+      "afford",
+      "affordably",
+      "affordability"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 affordable（負擔得起的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_178",
+    "sentence": "Our company introduced ____ working hours last spring.",
+    "options": [
+      "flexible",
+      "flexibility",
+      "flexibly",
+      "flex"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 flexible（彈性的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_179",
+    "sentence": "The hr director confirmed that our company introduced ____ working hours last spring.",
+    "options": [
+      "flexibility",
+      "flexible",
+      "flex",
+      "flexibly"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 flexible（彈性的）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_180",
+    "sentence": "According to the memo, our company introduced ____ working hours last spring.",
+    "options": [
+      "flexibility",
+      "flexible",
+      "flexibly",
+      "flex"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 flexible（彈性的）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_181",
+    "sentence": "Effective next month, our company introduced ____ working hours last spring.",
+    "options": [
+      "flexibly",
+      "flexible",
+      "flex",
+      "flexibility"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 flexible（彈性的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_182",
+    "sentence": "To meet quarterly goals, our company introduced ____ working hours last spring.",
+    "options": [
+      "flexibly",
+      "flex",
+      "flexible",
+      "flexibility"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 flexible（彈性的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_183",
+    "sentence": "During the review, our company introduced ____ working hours last spring.",
+    "options": [
+      "flexibly",
+      "flexible",
+      "flexibility",
+      "flex"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 flexible（彈性的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_184",
+    "sentence": "The engineers had a ____ brainstorming session.",
+    "options": [
+      "productive",
+      "productively",
+      "product",
+      "productivity"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 productive（具生產力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_185",
+    "sentence": "The manufacturing plant confirmed that the engineers had a ____ brainstorming session.",
+    "options": [
+      "product",
+      "productively",
+      "productivity",
+      "productive"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 productive（具生產力的）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_186",
+    "sentence": "According to the memo, the engineers had a ____ brainstorming session.",
+    "options": [
+      "productive",
+      "productivity",
+      "product",
+      "productively"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 productive（具生產力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_187",
+    "sentence": "Effective next month, the engineers had a ____ brainstorming session.",
+    "options": [
+      "productively",
+      "product",
+      "productive",
+      "productivity"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 productive（具生產力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_188",
+    "sentence": "To meet quarterly goals, the engineers had a ____ brainstorming session.",
+    "options": [
+      "productive",
+      "productivity",
+      "productively",
+      "product"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 productive（具生產力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_189",
+    "sentence": "During the review, the engineers had a ____ brainstorming session.",
+    "options": [
+      "product",
+      "productively",
+      "productive",
+      "productivity"
+    ],
+    "answer_index": 2,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 productive（具生產力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_190",
+    "sentence": "The vendor proposed an ____ discount for bulk orders.",
+    "options": [
+      "attractive",
+      "attractively",
+      "attract",
+      "attraction"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 attractive（有吸引力的）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_191",
+    "sentence": "The regional office confirmed that the vendor proposed an ____ discount for bulk orders.",
+    "options": [
+      "attract",
+      "attractively",
+      "attraction",
+      "attractive"
+    ],
+    "answer_index": 3,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 attractive（有吸引力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_192",
+    "sentence": "According to the memo, the vendor proposed an ____ discount for bulk orders.",
+    "options": [
+      "attractive",
+      "attract",
+      "attractively",
+      "attraction"
+    ],
+    "answer_index": 0,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 attractive（有吸引力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": "p5_193",
+    "sentence": "Effective next month, the vendor proposed an ____ discount for bulk orders.",
+    "options": [
+      "attractively",
+      "attractive",
+      "attraction",
+      "attract"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 attractive（有吸引力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_194",
+    "sentence": "To meet quarterly goals, the vendor proposed an ____ discount for bulk orders.",
+    "options": [
+      "attractively",
+      "attractive",
+      "attraction",
+      "attract"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 attractive（有吸引力的）。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_195",
+    "sentence": "During the review, the vendor proposed an ____ discount for bulk orders.",
+    "options": [
+      "attraction",
+      "attractive",
+      "attractively",
+      "attract"
+    ],
+    "answer_index": 1,
+    "tested": "詞性：形容詞：____ + 名詞",
+    "explanation_zh": "依句子結構判斷，空格應填入形容詞 attractive（有吸引力的）。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_196",
+    "sentence": "All travel reimbursement claims must be filed ____ Friday at 5:00 p.m.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_197",
+    "sentence": "In Q1, all expense reports must be submitted ____ the end of the quarter.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_198",
+    "sentence": "This year, the signed lease agreement has to be returned ____ noon tomorrow.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_199",
+    "sentence": "Last week, all travel reimbursement claims must be filed ____ Friday at 5:00 p.m.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_200",
+    "sentence": "As planned, all expense reports must be submitted ____ the end of the quarter.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_201",
+    "sentence": "Per policy, the signed lease agreement has to be returned ____ noon tomorrow.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_202",
+    "sentence": "Typically, all travel reimbursement claims must be filed ____ Friday at 5:00 p.m.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_203",
+    "sentence": "Currently, all expense reports must be submitted ____ the end of the quarter.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_204",
+    "sentence": "Usually, the signed lease agreement has to be returned ____ noon tomorrow.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_205",
+    "sentence": "Overall, all travel reimbursement claims must be filed ____ Friday at 5:00 p.m.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "介系詞：by（期限前）",
+    "explanation_zh": "by + 時間點表示「在…期限前完成動作」。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_206",
+    "sentence": "____ the tight schedule, the development team delivered on time.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_207",
+    "sentence": "____ higher fuel surcharges, overall shipping volume rose 8 percent.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_208",
+    "sentence": "____ minor weather delays, the outdoor expo opened smoothly.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_209",
+    "sentence": "____ the tight schedule, the development branch #3 delivered on time.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_210",
+    "sentence": "____ higher fuel surcharges, overall shipping volume rose 8 percent.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_211",
+    "sentence": "____ minor weather delays, the outdoor expo opened smoothly.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_212",
+    "sentence": "____ the tight schedule, the development branch #6 delivered on time.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_213",
+    "sentence": "____ higher fuel surcharges, overall shipping volume rose 8 percent.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_214",
+    "sentence": "____ minor weather delays, the outdoor expo opened smoothly.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_215",
+    "sentence": "____ the tight schedule, the development branch #9 delivered on time.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer_index": 1,
+    "tested": "介系詞：despite（儘管＋名詞）",
+    "explanation_zh": "後面為名詞片語（無動詞），須用介系詞 Despite。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_216",
+    "sentence": "____ the software is newly released, it already has 10,000 users.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_217",
+    "sentence": "____ the hotel was fully booked, the concierge found us a suite.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_218",
+    "sentence": "____ costs increased slightly, profit margins remained healthy.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_219",
+    "sentence": "____ the software is newly released, it already has 10,000 users.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_220",
+    "sentence": "____ the venue #4 was fully booked, the concierge found us a suite.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_221",
+    "sentence": "____ costs increased slightly, profit margins remained healthy.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_222",
+    "sentence": "____ the software is newly released, it already has 10,000 users.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_223",
+    "sentence": "____ the venue #7 was fully booked, the concierge found us a suite.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_224",
+    "sentence": "____ costs increased slightly, profit margins remained healthy.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_225",
+    "sentence": "____ the software is newly released, it already has 10,000 users.",
+    "options": [
+      "Although",
+      "Despite",
+      "Due to",
+      "During"
+    ],
+    "answer_index": 0,
+    "tested": "連接詞：Although（雖然＋子句）",
+    "explanation_zh": "空格後為完整子句（S+V），須用連接詞 Although。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_226",
+    "sentence": "The prototype passed lab tests; ____, mass production requires further tooling.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_227",
+    "sentence": "In Q1, initial sales were modest; ____, demand surged in the fourth quarter.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_228",
+    "sentence": "This year, the downtown office is convenient; ____, parking is quite limited.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_229",
+    "sentence": "Last week, the prototype passed lab tests; ____, mass production requires further tooling.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_230",
+    "sentence": "As planned, initial sales were modest; ____, demand surged in the fourth quarter.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_231",
+    "sentence": "Per policy, the downtown office is convenient; ____, parking is quite limited.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_232",
+    "sentence": "Typically, the prototype passed lab tests; ____, mass production requires further tooling.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_233",
+    "sentence": "Currently, initial sales were modest; ____, demand surged in the fourth quarter.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_234",
+    "sentence": "Usually, the downtown office is convenient; ____, parking is quite limited.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_235",
+    "sentence": "Overall, the prototype passed lab tests; ____, mass production requires further tooling.",
+    "options": [
+      "although",
+      "but",
+      "however",
+      "despite"
+    ],
+    "answer_index": 2,
+    "tested": "連接副詞：however（分號後轉折）",
+    "explanation_zh": "分號後接逗號的轉折語氣，須使用連接副詞 however。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_236",
+    "sentence": "The consultant ____ presentation impressed the board was hired immediately.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_237",
+    "sentence": "In Q1, clients ____ accounts are past due will receive a reminder email.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_238",
+    "sentence": "This year, the engineer ____ design won the patent award spoke at the summit.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_239",
+    "sentence": "Last week, the consultant ____ presentation impressed the board was hired immediately.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_240",
+    "sentence": "As planned, clients ____ accounts are past due will receive a reminder email.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_241",
+    "sentence": "Per policy, the engineer ____ design won the patent award spoke at the summit.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_242",
+    "sentence": "Typically, the consultant ____ presentation impressed the board was hired immediately.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_243",
+    "sentence": "Currently, clients ____ accounts are past due will receive a reminder email.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_244",
+    "sentence": "Usually, the engineer ____ design won the patent award spoke at the summit.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_245",
+    "sentence": "Overall, the consultant ____ presentation impressed the board was hired immediately.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer_index": 2,
+    "tested": "關係代名詞：whose（所有格）",
+    "explanation_zh": "空格後緊接名詞且表達所屬關係，應填所有格 whose。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_246",
+    "sentence": "The auditor recommended that the branch ____ its security protocol.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_247",
+    "sentence": "In Q1, management insists that every contractor ____ the safety briefing.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_248",
+    "sentence": "This year, the doctor advised that the patient ____ for a follow-up visit.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_249",
+    "sentence": "Last week, the auditor recommended that the branch ____ its security protocol.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_250",
+    "sentence": "As planned, management insists that every contractor ____ the safety briefing.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_251",
+    "sentence": "Per policy, the doctor advised that the patient ____ for a follow-up visit.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_252",
+    "sentence": "Typically, the auditor recommended that the branch ____ its security protocol.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_253",
+    "sentence": "Currently, management insists that every contractor ____ the safety briefing.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_254",
+    "sentence": "Usually, the doctor advised that the patient ____ for a follow-up visit.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_255",
+    "sentence": "Overall, the auditor recommended that the branch ____ its security protocol.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "answer_index": 1,
+    "tested": "假設語氣：suggest/recommend + 原形 V",
+    "explanation_zh": "suggest / recommend / insist 後接 that 子句須使用原形動詞。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_256",
+    "sentence": "The board decided ____ a regional logistics hub in Kaohsiung.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_257",
+    "sentence": "In Q1, our partners plan ____ two new retail outlets before December.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_258",
+    "sentence": "This year, the firm agreed ____ a three-year service contract.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_259",
+    "sentence": "Last week, the board decided ____ a regional logistics hub in Kaohsiung.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_260",
+    "sentence": "As planned, our partners plan ____ two new retail outlets before December.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_261",
+    "sentence": "Per policy, the firm agreed ____ a three-year service contract.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_262",
+    "sentence": "Typically, the board decided ____ a regional logistics hub in Kaohsiung.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_263",
+    "sentence": "Currently, our partners plan ____ two new retail outlets before December.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_264",
+    "sentence": "Usually, the firm agreed ____ a three-year service contract.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_265",
+    "sentence": "Overall, the board decided ____ a regional logistics hub in Kaohsiung.",
+    "options": [
+      "open",
+      "opening",
+      "to open",
+      "opened"
+    ],
+    "answer_index": 2,
+    "tested": "不定詞：decide / plan + to V",
+    "explanation_zh": "decide / plan / agree 後面固定接不定詞 to V。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_266",
+    "sentence": "To avoid ____ overlapping meetings, check the shared calendar first.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_267",
+    "sentence": "In Q1, the committee considered ____ the product launch until March.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_268",
+    "sentence": "This year, we recommend ____ the firmware upgrade during off-peak hours.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_269",
+    "sentence": "Last week, to avoid ____ overlapping meetings, check the shared calendar first.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_270",
+    "sentence": "As planned, the committee considered ____ the product launch until March.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_271",
+    "sentence": "Per policy, we recommend ____ the firmware upgrade during off-peak hours.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_272",
+    "sentence": "Typically, to avoid ____ overlapping meetings, check the shared calendar first.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_273",
+    "sentence": "Currently, the committee considered ____ the product launch until March.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_274",
+    "sentence": "Usually, we recommend ____ the firmware upgrade during off-peak hours.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_275",
+    "sentence": "Overall, to avoid ____ overlapping meetings, check the shared calendar first.",
+    "options": [
+      "schedule",
+      "scheduled",
+      "scheduling",
+      "to schedule"
+    ],
+    "answer_index": 2,
+    "tested": "動名詞：avoid / postpone + V-ing",
+    "explanation_zh": "avoid / postpone / consider 後面固定接動名詞 V-ing。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_276",
+    "sentence": "Please review the ____ itinerary before booking your flight.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_277",
+    "sentence": "In Q1, kindly sign the ____ nondisclosure form and email it back.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_278",
+    "sentence": "This year, all figures are summarized in the ____ financial spreadsheet.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_279",
+    "sentence": "Last week, please review the ____ itinerary before booking your flight.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_280",
+    "sentence": "As planned, kindly sign the ____ nondisclosure form and email it back.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_281",
+    "sentence": "Per policy, all figures are summarized in the ____ financial spreadsheet.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_282",
+    "sentence": "Typically, please review the ____ itinerary before booking your flight.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_283",
+    "sentence": "Currently, kindly sign the ____ nondisclosure form and email it back.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_284",
+    "sentence": "Usually, all figures are summarized in the ____ financial spreadsheet.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_285",
+    "sentence": "Overall, please review the ____ itinerary before booking your flight.",
+    "options": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "answer_index": 2,
+    "tested": "分詞形容詞：過去分詞表被動",
+    "explanation_zh": "文件是「被附加」在信中的，用過去分詞 attached 修飾名詞。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_286",
+    "sentence": "The upgraded server processes requests ____ faster than the old model.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_287",
+    "sentence": "In Q1, online registration is ____ more convenient than mailing paper forms.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_288",
+    "sentence": "This year, this quarter's defect rate is ____ lower than last year's average.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_289",
+    "sentence": "Last week, the upgraded server processes requests ____ faster than the old model.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_290",
+    "sentence": "As planned, online registration is ____ more convenient than mailing paper forms.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_291",
+    "sentence": "Per policy, this quarter's defect rate is ____ lower than last year's average.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_292",
+    "sentence": "Typically, the upgraded server processes requests ____ faster than the old model.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_293",
+    "sentence": "Currently, online registration is ____ more convenient than mailing paper forms.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_294",
+    "sentence": "Usually, this quarter's defect rate is ____ lower than last year's average.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_295",
+    "sentence": "Overall, the upgraded server processes requests ____ faster than the old model.",
+    "options": [
+      "very",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer_index": 1,
+    "tested": "比較級修飾：significantly / much + 比較級",
+    "explanation_zh": "修飾比較級不可用 very，須用 much / far / significantly。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_296",
+    "sentence": "We will begin the briefing as soon as the keynote speaker ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_297",
+    "sentence": "In Q1, please inspect the shipment once it ____ at the loading dock.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_298",
+    "sentence": "This year, notify the front desk when the visiting delegation ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_299",
+    "sentence": "Last week, we will begin the briefing as soon as the keynote speaker ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_300",
+    "sentence": "As planned, please inspect the shipment once it ____ at the loading dock.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_301",
+    "sentence": "Per policy, notify the front desk when the visiting delegation ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_302",
+    "sentence": "Typically, we will begin the briefing as soon as the keynote speaker ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_303",
+    "sentence": "Currently, please inspect the shipment once it ____ at the loading dock.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_304",
+    "sentence": "Usually, notify the front desk when the visiting delegation ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_305",
+    "sentence": "Overall, we will begin the briefing as soon as the keynote speaker ____.",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer_index": 0,
+    "tested": "時間子句：現在式代替未來式",
+    "explanation_zh": "when / as soon as / once 引導的時間副詞子句用現在式代替未來式。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_306",
+    "sentence": "Not only ____ operating expenses, but the team also doubled output.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_307",
+    "sentence": "Not only ____ delivery times, but the firm also improved packaging.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_308",
+    "sentence": "Not only ____ energy usage, but the plant also cut waste by 30 percent.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_309",
+    "sentence": "Not only ____ operating expenses, but the branch #3 also doubled output.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_310",
+    "sentence": "Not only ____ delivery times, but the firm also improved packaging.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_311",
+    "sentence": "Not only ____ energy usage, but the plant also cut waste by 30 percent.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_312",
+    "sentence": "Not only ____ operating expenses, but the branch #6 also doubled output.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_313",
+    "sentence": "Not only ____ delivery times, but the firm also improved packaging.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_314",
+    "sentence": "Not only ____ energy usage, but the plant also cut waste by 30 percent.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_315",
+    "sentence": "Not only ____ operating expenses, but the branch #9 also doubled output.",
+    "options": [
+      "they reduced",
+      "did they reduce",
+      "reduced they",
+      "have they reduced"
+    ],
+    "answer_index": 1,
+    "tested": "倒裝句：Not only + 助動詞 + S + V",
+    "explanation_zh": "否定片語 Not only 放句首，後方須倒裝為「助動詞 + 主詞 + 原形動詞」。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 5
+  },
+  {
+    "id": "p5_316",
+    "sentence": "In general, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_317",
+    "sentence": "In general, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_318",
+    "sentence": "In general, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_319",
+    "sentence": "In general, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_320",
+    "sentence": "In general, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_321",
+    "sentence": "In general, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_322",
+    "sentence": "In general, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_323",
+    "sentence": "In general, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_324",
+    "sentence": "In general, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_325",
+    "sentence": "In general, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_326",
+    "sentence": "Starting Monday, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_327",
+    "sentence": "Starting Monday, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_328",
+    "sentence": "Starting Monday, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_329",
+    "sentence": "Starting Monday, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_330",
+    "sentence": "Starting Monday, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_331",
+    "sentence": "Starting Monday, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_332",
+    "sentence": "Starting Monday, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_333",
+    "sentence": "Starting Monday, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_334",
+    "sentence": "Starting Monday, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_335",
+    "sentence": "Starting Monday, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_336",
+    "sentence": "Under new rules, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_337",
+    "sentence": "Under new rules, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_338",
+    "sentence": "Under new rules, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_339",
+    "sentence": "Under new rules, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_340",
+    "sentence": "Under new rules, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_341",
+    "sentence": "Under new rules, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_342",
+    "sentence": "Under new rules, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_343",
+    "sentence": "Under new rules, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_344",
+    "sentence": "Under new rules, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_345",
+    "sentence": "Under new rules, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_346",
+    "sentence": "For safety reasons, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_347",
+    "sentence": "For safety reasons, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_348",
+    "sentence": "For safety reasons, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_349",
+    "sentence": "For safety reasons, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_350",
+    "sentence": "For safety reasons, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_351",
+    "sentence": "For safety reasons, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_352",
+    "sentence": "For safety reasons, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_353",
+    "sentence": "For safety reasons, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_354",
+    "sentence": "For safety reasons, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_355",
+    "sentence": "For safety reasons, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_356",
+    "sentence": "At this branch, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_357",
+    "sentence": "At this branch, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_358",
+    "sentence": "At this branch, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_359",
+    "sentence": "At this branch, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_360",
+    "sentence": "At this branch, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_361",
+    "sentence": "At this branch, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_362",
+    "sentence": "At this branch, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_363",
+    "sentence": "At this branch, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_364",
+    "sentence": "At this branch, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_365",
+    "sentence": "At this branch, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_366",
+    "sentence": "Per the contract, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_367",
+    "sentence": "Per the contract, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_368",
+    "sentence": "Per the contract, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_369",
+    "sentence": "Per the contract, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_370",
+    "sentence": "Per the contract, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_371",
+    "sentence": "Per the contract, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_372",
+    "sentence": "Per the contract, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_373",
+    "sentence": "Per the contract, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_374",
+    "sentence": "Per the contract, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_375",
+    "sentence": "Per the contract, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_376",
+    "sentence": "Without exception, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_377",
+    "sentence": "Without exception, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_378",
+    "sentence": "Without exception, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_379",
+    "sentence": "Without exception, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_380",
+    "sentence": "Without exception, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_381",
+    "sentence": "Without exception, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_382",
+    "sentence": "Without exception, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_383",
+    "sentence": "Without exception, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_384",
+    "sentence": "Without exception, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_385",
+    "sentence": "Without exception, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_386",
+    "sentence": "Upon arrival, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_387",
+    "sentence": "Upon arrival, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_388",
+    "sentence": "Upon arrival, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_389",
+    "sentence": "Upon arrival, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_390",
+    "sentence": "Upon arrival, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_391",
+    "sentence": "Upon arrival, the training center is ____ to the main subway station.",
+    "options": [
+      "adjacent",
+      "consistent",
+      "identical",
+      "relevant"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be adjacent to（鄰近於…）",
+    "explanation_zh": "be adjacent to（鄰近於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_392",
+    "sentence": "Upon arrival, ticket prices are ____ to change without prior notice.",
+    "options": [
+      "subject",
+      "aware",
+      "proud",
+      "capable"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be subject to（須受…規範／可能變動）",
+    "explanation_zh": "be subject to（須受…規範／可能變動）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_393",
+    "sentence": "Upon arrival, please submit your badge request ____ to your start date.",
+    "options": [
+      "prior",
+      "except",
+      "besides",
+      "among"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：prior to（在…之前）",
+    "explanation_zh": "prior to（在…之前）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_394",
+    "sentence": "Upon arrival, mr. Lin will be in ____ of the Tokyo trade booth.",
+    "options": [
+      "charge",
+      "favor",
+      "terms",
+      "spite"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：in charge of（負責…）",
+    "explanation_zh": "in charge of（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_395",
+    "sentence": "Upon arrival, i am writing on ____ of the executive committee.",
+    "options": [
+      "behalf",
+      "account",
+      "top",
+      "board"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：on behalf of（代表…）",
+    "explanation_zh": "on behalf of（代表…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_396",
+    "sentence": "By policy, full-time staff are ____ for annual tuition reimbursement.",
+    "options": [
+      "eligible",
+      "capable",
+      "familiar",
+      "grateful"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be eligible for（有資格享有…）",
+    "explanation_zh": "be eligible for（有資格享有…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Software_Dev"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_397",
+    "sentence": "By policy, applicants should be ____ with enterprise accounting software.",
+    "options": [
+      "eligible",
+      "familiar",
+      "responsible",
+      "crowded"
+    ],
+    "answer_index": 1,
+    "tested": "固定搭配：be familiar with（熟悉…）",
+    "explanation_zh": "be familiar with（熟悉…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Hardware_Mfg"
+    ],
+    "difficulty": 3
+  },
+  {
+    "id": "p5_398",
+    "sentence": "By policy, ms. Wu is ____ for overseeing vendor audits.",
+    "options": [
+      "responsible",
+      "available",
+      "similar",
+      "dependent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be responsible for（負責…）",
+    "explanation_zh": "be responsible for（負責…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "Cyber_CS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "id": "p5_399",
+    "sentence": "By policy, all exported devices must be ____ with EU safety standards.",
+    "options": [
+      "compliant",
+      "reluctant",
+      "hesitant",
+      "adjacent"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be compliant with（符合規範）",
+    "explanation_zh": "be compliant with（符合規範）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core",
+      "BioTech"
+    ],
+    "difficulty": 2
+  },
+  {
+    "id": "p5_400",
+    "sentence": "By policy, our team is ____ to providing reliable technical support.",
+    "options": [
+      "dedicated",
+      "opposed",
+      "accustomed",
+      "limited"
+    ],
+    "answer_index": 0,
+    "tested": "固定搭配：be dedicated to（致力於…）",
+    "explanation_zh": "be dedicated to（致力於…）為多益高頻固定搭配。",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 3
+  }
+]

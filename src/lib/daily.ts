@@ -2,11 +2,12 @@ import type { Reading } from '../types'
 import { isChapterUnlocked } from '../components/ReadingMap'
 import { todayStr } from './storage'
 
-export const DAILY_STEPS = ['vocab', 'reading', 'grammar'] as const
+export const DAILY_STEPS = ['vocab', 'listening', 'reading', 'grammar'] as const
 export type DailyStep = (typeof DAILY_STEPS)[number]
 
 export const DAILY_LABEL: Record<DailyStep, string> = {
   vocab: '單字翻卡',
+  listening: '聽力(2 組)',
   reading: '閱讀',
   grammar: '文法',
 }

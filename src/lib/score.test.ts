@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { defaultProgress } from './storage'
 import {
-  CAP_HEADROOM, DEFAULT_CAP, abilityScore, applyExam, computeEstScore, daysUntilExam, examScoreFromAccuracy,
+  CAP_HEADROOM, DEFAULT_CAP, abilityScore, applyExam, computeEstScore, daysUntilExam, estimateSectionScores, examScoreFromAccuracy,
 } from './score'
 import type { SrsState, UserProgress } from '../types'
 
@@ -46,13 +46,24 @@ describe('預估分數看實力', () => {
     p.srs.a = { ...stable(), seen: 10, lapses: 5 }
     expect(abilityScore(p, 215)).toBe(300)
   })
+  it('通過段考後上限可達 990,不再被鎖死在 860', () => {
+    const p = strong()
+    p.listeningStats = { answered: 100, correct: 95 }
+    const r = applyExam(p, 40, 40, '2026-12-07')
+    expect(r.exam?.score).toBe(990)
+    expect(r.exam?.cap).toBe(990)
+    expect(r.estScore).toBeGreaterThan(900)
+    const sec = estimateSectionScores(r, 215)
+    expect(sec.listening).toBeLessThanOrEqual(495)
+    expect(sec.reading).toBeLessThanOrEqual(495)
+  })
 })
 
 describe('段考', () => {
-  it('換算分數:瞎猜(25%)= 300、全對 = 860', () => {
+  it('換算分數:瞎猜(25%)= 300、全對 = 990', () => {
     expect(examScoreFromAccuracy(0.25)).toBe(300)
     expect(examScoreFromAccuracy(0.1)).toBe(300)
-    expect(examScoreFromAccuracy(1)).toBe(860)
+    expect(examScoreFromAccuracy(1)).toBe(990)
   })
 
   it('通過:重新估計上限並提高預估分數', () => {

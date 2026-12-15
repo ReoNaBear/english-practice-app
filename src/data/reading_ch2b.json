@@ -1,0 +1,614 @@
+[
+  {
+    "id": "read_ch2_04",
+    "chapter": 2,
+    "title": "Security Badge Renewal #4",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The security team has scheduled a badge renewal before July 1. All participants should visit the front desk to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "security團隊已安排於July 1前進行badge renewal。所有參與者應visit the front desk以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The security team has scheduled a badge renewal before July 1.",
+            "structure": "[S: The security team] [V: has scheduled] [O: a badge renewal]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a badge renewal",
+          "option_phrase": "arranged a badge renewal"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged badge renewal",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 badge renewal。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before July 1",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before July 1。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Visit the front desk",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 visit the front desk。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_05",
+    "chapter": 2,
+    "title": "Biotech Lab Inspection #5",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The biotech team has scheduled a lab inspection before Thursday. All participants should calibrate sensors to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "biotech團隊已安排於Thursday前進行lab inspection。所有參與者應calibrate sensors以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The biotech team has scheduled a lab inspection before Thursday.",
+            "structure": "[S: The biotech team] [V: has scheduled] [O: a lab inspection]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a lab inspection",
+          "option_phrase": "arranged a lab inspection"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged lab inspection",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 lab inspection。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before Thursday",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before Thursday。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Calibrate sensors",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 calibrate sensors。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_06",
+    "chapter": 2,
+    "title": "Healthcare Clinic Rollout #6",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The healthcare team has scheduled a clinic rollout before November 1. All participants should test booking flow to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "healthcare團隊已安排於November 1前進行clinic rollout。所有參與者應test booking flow以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The healthcare team has scheduled a clinic rollout before November 1.",
+            "structure": "[S: The healthcare team] [V: has scheduled] [O: a clinic rollout]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a clinic rollout",
+          "option_phrase": "arranged a clinic rollout"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged clinic rollout",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 clinic rollout。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before November 1",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before November 1。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Test booking flow",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 test booking flow。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_07",
+    "chapter": 2,
+    "title": "Hr Benefits Seminar #7",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The HR team has scheduled a benefits seminar before noon. All participants should register online to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "HR團隊已安排於noon前進行benefits seminar。所有參與者應register online以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The HR team has scheduled a benefits seminar before noon.",
+            "structure": "[S: The HR team] [V: has scheduled] [O: a benefits seminar]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a benefits seminar",
+          "option_phrase": "arranged a benefits seminar"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged benefits seminar",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 benefits seminar。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before noon",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before noon。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Register online",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 register online。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_08",
+    "chapter": 2,
+    "title": "Operations System Audit #8",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The operations team has scheduled a system audit before Friday. All participants should verify access logs to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "operations團隊已安排於Friday前進行system audit。所有參與者應verify access logs以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The operations team has scheduled a system audit before Friday.",
+            "structure": "[S: The operations team] [V: has scheduled] [O: a system audit]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a system audit",
+          "option_phrase": "arranged a system audit"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged system audit",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 system audit。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before Friday",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before Friday。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Verify access logs",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 verify access logs。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_09",
+    "chapter": 2,
+    "title": "Marketing Product Launch #9",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The marketing team has scheduled a product launch before October 15. All participants should review press kits to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "marketing團隊已安排於October 15前進行product launch。所有參與者應review press kits以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The marketing team has scheduled a product launch before October 15.",
+            "structure": "[S: The marketing team] [V: has scheduled] [O: a product launch]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a product launch",
+          "option_phrase": "arranged a product launch"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged product launch",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 product launch。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before October 15",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before October 15。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Review press kits",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 review press kits。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_10",
+    "chapter": 2,
+    "title": "Procurement Vendor Review #10",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The procurement team has scheduled a vendor review before next Wednesday. All participants should update price sheets to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "procurement團隊已安排於next Wednesday前進行vendor review。所有參與者應update price sheets以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The procurement team has scheduled a vendor review before next Wednesday.",
+            "structure": "[S: The procurement team] [V: has scheduled] [O: a vendor review]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a vendor review",
+          "option_phrase": "arranged a vendor review"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged vendor review",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 vendor review。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before next Wednesday",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before next Wednesday。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Update price sheets",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 update price sheets。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_11",
+    "chapter": 2,
+    "title": "Engineering Server Upgrade #11",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The engineering team has scheduled a server upgrade before Sunday night. All participants should back up local code to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "engineering團隊已安排於Sunday night前進行server upgrade。所有參與者應back up local code以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The engineering team has scheduled a server upgrade before Sunday night.",
+            "structure": "[S: The engineering team] [V: has scheduled] [O: a server upgrade]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a server upgrade",
+          "option_phrase": "arranged a server upgrade"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged server upgrade",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 server upgrade。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before Sunday night",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before Sunday night。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Back up local code",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 back up local code。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch2_12",
+    "chapter": 2,
+    "title": "Facilities Fire Drill #12",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 2,
+    "estimated_seconds": 120,
+    "passages": [
+      {
+        "type": "Notice",
+        "content_en": "The facilities team has scheduled a fire drill before 10:00 a.m.. All participants should use the east stairs to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "facilities團隊已安排於10:00 a.m.前進行fire drill。所有參與者應use the east stairs以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The facilities team has scheduled a fire drill before 10:00 a.m..",
+            "structure": "[S: The facilities team] [V: has scheduled] [O: a fire drill]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a fire drill",
+          "option_phrase": "arranged a fire drill"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged fire drill",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 fire drill。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before 10:00 a.m.",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before 10:00 a.m.。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Use the east stairs",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 use the east stairs。"
+      }
+    ]
+  }
+]

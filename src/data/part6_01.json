@@ -1,0 +1,194 @@
+[
+  {
+    "id": "p6_001",
+    "title": "Office Relocation Notice",
+    "doc_type": "Notice",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2,
+    "content_en": "Dear Staff,\n\nPlease be advised that the Marketing Department will relocate to the fourth floor next Monday, May 12. All team members should pack their personal belongings in the labeled boxes [1] outside the main elevator.\n\nIT technicians will disconnect and move desktop computers over the weekend. [2]. To avoid data loss, please back up all local files to the shared cloud drive before 5:00 p.m. on Friday.\n\nIf you experience any network issues after the move, please [3] a ticket through the internal helpdesk portal. Your [4] during this transition is greatly appreciated.\n\nSincerely,\nFacilities Management",
+    "content_zh": "各位同仁：\n\n謹通知行銷部門將於下週一（5 月 12 日）搬遷至四樓。所有團隊成員請將個人物品打包進主電梯外[1]提供的標示紙箱中。\n\nIT 技術人員將於週末斷線並搬運桌上型電腦。[2]。為避免資料遺失，請於週五下午 5:00 前將所有本機檔案備份至共用雲端硬碟。\n\n搬遷後若遇到任何網路問題，請透過內部服務台網站[3]提交工單。非常感謝您在此過渡期間的[4]配合。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "grammar",
+        "options": ["provide", "provided", "providing", "provision"],
+        "answer_index": 1,
+        "explanation_zh": "boxes 與後面的過去分詞片語構成被動修飾（被提供在電梯外的箱子），選 provided。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "sentence_insertion",
+        "options": [
+          "As a result, printers on the fourth floor are already fully stocked with paper.",
+          "Consequently, employees will not have remote access to their office PCs on Sunday.",
+          "In addition, the cafeteria will introduce a new breakfast menu next month.",
+          "However, the marketing budget has been approved for the second quarter."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "前句提到週末會斷線搬電腦，後句提醒週五前備份檔案，因此中間承接「週日將無法遠端連線辦公室電腦」最合理。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "vocab",
+        "options": ["submit", "persuade", "cancel", "manufacture"],
+        "answer_index": 0,
+        "explanation_zh": "submit a ticket（提交工單／客服單）為多益商務與職場固定搭配。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "grammar",
+        "options": ["cooperate", "cooperative", "cooperation", "cooperatively"],
+        "answer_index": 2,
+        "explanation_zh": "所有格 Your 後面需要名詞作主詞，選 cooperation（配合）。"
+      }
+    ]
+  },
+  {
+    "id": "p6_002",
+    "title": "Invoice Discrepancy Reply",
+    "doc_type": "Email",
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "difficulty": 3,
+    "content_en": "Dear Mr. Tanaka,\n\nThank you for bringing the billing discrepancy on Invoice #4821 to our attention. After [1] our shipping logs, we confirmed that only 80 sensor units were dispatched instead of the 100 units originally billed.\n\nWe sincerely apologize for this oversight. A revised invoice reflecting the [2] total has been attached to this email. [3].\n\nPlease let us know if you need any further documentation for your accounting records. We value your [4] partnership and look forward to fulfilling your next order.\n\nBest regards,\nClaire Evans\nAccounts Receivable",
+    "content_zh": "親愛的田中先生：\n\n感謝您提醒我們發票 #4821 上的帳務誤差。經[1]檢視出貨紀錄後，我們確認實際僅寄出 80 組感測器，而非原帳單所列的 100 組。\n\n對於此疏失我們深表歉意。反映[2]更正後總額的新版發票已附於本信件中。[3]。\n\n若您的會計紀錄需要任何進一步文件，請隨時告知。我們非常重視與您[4]持續的合作關係，期待為您處理下一筆訂單。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "grammar",
+        "options": ["review", "reviewed", "reviewing", "reviews"],
+        "answer_index": 2,
+        "explanation_zh": "介系詞 After 後面接動名詞 V-ing，選 reviewing。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "vocab",
+        "options": ["adjusted", "crowded", "fragile", "optional"],
+        "answer_index": 0,
+        "explanation_zh": "adjusted total 指「調整／更正後的總金額」，符合新版發票語境。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "sentence_insertion",
+        "options": [
+          "The remaining twenty units will be discontinued next year.",
+          "Any overpayment made earlier will automatically be credited to your account.",
+          "Our warehouse will be closed for a national holiday on Tuesday.",
+          "Please send the defective sensors back to our Tokyo showroom."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "前句提到附上更正後的新發票，緊接著說明「先前多付的款項會自動折抵至您的帳戶」最連貫。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "vocab",
+        "options": ["ongoing", "hesitant", "expired", "abrupt"],
+        "answer_index": 0,
+        "explanation_zh": "ongoing partnership（持續進行的合作夥伴關係）為商務書信結尾高頻詞彙。"
+      }
+    ]
+  },
+  {
+    "id": "p6_003",
+    "title": "Annual Software License Renewal",
+    "doc_type": "Memo",
+    "domains": ["TOEIC_Core", "Software_Dev"],
+    "difficulty": 3,
+    "content_en": "To: All Engineering Leads\nFrom: Procurement Team\nSubject: Cloud IDE License Renewal\n\nOur enterprise subscription for CloudIDE Pro is [1] to expire on June 30. To ensure uninterrupted access for all developers, we must submit the final seat count to the vendor by June 15.\n\nPlease review your team roster and remove any [2] accounts belonging to former contractors or interns. [3].\n\nOnce you have verified your list, update the shared spreadsheet [4] 4:00 p.m. this Thursday. Teams that do not respond on time will be renewed at their current seat allocation.",
+    "content_zh": "收件人：全體工程主管\n寄件人：採購團隊\n主旨：Cloud IDE 授權續約\n\n我們的 CloudIDE Pro 企業訂閱[1]預定於 6 月 30 日到期。為確保所有開發人員能不間斷使用，我們必須在 6 月 15 日前向廠商提交最終授權數量。\n\n請檢視您的團隊名單，並移除任何屬於已離職約聘人員或實習生的[2]閒置帳號。[3]。\n\n確認名單後，請於本週四下午 4:00 [4]前更新共用試算表。未準時回覆的團隊將依目前席次直接續約。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "vocab",
+        "options": ["scheduled", "reluctant", "qualified", "capable"],
+        "answer_index": 0,
+        "explanation_zh": "be scheduled to V（預定於…）為多益高頻固定搭配。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "vocab",
+        "options": ["inactive", "productive", "affordable", "urgent"],
+        "answer_index": 0,
+        "explanation_zh": "屬於離職員工或實習生的帳號應為「未使用的／停用的（inactive）」。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "sentence_insertion",
+        "options": [
+          "Deleting unused seats helps the company reduce unnecessary licensing costs.",
+          "The new intern orientation will take place in Conference Room B.",
+          "CloudIDE Pro recently won an award for user interface design.",
+          "All contractors must return their security badges on their first day."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "前句要求移除舊帳號，此句補充「刪除未使用的席次有助於公司減少不必要的授權費用」，邏輯緊密。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "grammar",
+        "options": ["until", "by", "since", "among"],
+        "answer_index": 1,
+        "explanation_zh": "表示「在某個截止時間點之前完成動作（update）」，必須用介系詞 by（until 用於持續性動作）。"
+      }
+    ]
+  },
+  {
+    "id": "p6_004",
+    "title": "New Clinic Appointment Portal",
+    "doc_type": "Article",
+    "domains": ["TOEIC_Core", "Healthcare"],
+    "difficulty": 4,
+    "content_en": "Riverdale Medical Center has launched a redesigned online booking portal to streamline patient visits. Beginning next month, patients will be able to view real-time physician availability and reschedule appointments [1] calling the front desk.\n\n[2], the portal allows users to upload insurance cards ahead of time, cutting average check-in times in half. [3].\n\nClinic director Dr. Maya Patel noted that the upgrade was developed in response to patient feedback collected last fall. She expects the digital system to [4] both waiting-room congestion and administrative errors.",
+    "content_zh": "Riverdale 醫療中心已推出全新改版的線上預約網站，以簡化病患就診流程。自下個月起，病患將能即時查看醫師看診時段並自行改期，[1]無須致電櫃檯。\n\n[2]此外，該網站允許使用者提前上傳健保卡，使平均報到時間減半。[3]。\n\n診所主任 Maya Patel 醫師指出，此項升級是針對去年秋季收集的病患回饋所開發。她預期這套數位系統將能[4]大幅減少候診室擁擠與行政錯誤。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "grammar",
+        "options": ["without", "except", "unless", "although"],
+        "answer_index": 0,
+        "explanation_zh": "空格後接動名詞 calling，語意為「不用打電話給櫃檯就能改期」，介系詞 without 符合文法與語意。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "grammar",
+        "options": ["Moreover", "Nevertheless", "Instead", "Otherwise"],
+        "answer_index": 0,
+        "explanation_zh": "第二段接續列舉新網站的另一項優點（提前上傳健保卡），遞進連接副詞 Moreover（此外）最適合。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "sentence_insertion",
+        "options": [
+          "Staff members, however, still prefer paper registration forms.",
+          "Those who prefer phone booking may continue using the main hotline.",
+          "Parking fees at the medical center will increase starting in January.",
+          "The pharmacy is located on the ground floor beside the café."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "前文介紹線上預約與報到功能，接著補充「仍偏好電話預約的病患可繼續使用主專線」最自然。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "vocab",
+        "options": ["minimize", "impose", "hesitate", "overlook"],
+        "answer_index": 0,
+        "explanation_zh": "minimize（將…降至最低）搭配候診室擁擠與行政錯誤，完全符合語意。"
+      }
+    ]
+  }
+]

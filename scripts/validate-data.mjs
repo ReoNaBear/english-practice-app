@@ -4,13 +4,14 @@ import path from 'node:path'
 const dir = path.resolve('src/data')
 const D = ['TOEIC_Core', 'Software_Dev', 'Hardware_Mfg', 'Cyber_CS', 'BioTech', 'Healthcare']
 const QT = ['detail_scan', 'sentence_insertion', 'cross_passage', 'main_idea', 'inference', 'vocab_in_context']
+const ACCENTS = ['en-US', 'en-GB', 'en-AU', 'en-CA']
 const errs = []
 const err = (f, id, m) => errs.push(`${f} [${id}] ${m}`)
 const str = (v) => typeof v === 'string' && v.trim().length > 0
 const doms = (v) => Array.isArray(v) && v.length > 0 && v.every((x) => D.includes(x))
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
 const seen = new Set()
-const count = { vocab: 0, reading: 0, part5: 0 }
+const count = { vocab: 0, reading: 0, part5: 0, part6: 0, listening: 0 }
 for (const f of files) {
   let arr
   try { arr = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) } catch (e) { err(f, '-', 'JSON 解析失敗 ' + e.message); continue }
@@ -63,9 +64,41 @@ for (const f of files) {
       if (!Number.isInteger(x.answer_index) || x.answer_index < 0 || x.answer_index > 3) err(f, id, 'answer_index')
       if (!str(x.tested) || !str(x.explanation_zh) || !doms(x.domains)) err(f, id, 'tested/explanation_zh/domains')
       if (![1, 2, 3, 4, 5].includes(x.difficulty)) err(f, id, 'difficulty')
+    } else if (f.startsWith('part6_')) {
+      count.part6++
+      if (!/^p6_\d{3}$/.test(id)) err(f, id, 'id 格式應為 p6_001')
+      if (!str(x.title) || !str(x.doc_type) || !str(x.content_en) || !str(x.content_zh) || !doms(x.domains)) err(f, id, 'Part6 欄位缺失')
+      if (![1, 2, 3, 4, 5].includes(x.difficulty)) err(f, id, 'difficulty')
+      if (!Array.isArray(x.questions) || x.questions.length !== 4) err(f, id, 'Part6 必須剛好 4 題')
+      else for (const q of x.questions) {
+        if (!str(q.q_id) || !str(q.explanation_zh)) err(f, id, 'question 欄位')
+        if (![1, 2, 3, 4].includes(q.blank_num) || !x.content_en.includes(`[${q.blank_num}]`)) err(f, id, `content_en 缺少 [${q.blank_num}]`)
+        if (!['grammar', 'vocab', 'sentence_insertion'].includes(q.kind)) err(f, id, 'kind 不合法')
+        if (!Array.isArray(q.options) || q.options.length !== 4 || new Set(q.options).size !== 4) err(f, id, 'options 需 4 個不重複')
+        if (!Number.isInteger(q.answer_index) || q.answer_index < 0 || q.answer_index > 3) err(f, id, 'answer_index')
+      }
+    } else if (f.startsWith('listening_')) {
+      count.listening++
+      if (!/^l[1-4]_\d{3}$/.test(id)) err(f, id, 'id 格式應為 l1_001 ~ l4_999')
+      if (![1, 2, 3, 4].includes(x.part)) err(f, id, 'part 需為 1~4')
+      if (![1, 2, 3, 4, 5].includes(x.difficulty)) err(f, id, 'difficulty')
+      if (!doms(x.domains) || !str(x.audio)) err(f, id, 'domains/audio')
+      if (!Array.isArray(x.script) || !x.script.length) err(f, id, 'script 不可為空')
+      else for (const l of x.script) {
+        if (!['A', 'B', 'C', 'narrator'].includes(l.speaker)) err(f, id, 'speaker 不合法')
+        if (!ACCENTS.includes(l.accent)) err(f, id, 'accent 不合法: ' + l.accent)
+        if (!str(l.text) || !str(l.zh)) err(f, id, 'script text/zh 不可為空')
+      }
+      const optCount = x.part === 2 ? 3 : 4
+      if (!Array.isArray(x.questions) || !x.questions.length) err(f, id, 'questions 不可為空')
+      else for (const q of x.questions) {
+        if (!str(q.q_id) || !str(q.question_en) || !str(q.explanation_zh)) err(f, id, 'question 欄位')
+        if (!Array.isArray(q.options) || q.options.length !== optCount) err(f, id, `Part ${x.part} options 必須為 ${optCount} 個`)
+        if (!Number.isInteger(q.answer_index) || q.answer_index < 0 || q.answer_index >= optCount) err(f, id, 'answer_index')
+      }
     }
   }
 }
-console.log(`vocab=${count.vocab} reading=${count.reading} part5=${count.part5}`)
+console.log(`vocab=${count.vocab} reading=${count.reading} part5=${count.part5} part6=${count.part6} listening=${count.listening}`)
 if (errs.length) { console.error(errs.slice(0, 60).join('\n')); console.error(`共 ${errs.length} 個錯誤`); process.exit(1) }
 console.log('OK')

@@ -4,10 +4,14 @@ import { SURVIVAL_SIZE } from '../lib/gamify'
 import { todayStr } from '../lib/storage'
 
 const ENTRIES = [
-  { to: '/vocab', title: '單字卡', desc: '翻卡與間隔複習' },
-  { to: '/reading', title: '閱讀闖關', desc: '章節關卡與長難句' },
+  { to: '/vocab', title: '單字卡與測驗', desc: '翻卡、挖空與聽音測驗' },
+  { to: '/listening', title: '聽力(Part 1–4)', desc: '四國口音與商業實戰語速' },
   { to: '/part5', title: '文法(Part 5)', desc: '10 題,每題都有解析' },
+  { to: '/part6', title: '段落填空(Part 6)', desc: '4 格短文與句子插入題' },
+  { to: '/reading', title: '閱讀闖關(Part 7)', desc: '章節關卡與長難句' },
   { to: '/shadow', title: '下班跟讀模式', desc: '已學單字與例句連播' },
+  { to: '/phonics', title: '音標與發音入門', desc: '母音子音辨析與字根拼讀' },
+  { to: '/grammar', title: '基礎文法課', desc: '12 單元從零建立句型觀念' },
 ]
 
 export default function DashActions() {
@@ -30,7 +34,7 @@ export default function DashActions() {
 
       <section className="rounded-xl border border-line bg-surface p-5 md:p-6">
         <h2 className="text-lg text-strong">也可以自己挑</h2>
-        <div className="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
           {ENTRIES.map((e) => (
             <Link
               key={e.to}

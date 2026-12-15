@@ -229,7 +229,7 @@
     "contexts": {
       "toeic_business": {
         "en": "The lab sent the revised titer data to the sponsor before Monday's review meeting.",
-        "zh": "實驗室在週一審查會議前，已將修正後的效價數據寄給贊助方。"
+        "zh": "實驗室在週一審查會議前，已將修正後的效價資料寄給贊助方。"
       },
       "workplace_pro": {
         "en": "The antibody titer dropped below our acceptance threshold, so we have to rerun the assay.",
@@ -343,7 +343,7 @@
       },
       "workplace_pro": {
         "en": "Gene transcription rates rose after we added the activator, so the early data looks promising.",
-        "zh": "加入活化劑後，基因轉錄速率上升，早期數據看起來很有希望。"
+        "zh": "加入活化劑後，基因轉錄速率上升，早期資料看起來很有希望。"
       },
       "local_usage": {
         "us_local": "Can you grab the transcription from the call? I want to double-check what the client said.",

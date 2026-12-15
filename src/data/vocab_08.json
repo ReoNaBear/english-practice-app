@@ -49,7 +49,7 @@
       "local_usage": {
         "us_local": "Can you knock out the rework on that board before lunch?",
         "uk_local": "Can you sort out the rework on that board before lunch?",
-        "slang_note_zh": "knock out 指快速做完，是美式職場常見口語；英式較常用 sort out（處理、搞定）。兩者都是口語，適合同事間使用。"
+        "slang_note_zh": "knock out 指快速做完，是美式職場常見口語；英式較常用 sort out（處理、搞定）。兩者都是口語，適合約事間使用。"
       }
     }
   },
@@ -284,7 +284,7 @@
     "contexts": {
       "toeic_business": {
         "en": "Each specimen must be labeled and logged before it's sent to the external lab.",
-        "zh": "每份檢體在送往外部實驗室前都必須貼標並登錄。"
+        "zh": "每份檢體在送往外部實驗室前都必須貼標並登入。"
       },
       "workplace_pro": {
         "en": "The lab received three blood specimens with damaged seals, so we have to resubmit them.",

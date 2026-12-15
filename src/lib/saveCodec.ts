@@ -26,6 +26,9 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
   srs: (v) => isObj(v) && Object.values(v).every(isSrs),
   readingDone: (v) => isObj(v) && Object.values(v).every(isCounter),
   part5Stats: (v) => isObj(v) && isNum(v.answered) && isNum(v.correct),
+  listeningStats: (v) => isObj(v) && isNum(v.answered) && isNum(v.correct),
+  part6Done: (v) => isObj(v) && Object.values(v).every(isCounter),
+  grammarLessonsDone: isStrArr,
   heatmap: (v) => isObj(v) && Object.values(v).every(isNum),
   domainStats: (v) => isObj(v) && Object.values(v).every((x) => isObj(x) && isNum(x.right) && isNum(x.total)),
   badges: isStrArr,
@@ -37,7 +40,15 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
   typeStats: (v) => isObj(v) && Object.values(v).every((x) => isObj(x) && isNum(x.right) && isNum(x.total)),
   wrongItems: (v) => isObj(v) && Object.values(v).every(isNum),
   exam: (v) =>
-    isObj(v) && isStr(v.date) && isNum(v.acc) && isNum(v.score) && typeof v.passed === 'boolean' && isNum(v.cap) && isNum(v.count),
+    isObj(v) &&
+    isStr(v.date) &&
+    isNum(v.acc) &&
+    isNum(v.score) &&
+    typeof v.passed === 'boolean' &&
+    isNum(v.cap) &&
+    isNum(v.count) &&
+    (v.listeningScore === undefined || isNum(v.listeningScore)) &&
+    (v.readingScore === undefined || isNum(v.readingScore)),
 }
 
 /** 匯出為格式化 JSON 字串 */

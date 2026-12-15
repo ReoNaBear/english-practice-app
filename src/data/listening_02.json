@@ -1,0 +1,265 @@
+[
+  {
+    "id": "l1_003",
+    "part": 1,
+    "difficulty": 2,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l1_003.mp3",
+    "image": "images/part1/cafe_laptop.svg",
+    "image_alt": "一位男士坐在桌前使用筆電，桌上放著咖啡杯，後方有一盆植栽",
+    "script": [
+      { "speaker": "narrator", "accent": "en-US", "text": "A. A man is working on a laptop at a table.", "zh": "(A) 一位男士正坐在桌前使用筆記型電腦。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "B. A waiter is pouring coffee into a mug.", "zh": "(B) 服務生正把咖啡倒進馬克杯。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "C. Several customers are waiting in line.", "zh": "(C) 幾位顧客正在排隊等候。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "D. A potted plant has fallen onto the floor.", "zh": "(D) 一盆盆栽掉到地上了。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A man is working on a laptop at a table.",
+          "A waiter is pouring coffee into a mug.",
+          "Several customers are waiting in line.",
+          "A potted plant has fallen onto the floor."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "畫面中只有一名男士坐在桌前操作筆電，桌上放著咖啡杯與盆栽，沒有倒咖啡或排隊的人。"
+      }
+    ]
+  },
+  {
+    "id": "l1_004",
+    "part": 1,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core", "BioTech"],
+    "audio": "audio/l1_004.mp3",
+    "image": "images/part1/lab_inspection.svg",
+    "image_alt": "身穿實驗袍的技術人員站在工作台旁操作顯微鏡，旁邊有電腦螢幕",
+    "script": [
+      { "speaker": "narrator", "accent": "en-CA", "text": "A. A technician is adjusting equipment on a lab counter.", "zh": "(A) 一名技術人員正在調整實驗室工作台上的設備。" },
+      { "speaker": "narrator", "accent": "en-CA", "text": "B. Lab coats are hanging on hooks against a wall.", "zh": "(B) 實驗袍掛在牆上的掛鉤上。" },
+      { "speaker": "narrator", "accent": "en-CA", "text": "C. Two researchers are shaking hands.", "zh": "(C) 兩位研究人員正在握手。" },
+      { "speaker": "narrator", "accent": "en-CA", "text": "D. A monitor is being packed into a crate.", "zh": "(D) 一台螢幕正在被裝箱。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A technician is adjusting equipment on a lab counter.",
+          "Lab coats are hanging on hooks against a wall.",
+          "Two researchers are shaking hands.",
+          "A monitor is being packed into a crate."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "技術人員正伸手調整工作台上的顯微鏡設備，其餘選項皆未在畫面出現。"
+      }
+    ]
+  },
+  {
+    "id": "l2_003",
+    "part": 2,
+    "difficulty": 2,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l2_003.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-GB", "text": "Would you like me to reserve a shuttle to the airport?", "zh": "需要我幫你預訂去機場的接駁車嗎？" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "A. Thanks, but a colleague is driving me there.", "zh": "(A) 謝謝，不過有同事要開車載我去。" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "B. The flight departs from Terminal Two.", "zh": "(B) 班機從第二航廈起飛。" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "C. Yes, I reserved a hotel room yesterday.", "zh": "(C) 是的，我昨天訂了飯店房間。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Thanks, but a colleague is driving me there.",
+          "The flight departs from Terminal Two.",
+          "Yes, I reserved a hotel room yesterday."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "對方提議幫忙訂接駁車，婉拒並說明「同事會載我去」(A) 是最自然的禮貌回應。"
+      }
+    ]
+  },
+  {
+    "id": "l2_004",
+    "part": 2,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l2_004.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-US", "text": "Why hasn't the invoice been approved by accounting yet?", "zh": "為什麼會計部門還沒核准這張發票？" },
+      { "speaker": "narrator", "accent": "en-US", "text": "A. The tax ID number was missing on the form.", "zh": "(A) 表格上漏填了統一編號。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "B. Accounting is on the sixth floor.", "zh": "(B) 會計部門在六樓。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "C. I'll send it by express courier tomorrow.", "zh": "(C) 我明天會用快遞寄出。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "The tax ID number was missing on the form.",
+          "Accounting is on the sixth floor.",
+          "I'll send it by express courier tomorrow."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "Why 問原因，回答「表單上漏填統一編號」(A) 直接解釋為何尚未核准。"
+      }
+    ]
+  },
+  {
+    "id": "l3_003",
+    "part": 3,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l3_003.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-US", "text": "Hello, I booked a single room for three nights starting today under the name Daniel Brooks.", "zh": "你好，我用 Daniel Brooks 的名字訂了一間今天起住三晚的單人房。" },
+      { "speaker": "B", "accent": "en-AU", "text": "Welcome, Mr. Brooks. Let me check... I see your reservation, and good news—we've upgraded you to a corner suite at no extra charge.", "zh": "歡迎光臨，Brooks 先生。我查一下…有看到您的訂房，好消息是我們免費幫您升等到轉角套房了。" },
+      { "speaker": "A", "accent": "en-US", "text": "Oh, that's wonderful! Does that room still include breakfast vouchers?", "zh": "喔太棒了！那間房一樣有附早餐券嗎？" },
+      { "speaker": "B", "accent": "en-AU", "text": "Yes, breakfast is served from six-thirty to ten on the mezzanine level.", "zh": "有的，早餐於早上 6:30 到 10:00 在夾層樓供應。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Where most likely does the conversation take place?",
+        "options": ["At a travel agency", "At a hotel front desk", "At an airport check-in counter", "At a restaurant"],
+        "answer_index": 1,
+        "explanation_zh": "對話提到單人房住三晚、免費升等套房與早餐券，顯然發生在飯店櫃檯（hotel front desk）。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "What does the clerk offer the man?",
+        "options": [
+          "A late checkout",
+          "A complimentary room upgrade",
+          "A discount on dinner",
+          "Free airport parking"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "upgraded you to a corner suite at no extra charge 對應 complimentary room upgrade（免費升等房間）。",
+        "paraphrase_note": "at no extra charge = complimentary"
+      }
+    ]
+  },
+  {
+    "id": "l3_004",
+    "part": 3,
+    "difficulty": 4,
+    "domains": ["TOEIC_Core", "Software_Dev"],
+    "audio": "audio/l3_004.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-GB", "text": "Kevin, our client reported that the mobile app crashes whenever they export a PDF report.", "zh": "Kevin，客戶回報只要匯出 PDF 報表，手機 App 就會閃退。" },
+      { "speaker": "B", "accent": "en-US", "text": "I reproduced that bug on Android 14 this morning. A memory limit in the chart library is causing it.", "zh": "我今早在 Android 14 上重現了這個臭蟲，是圖表套件的記憶體上限造成的。" },
+      { "speaker": "A", "accent": "en-GB", "text": "How soon can we push a hotfix? They have an executive board meeting tomorrow morning.", "zh": "我們最快什麼時候能推緊急修補？他們明早有董事會。" },
+      { "speaker": "B", "accent": "en-US", "text": "The patch is already in QA testing. I'll notify the client once it passes.", "zh": "修補程式已經在 QA 測試了，一通過我就通知客戶。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What problem is the client experiencing?",
+        "options": [
+          "They cannot log into the web dashboard.",
+          "The mobile application closes unexpectedly during file export.",
+          "Their monthly subscription was billed twice.",
+          "Android 14 is no longer supported."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "app crashes whenever they export a PDF report 對應 closes unexpectedly during file export。",
+        "paraphrase_note": "crashes = closes unexpectedly"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "What is the current status of the fix?",
+        "options": [
+          "It has not been started yet.",
+          "It is being reviewed by quality assurance.",
+          "It was rejected by the client.",
+          "It will be delayed until next month."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "in QA testing 對應 being reviewed by quality assurance。"
+      }
+    ]
+  },
+  {
+    "id": "l4_003",
+    "part": 4,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l4_003.mp3",
+    "script": [
+      { "speaker": "narrator", "accent": "en-CA", "text": "Hi, this is Laura from Apex Dental Clinic calling to remind you of your routine checkup tomorrow at 2:15 p.m.", "zh": "您好，這裡是 Apex 牙醫診所的 Laura，致電提醒您明天下午 2:15 的例行檢查。" },
+      { "speaker": "narrator", "accent": "en-CA", "text": "Since this is your first visit since we moved to our new location on Oak Street, please arrive ten minutes early to update your contact details. If you need to reschedule, call us back before 5:00 p.m. today.", "zh": "由於這是我們搬到橡樹街新址後您的首次就診，請提早 10 分鐘抵達以更新聯絡資料。如需改期，請於今天下午 5 點前回電。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Why should the listener arrive early?",
+        "options": [
+          "To pay an outstanding balance",
+          "To fill out updated personal information",
+          "To take an X-ray before seeing the dentist",
+          "To pick up a prescription"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "語音提到 please arrive ten minutes early to update your contact details（更新聯絡資料）。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "What happened to the clinic recently?",
+        "options": [
+          "It hired a new receptionist.",
+          "It relocated to a different street.",
+          "It extended its evening hours.",
+          "It changed its phone number."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "moved to our new location on Oak Street 對應 relocated to a different street。"
+      }
+    ]
+  },
+  {
+    "id": "l4_004",
+    "part": 4,
+    "difficulty": 4,
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "audio": "audio/l4_004.mp3",
+    "chart": {
+      "title": "Supplier Evaluation Scorecard",
+      "headers": ["Vendor", "Unit Cost", "Defect Rate", "Lead Time"],
+      "rows": [
+        ["Apex Parts", "$12.50", "0.4%", "5 days"],
+        ["Nordic Tech", "$11.20", "2.1%", "9 days"],
+        ["Pacific Co.", "$13.00", "0.8%", "3 days"]
+      ]
+    },
+    "script": [
+      { "speaker": "narrator", "accent": "en-US", "text": "Good afternoon, procurement team. Before we sign a one-year contract for aluminum enclosures, let's review our three shortlisted vendors.", "zh": "採購團隊午安。在簽訂鋁製外殼年度合約前，我們先檢視入圍的三家供應商。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "While Nordic Tech offers the lowest unit price, its defect rate exceeds our one-percent quality threshold. Because our assembly line needs rapid replenishment next quarter, we've decided to go with the vendor offering the shortest delivery window.", "zh": "雖然 Nordic Tech 單價最低，但不良率超過我們 1% 的品質門檻。由於下季產線需要快速補貨，我們決定選擇交期最短的那一家供應商。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Why was Nordic Tech disqualified?",
+        "options": [
+          "Its unit cost was too high.",
+          "Its product quality failed to meet standards.",
+          "It refused a one-year contract.",
+          "It could not supply aluminum enclosures."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "獨白指出 Nordic Tech 的 defect rate exceeds our one-percent quality threshold（不良率超過品質標準）。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Look at the chart. Which vendor will the company select?",
+        "options": ["Apex Parts", "Nordic Tech", "Pacific Co.", "None of them"],
+        "answer_index": 2,
+        "explanation_zh": "公司決定選擇交期最短（shortest delivery window = Lead Time 最短）的供應商，對應圖表上的 Pacific Co.（3 days）。"
+      }
+    ]
+  }
+]

@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState, type TouchEvent } from 'react'
 import { useProgress } from '../store/ProgressContext'
-import { allVocab } from '../lib/data'
-import { buildSession, type SessionItem } from '../lib/curriculum'
+import { allVocab, getLoadedVocab, loadVocabStage, type VocabStage } from '../lib/data'
+import { buildSession, stageOf, type SessionItem } from '../lib/curriculum'
 import { newSrs, review, type Grade } from '../lib/srs'
 import {
   answerXp, checkBadges, comboMessage, markMilestone, milestoneDue, recordAnswer, survivalSet, wrongMessage,
 } from '../lib/gamify'
 import { DOMAINS, type Domain } from '../types'
 import VocabCard, { type VocabTab } from '../components/VocabCard'
+import VocabRecallQuiz, { type RecallMode } from '../components/VocabRecallQuiz'
 import { DOMAIN_LABEL } from '../components/VocabLabels'
 
 const ROUND_SIZE = 20
@@ -36,11 +37,32 @@ export interface DailyProps {
   onDone: () => void
 }
 
+type PracticeMode = 'flashcard' | RecallMode
+const MODE_OPTIONS: { id: PracticeMode; label: string }[] = [
+  { id: 'flashcard', label: '翻卡自評' },
+  { id: 'cloze', label: '例句挖空' },
+  { id: 'listen', label: '聽音選義' },
+  { id: 'spell', label: '拼字聽寫' },
+]
+
 export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const { progress, update } = useProgress()
+  const [mode, setMode] = useState<PracticeMode>('flashcard')
+  const [vocabPool, setVocabPool] = useState(() => getLoadedVocab())
   const [round, setRound] = useState<Round | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const touchStart = useRef<{ x: number; y: number } | null>(null)
+
+  // 依目前等級動態載入對應分級的擴充字庫（0~stageOf(level)），支援 12,000+ 字不拖慢首頁
+  useEffect(() => {
+    let cancelled = false
+    const maxStage = stageOf(progress.level)
+    const stages = ([0, 1, 2, 3, 4] as VocabStage[]).filter((s) => s <= maxStage)
+    void Promise.all(stages.map((s) => loadVocabStage(s))).then(() => {
+      if (!cancelled) setVocabPool(getLoadedVocab())
+    })
+    return () => { cancelled = true }
+  }, [progress.level])
 
   // 每日任務:一進來就開始
   useEffect(() => {
@@ -52,7 +74,7 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const milestone = milestoneDue(progress)
 
   function startRound(survival: boolean) {
-    const session = buildSession(allVocab, progress.srs, {
+    const session = buildSession(vocabPool, progress.srs, {
       level: progress.level,
       lockedDomain: progress.settings.lockedDomain,
       count: daily ? DAILY_VOCAB_SIZE : ROUND_SIZE,
@@ -107,7 +129,7 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const roundActive = round !== null && !round.done
   const revealed = round?.revealed ?? false
   useEffect(() => {
-    if (!roundActive || milestone !== null) return
+    if (!roundActive || milestone !== null || mode !== 'flashcard') return
     const onKey = (e: KeyboardEvent) => {
       if (e.repeat) return
       const t = e.target as HTMLElement | null
@@ -187,6 +209,26 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
             </select>
           </label>
 
+          <div className="space-y-2">
+            <span className="text-sm text-muted">練習模式</span>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {MODE_OPTIONS.map((m) => (
+                <button
+                  key={m.id}
+                  type="button"
+                  onClick={() => setMode(m.id)}
+                  className={`min-h-11 rounded-xl border px-3 text-sm ${
+                    mode === m.id
+                      ? 'border-accent bg-accent-soft text-strong'
+                      : 'border-line bg-surface2 text-fg hover:bg-bg'
+                  }`}
+                >
+                  {m.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
           <div className="grid gap-3 md:grid-cols-2">
             <button onClick={() => startRound(false)} className="min-h-11 rounded-xl bg-accent px-4 text-bg">
               開始學習
@@ -228,24 +270,60 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
             </div>
           )}
 
-          <div onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
-            <VocabCard
-              item={round.items[round.idx]}
-              revealed={round.revealed}
-              tab={round.tab}
-              onFlip={flip}
-              onTab={(t) => setRound((r) => (r ? { ...r, tab: t } : r))}
-            />
-          </div>
+          {mode === 'flashcard' ? (
+            <>
+              <div onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
+                <VocabCard
+                  item={round.items[round.idx]}
+                  revealed={round.revealed}
+                  tab={round.tab}
+                  onFlip={flip}
+                  onTab={(t) => setRound((r) => (r ? { ...r, tab: t } : r))}
+                />
+              </div>
 
-          <div className="grid grid-cols-3 gap-3">
-            <GradeButton label="秒懂" hint="1" disabled={!round.revealed} onClick={() => grade('easy')} />
-            <GradeButton label="想一下" hint="2" disabled={!round.revealed} onClick={() => grade('ok')} />
-            <GradeButton label="忘記了" hint="3" disabled={!round.revealed} onClick={() => grade('forgot')} />
-          </div>
-          <p className="text-center text-xs text-muted">
-            {round.revealed ? '左滑 = 忘記、右滑 = 秒懂' : '空白鍵或點卡片翻面後再評分'}
-          </p>
+              <div className="grid grid-cols-3 gap-3">
+                <GradeButton label="秒懂" hint="1" disabled={!round.revealed} onClick={() => grade('easy')} />
+                <GradeButton label="想一下" hint="2" disabled={!round.revealed} onClick={() => grade('ok')} />
+                <GradeButton label="忘記了" hint="3" disabled={!round.revealed} onClick={() => grade('forgot')} />
+              </div>
+              <p className="text-center text-xs text-muted">
+                {round.revealed ? '左滑 = 忘記、右滑 = 秒懂' : '空白鍵或點卡片翻面後再評分'}
+              </p>
+            </>
+          ) : (
+            <VocabRecallQuiz
+              item={round.items[round.idx]}
+              pool={vocabPool.length > 0 ? vocabPool : allVocab}
+              mode={mode}
+              onAnswer={(ok) => {
+                // 主動回想模式未經翻卡 revealed，直接寫入 SRS 與進度
+                const item = round.items[round.idx]
+                const v = item.vocab
+                const boss = item.kind === 'boss'
+                const nextCombo = ok ? round.combo + 1 : 0
+                const g: Grade = ok ? 'ok' : 'forgot'
+                update((p) => {
+                  const cur = p.srs[v.id] ?? newSrs()
+                  const withSrs = { ...p, srs: { ...p.srs, [v.id]: review(cur, g) } }
+                  return checkBadges(recordAnswer(withSrs, { correct: ok, domains: v.domains, boss, combo: nextCombo, itemId: v.id }))
+                })
+                const last = round.idx + 1 >= round.items.length
+                setRound({
+                  ...round,
+                  combo: nextCombo,
+                  answered: round.answered + 1,
+                  correct: round.correct + (ok ? 1 : 0),
+                  xpGained: round.xpGained + answerXp({ correct: ok, boss, combo: nextCombo }),
+                  feedback: { correct: ok, boss, text: ok ? comboMessage(nextCombo) : wrongMessage() },
+                  idx: last ? round.idx : round.idx + 1,
+                  revealed: false,
+                  tab: 'toeic',
+                  done: last,
+                })
+              }}
+            />
+          )}
         </section>
       )}
 

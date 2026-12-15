@@ -1,0 +1,885 @@
+[
+  {
+    "id": "read_ch4_03",
+    "chapter": 4,
+    "title": "Procurement Vendor Review #3",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The procurement team has scheduled a vendor review before next Wednesday. All participants should update price sheets to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "procurement團隊已安排於next Wednesday前進行vendor review。所有參與者應update price sheets以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The procurement team has scheduled a vendor review before next Wednesday.",
+            "structure": "[S: The procurement team] [V: has scheduled] [O: a vendor review]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that vendor review costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示vendor review成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that vendor review costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      },
+      {
+        "type": "Reply",
+        "content_en": "Regional managers approved the update price sheets plan yesterday afternoon. Training sessions will begin next Monday morning.",
+        "content_zh": "區域經理已於昨天下午核准update price sheets計畫。培訓課程將於下週一早上開始。",
+        "grammar_highlights": [
+          {
+            "sentence": "Regional managers approved the update price sheets plan yesterday afternoon.",
+            "structure": "[S: Regional managers] [V: approved] [O: the update price sheets plan]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a vendor review",
+          "option_phrase": "arranged a vendor review"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged vendor review",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 vendor review。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before next Wednesday",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before next Wednesday。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Update price sheets",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 update price sheets。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The vendor review expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_04",
+    "chapter": 4,
+    "title": "Engineering Server Upgrade #4",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 180,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The engineering team has scheduled a server upgrade before Sunday night. All participants should back up local code to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "engineering團隊已安排於Sunday night前進行server upgrade。所有參與者應back up local code以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The engineering team has scheduled a server upgrade before Sunday night.",
+            "structure": "[S: The engineering team] [V: has scheduled] [O: a server upgrade]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that server upgrade costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示server upgrade成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that server upgrade costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a server upgrade",
+          "option_phrase": "arranged a server upgrade"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged server upgrade",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 server upgrade。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before Sunday night",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before Sunday night。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Back up local code",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 back up local code。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The server upgrade expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_05",
+    "chapter": 4,
+    "title": "Facilities Fire Drill #5",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The facilities team has scheduled a fire drill before 10:00 a.m.. All participants should use the east stairs to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "facilities團隊已安排於10:00 a.m.前進行fire drill。所有參與者應use the east stairs以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The facilities team has scheduled a fire drill before 10:00 a.m..",
+            "structure": "[S: The facilities team] [V: has scheduled] [O: a fire drill]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that fire drill costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示fire drill成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that fire drill costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      },
+      {
+        "type": "Reply",
+        "content_en": "Regional managers approved the use the east stairs plan yesterday afternoon. Training sessions will begin next Monday morning.",
+        "content_zh": "區域經理已於昨天下午核准use the east stairs計畫。培訓課程將於下週一早上開始。",
+        "grammar_highlights": [
+          {
+            "sentence": "Regional managers approved the use the east stairs plan yesterday afternoon.",
+            "structure": "[S: Regional managers] [V: approved] [O: the use the east stairs plan]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a fire drill",
+          "option_phrase": "arranged a fire drill"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged fire drill",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 fire drill。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before 10:00 a.m.",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before 10:00 a.m.。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Use the east stairs",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 use the east stairs。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The fire drill expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_06",
+    "chapter": 4,
+    "title": "Finance Tax Filing #6",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 180,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The finance team has scheduled a tax filing before April 30. All participants should upload signed forms to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "finance團隊已安排於April 30前進行tax filing。所有參與者應upload signed forms以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The finance team has scheduled a tax filing before April 30.",
+            "structure": "[S: The finance team] [V: has scheduled] [O: a tax filing]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that tax filing costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示tax filing成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that tax filing costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a tax filing",
+          "option_phrase": "arranged a tax filing"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged tax filing",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 tax filing。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before April 30",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before April 30。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Upload signed forms",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 upload signed forms。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The tax filing expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_07",
+    "chapter": 4,
+    "title": "Logistics Inventory Count #7",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The logistics team has scheduled a inventory count before month-end. All participants should scan pallet labels to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "logistics團隊已安排於month-end前進行inventory count。所有參與者應scan pallet labels以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The logistics team has scheduled a inventory count before month-end.",
+            "structure": "[S: The logistics team] [V: has scheduled] [O: a inventory count]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that inventory count costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示inventory count成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that inventory count costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      },
+      {
+        "type": "Reply",
+        "content_en": "Regional managers approved the scan pallet labels plan yesterday afternoon. Training sessions will begin next Monday morning.",
+        "content_zh": "區域經理已於昨天下午核准scan pallet labels計畫。培訓課程將於下週一早上開始。",
+        "grammar_highlights": [
+          {
+            "sentence": "Regional managers approved the scan pallet labels plan yesterday afternoon.",
+            "structure": "[S: Regional managers] [V: approved] [O: the scan pallet labels plan]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a inventory count",
+          "option_phrase": "arranged a inventory count"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged inventory count",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 inventory count。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before month-end",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before month-end。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Scan pallet labels",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 scan pallet labels。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The inventory count expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_08",
+    "chapter": 4,
+    "title": "Customer Service Workshop #8",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 180,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The customer team has scheduled a service workshop before Tuesday. All participants should complete pre-reading to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "customer團隊已安排於Tuesday前進行service workshop。所有參與者應complete pre-reading以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The customer team has scheduled a service workshop before Tuesday.",
+            "structure": "[S: The customer team] [V: has scheduled] [O: a service workshop]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that service workshop costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示service workshop成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that service workshop costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a service workshop",
+          "option_phrase": "arranged a service workshop"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged service workshop",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 service workshop。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before Tuesday",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before Tuesday。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Complete pre-reading",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 complete pre-reading。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The service workshop expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_09",
+    "chapter": 4,
+    "title": "Security Badge Renewal #9",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The security team has scheduled a badge renewal before July 1. All participants should visit the front desk to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "security團隊已安排於July 1前進行badge renewal。所有參與者應visit the front desk以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The security team has scheduled a badge renewal before July 1.",
+            "structure": "[S: The security team] [V: has scheduled] [O: a badge renewal]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that badge renewal costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示badge renewal成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that badge renewal costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      },
+      {
+        "type": "Reply",
+        "content_en": "Regional managers approved the visit the front desk plan yesterday afternoon. Training sessions will begin next Monday morning.",
+        "content_zh": "區域經理已於昨天下午核准visit the front desk計畫。培訓課程將於下週一早上開始。",
+        "grammar_highlights": [
+          {
+            "sentence": "Regional managers approved the visit the front desk plan yesterday afternoon.",
+            "structure": "[S: Regional managers] [V: approved] [O: the visit the front desk plan]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a badge renewal",
+          "option_phrase": "arranged a badge renewal"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged badge renewal",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 badge renewal。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before July 1",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before July 1。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Visit the front desk",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 visit the front desk。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The badge renewal expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_10",
+    "chapter": 4,
+    "title": "Biotech Lab Inspection #10",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 180,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The biotech team has scheduled a lab inspection before Thursday. All participants should calibrate sensors to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "biotech團隊已安排於Thursday前進行lab inspection。所有參與者應calibrate sensors以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The biotech team has scheduled a lab inspection before Thursday.",
+            "structure": "[S: The biotech team] [V: has scheduled] [O: a lab inspection]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that lab inspection costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示lab inspection成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that lab inspection costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a lab inspection",
+          "option_phrase": "arranged a lab inspection"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged lab inspection",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 lab inspection。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before Thursday",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before Thursday。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Calibrate sensors",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 calibrate sensors。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The lab inspection expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "read_ch4_11",
+    "chapter": 4,
+    "title": "Healthcare Clinic Rollout #11",
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "difficulty": 4,
+    "estimated_seconds": 240,
+    "passages": [
+      {
+        "type": "Email",
+        "content_en": "The healthcare team has scheduled a clinic rollout before November 1. All participants should test booking flow to ensure smooth coordination. Additional guidelines are available on the internal portal.",
+        "content_zh": "healthcare團隊已安排於November 1前進行clinic rollout。所有參與者應test booking flow以確保順利協調。更多指引請見內部網站。",
+        "grammar_highlights": [
+          {
+            "sentence": "The healthcare team has scheduled a clinic rollout before November 1.",
+            "structure": "[S: The healthcare team] [V: has scheduled] [O: a clinic rollout]"
+          }
+        ]
+      },
+      {
+        "type": "Memo",
+        "content_en": "Updated budget figures confirm that clinic rollout costs remain under control. Please submit final receipts to accounting by Friday.",
+        "content_zh": "更新的預算顯示clinic rollout成本仍在掌控中。請於週五前將最終收據送交會計部。",
+        "grammar_highlights": [
+          {
+            "sentence": "Updated budget figures confirm that clinic rollout costs remain under control.",
+            "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"
+          }
+        ]
+      },
+      {
+        "type": "Reply",
+        "content_en": "Regional managers approved the test booking flow plan yesterday afternoon. Training sessions will begin next Monday morning.",
+        "content_zh": "區域經理已於昨天下午核准test booking flow計畫。培訓課程將於下週一早上開始。",
+        "grammar_highlights": [
+          {
+            "sentence": "Regional managers approved the test booking flow plan yesterday afternoon.",
+            "structure": "[S: Regional managers] [V: approved] [O: the test booking flow plan]"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_type": "main_idea",
+        "paraphrase_mapping": {
+          "passage_phrase": "scheduled a clinic rollout",
+          "option_phrase": "arranged a clinic rollout"
+        },
+        "question_en": "What is the main purpose of this message?",
+        "options": [
+          "To announce an arranged clinic rollout",
+          "To cancel an upcoming corporate retreat",
+          "To introduce a new cafeteria menu",
+          "To relocate the downtown warehouse"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文章第一句即說明已安排 clinic rollout。"
+      },
+      {
+        "q_id": "q2",
+        "question_type": "detail_scan",
+        "question_en": "By when should the activity take place?",
+        "options": [
+          "Before November 1",
+          "Next December",
+          "Two years from now",
+          "Every Sunday"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文明確提到 before November 1。"
+      },
+      {
+        "q_id": "q3",
+        "question_type": "inference",
+        "question_en": "What are participants asked to do?",
+        "options": [
+          "Test booking flow",
+          "Delete their company email accounts",
+          "Ship equipment back to the factory",
+          "Postpone all customer meetings indefinitely"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "內文要求參與者 test booking flow。"
+      },
+      {
+        "q_id": "q4",
+        "question_type": "cross_passage",
+        "question_en": "What is indicated across the documents?",
+        "options": [
+          "The clinic rollout expenses are within budget.",
+          "The project was abandoned due to high costs.",
+          "Accounting rejected all travel receipts.",
+          "Staff members refused to attend training."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二份文件確認成本仍在控制範圍內。"
+      }
+    ]
+  }
+]

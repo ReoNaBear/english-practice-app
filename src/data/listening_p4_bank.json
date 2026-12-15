@@ -1,0 +1,2414 @@
+[
+  {
+    "id": "l4_005",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_005.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the airport express shuttle.",
+        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
+        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
+        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the airport express shuttle",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of construction on the main road",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 construction on the main road。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Allow ten extra minutes",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
+      }
+    ]
+  },
+  {
+    "id": "l4_006",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_006.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the internal payroll portal.",
+        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
+        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
+        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the internal payroll portal",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a security database upgrade",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a security database upgrade。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Submit timesheets by friday",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
+      }
+    ]
+  },
+  {
+    "id": "l4_007",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_007.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
+        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
+        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
+        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the downtown art museum tour",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a special restoration project",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a special restoration project。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Pick up audio guides at the desk",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
+      }
+    ]
+  },
+  {
+    "id": "l4_008",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_008.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the quarterly town hall.",
+        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
+        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
+        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the quarterly town hall",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of the annual budget presentation",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Bring employee id badges",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
+      }
+    ]
+  },
+  {
+    "id": "l4_009",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_009.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
+        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
+        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
+        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the medical clinic booking line",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of expanding patient capacity",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Leave a voicemail after hours",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
+      }
+    ]
+  },
+  {
+    "id": "l4_010",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_010.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the hardware recall notice.",
+        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
+        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
+        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the hardware recall notice",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of overheating risks",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 overheating risks。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Request a free replacement online",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
+      }
+    ]
+  },
+  {
+    "id": "l4_011",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_011.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the airport express shuttle.",
+        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
+        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
+        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the airport express shuttle",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of construction on the main road",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 construction on the main road。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Allow ten extra minutes",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
+      }
+    ]
+  },
+  {
+    "id": "l4_012",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_012.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the internal payroll portal.",
+        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
+        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
+        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the internal payroll portal",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a security database upgrade",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a security database upgrade。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Submit timesheets by friday",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
+      }
+    ]
+  },
+  {
+    "id": "l4_013",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_013.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
+        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
+        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
+        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the downtown art museum tour",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a special restoration project",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a special restoration project。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Pick up audio guides at the desk",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
+      }
+    ]
+  },
+  {
+    "id": "l4_014",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_014.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the quarterly town hall.",
+        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
+        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
+        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the quarterly town hall",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of the annual budget presentation",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Bring employee id badges",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
+      }
+    ]
+  },
+  {
+    "id": "l4_015",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_015.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
+        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
+        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
+        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the medical clinic booking line",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of expanding patient capacity",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Leave a voicemail after hours",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
+      }
+    ]
+  },
+  {
+    "id": "l4_016",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_016.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the hardware recall notice.",
+        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
+        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
+        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the hardware recall notice",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of overheating risks",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 overheating risks。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Request a free replacement online",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
+      }
+    ]
+  },
+  {
+    "id": "l4_017",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_017.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the airport express shuttle.",
+        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
+        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
+        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the airport express shuttle",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of construction on the main road",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 construction on the main road。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Allow ten extra minutes",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
+      }
+    ]
+  },
+  {
+    "id": "l4_018",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_018.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the internal payroll portal.",
+        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
+        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
+        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the internal payroll portal",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a security database upgrade",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a security database upgrade。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Submit timesheets by friday",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
+      }
+    ]
+  },
+  {
+    "id": "l4_019",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_019.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
+        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
+        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
+        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the downtown art museum tour",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a special restoration project",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a special restoration project。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Pick up audio guides at the desk",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
+      }
+    ]
+  },
+  {
+    "id": "l4_020",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_020.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the quarterly town hall.",
+        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
+        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
+        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the quarterly town hall",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of the annual budget presentation",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Bring employee id badges",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
+      }
+    ]
+  },
+  {
+    "id": "l4_021",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_021.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
+        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
+        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
+        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the medical clinic booking line",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of expanding patient capacity",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Leave a voicemail after hours",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
+      }
+    ]
+  },
+  {
+    "id": "l4_022",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_022.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the hardware recall notice.",
+        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
+        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
+        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the hardware recall notice",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of overheating risks",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 overheating risks。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Request a free replacement online",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
+      }
+    ]
+  },
+  {
+    "id": "l4_023",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_023.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the airport express shuttle.",
+        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
+        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
+        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the airport express shuttle",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of construction on the main road",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 construction on the main road。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Allow ten extra minutes",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
+      }
+    ]
+  },
+  {
+    "id": "l4_024",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_024.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the internal payroll portal.",
+        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
+        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
+        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the internal payroll portal",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a security database upgrade",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a security database upgrade。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Submit timesheets by friday",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
+      }
+    ]
+  },
+  {
+    "id": "l4_025",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_025.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
+        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
+        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
+        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the downtown art museum tour",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a special restoration project",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a special restoration project。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Pick up audio guides at the desk",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
+      }
+    ]
+  },
+  {
+    "id": "l4_026",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_026.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the quarterly town hall.",
+        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
+        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
+        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the quarterly town hall",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of the annual budget presentation",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Bring employee id badges",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
+      }
+    ]
+  },
+  {
+    "id": "l4_027",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_027.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
+        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
+        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
+        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the medical clinic booking line",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of expanding patient capacity",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Leave a voicemail after hours",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
+      }
+    ]
+  },
+  {
+    "id": "l4_028",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_028.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the hardware recall notice.",
+        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
+        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
+        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the hardware recall notice",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of overheating risks",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 overheating risks。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Request a free replacement online",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
+      }
+    ]
+  },
+  {
+    "id": "l4_029",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_029.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the airport express shuttle.",
+        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
+        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
+        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the airport express shuttle",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of construction on the main road",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 construction on the main road。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Allow ten extra minutes",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
+      }
+    ]
+  },
+  {
+    "id": "l4_030",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_030.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the internal payroll portal.",
+        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
+        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
+        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the internal payroll portal",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a security database upgrade",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a security database upgrade。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Submit timesheets by friday",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
+      }
+    ]
+  },
+  {
+    "id": "l4_031",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_031.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
+        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
+        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
+        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the downtown art museum tour",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a special restoration project",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a special restoration project。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Pick up audio guides at the desk",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
+      }
+    ]
+  },
+  {
+    "id": "l4_032",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_032.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the quarterly town hall.",
+        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
+        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
+        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the quarterly town hall",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of the annual budget presentation",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Bring employee id badges",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
+      }
+    ]
+  },
+  {
+    "id": "l4_033",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_033.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
+        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
+        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
+        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the medical clinic booking line",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of expanding patient capacity",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Leave a voicemail after hours",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
+      }
+    ]
+  },
+  {
+    "id": "l4_034",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_034.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the hardware recall notice.",
+        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
+        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
+        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the hardware recall notice",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of overheating risks",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 overheating risks。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Request a free replacement online",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
+      }
+    ]
+  },
+  {
+    "id": "l4_035",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_035.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the airport express shuttle.",
+        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
+        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
+        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the airport express shuttle",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of construction on the main road",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 construction on the main road。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Allow ten extra minutes",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
+      }
+    ]
+  },
+  {
+    "id": "l4_036",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_036.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the internal payroll portal.",
+        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
+        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
+        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the internal payroll portal",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a security database upgrade",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a security database upgrade。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Submit timesheets by friday",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
+      }
+    ]
+  },
+  {
+    "id": "l4_037",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_037.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
+        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
+        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
+        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the downtown art museum tour",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of a special restoration project",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 a special restoration project。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Pick up audio guides at the desk",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
+      }
+    ]
+  },
+  {
+    "id": "l4_038",
+    "part": 4,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_038.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Attention please. This is an important update regarding the quarterly town hall.",
+        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
+        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
+        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the quarterly town hall",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of the annual budget presentation",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Bring employee id badges",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
+      }
+    ]
+  },
+  {
+    "id": "l4_039",
+    "part": 4,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_039.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
+        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
+        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
+        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the medical clinic booking line",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of expanding patient capacity",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Leave a voicemail after hours",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
+      }
+    ]
+  },
+  {
+    "id": "l4_040",
+    "part": 4,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l4_040.mp3",
+    "script": [
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Attention please. This is an important update regarding the hardware recall notice.",
+        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
+        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
+        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main topic of the announcement?",
+        "options": [
+          "An update about the hardware recall notice",
+          "A new restaurant opening",
+          "A holiday party invitation",
+          "A weather forecast"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the adjustment made?",
+        "options": [
+          "Because of overheating risks",
+          "Due to a staff strike",
+          "Because tickets sold out",
+          "Due to a power failure"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣播說明原因為 overheating risks。"
+      },
+      {
+        "q_id": "q3",
+        "question_en": "What are listeners advised to do?",
+        "options": [
+          "Request a free replacement online",
+          "Contact local police",
+          "Cancel all orders",
+          "Wait until next year"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
+      }
+    ]
+  }
+]

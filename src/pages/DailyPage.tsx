@@ -5,6 +5,7 @@ import { useProgress } from '../store/ProgressContext'
 import { DAILY_LABEL, DAILY_STEPS, loadDailyStep, pickDailyReading, saveDailyStep } from '../lib/daily'
 import VocabPage, { DAILY_VOCAB_SIZE } from './VocabPage'
 import ReadingPage from './ReadingPage'
+import ListeningPage from './ListeningPage'
 import Part5Page from './Part5Page'
 
 /** 每日任務:單字 → 閱讀 → 文法,一項做完按「繼續」就接著下一項(口說不含在內) */
@@ -65,6 +66,7 @@ export default function DailyPage() {
       </header>
 
       {current === 'vocab' && <VocabPage key="vocab" daily={{ nextLabel, onDone }} />}
+      {current === 'listening' && <ListeningPage key="listening" daily={{ nextLabel, onDone }} />}
       {current === 'reading' && reading && (
         <ReadingPage key="reading" daily={{ readingId: reading.id, nextLabel, onDone }} />
       )}

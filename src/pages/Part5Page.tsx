@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { useProgress } from '../store/ProgressContext'
 import { allPart5 } from '../lib/data'
 import { answerXp, checkBadges, recordAnswer } from '../lib/gamify'
@@ -97,6 +98,11 @@ export default function Part5Page({ daily }: { daily?: { nextLabel: string; onDo
             題目難度會跟著你的等級走。
           </p>
           <p className="text-sm text-muted">作答時可用鍵盤 1-4 或 A-D 選擇,Enter 進下一題。</p>
+          <p className="text-sm">
+            <Link to="/grammar" className="text-strong underline">
+              還不熟詞性或時態規則？先上 12 單元基礎文法系統課 →
+            </Link>
+          </p>
         </div>
         {allPart5.length === 0 ? (
           <p className="text-muted">目前沒有題庫資料</p>

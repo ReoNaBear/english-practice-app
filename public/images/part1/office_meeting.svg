@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#FDF6E3"/>
+  <rect x="40" y="30" width="220" height="120" rx="8" fill="#EEE8D5" stroke="#93A1A1" stroke-width="3"/>
+  <line x1="65" y1="65" x2="180" y2="65" stroke="#268BD2" stroke-width="6" stroke-linecap="round"/>
+  <polyline points="65,120 110,95 155,108 210,75" stroke="#2AA198" stroke-width="4" fill="none"/>
+  <rect x="140" y="210" width="360" height="24" rx="6" fill="#D3CBB8" stroke="#93A1A1" stroke-width="2"/>
+  <rect x="180" y="234" width="16" height="90" fill="#93A1A1"/>
+  <rect x="444" y="234" width="16" height="90" fill="#93A1A1"/>
+  <!-- Woman standing pointing at whiteboard -->
+  <circle cx="300" cy="115" r="22" fill="#CB4B16"/>
+  <path d="M275 145 C275 140 325 140 325 145 L332 210 L268 210 Z" fill="#268BD2"/>
+  <line x1="275" y1="158" x2="215" y2="105" stroke="#CB4B16" stroke-width="7" stroke-linecap="round"/>
+  <!-- Two seated colleagues with laptops -->
+  <circle cx="400" cy="145" r="18" fill="#586E75"/>
+  <path d="M378 168 H422 L428 210 H372 Z" fill="#859900"/>
+  <polygon points="360,210 398,210 392,190 356,190" fill="#073642"/>
+  <circle cx="475" cy="148" r="18" fill="#6C71C4"/>
+  <path d="M453 171 H497 L502 210 H448 Z" fill="#2AA198"/>
+</svg>

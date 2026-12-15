@@ -1,0 +1,194 @@
+[
+  {
+    "id": "p6_005",
+    "title": "Trade Show Booth Confirmation",
+    "doc_type": "Email",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2,
+    "content_en": "Dear Ms. Alvarez,\n\nWe are pleased to confirm your booth reservation for the Asia Tech Expo taking place October 14–16. Your company has been [1] Booth B-204, located near the main exhibition entrance.\n\n[2]. Exhibitors may begin setting up display panels and demo stations at 8:00 a.m. on October 13.\n\nIf you require additional electrical outlets or high-speed wired internet, please submit your [3] form no later than September 30. Requests received after that date will be [4] to a late service fee.\n\nWarm regards,\nExpo Operations Team",
+    "content_zh": "親愛的 Alvarez 女士：\n\n我們很高興確認您預訂了 10 月 14 至 16 日舉行的亞洲科技展攤位。貴公司已獲[1]分配 B-204 號攤位，位置鄰近主展場入口。\n\n[2]。參展商可於 10 月 13 日上午 8:00 起開始佈置展示板與體驗區。\n\n若您需要額外電源插座或高速有線網路，請於 9 月 30 日前提交[3]申請表。超過該日期收到的申請將[4]須加收逾期服務費。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "vocab",
+        "options": ["assigned", "resigned", "persuaded", "postponed"],
+        "answer_index": 0,
+        "explanation_zh": "be assigned Booth B-204 表示「獲分配 B-204 號攤位」。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "sentence_insertion",
+        "options": [
+          "The attached floor map shows the exact dimensions of your space.",
+          "Admission tickets for general visitors sold out last week.",
+          "Our catering menu includes vegetarian lunch boxes.",
+          "Unfortunately, the convention center is closed for repairs."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "前句剛告知攤位編號與位置，接「隨附樓層平面圖標示了貴攤位的精確尺寸」最連貫。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "vocab",
+        "options": ["request", "receipt", "refund", "review"],
+        "answer_index": 0,
+        "explanation_zh": "request form（申請表），與後句 Requests received 相呼應。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "grammar",
+        "options": ["subject", "subjected", "subjecting", "subjects"],
+        "answer_index": 0,
+        "explanation_zh": "be subject to（須受…規範／須負擔某項費用）為多益高頻固定搭配，subject 在此為形容詞。"
+      }
+    ]
+  },
+  {
+    "id": "p6_006",
+    "title": "Public Library Extended Hours",
+    "doc_type": "Notice",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 2,
+    "content_en": "Notice to Patrons:\n\nStarting next Monday, the Central Public Library will extend its weekday operating hours until 9:00 p.m. This change comes [1] a recent community survey in which residents requested more evening study space.\n\n[2]. Quiet reading rooms on the third floor will remain open until closing, while the children's wing will still close at 6:00 p.m.\n\nBooks may be returned at any hour using the automated drop box located [3] the west entrance. We hope these extended hours make our resources more [4] to working professionals and students.",
+    "content_zh": "讀者公告：\n\n自下週一起，中央公共圖書館平日開放時間將延長至晚上 9:00。這項調整是[1]因應近期的社區調查，居民在調查中希望有更多夜間自習空間。\n\n[2]。三樓安靜閱覽室將開放至閉館，而兒童區仍維持下午 6:00 關閉。\n\n任何時段皆可使用位於西側入口[3]旁的自動還書箱歸還書籍。我們希望延長後的時間能讓上班族與學生更[4]容易使用本館資源。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "vocab",
+        "options": ["in response to", "in spite of", "on behalf of", "by means of"],
+        "answer_index": 0,
+        "explanation_zh": "in response to（回應、因應）近期社區調查結果而調整時間。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "sentence_insertion",
+        "options": [
+          "Weekend hours, however, will remain unchanged from 9:00 a.m. to 5:00 p.m.",
+          "Library cards can no longer be renewed online.",
+          "The café on the second floor will close permanently on Friday.",
+          "Visitors must purchase a parking permit at the front desk."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "首段宣布平日延長開放時間，第二段補充「不過週末時間維持不變」最自然。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "grammar",
+        "options": ["beside", "besides", "between", "among"],
+        "answer_index": 0,
+        "explanation_zh": "beside 表示空間上的「在…旁邊」；besides 是「除此之外」。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "vocab",
+        "options": ["accessible", "hesitant", "fragile", "confidential"],
+        "answer_index": 0,
+        "explanation_zh": "accessible（容易使用的、可取得的）符合圖書館資源服務語境。"
+      }
+    ]
+  },
+  {
+    "id": "p6_007",
+    "title": "Quarterly Firmware Update Memo",
+    "doc_type": "Memo",
+    "domains": ["TOEIC_Core", "Hardware_Mfg", "Cyber_CS"],
+    "difficulty": 3,
+    "content_en": "To: Field Service Engineers\nFrom: Hardware Support\nSubject: Mandatory Firmware Patch v4.8\n\nA critical security patch for the X-900 industrial controller is now available for download. All units deployed at client sites must be updated [1] the end of this month.\n\nBefore installing the firmware, engineers should [2] the current configuration settings to a USB drive. [3].\n\nOnce the update is complete, restart the controller and verify that the status LED turns solid green. Please log each completed upgrade in the service portal [4] our compliance team can close the audit ticket.",
+    "content_zh": "收件人：現場服務工程師\n寄件人：硬體支援部門\n主旨：強制韌體修補 v4.8\n\nX-900 工業控制器的重大資安修補程式現已開放下載。所有部署於客戶端現場的設備必須在本月底[1]前完成更新。\n\n安裝韌體前，工程師應先將目前的設定值[2]備份至隨身碟。[3]。\n\n更新完成後，請重啟控制器並確認狀態 LED 燈呈現恆亮綠燈。請在服務入口網站記錄每台已完成的升級，[4]以便法遵團隊關閉稽核工單。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "grammar",
+        "options": ["by", "until", "during", "within"],
+        "answer_index": 0,
+        "explanation_zh": "by the end of this month 表示「在本月底之前完成更新」。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "vocab",
+        "options": ["back up", "turn down", "put off", "run out"],
+        "answer_index": 0,
+        "explanation_zh": "back up（備份）設定值至 USB 隨身碟。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "sentence_insertion",
+        "options": [
+          "This precaution prevents custom calibration data from being erased during the reboot.",
+          "New employees must complete safety orientation before entering the lab.",
+          "The X-900 controller will be replaced by a wireless model next decade.",
+          "Please recycle all empty packaging boxes in the loading bay."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "前句要求先備份設定，接「此預防措施可避免客製化校準資料在重啟時被清除」最合理。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "grammar",
+        "options": ["so that", "even though", "in case of", "as if"],
+        "answer_index": 0,
+        "explanation_zh": "so that 引導目的子句「以便法遵團隊能夠結案」。"
+      }
+    ]
+  },
+  {
+    "id": "p6_008",
+    "title": "Customer Loyalty Program Launch",
+    "doc_type": "Article",
+    "domains": ["TOEIC_Core"],
+    "difficulty": 4,
+    "content_en": "GreenLeaf Market has introduced a new digital rewards program aimed at frequent shoppers. Customers who download the store's mobile app earn five points for every dollar [1] at checkout.\n\n[2]. Accumulated points can be redeemed for grocery discounts, reusable tote bags, or free home delivery.\n\n[3], shoppers who sign up before July 31 will receive a welcome bonus of 500 points. Store executives believe the initiative will strengthen customer retention [4] competition from national supermarket chains.",
+    "content_zh": "GreenLeaf 超市針對常客推出了全新的數位回饋計畫。下載門市手機 App 的顧客，結帳時每[1]消費一美元即可累積 5 點。\n\n[2]。累積點數可折抵生鮮折扣、兌換環保提袋或免費宅配到府。\n\n[3]此外，7 月 31 日前註冊的消費者還可獲得 500 點見面禮。門市主管相信，此舉將在面對全國連鎖超市競爭[4]之際強化顧客留存率。",
+    "questions": [
+      {
+        "q_id": "q1",
+        "blank_num": 1,
+        "kind": "grammar",
+        "options": ["spend", "spending", "spent", "spends"],
+        "answer_index": 2,
+        "explanation_zh": "dollar 與消費之間為被動關係（被花費的每一美元），用過去分詞 spent 後位修飾。"
+      },
+      {
+        "q_id": "q2",
+        "blank_num": 2,
+        "kind": "sentence_insertion",
+        "options": [
+          "Points appear in the user's account immediately after payment is processed.",
+          "The store's produce section was remodeled two years ago.",
+          "Cashiers are required to attend a customer service seminar every spring.",
+          "Plastic bags are no longer offered at any regional branch."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "首段提到結帳集點，第二段開頭說明「點數會在付款完成後立即顯示於帳號中」，緊接「累積點數可兌換…」。"
+      },
+      {
+        "q_id": "q3",
+        "blank_num": 3,
+        "kind": "grammar",
+        "options": ["Furthermore", "Nevertheless", "Otherwise", "Consequently"],
+        "answer_index": 0,
+        "explanation_zh": "補充另一項優惠（早鳥見面禮 500 點），選遞進連接副詞 Furthermore（此外）。"
+      },
+      {
+        "q_id": "q4",
+        "blank_num": 4,
+        "kind": "vocab",
+        "options": ["amid", "within", "toward", "underneath"],
+        "answer_index": 0,
+        "explanation_zh": "amid competition（在競爭之中）為多益商業報導高頻介系詞。"
+      }
+    ]
+  }
+]

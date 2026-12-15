@@ -25,6 +25,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node scripts/validate-data.mjs
+      - run: node scripts/check-tw-terms.mjs
       - run: npx vitest run
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

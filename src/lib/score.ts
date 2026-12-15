@@ -3,11 +3,11 @@ import { allVocab } from './data'
 import { isWeak } from './srs'
 
 // 預估多益分數:看「實力」而不是刷題量。
-// 實力分 = 300 + 560 × (單字穩定度 40% + 文法正確率 30% + 閱讀正確率 30%)
+// 實力分 = 300 + 690 × 加權能力值（最高 990 分）
 // 在通過段考之前,分數有上限(預設 450);通過段考才會依段考成績重新估計上限。
 
 export const SCORE_FLOOR = 300
-export const SCORE_SPAN = 560
+export const SCORE_SPAN = 690
 export const DEFAULT_CAP = 450
 export const EXAM_PASS_ACC = 0.6
 /** 段考過了之後,上限 = 段考分數 + 這個空間 */
@@ -17,11 +17,13 @@ export const RETAKE_DAYS_AFTER_FAIL = 2
 export const RETAKE_DAYS_AFTER_PASS = 7
 
 const round5 = (n: number) => Math.round(n / 5) * 5
+const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(min, n))
 
 export interface AbilityParts {
   vocab: number // 0~1:穩定記住的單字 / 題庫單字數
   grammar: number // 0~1:文法正確率(樣本不足會打折)
   reading: number // 0~1:閱讀正確率(關卡不足會打折)
+  listening: number // 0~1:聽力正確率(樣本不足會打折)
 }
 
 /** 穩定:複習成功 3 次以上,且不是高錯誤率字 */
@@ -30,7 +32,7 @@ export function stableWordCount(p: Pick<UserProgress, 'srs'>): number {
 }
 
 export function abilityParts(
-  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone'>,
+  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats'>,
   vocabTotal: number = allVocab.length,
 ): AbilityParts {
   const vocab = vocabTotal > 0 ? Math.min(1, stableWordCount(p) / vocabTotal) : 0
@@ -43,13 +45,38 @@ export function abilityParts(
   const total = done.reduce((s, d) => s + d.total, 0)
   const reading = total > 0 ? (best / total) * Math.min(1, done.length / 5) : 0
 
-  return { vocab, grammar, reading }
+  const lAns = p.listeningStats?.answered ?? 0
+  const lCor = p.listeningStats?.correct ?? 0
+  const listening = lAns > 0 ? (lCor / lAns) * Math.min(1, lAns / 50) : 0
+
+  return { vocab, grammar, reading, listening }
 }
 
-/** 不看段考上限的原始實力分(300~860) */
-export function abilityScore(p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone'>, vocabTotal?: number): number {
+/** 不看段考上限的原始實力分(300~990) */
+export function abilityScore(
+  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats'>,
+  vocabTotal?: number,
+): number {
   const a = abilityParts(p, vocabTotal)
-  return SCORE_FLOOR + SCORE_SPAN * (0.4 * a.vocab + 0.3 * a.grammar + 0.3 * a.reading)
+  const hasListening = (p.listeningStats?.answered ?? 0) > 0
+  const ratio = hasListening
+    ? 0.25 * a.vocab + 0.2 * a.grammar + 0.25 * a.reading + 0.3 * a.listening
+    : 0.4 * a.vocab + 0.3 * a.grammar + 0.3 * a.reading
+  return SCORE_FLOOR + SCORE_SPAN * ratio
+}
+
+/** 雙科估分（Listening 5~495 + Reading 5~495），加總對齊 estScore */
+export function estimateSectionScores(
+  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam'>,
+  vocabTotal?: number,
+): { listening: number; reading: number; total: number } {
+  const total = computeEstScore(p, vocabTotal)
+  const a = abilityParts(p, vocabTotal)
+  const rUnit = 0.35 * a.vocab + 0.3 * a.grammar + 0.35 * a.reading
+  const lUnit = (p.listeningStats?.answered ?? 0) > 0 ? a.listening : rUnit * 0.9
+  const reading = clamp(round5(5 + 490 * rUnit), 5, 495)
+  const listening = clamp(round5(Math.min(495, Math.max(5, total - reading || 5 + 490 * lUnit))), 5, 495)
+  return { listening, reading, total: Math.min(990, listening + reading) }
 }
 
 export function scoreCap(p: Pick<UserProgress, 'exam'>): number {
@@ -58,7 +85,7 @@ export function scoreCap(p: Pick<UserProgress, 'exam'>): number {
 
 /** 目前預估分數 = min(實力分, 段考上限),四捨五入到 5 的倍數 */
 export function computeEstScore(
-  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'exam'>,
+  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam'>,
   vocabTotal?: number,
 ): number {
   return round5(Math.min(abilityScore(p, vocabTotal), scoreCap(p)))
@@ -70,11 +97,20 @@ export function examScoreFromAccuracy(acc: number): number {
   return round5(SCORE_FLOOR + SCORE_SPAN * p)
 }
 
-/** 套用一次段考結果:過關才重新估計上限,沒過關只記錄 */
-export function applyExam(p: UserProgress, correct: number, total: number, today: string): UserProgress {
+/** 套用一次段考/模擬考結果:過關才重新估計上限,沒過關只記錄 */
+export function applyExam(
+  p: UserProgress,
+  correct: number,
+  total: number,
+  today: string,
+  sections?: { listeningScore?: number; readingScore?: number },
+): UserProgress {
   const acc = total > 0 ? correct / total : 0
   const passed = acc >= EXAM_PASS_ACC
-  const score = examScoreFromAccuracy(acc)
+  const score =
+    sections?.listeningScore !== undefined && sections?.readingScore !== undefined
+      ? Math.min(990, sections.listeningScore + sections.readingScore)
+      : examScoreFromAccuracy(acc)
   const record: ExamRecord = {
     date: today,
     acc: Math.round(acc * 1000) / 1000,
@@ -82,6 +118,8 @@ export function applyExam(p: UserProgress, correct: number, total: number, today
     passed,
     cap: passed ? Math.min(990, score + CAP_HEADROOM) : scoreCap(p),
     count: (p.exam?.count ?? 0) + 1,
+    ...(sections?.listeningScore !== undefined ? { listeningScore: sections.listeningScore } : {}),
+    ...(sections?.readingScore !== undefined ? { readingScore: sections.readingScore } : {}),
   }
   const next = { ...p, exam: record }
   return { ...next, estScore: computeEstScore(next) }

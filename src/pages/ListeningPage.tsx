@@ -1,0 +1,319 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { allListening } from '../lib/data'
+import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
+import { useProgress } from '../store/ProgressContext'
+import type { ListeningPart, ListeningSet } from '../types'
+
+const LETTERS = ['A', 'B', 'C', 'D']
+const RATES = [0.75, 0.85, 1, 1.15] as const
+const PART_LABEL: Record<ListeningPart, string> = {
+  1: 'Part 1 照片描述',
+  2: 'Part 2 應答問題',
+  3: 'Part 3 簡短對話',
+  4: 'Part 4 簡短獨白',
+}
+
+export default function ListeningPage({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
+  const { update } = useProgress()
+  const [partFilter, setPartFilter] = useState<'all' | ListeningPart>('all')
+  const [examMode, setExamMode] = useState(false)
+  const [rate, setRate] = useState<(typeof RATES)[number]>(1)
+  const [queue, setQueue] = useState<ListeningSet[] | null>(() => (daily ? allListening.slice(0, 2) : null))
+  const [setIdx, setSetIdx] = useState(0)
+  const [qIdx, setQIdx] = useState(0)
+  const [picked, setPicked] = useState<number | null>(null)
+  const [combo, setCombo] = useState(0)
+  const [correctTotal, setCorrectTotal] = useState(0)
+  const [answeredTotal, setAnsweredTotal] = useState(0)
+  const [playCount, setPlayCount] = useState(0)
+  const [showScript, setShowScript] = useState(false)
+  const audioRef = useRef<HTMLAudioElement | null>(null)
+
+  const filtered = useMemo(
+    () => (partFilter === 'all' ? allListening : allListening.filter((x) => x.part === partFilter)),
+    [partFilter],
+  )
+
+  const currentSet = queue ? queue[setIdx] : undefined
+  const currentQ = currentSet?.questions[qIdx]
+  const done = queue !== null && setIdx >= queue.length
+
+  useEffect(() => {
+    if (audioRef.current) audioRef.current.playbackRate = rate
+  }, [rate, setIdx])
+
+  const start = () => {
+    if (filtered.length === 0) return
+    setQueue(filtered)
+    setSetIdx(0)
+    setQIdx(0)
+    setPicked(null)
+    setCombo(0)
+    setCorrectTotal(0)
+    setAnsweredTotal(0)
+    setPlayCount(0)
+    setShowScript(false)
+  }
+
+  const playAudio = () => {
+    const el = audioRef.current
+    if (!el) return
+    if (examMode && playCount >= 1) return
+    el.playbackRate = rate
+    el.currentTime = 0
+    void el.play()
+    setPlayCount((c) => c + 1)
+  }
+
+  const choose = (i: number) => {
+    if (!currentSet || !currentQ || picked !== null) return
+    const ok = i === currentQ.answer_index
+    const nextCombo = ok ? combo + 1 : 0
+    setPicked(i)
+    setCombo(nextCombo)
+    setAnsweredTotal((n) => n + 1)
+    if (ok) setCorrectTotal((n) => n + 1)
+
+    update((p) => {
+      const r = recordAnswer(p, {
+        correct: ok,
+        domains: currentSet.domains,
+        combo: nextCombo,
+        itemId: `${currentSet.id}_${currentQ.q_id}`,
+        typeKey: `listening_p${currentSet.part}`,
+      })
+      const prev = p.listeningStats ?? { answered: 0, correct: 0 }
+      return checkBadges({
+        ...r,
+        listeningStats: { answered: prev.answered + 1, correct: prev.correct + (ok ? 1 : 0) },
+      })
+    })
+  }
+
+  const next = () => {
+    if (!currentSet || !queue) return
+    if (qIdx + 1 < currentSet.questions.length) {
+      setQIdx(qIdx + 1)
+      setPicked(null)
+      return
+    }
+    setSetIdx(setIdx + 1)
+    setQIdx(0)
+    setPicked(null)
+    setPlayCount(0)
+    setShowScript(false)
+  }
+
+  if (queue === null) {
+    return (
+      <section className="space-y-6 rounded-xl border border-line bg-surface p-6 md:p-8">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h1 className="text-2xl text-strong">多益聽力訓練（Part 1–4）</h1>
+          <Link to="/" className="text-sm text-muted underline">回總覽</Link>
+        </div>
+        <p className="text-base leading-7 text-fg">
+          內建四國口音（美/英/澳/加）與商業實戰語速（+18% 基準），支援「考場只播一次」與「倍速精聽檢討」。
+        </p>
+
+        <div className="space-y-2">
+          <span className="text-sm text-muted">選擇題型</span>
+          <div className="flex flex-wrap gap-2">
+            {(['all', 1, 2, 3, 4] as const).map((p) => (
+              <button
+                key={String(p)}
+                type="button"
+                onClick={() => setPartFilter(p)}
+                className={`min-h-11 rounded-xl border px-4 text-sm ${
+                  partFilter === p ? 'border-accent bg-accent-soft text-strong' : 'border-line bg-surface2 text-fg'
+                }`}
+              >
+                {p === 'all' ? `全部 (${allListening.length} 組)` : PART_LABEL[p]}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border border-line bg-bg px-4 py-2">
+          <input type="checkbox" checked={examMode} onChange={(e) => setExamMode(e.target.checked)} className="h-4 w-4" />
+          <span className="text-base text-strong">考場實戰模式（每題限播 1 次、作答前隱藏 Part 1/2 選項文字）</span>
+        </label>
+
+        {filtered.length === 0 ? (
+          <p className="rounded-xl bg-warn-soft p-3 text-sm text-warn">這個分類目前還沒有聽力題目。</p>
+        ) : (
+          <button type="button" onClick={start} className="min-h-11 w-full rounded-xl bg-accent px-6 text-bg md:w-auto">
+            開始聽力練習（{filtered.length} 組）
+          </button>
+        )}
+      </section>
+    )
+  }
+
+  if (done) {
+    return (
+      <section className="space-y-5 rounded-xl border border-line bg-surface p-6 md:p-8">
+        <h1 className="text-2xl text-strong">聽力回合完成</h1>
+        <p className="text-base text-fg">
+          本輪共答對 <span className="font-mono text-strong">{correctTotal} / {answeredTotal}</span> 題
+          （{answeredTotal > 0 ? Math.round((correctTotal / answeredTotal) * 100) : 0}%）。
+        </p>
+        <div className="flex flex-wrap gap-3">
+          {daily ? (
+            <button type="button" onClick={daily.onDone} className="min-h-11 rounded-xl bg-accent px-5 text-bg">
+              {daily.nextLabel}
+            </button>
+          ) : (
+            <>
+              <button type="button" onClick={start} className="min-h-11 rounded-xl bg-accent px-5 text-bg">再練一次</button>
+              <button type="button" onClick={() => setQueue(null)} className="min-h-11 rounded-xl bg-surface2 px-5 text-strong">
+                換其他 Part
+              </button>
+            </>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  if (!currentSet || !currentQ) return null
+  const hideOptionText = examMode && (currentSet.part === 1 || currentSet.part === 2) && picked === null
+  const isCorrect = picked === currentQ.answer_index
+
+  return (
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-muted">
+        <span>{PART_LABEL[currentSet.part]} · 第 {setIdx + 1}/{queue.length} 組（第 {qIdx + 1}/{currentSet.questions.length} 題）</span>
+        <button type="button" onClick={() => setQueue(null)} className="underline">結束本輪</button>
+      </div>
+
+      <section className="space-y-4 rounded-xl border border-line bg-surface p-5 md:p-6">
+        <audio ref={audioRef} src={`./${currentSet.audio}`} preload="none" />
+        <div className="flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            disabled={examMode && playCount >= 1}
+            onClick={playAudio}
+            className="min-h-11 rounded-xl bg-accent px-5 text-base text-bg disabled:opacity-40"
+          >
+            {playCount === 0 ? '播放音檔' : examMode ? '已播放（考場限 1 次）' : '重新播放'}
+          </button>
+
+          <div className="flex flex-wrap items-center gap-1">
+            {RATES.map((r) => (
+              <button
+                key={r}
+                type="button"
+                onClick={() => setRate(r)}
+                className={`min-h-11 rounded-xl border px-3 font-mono text-sm ${
+                  rate === r ? 'border-accent bg-accent-soft text-strong' : 'border-line bg-bg text-fg'
+                }`}
+              >
+                {r}x
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {currentSet.image && (
+          <img
+            src={`./${currentSet.image}`}
+            alt={currentSet.image_alt ?? 'Part 1 題目圖片'}
+            className="w-full max-w-lg rounded-xl border border-line bg-bg"
+          />
+        )}
+
+        {currentSet.chart && (
+          <div className="overflow-x-auto rounded-xl border border-line bg-bg p-4">
+            <h2 className="mb-2 font-mono text-base font-semibold text-strong">{currentSet.chart.title}</h2>
+            <table className="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-line text-muted">
+                  {currentSet.chart.headers.map((h) => <th key={h} className="px-2 py-1">{h}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {currentSet.chart.rows.map((row, ri) => (
+                  <tr key={ri} className="border-b border-line/50 last:border-0">
+                    {row.map((cell, ci) => <td key={ci} className="px-2 py-1.5 font-mono text-fg">{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+
+      <section className="space-y-4 rounded-xl border border-line bg-surface p-5 md:p-6">
+        <p className="font-mono text-lg text-strong">{currentQ.question_en}</p>
+
+        <div className="grid gap-3">
+          {currentQ.options.map((opt, i) => {
+            const right = i === currentQ.answer_index
+            const cls =
+              picked === null
+                ? 'border-line bg-bg hover:bg-surface2'
+                : right
+                  ? 'border-good bg-good-soft'
+                  : picked === i
+                    ? 'border-warn bg-warn-soft'
+                    : 'border-line bg-bg opacity-60'
+            return (
+              <button
+                key={i}
+                type="button"
+                disabled={picked !== null}
+                onClick={() => choose(i)}
+                className={`min-h-11 rounded-xl border px-4 py-2 text-left text-base text-strong ${cls}`}
+              >
+                <span className="mr-2 font-mono text-muted">({LETTERS[i]})</span>
+                <span>{hideOptionText ? '請聽音檔作答' : opt}</span>
+              </button>
+            )
+          })}
+        </div>
+
+        {picked !== null && (
+          <div className="space-y-3 border-t border-line pt-4">
+            <p className={`rounded-xl p-3 text-base ${isCorrect ? 'bg-good-soft text-strong' : 'bg-warn-soft text-warn'}`}>
+              {isCorrect ? `${comboMessage(combo)}（+${answerXp({ correct: true, combo })} XP）` : wrongMessage()}
+            </p>
+            <p className="text-base leading-7 text-fg">{currentQ.explanation_zh}</p>
+            {currentQ.paraphrase_note && (
+              <p className="rounded-xl bg-accent-soft p-3 font-mono text-sm text-strong">
+                換句話說：{currentQ.paraphrase_note}
+              </p>
+            )}
+
+            <div className="flex flex-wrap gap-3">
+              <button
+                type="button"
+                onClick={() => setShowScript((s) => !s)}
+                className="min-h-11 rounded-xl border border-line bg-surface2 px-4 text-sm text-strong"
+              >
+                {showScript ? '隱藏逐字稿' : '查看逐字稿與翻譯'}
+              </button>
+              <button type="button" onClick={next} className="min-h-11 flex-1 rounded-xl bg-accent px-5 text-bg">
+                {qIdx + 1 < currentSet.questions.length ? '下一題' : '下一組'}
+              </button>
+            </div>
+
+            {showScript && (
+              <div className="space-y-2 rounded-xl border border-line bg-bg p-4">
+                {currentSet.script.map((line, li) => (
+                  <div key={li} className="text-sm">
+                    <span className="mr-2 rounded bg-surface2 px-1.5 py-0.5 font-mono text-xs text-muted">
+                      {line.speaker} · {line.accent}
+                    </span>
+                    <span className="font-mono text-strong">{line.text}</span>
+                    <p className="mt-0.5 text-muted">{line.zh}</p>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+      </section>
+    </div>
+  )
+}

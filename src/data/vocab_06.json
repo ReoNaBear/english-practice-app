@@ -533,12 +533,12 @@
       },
       "workplace_pro": {
         "en": "Regulators will expect efficacy data from at least two independent cohorts before approval.",
-        "zh": "主管機關核准前，預期我們至少要提出兩個獨立世代的療效數據。"
+        "zh": "主管機關核准前，預期我們至少要提出兩個獨立世代的療效資料。"
       },
       "local_usage": {
         "us_local": "The efficacy numbers look solid, so we're moving on to the next stage.",
         "uk_local": "The efficacy figures look solid, so we're moving on to the next phase.",
-        "slang_note_zh": "英式較常用 figures 指數據，美式多說 numbers；這是用字習慣差異，兩者在臨床與研發文件中都正式可用。"
+        "slang_note_zh": "英式較常用 figures 指資料，美式多說 numbers；這是用字習慣差異，兩者在臨床與研發文件中都正式可用。"
       }
     }
   },

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#FDF6E3"/>
+  <rect x="80" y="210" width="480" height="22" rx="6" fill="#D3CBB8" stroke="#93A1A1" stroke-width="2"/>
+  <rect x="140" y="232" width="14" height="90" fill="#93A1A1"/>
+  <rect x="486" y="232" width="14" height="90" fill="#93A1A1"/>
+  <!-- Man seated typing on laptop -->
+  <circle cx="240" cy="130" r="22" fill="#586E75"/>
+  <path d="M214 158 H266 L274 210 H206 Z" fill="#268BD2"/>
+  <polygon points="278,210 356,210 344,160 288,160" fill="#073642"/>
+  <!-- Coffee cup on table -->
+  <rect x="410" y="180" width="32" height="30" rx="4" fill="#EEE8D5" stroke="#8B6F4E" stroke-width="2"/>
+  <path d="M442 186 C454 186 454 204 442 204" stroke="#8B6F4E" stroke-width="3" fill="none"/>
+  <!-- Potted plant in background -->
+  <rect x="515" y="160" width="36" height="50" fill="#CB4B16"/>
+  <circle cx="533" cy="145" r="24" fill="#859900"/>
+</svg>

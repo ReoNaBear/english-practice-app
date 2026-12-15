@@ -1,0 +1,39 @@
+{
+  "totalWords": 12000,
+  "stages": {
+    "0": [
+      "stage_0_01.json",
+      "stage_0_02.json"
+    ],
+    "1": [
+      "stage_1_01.json",
+      "stage_1_02.json",
+      "stage_1_03.json",
+      "stage_1_04.json"
+    ],
+    "2": [
+      "stage_2_01.json",
+      "stage_2_02.json",
+      "stage_2_03.json",
+      "stage_2_04.json",
+      "stage_2_05.json",
+      "stage_2_06.json"
+    ],
+    "3": [
+      "stage_3_01.json",
+      "stage_3_02.json",
+      "stage_3_03.json",
+      "stage_3_04.json",
+      "stage_3_05.json",
+      "stage_3_06.json"
+    ],
+    "4": [
+      "stage_4_01.json",
+      "stage_4_02.json",
+      "stage_4_03.json",
+      "stage_4_04.json",
+      "stage_4_05.json",
+      "stage_4_06.json"
+    ]
+  }
+}

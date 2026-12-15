@@ -5,6 +5,7 @@ import { MemoryRouter } from 'react-router-dom'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { ProgressProvider, useProgress } from '../store/ProgressContext'
 import { defaultProgress, saveProgress } from '../lib/storage'
+import { allReading } from '../lib/data'
 import type { UserProgress } from '../types'
 import ReadingPage from './ReadingPage'
 
@@ -125,11 +126,10 @@ describe('ReadingPage 真實操作流程', () => {
 
   it('題目有 paraphrase_mapping 時,答題後出現對照框', async () => {
     const user = userEvent.setup()
+    const ch1 = allReading.filter((r) => r.chapter === 1)
+    const need = Math.ceil(ch1.length / 2)
     await seed({
-      readingDone: {
-        read_ch1_01: { best: 2, total: 2 },
-        read_ch1_02: { best: 2, total: 2 },
-      },
+      readingDone: Object.fromEntries(ch1.slice(0, need).map((r) => [r.id, { best: r.questions.length, total: r.questions.length }])),
     })
     renderPage()
     await waitReady()

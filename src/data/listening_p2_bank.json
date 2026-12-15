@@ -1,0 +1,4610 @@
+[
+  {
+    "id": "l2_005",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_005.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. No, on Tuesday afternoon.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. In Conference Room B on the second floor.",
+        "zh": "(B) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, I attended last year.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "No, on Tuesday afternoon.",
+          "In Conference Room B on the second floor.",
+          "Yes, I attended last year."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_006",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_006.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "When is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About thirty pages long.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "By five o'clock this Friday.",
+          "About thirty pages long."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_007",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_007.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Sarah from the infrastructure team.",
+        "zh": "(A) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Next Monday morning.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, the server was upgraded.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sarah from the infrastructure team.",
+          "Next Monday morning.",
+          "Yes, the server was upgraded."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_008",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_008.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "How long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. In the basement server room.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Because of a firmware patch.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "In the basement server room.",
+          "Because of a firmware patch."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_009",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_009.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, the client lives in Osaka.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Around four hundred dollars.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Sure, I'll email it right away.",
+        "zh": "(C) 沒問題，我馬上寄給你。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars.",
+          "Sure, I'll email it right away."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_010",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_010.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Due to dense fog at the airport.",
+        "zh": "(A) 因為機場起濃霧。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. At Gate Twelve.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About three hours by air.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Due to dense fog at the airport.",
+          "At Gate Twelve.",
+          "About three hours by air."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_011",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_011.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Yes, I confirmed four rooms yesterday.",
+        "zh": "(A) 訂好了，昨天確認了四間房。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. The show starts at nine.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Near the convention center.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, I confirmed four rooms yesterday.",
+          "The show starts at nine.",
+          "Near the convention center."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_012",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_012.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Friday morning works better for me.",
+        "zh": "(A) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. About six colleagues joined.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Yes, in the main lobby.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Friday morning works better for me.",
+          "About six colleagues joined.",
+          "Yes, in the main lobby."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_013",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_013.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. By bank transfer next week.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Actually, I'm still waiting for one receipt.",
+        "zh": "(B) 其實我還在等一張收據。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, the flight was smooth.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By bank transfer next week.",
+          "Actually, I'm still waiting for one receipt.",
+          "Yes, the flight was smooth."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_014",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_014.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "How many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Close to twelve thousand units.",
+        "zh": "(A) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. To our European distributor.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Yes, shipping was on time.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Close to twelve thousand units.",
+          "To our European distributor.",
+          "Yes, shipping was on time."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_015",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_015.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Excuse me, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. In Conference Room B on the second floor.",
+        "zh": "(A) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. No, on Tuesday afternoon.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I attended last year.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In Conference Room B on the second floor.",
+          "No, on Tuesday afternoon.",
+          "Yes, I attended last year."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_016",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_016.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Excuse me, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. About thirty pages long.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "By five o'clock this Friday.",
+          "About thirty pages long."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_017",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_017.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Excuse me, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Sarah from the infrastructure team.",
+        "zh": "(A) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, the server was upgraded.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Next Monday morning.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sarah from the infrastructure team.",
+          "Yes, the server was upgraded.",
+          "Next Monday morning."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_018",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_018.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Excuse me, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Because of a firmware patch.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. In the basement server room.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "Because of a firmware patch.",
+          "In the basement server room."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_019",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_019.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Excuse me, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Yes, the client lives in Osaka.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Sure, I'll email it right away.",
+        "zh": "(B) 沒問題，我馬上寄給你。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Around four hundred dollars.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the client lives in Osaka.",
+          "Sure, I'll email it right away.",
+          "Around four hundred dollars."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_020",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_020.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Excuse me, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. At Gate Twelve.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Due to dense fog at the airport.",
+        "zh": "(B) 因為機場起濃霧。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. About three hours by air.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "At Gate Twelve.",
+          "Due to dense fog at the airport.",
+          "About three hours by air."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_021",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_021.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Excuse me, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Near the convention center.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. The show starts at nine.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, I confirmed four rooms yesterday.",
+        "zh": "(C) 訂好了，昨天確認了四間房。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Near the convention center.",
+          "The show starts at nine.",
+          "Yes, I confirmed four rooms yesterday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_022",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_022.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Excuse me, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Friday morning works better for me.",
+        "zh": "(A) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. About six colleagues joined.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Yes, in the main lobby.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Friday morning works better for me.",
+          "About six colleagues joined.",
+          "Yes, in the main lobby."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_023",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_023.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Excuse me, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. By bank transfer next week.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Yes, the flight was smooth.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Actually, I'm still waiting for one receipt.",
+        "zh": "(C) 其實我還在等一張收據。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By bank transfer next week.",
+          "Yes, the flight was smooth.",
+          "Actually, I'm still waiting for one receipt."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_024",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_024.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Excuse me, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Close to twelve thousand units.",
+        "zh": "(A) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Yes, shipping was on time.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. To our European distributor.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Close to twelve thousand units.",
+          "Yes, shipping was on time.",
+          "To our European distributor."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_025",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_025.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Quick question: Where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. In Conference Room B on the second floor.",
+        "zh": "(A) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, I attended last year.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. No, on Tuesday afternoon.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In Conference Room B on the second floor.",
+          "Yes, I attended last year.",
+          "No, on Tuesday afternoon."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_026",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_026.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Quick question: When is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About thirty pages long.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "By five o'clock this Friday.",
+          "About thirty pages long."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_027",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_027.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Quick question: Who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Next Monday morning.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Sarah from the infrastructure team.",
+        "zh": "(B) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, the server was upgraded.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Next Monday morning.",
+          "Sarah from the infrastructure team.",
+          "Yes, the server was upgraded."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_028",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_028.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Quick question: How long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. In the basement server room.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Because of a firmware patch.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "In the basement server room.",
+          "Because of a firmware patch."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_029",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_029.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Quick question: Could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Sure, I'll email it right away.",
+        "zh": "(A) 沒問題，我馬上寄給你。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, the client lives in Osaka.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Around four hundred dollars.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sure, I'll email it right away.",
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_030",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_030.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Quick question: Why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Due to dense fog at the airport.",
+        "zh": "(A) 因為機場起濃霧。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. At Gate Twelve.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About three hours by air.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Due to dense fog at the airport.",
+          "At Gate Twelve.",
+          "About three hours by air."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_031",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_031.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Quick question: Have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. The show starts at nine.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Near the convention center.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I confirmed four rooms yesterday.",
+        "zh": "(C) 訂好了，昨天確認了四間房。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "The show starts at nine.",
+          "Near the convention center.",
+          "Yes, I confirmed four rooms yesterday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_032",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_032.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Quick question: Would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Yes, in the main lobby.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. About six colleagues joined.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Friday morning works better for me.",
+        "zh": "(C) 週五早上對我比較方便。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, in the main lobby.",
+          "About six colleagues joined.",
+          "Friday morning works better for me."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_033",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_033.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Quick question: Didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. By bank transfer next week.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Actually, I'm still waiting for one receipt.",
+        "zh": "(B) 其實我還在等一張收據。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, the flight was smooth.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By bank transfer next week.",
+          "Actually, I'm still waiting for one receipt.",
+          "Yes, the flight was smooth."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_034",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_034.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Quick question: How many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. To our European distributor.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Close to twelve thousand units.",
+        "zh": "(B) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Yes, shipping was on time.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "To our European distributor.",
+          "Close to twelve thousand units.",
+          "Yes, shipping was on time."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_035",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_035.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Hi, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. In Conference Room B on the second floor.",
+        "zh": "(A) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. No, on Tuesday afternoon.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I attended last year.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In Conference Room B on the second floor.",
+          "No, on Tuesday afternoon.",
+          "Yes, I attended last year."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_036",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_036.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Hi, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. By five o'clock this Friday.",
+        "zh": "(A) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. About thirty pages long.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. In the accounting folder.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By five o'clock this Friday.",
+          "About thirty pages long.",
+          "In the accounting folder."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_037",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_037.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Hi, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Sarah from the infrastructure team.",
+        "zh": "(A) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Next Monday morning.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, the server was upgraded.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sarah from the infrastructure team.",
+          "Next Monday morning.",
+          "Yes, the server was upgraded."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_038",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_038.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Hi, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. In the basement server room.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Roughly two hours tonight.",
+        "zh": "(B) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Because of a firmware patch.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the basement server room.",
+          "Roughly two hours tonight.",
+          "Because of a firmware patch."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_039",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_039.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Hi, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Sure, I'll email it right away.",
+        "zh": "(A) 沒問題，我馬上寄給你。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Yes, the client lives in Osaka.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Around four hundred dollars.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sure, I'll email it right away.",
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_040",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_040.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Hi, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. About three hours by air.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. At Gate Twelve.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Due to dense fog at the airport.",
+        "zh": "(C) 因為機場起濃霧。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About three hours by air.",
+          "At Gate Twelve.",
+          "Due to dense fog at the airport."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_041",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_041.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Hi, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, I confirmed four rooms yesterday.",
+        "zh": "(A) 訂好了，昨天確認了四間房。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Near the convention center.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. The show starts at nine.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, I confirmed four rooms yesterday.",
+          "Near the convention center.",
+          "The show starts at nine."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_042",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_042.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Hi, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Yes, in the main lobby.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Friday morning works better for me.",
+        "zh": "(B) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About six colleagues joined.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, in the main lobby.",
+          "Friday morning works better for me.",
+          "About six colleagues joined."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_043",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_043.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Hi, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Yes, the flight was smooth.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Actually, I'm still waiting for one receipt.",
+        "zh": "(B) 其實我還在等一張收據。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. By bank transfer next week.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the flight was smooth.",
+          "Actually, I'm still waiting for one receipt.",
+          "By bank transfer next week."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_044",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_044.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Hi, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Yes, shipping was on time.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Close to twelve thousand units.",
+        "zh": "(B) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. To our European distributor.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, shipping was on time.",
+          "Close to twelve thousand units.",
+          "To our European distributor."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_045",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_045.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "By the way, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. No, on Tuesday afternoon.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. In Conference Room B on the second floor.",
+        "zh": "(B) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, I attended last year.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "No, on Tuesday afternoon.",
+          "In Conference Room B on the second floor.",
+          "Yes, I attended last year."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_046",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_046.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "By the way, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. By five o'clock this Friday.",
+        "zh": "(A) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. About thirty pages long.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. In the accounting folder.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By five o'clock this Friday.",
+          "About thirty pages long.",
+          "In the accounting folder."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_047",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_047.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "By the way, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Sarah from the infrastructure team.",
+        "zh": "(A) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Yes, the server was upgraded.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Next Monday morning.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sarah from the infrastructure team.",
+          "Yes, the server was upgraded.",
+          "Next Monday morning."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_048",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_048.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "By the way, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Because of a firmware patch.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Roughly two hours tonight.",
+        "zh": "(B) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. In the basement server room.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Because of a firmware patch.",
+          "Roughly two hours tonight.",
+          "In the basement server room."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_049",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_049.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "By the way, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, the client lives in Osaka.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Around four hundred dollars.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Sure, I'll email it right away.",
+        "zh": "(C) 沒問題，我馬上寄給你。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars.",
+          "Sure, I'll email it right away."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_050",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_050.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "By the way, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. About three hours by air.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. At Gate Twelve.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Due to dense fog at the airport.",
+        "zh": "(C) 因為機場起濃霧。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About three hours by air.",
+          "At Gate Twelve.",
+          "Due to dense fog at the airport."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_051",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_051.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "By the way, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. The show starts at nine.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Near the convention center.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I confirmed four rooms yesterday.",
+        "zh": "(C) 訂好了，昨天確認了四間房。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "The show starts at nine.",
+          "Near the convention center.",
+          "Yes, I confirmed four rooms yesterday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_052",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_052.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "By the way, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Yes, in the main lobby.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. About six colleagues joined.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Friday morning works better for me.",
+        "zh": "(C) 週五早上對我比較方便。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, in the main lobby.",
+          "About six colleagues joined.",
+          "Friday morning works better for me."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_053",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_053.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "By the way, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Actually, I'm still waiting for one receipt.",
+        "zh": "(A) 其實我還在等一張收據。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, the flight was smooth.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. By bank transfer next week.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Actually, I'm still waiting for one receipt.",
+          "Yes, the flight was smooth.",
+          "By bank transfer next week."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_054",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_054.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "By the way, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Yes, shipping was on time.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. To our European distributor.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Close to twelve thousand units.",
+        "zh": "(C) 將近一萬兩千台。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, shipping was on time.",
+          "To our European distributor.",
+          "Close to twelve thousand units."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_055",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_055.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Actually, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. In Conference Room B on the second floor.",
+        "zh": "(A) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Yes, I attended last year.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. No, on Tuesday afternoon.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In Conference Room B on the second floor.",
+          "Yes, I attended last year.",
+          "No, on Tuesday afternoon."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_056",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_056.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Actually, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. About thirty pages long.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "By five o'clock this Friday.",
+          "About thirty pages long."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_057",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_057.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Actually, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Sarah from the infrastructure team.",
+        "zh": "(A) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Next Monday morning.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, the server was upgraded.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sarah from the infrastructure team.",
+          "Next Monday morning.",
+          "Yes, the server was upgraded."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_058",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_058.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Actually, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. In the basement server room.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Because of a firmware patch.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "In the basement server room.",
+          "Because of a firmware patch."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_059",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_059.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Actually, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Yes, the client lives in Osaka.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Around four hundred dollars.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Sure, I'll email it right away.",
+        "zh": "(C) 沒問題，我馬上寄給你。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars.",
+          "Sure, I'll email it right away."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_060",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_060.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Actually, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. About three hours by air.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Due to dense fog at the airport.",
+        "zh": "(B) 因為機場起濃霧。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. At Gate Twelve.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About three hours by air.",
+          "Due to dense fog at the airport.",
+          "At Gate Twelve."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_061",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_061.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Actually, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. The show starts at nine.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Near the convention center.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, I confirmed four rooms yesterday.",
+        "zh": "(C) 訂好了，昨天確認了四間房。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "The show starts at nine.",
+          "Near the convention center.",
+          "Yes, I confirmed four rooms yesterday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_062",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_062.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Actually, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Friday morning works better for me.",
+        "zh": "(A) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. About six colleagues joined.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Yes, in the main lobby.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Friday morning works better for me.",
+          "About six colleagues joined.",
+          "Yes, in the main lobby."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_063",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_063.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Actually, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. By bank transfer next week.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Actually, I'm still waiting for one receipt.",
+        "zh": "(B) 其實我還在等一張收據。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, the flight was smooth.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By bank transfer next week.",
+          "Actually, I'm still waiting for one receipt.",
+          "Yes, the flight was smooth."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_064",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_064.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Actually, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. To our European distributor.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Close to twelve thousand units.",
+        "zh": "(B) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Yes, shipping was on time.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "To our European distributor.",
+          "Close to twelve thousand units.",
+          "Yes, shipping was on time."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_065",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_065.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Just checking, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, I attended last year.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. No, on Tuesday afternoon.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. In Conference Room B on the second floor.",
+        "zh": "(C) 在二樓的 B 會議室。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, I attended last year.",
+          "No, on Tuesday afternoon.",
+          "In Conference Room B on the second floor."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_066",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_066.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Just checking, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. About thirty pages long.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. In the accounting folder.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About thirty pages long.",
+          "By five o'clock this Friday.",
+          "In the accounting folder."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_067",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_067.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Just checking, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Next Monday morning.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Sarah from the infrastructure team.",
+        "zh": "(B) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, the server was upgraded.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Next Monday morning.",
+          "Sarah from the infrastructure team.",
+          "Yes, the server was upgraded."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_068",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_068.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Just checking, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. In the basement server room.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Because of a firmware patch.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "In the basement server room.",
+          "Because of a firmware patch."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_069",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_069.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Just checking, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, the client lives in Osaka.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Around four hundred dollars.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Sure, I'll email it right away.",
+        "zh": "(C) 沒問題，我馬上寄給你。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars.",
+          "Sure, I'll email it right away."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_070",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_070.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Just checking, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Due to dense fog at the airport.",
+        "zh": "(A) 因為機場起濃霧。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. About three hours by air.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. At Gate Twelve.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Due to dense fog at the airport.",
+          "About three hours by air.",
+          "At Gate Twelve."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_071",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_071.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Just checking, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Near the convention center.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. The show starts at nine.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I confirmed four rooms yesterday.",
+        "zh": "(C) 訂好了，昨天確認了四間房。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Near the convention center.",
+          "The show starts at nine.",
+          "Yes, I confirmed four rooms yesterday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_072",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_072.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Just checking, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Friday morning works better for me.",
+        "zh": "(A) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Yes, in the main lobby.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. About six colleagues joined.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Friday morning works better for me.",
+          "Yes, in the main lobby.",
+          "About six colleagues joined."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_073",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_073.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Just checking, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Actually, I'm still waiting for one receipt.",
+        "zh": "(A) 其實我還在等一張收據。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. By bank transfer next week.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Yes, the flight was smooth.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Actually, I'm still waiting for one receipt.",
+          "By bank transfer next week.",
+          "Yes, the flight was smooth."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_074",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_074.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Just checking, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Yes, shipping was on time.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. To our European distributor.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Close to twelve thousand units.",
+        "zh": "(C) 將近一萬兩千台。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, shipping was on time.",
+          "To our European distributor.",
+          "Close to twelve thousand units."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_075",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_075.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Before we start, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. No, on Tuesday afternoon.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. In Conference Room B on the second floor.",
+        "zh": "(B) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I attended last year.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "No, on Tuesday afternoon.",
+          "In Conference Room B on the second floor.",
+          "Yes, I attended last year."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_076",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_076.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Before we start, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. About thirty pages long.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. By five o'clock this Friday.",
+        "zh": "(C) 這週五下午五點前。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "About thirty pages long.",
+          "By five o'clock this Friday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_077",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_077.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Before we start, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, the server was upgraded.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Sarah from the infrastructure team.",
+        "zh": "(B) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Next Monday morning.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the server was upgraded.",
+          "Sarah from the infrastructure team.",
+          "Next Monday morning."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_078",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_078.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Before we start, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Because of a firmware patch.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. In the basement server room.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "Because of a firmware patch.",
+          "In the basement server room."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_079",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_079.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Before we start, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Around four hundred dollars.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Sure, I'll email it right away.",
+        "zh": "(B) 沒問題，我馬上寄給你。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, the client lives in Osaka.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Around four hundred dollars.",
+          "Sure, I'll email it right away.",
+          "Yes, the client lives in Osaka."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_080",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_080.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Before we start, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. About three hours by air.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Due to dense fog at the airport.",
+        "zh": "(B) 因為機場起濃霧。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. At Gate Twelve.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About three hours by air.",
+          "Due to dense fog at the airport.",
+          "At Gate Twelve."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_081",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_081.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Before we start, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Near the convention center.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, I confirmed four rooms yesterday.",
+        "zh": "(B) 訂好了，昨天確認了四間房。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. The show starts at nine.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Near the convention center.",
+          "Yes, I confirmed four rooms yesterday.",
+          "The show starts at nine."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_082",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_082.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Before we start, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Yes, in the main lobby.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Friday morning works better for me.",
+        "zh": "(B) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About six colleagues joined.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, in the main lobby.",
+          "Friday morning works better for me.",
+          "About six colleagues joined."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_083",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_083.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Before we start, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. By bank transfer next week.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Yes, the flight was smooth.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Actually, I'm still waiting for one receipt.",
+        "zh": "(C) 其實我還在等一張收據。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "By bank transfer next week.",
+          "Yes, the flight was smooth.",
+          "Actually, I'm still waiting for one receipt."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_084",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_084.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Before we start, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. Close to twelve thousand units.",
+        "zh": "(A) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. To our European distributor.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Yes, shipping was on time.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Close to twelve thousand units.",
+          "To our European distributor.",
+          "Yes, shipping was on time."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_085",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_085.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Hey, where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, I attended last year.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. In Conference Room B on the second floor.",
+        "zh": "(B) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. No, on Tuesday afternoon.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, I attended last year.",
+          "In Conference Room B on the second floor.",
+          "No, on Tuesday afternoon."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_086",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_086.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Hey, when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. About thirty pages long.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "By five o'clock this Friday.",
+          "About thirty pages long."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_087",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_087.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Hey, who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Sarah from the infrastructure team.",
+        "zh": "(A) 基礎架構團隊的 Sarah。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Next Monday morning.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, the server was upgraded.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sarah from the infrastructure team.",
+          "Next Monday morning.",
+          "Yes, the server was upgraded."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_088",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_088.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Hey, how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. In the basement server room.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Because of a firmware patch.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Roughly two hours tonight.",
+        "zh": "(C) 今晚大約兩小時。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the basement server room.",
+          "Because of a firmware patch.",
+          "Roughly two hours tonight."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_089",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_089.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Hey, could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Sure, I'll email it right away.",
+        "zh": "(A) 沒問題，我馬上寄給你。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, the client lives in Osaka.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Around four hundred dollars.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Sure, I'll email it right away.",
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_090",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_090.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Hey, why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. About three hours by air.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. At Gate Twelve.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Due to dense fog at the airport.",
+        "zh": "(C) 因為機場起濃霧。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About three hours by air.",
+          "At Gate Twelve.",
+          "Due to dense fog at the airport."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_091",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_091.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Hey, have you booked the hotel rooms for the trade show?",
+        "zh": "你訂好展覽的飯店房間了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. The show starts at nine.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Near the convention center.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Yes, I confirmed four rooms yesterday.",
+        "zh": "(C) 訂好了，昨天確認了四間房。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "The show starts at nine.",
+          "Near the convention center.",
+          "Yes, I confirmed four rooms yesterday."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你訂好展覽的飯店房間了嗎？」，最自然的回答是「訂好了，昨天確認了四間房。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_092",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_092.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Hey, would you prefer to meet on Thursday or Friday?",
+        "zh": "你比較想約週四還是週五見面？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. About six colleagues joined.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. Friday morning works better for me.",
+        "zh": "(B) 週五早上對我比較方便。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Yes, in the main lobby.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "About six colleagues joined.",
+          "Friday morning works better for me.",
+          "Yes, in the main lobby."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「你比較想約週四還是週五見面？」，最自然的回答是「週五早上對我比較方便。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_093",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_093.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Hey, didn't you submit the travel reimbursement form?",
+        "zh": "你不是已經提交差旅報帳單了嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Yes, the flight was smooth.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. By bank transfer next week.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Actually, I'm still waiting for one receipt.",
+        "zh": "(C) 其實我還在等一張收據。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the flight was smooth.",
+          "By bank transfer next week.",
+          "Actually, I'm still waiting for one receipt."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「你不是已經提交差旅報帳單了嗎？」，最自然的回答是「其實我還在等一張收據。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_094",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_094.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Hey, how many units did the factory ship last month?",
+        "zh": "工廠上個月總共出貨了幾台？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. To our European distributor.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Close to twelve thousand units.",
+        "zh": "(B) 將近一萬兩千台。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. Yes, shipping was on time.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "To our European distributor.",
+          "Close to twelve thousand units.",
+          "Yes, shipping was on time."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「工廠上個月總共出貨了幾台？」，最自然的回答是「將近一萬兩千台。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_095",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_095.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Could you tell me—where is the HR orientation being held?",
+        "zh": "人資新生訓練在哪裡舉辦？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. In Conference Room B on the second floor.",
+        "zh": "(A) 在二樓的 B 會議室。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Yes, I attended last year.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. No, on Tuesday afternoon.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In Conference Room B on the second floor.",
+          "Yes, I attended last year.",
+          "No, on Tuesday afternoon."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「人資新生訓練在哪裡舉辦？」，最自然的回答是「在二樓的 B 會議室。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_096",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_096.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Could you tell me—when is the quarterly tax report due?",
+        "zh": "季度稅務報告什麼時候截止？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. In the accounting folder.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. By five o'clock this Friday.",
+        "zh": "(B) 這週五下午五點前。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. About thirty pages long.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "In the accounting folder.",
+          "By five o'clock this Friday.",
+          "About thirty pages long."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "針對問題「季度稅務報告什麼時候截止？」，最自然的回答是「這週五下午五點前。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_097",
+    "part": 2,
+    "difficulty": 2,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_097.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-GB",
+        "text": "Could you tell me—who is leading the cloud migration project?",
+        "zh": "誰負責帶領雲端遷移專案？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "A. Next Monday morning.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "B. Yes, the server was upgraded.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-GB",
+        "text": "C. Sarah from the infrastructure team.",
+        "zh": "(C) 基礎架構團隊的 Sarah。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Next Monday morning.",
+          "Yes, the server was upgraded.",
+          "Sarah from the infrastructure team."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「誰負責帶領雲端遷移專案？」，最自然的回答是「基礎架構團隊的 Sarah。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_098",
+    "part": 2,
+    "difficulty": 3,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_098.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-AU",
+        "text": "Could you tell me—how long will the network maintenance take?",
+        "zh": "網路維護預計會花多久時間？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "A. Roughly two hours tonight.",
+        "zh": "(A) 今晚大約兩小時。"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "B. Because of a firmware patch.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-AU",
+        "text": "C. In the basement server room.",
+        "zh": "(C) 干擾選項"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Roughly two hours tonight.",
+          "Because of a firmware patch.",
+          "In the basement server room."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "針對問題「網路維護預計會花多久時間？」，最自然的回答是「今晚大約兩小時。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_099",
+    "part": 2,
+    "difficulty": 4,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_099.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-CA",
+        "text": "Could you tell me—could you forward me the updated client invoice?",
+        "zh": "可以幫我轉寄更新後的客戶發票嗎？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "A. Yes, the client lives in Osaka.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "B. Around four hundred dollars.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-CA",
+        "text": "C. Sure, I'll email it right away.",
+        "zh": "(C) 沒問題，我馬上寄給你。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Yes, the client lives in Osaka.",
+          "Around four hundred dollars.",
+          "Sure, I'll email it right away."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「可以幫我轉寄更新後的客戶發票嗎？」，最自然的回答是「沒問題，我馬上寄給你。」。"
+      }
+    ]
+  },
+  {
+    "id": "l2_100",
+    "part": 2,
+    "difficulty": 1,
+    "domains": [
+      "TOEIC_Core"
+    ],
+    "audio": "audio/l2_100.mp3",
+    "script": [
+      {
+        "speaker": "A",
+        "accent": "en-US",
+        "text": "Could you tell me—why was the morning flight to Tokyo delayed?",
+        "zh": "為什麼早上去東京的班機延誤了？"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "A. At Gate Twelve.",
+        "zh": "(A) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "B. About three hours by air.",
+        "zh": "(B) 干擾選項"
+      },
+      {
+        "speaker": "narrator",
+        "accent": "en-US",
+        "text": "C. Due to dense fog at the airport.",
+        "zh": "(C) 因為機場起濃霧。"
+      }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "At Gate Twelve.",
+          "About three hours by air.",
+          "Due to dense fog at the airport."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "針對問題「為什麼早上去東京的班機延誤了？」，最自然的回答是「因為機場起濃霧。」。"
+      }
+    ]
+  }
+]

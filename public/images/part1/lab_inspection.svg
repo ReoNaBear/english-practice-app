@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#FDF6E3"/>
+  <rect x="60" y="215" width="520" height="24" rx="4" fill="#EEE8D5" stroke="#586E75" stroke-width="2"/>
+  <!-- Lab monitor & microscope -->
+  <rect x="120" y="130" width="90" height="68" rx="4" fill="#073642"/>
+  <rect x="155" y="198" width="20" height="17" fill="#586E75"/>
+  <path d="M300 215 V170 L325 145" stroke="#586E75" stroke-width="8" stroke-linecap="round"/>
+  <rect x="285" y="205" width="45" height="10" fill="#073642"/>
+  <!-- Technician in lab coat -->
+  <circle cx="430" cy="115" r="22" fill="#2AA198"/>
+  <path d="M402 142 H458 L466 215 H394 Z" fill="#EEE8D5" stroke="#93A1A1" stroke-width="2"/>
+  <line x1="398" y1="160" x2="335" y2="175" stroke="#2AA198" stroke-width="7" stroke-linecap="round"/>
+</svg>

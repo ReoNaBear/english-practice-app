@@ -1,5 +1,7 @@
 import { useProgress } from '../store/ProgressContext'
 import { xpForLevel } from '../lib/gamify'
+import { estimateSectionScores } from '../lib/score'
+import { GRAMMAR_LESSONS } from '../data/grammar_lessons'
 import { domainWeights, phaseOf } from '../lib/curriculum'
 import { DOMAINS } from '../types'
 import { DOMAIN_LABEL, PHASE_NAME, PHASE_RANGE, levelStartXp } from './DashShared'
@@ -32,6 +34,8 @@ export default function DashStatus() {
   const need = xpForLevel(progress.level)
   const into = Math.min(need, Math.max(0, progress.xp - levelStartXp(progress.level)))
   const ratio = Math.round((into / need) * 100)
+  const sections = estimateSectionScores(progress)
+  const grammarDone = progress.grammarLessonsDone?.length ?? 0
 
   return (
     <header className="rounded-xl border border-line bg-surface p-5 md:p-8">
@@ -62,8 +66,13 @@ export default function DashStatus() {
       </div>
 
       <div className="mt-6 flex flex-col gap-1 border-t border-line pt-6">
-        <p className="text-base text-muted">預估多益分數</p>
+        <p className="text-base text-muted">預估多益分數（滿分 990）</p>
         <p className="font-mono text-6xl leading-none text-strong md:text-7xl">{progress.estScore}</p>
+        <div className="mt-2 flex flex-wrap gap-4 text-sm text-fg">
+          <span>聽力 <strong className="font-mono text-strong">{sections.listening}</strong> / 495</span>
+          <span>閱讀 <strong className="font-mono text-strong">{sections.reading}</strong> / 495</span>
+          <span>基礎文法 <strong className="font-mono text-strong">{grammarDone}</strong> / {GRAMMAR_LESSONS.length} 單元</span>
+        </div>
         <p className="mt-3 text-base">
           目前階段:{PHASE_NAME[phase]}({PHASE_RANGE[phase]})
         </p>

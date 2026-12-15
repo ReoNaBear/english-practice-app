@@ -1,0 +1,279 @@
+[
+  {
+    "id": "l1_001",
+    "part": 1,
+    "difficulty": 1,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l1_001.mp3",
+    "image": "images/part1/office_meeting.svg",
+    "image_alt": "會議室內一位女性站在白板前指著圖表，兩位同事坐在桌前看筆電",
+    "script": [
+      { "speaker": "narrator", "accent": "en-US", "text": "A. A woman is pointing at a board during a meeting.", "zh": "(A) 一位女性在會議中指著白板。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "B. All of the employees are standing in a hallway.", "zh": "(B) 所有員工都站在走廊上。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "C. Someone is wiping off a presentation screen.", "zh": "(C) 有人正在擦拭簡報螢幕。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "D. The conference table is completely empty.", "zh": "(D) 會議桌完全是空的。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "A woman is pointing at a board during a meeting.",
+          "All of the employees are standing in a hallway.",
+          "Someone is wiping off a presentation screen.",
+          "The conference table is completely empty."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "圖中站在左邊的女性正指著白板上的圖表，其餘選項的「站在走廊、擦螢幕、桌子全空」皆與畫面不符。",
+        "paraphrase_note": "pointing at a board = 指著白板（Part 1 最常考進行式動作描述）"
+      }
+    ]
+  },
+  {
+    "id": "l1_002",
+    "part": 1,
+    "difficulty": 2,
+    "domains": ["TOEIC_Core", "Hardware_Mfg"],
+    "audio": "audio/l1_002.mp3",
+    "image": "images/part1/warehouse_boxes.svg",
+    "image_alt": "倉庫內貨架上堆疊著紙箱，一名員工拿著紀錄板站在推車旁",
+    "script": [
+      { "speaker": "narrator", "accent": "en-GB", "text": "A. Boxes have been stacked on the warehouse shelves.", "zh": "(A) 紙箱已經堆疊在倉庫貨架上。" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "B. A truck is being loaded outdoors in the rain.", "zh": "(B) 一輛卡車正在戶外雨中裝貨。" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "C. Workers are assembling a wooden bookcase.", "zh": "(C) 工人正在組裝木製書櫃。" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "D. Every shelf in the room is vacant.", "zh": "(D) 房間裡每個架子都是空的。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Choose the statement that best describes the picture.",
+        "options": [
+          "Boxes have been stacked on the warehouse shelves.",
+          "A truck is being loaded outdoors in the rain.",
+          "Workers are assembling a wooden bookcase.",
+          "Every shelf in the room is vacant."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "have been stacked（已被堆疊）描述物體的靜止狀態，與貨架上擺滿紙箱一致；vacant（空的）為反義干擾。"
+      }
+    ]
+  },
+  {
+    "id": "l2_001",
+    "part": 2,
+    "difficulty": 2,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l2_001.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-US", "text": "Where did you leave the signed supplier contract?", "zh": "你把簽好字的供應商合約放在哪裡？" },
+      { "speaker": "narrator", "accent": "en-US", "text": "A. I signed up for the workshop yesterday.", "zh": "(A) 我昨天報名了研討會。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "B. It's in the top drawer of my desk.", "zh": "(B) 它在我書桌最上層的抽屜裡。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "C. Yes, the supplier called this morning.", "zh": "(C) 是的，供應商今天早上有打電話來。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "I signed up for the workshop yesterday.",
+          "It's in the top drawer of my desk.",
+          "Yes, the supplier called this morning."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "Where 問句詢問地點，回答桌子的抽屜裡（B）最直接。(A) 用同字 signed 混淆，(C) 用 Yes 回答 Wh- 問句必錯。"
+      }
+    ]
+  },
+  {
+    "id": "l2_002",
+    "part": 2,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l2_002.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-AU", "text": "When will the quarterly audit report be ready for review?", "zh": "季度稽核報告什麼時候可以準備好供審閱？" },
+      { "speaker": "narrator", "accent": "en-AU", "text": "A. Actually, Elena is handling that project.", "zh": "(A) 其實這案子現在是 Elena 在負責。" },
+      { "speaker": "narrator", "accent": "en-AU", "text": "B. About twenty pages long.", "zh": "(B) 大約二十頁長。" },
+      { "speaker": "narrator", "accent": "en-AU", "text": "C. In the third-floor conference room.", "zh": "(C) 在三樓會議室。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Listen to the question and choose the best response.",
+        "options": [
+          "Actually, Elena is handling that project.",
+          "About twenty pages long.",
+          "In the third-floor conference room."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "Part 2 高分必考「間接／推託回答」：問何時完成，但答「其實是 Elena 負責（你去問她）」是完全合理的職場回應；(B) 答頁數、(C) 答地點皆錯。"
+      }
+    ]
+  },
+  {
+    "id": "l3_001",
+    "part": 3,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core", "Software_Dev"],
+    "audio": "audio/l3_001.mp3",
+    "script": [
+      { "speaker": "A", "accent": "en-US", "text": "Hi Mark, did you get a chance to review the updated shipping schedule for the Taipei client?", "zh": "嗨 Mark，你有機會看過台北客戶更新後的出貨時程嗎？" },
+      { "speaker": "B", "accent": "en-GB", "text": "Yes, I looked it over this morning, but customs clearance might delay delivery until Friday.", "zh": "有，我今早看過了，但海關清關可能會把交貨延到週五。" },
+      { "speaker": "A", "accent": "en-US", "text": "Oh, that's a problem. They need the units for a product demo on Thursday afternoon.", "zh": "喔那麻煩了，他們週四下午的產品展示就需要這批機器。" },
+      { "speaker": "B", "accent": "en-GB", "text": "Let me call our logistics partner right away to see if we can arrange express air freight.", "zh": "我馬上打給物流夥伴，看能不能安排急件空運。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Why is the woman concerned about the schedule?",
+        "options": [
+          "The client canceled the product demo.",
+          "The shipment might arrive after the client's event.",
+          "The customs forms were lost in transit.",
+          "Air freight is unavailable this month."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "客戶週四下午要辦 demo，但清關可能拖到週五才送到，也就是「貨物可能在活動之後才抵達」。",
+        "paraphrase_note": "delay delivery until Friday + demo on Thursday → arrive after the client's event"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "What will the man probably do next?",
+        "options": [
+          "Contact the shipping company.",
+          "Postpone the client's demonstration.",
+          "Fly to Taipei on Thursday.",
+          "Cancel the current order."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "男士最後說 Let me call our logistics partner right away，對應選項的 Contact the shipping company。",
+        "paraphrase_note": "call our logistics partner = Contact the shipping company"
+      }
+    ]
+  },
+  {
+    "id": "l3_002",
+    "part": 3,
+    "difficulty": 4,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l3_002.mp3",
+    "chart": {
+      "title": "Conference Catering Packages",
+      "headers": ["Package", "Guest Capacity", "Price / Person"],
+      "rows": [
+        ["Standard", "10 - 25", "$18"],
+        ["Executive", "26 - 50", "$24"],
+        ["Summit", "51 - 100", "$32"],
+        ["Gala", "101+", "$45"]
+      ]
+    },
+    "script": [
+      { "speaker": "A", "accent": "en-CA", "text": "We need to finalize the catering order for next week's leadership retreat.", "zh": "我們得確定下週主管共識營的餐飲訂單。" },
+      { "speaker": "B", "accent": "en-US", "text": "Originally forty people registered, so I was looking at the twenty-four-dollar option.", "zh": "原本有 40 人報名，所以我本來在看每人 24 美元的那個方案。" },
+      { "speaker": "A", "accent": "en-CA", "text": "Actually, fifteen regional managers just confirmed they're joining us as well.", "zh": "其實剛才有 15 位區域經理也確認要加入了。" },
+      { "speaker": "B", "accent": "en-US", "text": "Got it. Then we'll have to move up to the next tier on the list.", "zh": "了解，那我們得往上一級選清單上的下一個方案了。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Look at the chart. Which package will the speakers probably choose?",
+        "options": ["Standard", "Executive", "Summit", "Gala"],
+        "answer_index": 2,
+        "explanation_zh": "原本 40 人 + 新增 15 人 = 55 人，落在 51–100 人的區間，因此必須改選 Summit（$32）。",
+        "paraphrase_note": "40 + 15 = 55 guests → 51 - 100 (Summit)"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "What caused the change in their plan?",
+        "options": [
+          "The catering company raised its prices.",
+          "Additional staff members will attend.",
+          "The venue was moved to a larger room.",
+          "The retreat was shortened by one day."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "女士提到 fifteen regional managers just confirmed they're joining，即額外人員加入（Additional staff members will attend）。"
+      }
+    ]
+  },
+  {
+    "id": "l4_001",
+    "part": 4,
+    "difficulty": 3,
+    "domains": ["TOEIC_Core", "Cyber_CS"],
+    "audio": "audio/l4_001.mp3",
+    "script": [
+      { "speaker": "narrator", "accent": "en-US", "text": "Attention all staff members. Due to scheduled upgrades to our main authentication server, the employee portal will be offline this Saturday from 10:00 p.m. until 2:00 a.m. Sunday.", "zh": "各位同仁請注意。由於主驗證伺服器進行排程升級，員工入口網站將於本週六晚上 10 點至週日凌晨 2 點離線維護。" },
+      { "speaker": "narrator", "accent": "en-US", "text": "During this window, you will not be able to submit expense claims or view pay stubs. Please complete any urgent submissions before Saturday evening. Thank you for your cooperation.", "zh": "在此時段內，您將無法提交報帳申請或查看薪資單。請於週六傍晚前完成任何緊急提交。感謝您的配合。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "What is the main purpose of the announcement?",
+        "options": [
+          "To announce a change in payday.",
+          "To inform staff of a temporary system outage.",
+          "To explain how to reset an account password.",
+          "To introduce a new expense reimbursement policy."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告說明因伺服器升級，員工系統將暫時離線 4 小時，屬於臨時系統維護通知。",
+        "paraphrase_note": "will be offline = temporary system outage"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "What are employees advised to do?",
+        "options": [
+          "Work from home on Saturday.",
+          "Download a new mobile app.",
+          "Finish urgent filings before the maintenance.",
+          "Contact IT to keep their accounts active."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "獨白最後提醒 Please complete any urgent submissions before Saturday evening（在維護前完成緊急申請）。"
+      }
+    ]
+  },
+  {
+    "id": "l4_002",
+    "part": 4,
+    "difficulty": 4,
+    "domains": ["TOEIC_Core"],
+    "audio": "audio/l4_002.mp3",
+    "chart": {
+      "title": "Harborview Shuttle Departures",
+      "headers": ["Gate", "Destination", "Departure"],
+      "rows": [
+        ["Gate 1", "North Terminal", "08:15 AM"],
+        ["Gate 2", "Downtown Tech Park", "08:30 AM"],
+        ["Gate 3", "Central Train Station", "08:45 AM"],
+        ["Gate 4", "Convention Center", "09:00 AM"]
+      ]
+    },
+    "script": [
+      { "speaker": "narrator", "accent": "en-GB", "text": "Good morning, passengers. This is an update regarding the 8:30 a.m. shuttle to Downtown Tech Park.", "zh": "各位乘客早安，這是一則關於早上 8:30 開往市中心科技園區接駁車的異動通知。" },
+      { "speaker": "narrator", "accent": "en-GB", "text": "Because construction crews are blocking the access road near Gate 2, today's shuttle will board at Gate 4 instead. The departure time remains unchanged, so please make your way to Gate 4 promptly.", "zh": "由於施工團隊封鎖了 2 號門附近的聯絡道，今天的接駁車將改至 4 號門登車。發車時間維持不變，請盡速前往 4 號門。" }
+    ],
+    "questions": [
+      {
+        "q_id": "q1",
+        "question_en": "Look at the schedule. Where should passengers for Downtown Tech Park board today?",
+        "options": ["Gate 1", "Gate 2", "Gate 3", "Gate 4"],
+        "answer_index": 3,
+        "explanation_zh": "原本表訂在 Gate 2 的市中心科技園區接駁車，因施工改在 Gate 4 登車。"
+      },
+      {
+        "q_id": "q2",
+        "question_en": "Why was the boarding location changed?",
+        "options": [
+          "The shuttle arrived late.",
+          "Roadwork is blocking the original gate.",
+          "A larger bus was assigned.",
+          "The destination was canceled."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "播報提到 construction crews are blocking the access road near Gate 2，對應 Roadwork is blocking the original gate。"
+      }
+    ]
+  }
+]
