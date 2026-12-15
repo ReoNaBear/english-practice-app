@@ -51,7 +51,7 @@ export function catStageOf(estScore: number): { current: CatStage; next: CatStag
   const current = CAT_STAGES[idx]
   const next = CAT_STAGES[idx + 1] ?? null
   if (!next) return { current, next: null, pct: 100 }
-  const floor = Math.max(300, current.minScore)
+  const floor = current.minScore
   const pct = Math.min(100, Math.max(0, Math.round(((estScore - floor) / (next.minScore - floor)) * 100)))
   return { current, next, pct }
 }

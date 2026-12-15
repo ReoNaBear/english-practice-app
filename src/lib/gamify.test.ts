@@ -68,7 +68,7 @@ describe('XP 與等級', () => {
     const r2 = addXp(r1.progress, 60)
     expect(r2.progress.xp).toBe(110)
     expect(r2.progress.level).toBe(2)
-    expect(r2.progress.estScore).toBe(300) // 只刷 XP、沒有真正的實力,分數不會動
+    expect(r2.progress.estScore).toBe(0) // 只刷 XP、沒有真正的實力,分數不會動
     expect(r2.leveledUp).toBe(true)
   })
 

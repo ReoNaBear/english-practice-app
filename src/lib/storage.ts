@@ -10,7 +10,7 @@ export function todayStr(d = new Date()): string {
 export function defaultProgress(): UserProgress {
   const domainStats = Object.fromEntries(DOMAINS.map((d) => [d, { right: 0, total: 0 }])) as Record<Domain, { right: number; total: number }>
   return {
-    version: SAVE_VERSION, xp: 0, level: 1, estScore: 300, streak: 0, lastActiveDate: '',
+    version: SAVE_VERSION, xp: 0, level: 1, estScore: 0, streak: 0, lastActiveDate: '',
     freezeShields: 0, srs: {}, readingDone: {}, part5Stats: { answered: 0, correct: 0 },
     listeningStats: { answered: 0, correct: 0 }, part6Done: {}, grammarLessonsDone: [],
     companion: { name: '小橘', spent: 0, unlocked: [], equipped: [], pets: 0 },

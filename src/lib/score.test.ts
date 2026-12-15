@@ -18,21 +18,21 @@ function strong(): UserProgress {
 }
 
 describe('預估分數看實力', () => {
-  it('什麼都沒練 = 300;只刷 XP 不會漲分', () => {
+  it('什麼都沒練 = 0;只刷 XP 不會漲分', () => {
     const p = { ...defaultProgress(), xp: 99999, level: 40 }
-    expect(computeEstScore(p, 215)).toBe(300)
+    expect(computeEstScore(p, 215)).toBe(0)
   })
 
   it('記一個字只會漲一點點,不是一次漲幾十分', () => {
     const p = defaultProgress()
     p.srs.vocab_1 = stable()
-    expect(abilityScore(p, 215) - 300).toBeLessThan(2)
+    expect(abilityScore(p, 215)).toBeLessThan(3)
   })
 
   it('文法題數太少時會打折(答 3 題全對不算高分)', () => {
     const p = defaultProgress()
     p.part5Stats = { answered: 3, correct: 3 }
-    expect(abilityScore(p, 215)).toBeLessThan(315)
+    expect(abilityScore(p, 215)).toBeLessThan(25)
   })
 
   it('還沒段考:被上限擋在 450', () => {
@@ -44,7 +44,7 @@ describe('預估分數看實力', () => {
   it('高錯誤率的字不算穩定', () => {
     const p = defaultProgress()
     p.srs.a = { ...stable(), seen: 10, lapses: 5 }
-    expect(abilityScore(p, 215)).toBe(300)
+    expect(abilityScore(p, 215)).toBe(0)
   })
   it('通過段考後上限可達 990,不再被鎖死在 860', () => {
     const p = strong()
@@ -60,9 +60,9 @@ describe('預估分數看實力', () => {
 })
 
 describe('段考', () => {
-  it('換算分數:瞎猜(25%)= 300、全對 = 990', () => {
-    expect(examScoreFromAccuracy(0.25)).toBe(300)
-    expect(examScoreFromAccuracy(0.1)).toBe(300)
+  it('換算分數:瞎猜(25%)= 0、全對 = 990', () => {
+    expect(examScoreFromAccuracy(0.25)).toBe(0)
+    expect(examScoreFromAccuracy(0.1)).toBe(0)
     expect(examScoreFromAccuracy(1)).toBe(990)
   })
 

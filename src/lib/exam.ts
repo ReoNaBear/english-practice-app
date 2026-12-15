@@ -171,9 +171,9 @@ export function buildMockExam(
 
 const round5 = (n: number) => Math.round(n / 5) * 5
 const sectionFromAcc = (correct: number, total: number): number => {
-  if (total <= 0) return 5
+  if (total <= 0) return 0
   const adj = Math.max(0, (correct / total - 0.25) / 0.75)
-  return Math.min(495, Math.max(5, round5(5 + 490 * adj)))
+  return Math.min(495, Math.max(0, round5(495 * adj)))
 }
 
 export function scoreMockExam(lCorrect: number, lTotal: number, rCorrect: number, rTotal: number) {

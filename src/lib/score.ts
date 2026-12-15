@@ -3,11 +3,11 @@ import { allVocab } from './data'
 import { isWeak } from './srs'
 
 // 預估多益分數:看「實力」而不是刷題量。
-// 實力分 = 300 + 690 × 加權能力值（最高 990 分）
+// 實力分 = 0 + 990 × 加權能力值（0～990 分）
 // 在通過段考之前,分數有上限(預設 450);通過段考才會依段考成績重新估計上限。
 
-export const SCORE_FLOOR = 300
-export const SCORE_SPAN = 690
+export const SCORE_FLOOR = 0
+export const SCORE_SPAN = 990
 export const DEFAULT_CAP = 450
 export const EXAM_PASS_ACC = 0.6
 /** 段考過了之後,上限 = 段考分數 + 這個空間 */
@@ -52,7 +52,7 @@ export function abilityParts(
   return { vocab, grammar, reading, listening }
 }
 
-/** 不看段考上限的原始實力分(300~990) */
+/** 不看段考上限的原始實力分(0~990) */
 export function abilityScore(
   p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats'>,
   vocabTotal?: number,
@@ -65,17 +65,18 @@ export function abilityScore(
   return SCORE_FLOOR + SCORE_SPAN * ratio
 }
 
-/** 雙科估分（Listening 5~495 + Reading 5~495），加總對齊 estScore */
+/** 雙科估分（Listening 0~495 + Reading 0~495），加總對齊 estScore */
 export function estimateSectionScores(
   p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam'>,
   vocabTotal?: number,
 ): { listening: number; reading: number; total: number } {
   const total = computeEstScore(p, vocabTotal)
+  if (total <= 0) return { listening: 0, reading: 0, total: 0 }
   const a = abilityParts(p, vocabTotal)
   const rUnit = 0.35 * a.vocab + 0.3 * a.grammar + 0.35 * a.reading
   const lUnit = (p.listeningStats?.answered ?? 0) > 0 ? a.listening : rUnit * 0.9
-  const reading = clamp(round5(5 + 490 * rUnit), 5, 495)
-  const listening = clamp(round5(Math.min(495, Math.max(5, total - reading || 5 + 490 * lUnit))), 5, 495)
+  const reading = clamp(round5(495 * rUnit), 0, 495)
+  const listening = clamp(round5(Math.min(495, Math.max(0, total - reading || 495 * lUnit))), 0, 495)
   return { listening, reading, total: Math.min(990, listening + reading) }
 }
 

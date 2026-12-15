@@ -5,7 +5,7 @@ import { todayStr } from '../lib/storage'
 import { DOMAINS } from '../types'
 import { DOMAIN_LABEL, DashCard } from './DashShared'
 
-const SCORE_MIN = 300
+const SCORE_MIN = 0
 const SCORE_MAX = 900
 
 // ---------- 1. 預估分數(看實力) ----------

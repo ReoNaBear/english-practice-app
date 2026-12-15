@@ -29,6 +29,6 @@ describe('exam & mock exam', () => {
     expect(perfect).toEqual({ listeningScore: 495, readingScore: 495, total: 990 })
 
     const floor = scoreMockExam(0, 100, 10, 100)
-    expect(floor).toEqual({ listeningScore: 5, readingScore: 5, total: 10 })
+    expect(floor).toEqual({ listeningScore: 0, readingScore: 0, total: 0 })
   })
 })
