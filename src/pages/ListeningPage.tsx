@@ -23,6 +23,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
   const [setIdx, setSetIdx] = useState(0)
   const [qIdx, setQIdx] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
+  const [multiPicked, setMultiPicked] = useState<Record<string, number>>({})
   const [combo, setCombo] = useState(0)
   const [correctTotal, setCorrectTotal] = useState(0)
   const [answeredTotal, setAnsweredTotal] = useState(0)
@@ -49,6 +50,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
     setSetIdx(0)
     setQIdx(0)
     setPicked(null)
+    setMultiPicked({})
     setCombo(0)
     setCorrectTotal(0)
     setAnsweredTotal(0)
@@ -91,9 +93,35 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
     })
   }
 
+  const chooseMulti = (qId: string, i: number) => {
+    if (!currentSet || multiPicked[qId] !== undefined) return
+    const q = currentSet.questions.find((x) => x.q_id === qId)
+    if (!q) return
+    const ok = i === q.answer_index
+    const nextCombo = ok ? combo + 1 : 0
+    setMultiPicked((m) => ({ ...m, [qId]: i }))
+    setCombo(nextCombo)
+    setAnsweredTotal((n) => n + 1)
+    if (ok) setCorrectTotal((n) => n + 1)
+    update((p) => {
+      const r = recordAnswer(p, {
+        correct: ok,
+        domains: currentSet.domains,
+        combo: nextCombo,
+        itemId: `${currentSet.id}_${q.q_id}`,
+        typeKey: `listening_p${currentSet.part}`,
+      })
+      const prev = p.listeningStats ?? { answered: 0, correct: 0 }
+      return checkBadges({
+        ...r,
+        listeningStats: { answered: prev.answered + 1, correct: prev.correct + (ok ? 1 : 0) },
+      })
+    })
+  }
+
   const next = () => {
     if (!currentSet || !queue) return
-    if (qIdx + 1 < currentSet.questions.length) {
+    if (currentSet.part <= 2 && qIdx + 1 < currentSet.questions.length) {
       setQIdx(qIdx + 1)
       setPicked(null)
       return
@@ -101,6 +129,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
     setSetIdx(setIdx + 1)
     setQIdx(0)
     setPicked(null)
+    setMultiPicked({})
     setPlayCount(0)
     setShowScript(false)
   }
@@ -177,13 +206,18 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
   }
 
   if (!currentSet || !currentQ) return null
+  const isMulti = currentSet.part === 3 || currentSet.part === 4
+  const multiAllDone = isMulti && currentSet.questions.every((q) => multiPicked[q.q_id] !== undefined)
   const hideOptionText = examMode && (currentSet.part === 1 || currentSet.part === 2) && picked === null
   const isCorrect = picked === currentQ.answer_index
 
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-muted">
-        <span>{PART_LABEL[currentSet.part]} · 第 {setIdx + 1}/{queue.length} 組（第 {qIdx + 1}/{currentSet.questions.length} 題）</span>
+        <span>
+          {PART_LABEL[currentSet.part]} · 第 {setIdx + 1}/{queue.length} 組
+          {!isMulti && `（第 ${qIdx + 1}/${currentSet.questions.length} 題）`}
+        </span>
         <button type="button" onClick={() => setQueue(null)} className="underline">結束本輪</button>
       </div>
 
@@ -244,6 +278,87 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
         )}
       </section>
 
+      {isMulti ? (
+        <section className="space-y-5">
+          {currentSet.questions.map((q, qi) => {
+            const p = multiPicked[q.q_id]
+            const ok = p === q.answer_index
+            return (
+              <div key={q.q_id} className="space-y-3 rounded-xl border border-line bg-surface p-5">
+                <p className="font-mono text-lg text-strong">{qi + 1}. {q.question_en}</p>
+                <div className="grid gap-2">
+                  {q.options.map((opt, i) => {
+                    const right = i === q.answer_index
+                    const cls =
+                      p === undefined
+                        ? 'border-line bg-bg hover:bg-surface2'
+                        : right
+                          ? 'border-good bg-good-soft'
+                          : p === i
+                            ? 'border-warn bg-warn-soft'
+                            : 'border-line bg-bg opacity-60'
+                    return (
+                      <button
+                        key={i}
+                        type="button"
+                        disabled={p !== undefined}
+                        onClick={() => chooseMulti(q.q_id, i)}
+                        className={`min-h-11 rounded-xl border px-4 py-2 text-left text-base text-strong ${cls}`}
+                      >
+                        <span className="mr-2 font-mono text-muted">({LETTERS[i]})</span>
+                        <span>{opt}</span>
+                      </button>
+                    )
+                  })}
+                </div>
+                {p !== undefined && (
+                  <div className="space-y-1 border-t border-line pt-3">
+                    <p className={`text-sm font-medium ${ok ? 'text-strong' : 'text-warn'}`}>
+                      {ok ? '答對了！' : wrongMessage()}
+                    </p>
+                    <p className="text-sm leading-6 text-fg">{q.explanation_zh}</p>
+                    {q.paraphrase_note && (
+                      <p className="rounded-lg bg-accent-soft p-2 font-mono text-xs text-strong">
+                        換句話說：{q.paraphrase_note}
+                      </p>
+                    )}
+                  </div>
+                )}
+              </div>
+            )
+          })}
+
+          {multiAllDone && (
+            <div className="space-y-3 rounded-xl border border-line bg-surface p-5">
+              <div className="flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={() => setShowScript((s) => !s)}
+                  className="min-h-11 rounded-xl border border-line bg-surface2 px-4 text-sm text-strong"
+                >
+                  {showScript ? '隱藏逐字稿' : '查看逐字稿與翻譯'}
+                </button>
+                <button type="button" onClick={next} className="min-h-11 flex-1 rounded-xl bg-accent px-5 text-bg">
+                  {setIdx + 1 < queue.length ? '下一組' : '完成本輪'}
+                </button>
+              </div>
+              {showScript && (
+                <div className="space-y-2 rounded-xl border border-line bg-bg p-4">
+                  {currentSet.script.map((line, li) => (
+                    <div key={li} className="text-sm">
+                      <span className="mr-2 rounded bg-surface2 px-1.5 py-0.5 font-mono text-xs text-muted">
+                        {line.speaker} · {line.accent}
+                      </span>
+                      <span className="font-mono text-strong">{line.text}</span>
+                      <p className="mt-0.5 text-muted">{line.zh}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+        </section>
+      ) : (
       <section className="space-y-4 rounded-xl border border-line bg-surface p-5 md:p-6">
         <p className="font-mono text-lg text-strong">{currentQ.question_en}</p>
 
@@ -314,6 +429,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
           </div>
         )}
       </section>
+      )}
     </div>
   )
 }

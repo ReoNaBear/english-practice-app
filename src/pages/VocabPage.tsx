@@ -37,17 +37,28 @@ export interface DailyProps {
   onDone: () => void
 }
 
-type PracticeMode = 'flashcard' | RecallMode
+type PracticeMode = 'flashcard' | 'mixed' | RecallMode
 const MODE_OPTIONS: { id: PracticeMode; label: string }[] = [
   { id: 'flashcard', label: '翻卡自評' },
+  { id: 'mixed', label: '智慧混合' },
   { id: 'cloze', label: '例句挖空' },
   { id: 'listen', label: '聽音選義' },
   { id: 'spell', label: '拼字聽寫' },
 ]
 
+const STAGE_OPTIONS: { value: '' | `${VocabStage}`; label: string }[] = [
+  { value: '', label: '依等級自動分配' },
+  { value: '0', label: 'Stage 0 · 零基礎 1,000 字' },
+  { value: '1', label: 'Stage 1 · 核心 3,000 字' },
+  { value: '2', label: 'Stage 2 · 商務 6,000 字' },
+  { value: '3', label: 'Stage 3 · 進階 9,000 字' },
+  { value: '4', label: 'Stage 4 · 900+ 衝刺 12,000 字' },
+]
+
 export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const { progress, update } = useProgress()
   const [mode, setMode] = useState<PracticeMode>('flashcard')
+  const [stagePick, setStagePick] = useState<'' | `${VocabStage}`>('')
   const [vocabPool, setVocabPool] = useState(() => getLoadedVocab())
   const [round, setRound] = useState<Round | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
@@ -56,13 +67,13 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   // 依目前等級動態載入對應分級的擴充字庫（0~stageOf(level)），支援 12,000+ 字不拖慢首頁
   useEffect(() => {
     let cancelled = false
-    const maxStage = stageOf(progress.level)
+    const maxStage = stagePick === '' ? stageOf(progress.level) : (Number(stagePick) as VocabStage)
     const stages = ([0, 1, 2, 3, 4] as VocabStage[]).filter((s) => s <= maxStage)
     void Promise.all(stages.map((s) => loadVocabStage(s))).then(() => {
       if (!cancelled) setVocabPool(getLoadedVocab())
     })
     return () => { cancelled = true }
-  }, [progress.level])
+  }, [progress.level, stagePick])
 
   // 每日任務:一進來就開始
   useEffect(() => {
@@ -74,7 +85,11 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const milestone = milestoneDue(progress)
 
   function startRound(survival: boolean) {
-    const session = buildSession(vocabPool, progress.srs, {
+    const filteredPool = stagePick === ''
+      ? vocabPool
+      : vocabPool.filter((v) => v.stage === Number(stagePick))
+    const pool = filteredPool.length > 0 ? filteredPool : vocabPool
+    const session = buildSession(pool, progress.srs, {
       level: progress.level,
       lockedDomain: progress.settings.lockedDomain,
       count: daily ? DAILY_VOCAB_SIZE : ROUND_SIZE,
@@ -127,9 +142,12 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
 
   // 鍵盤:空白鍵翻牌、1/2/3 = 秒懂/想一下/忘記(每次渲染重新綁定,讀到最新狀態)
   const roundActive = round !== null && !round.done
+  const activeIsCard =
+    roundActive &&
+    (mode === 'flashcard' || (mode === 'mixed' && round!.items[round!.idx]?.kind === 'new'))
   const revealed = round?.revealed ?? false
   useEffect(() => {
-    if (!roundActive || milestone !== null || mode !== 'flashcard') return
+    if (!activeIsCard || milestone !== null) return
     const onKey = (e: KeyboardEvent) => {
       if (e.repeat) return
       const t = e.target as HTMLElement | null
@@ -210,8 +228,28 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
           </label>
 
           <div className="space-y-2">
-            <span className="text-sm text-muted">練習模式</span>
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <span className="text-sm text-muted">字庫分級</span>
+            <div className="flex flex-wrap gap-2">
+              {STAGE_OPTIONS.map((o) => (
+                <button
+                  key={o.value}
+                  type="button"
+                  onClick={() => setStagePick(o.value)}
+                  className={`min-h-11 rounded-xl border px-3 text-xs ${
+                    stagePick === o.value
+                      ? 'border-accent bg-accent-soft text-strong'
+                      : 'border-line bg-surface2 text-fg hover:bg-bg'
+                  }`}
+                >
+                  {o.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <span className="text-sm text-muted">練習模式（「智慧混合」會先讓你看新字，複習字才考挖空／聽音／拼字）</span>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
               {MODE_OPTIONS.map((m) => (
                 <button
                   key={m.id}
@@ -270,7 +308,7 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
             </div>
           )}
 
-          {mode === 'flashcard' ? (
+          {mode === 'flashcard' || (mode === 'mixed' && round.items[round.idx].kind === 'new') ? (
             <>
               <div onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
                 <VocabCard
@@ -295,7 +333,11 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
             <VocabRecallQuiz
               item={round.items[round.idx]}
               pool={vocabPool.length > 0 ? vocabPool : allVocab}
-              mode={mode}
+              mode={
+                mode === 'mixed'
+                  ? (['cloze', 'listen', 'spell'] as const)[round.idx % 3]
+                  : mode
+              }
               onAnswer={(ok) => {
                 // 主動回想模式未經翻卡 revealed，直接寫入 SRS 與進度
                 const item = round.items[round.idx]

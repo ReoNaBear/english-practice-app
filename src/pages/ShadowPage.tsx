@@ -7,7 +7,6 @@ import { todayStr } from '../lib/storage'
 import type { SrsState, Vocab } from '../types'
 
 const MAX_WORDS = 30
-const PAUSE_MS = 1000
 const DAY_MS = 24 * 60 * 60 * 1000
 const FORGOT_RETRY_MS = 10 * 60 * 1000 // 與 srs.ts 的忘記再現間隔一致
 
@@ -42,6 +41,7 @@ export default function ShadowingPage() {
   const { progress } = useProgress()
   const { supported, speak, stop } = useSpeech()
   const [scope, setScope] = useState<Scope>('today')
+  const [pauseMs, setPauseMs] = useState<1000 | 3000>(3000)
   const [playing, setPlaying] = useState(false)
   const [pos, setPos] = useState(0)
 
@@ -83,14 +83,14 @@ export default function ShadowingPage() {
       if (cancelled) return
       timer = window.setTimeout(() => {
         if (!cancelled) setPos((p) => p + 1)
-      }, PAUSE_MS)
+      }, pauseMs)
     })
     return () => {
       cancelled = true
       if (timer !== undefined) window.clearTimeout(timer)
       stop()
     }
-  }, [playing, pos, segs, speak, stop])
+  }, [playing, pos, segs, pauseMs, speak, stop])
 
   // 離開頁面時停止朗讀
   useEffect(() => () => stop(), [stop])
@@ -155,6 +155,20 @@ export default function ShadowingPage() {
       <header className="space-y-1">
         <h1 className="text-xl text-strong">下班跟讀模式</h1>
         <p className="text-sm text-muted">連播已學單字與例句,適合閉眼盲聽或跑步時跟讀。中文釋義不會朗讀。</p>
+        <div className="flex flex-wrap gap-2 pt-2">
+          {([3000, 1000] as const).map((ms) => (
+            <button
+              key={ms}
+              type="button"
+              onClick={() => setPauseMs(ms)}
+              className={`min-h-11 rounded-xl border px-3 text-sm ${
+                pauseMs === ms ? 'border-accent bg-accent-soft text-strong' : 'border-line bg-surface text-fg'
+              }`}
+            >
+              {ms === 3000 ? '停頓 3 秒（跟讀複誦）' : '停頓 1 秒（快節奏盲聽）'}
+            </button>
+          ))}
+        </div>
       </header>
 
       {!supported && (
