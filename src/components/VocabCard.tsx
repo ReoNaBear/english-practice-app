@@ -163,7 +163,9 @@ function SpeechControls() {
     `min-h-11 rounded-xl px-3 text-sm ${on ? 'bg-accent-soft text-strong' : 'bg-surface2 text-fg'}`
 
   return (
-    <div className="mt-6 flex flex-wrap items-center justify-end gap-x-4 gap-y-2 border-t border-line pt-4 text-sm text-muted">
+    <details className="mt-6 border-t border-line pt-3 text-sm text-muted" onClick={(e) => e.stopPropagation()}>
+      <summary className="min-h-11 cursor-pointer py-2">口音與語速設定</summary>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pb-2">
       <div className="flex items-center gap-2">
         <span>口音</span>
         {ACCENTS.map((a) => (
@@ -192,6 +194,7 @@ function SpeechControls() {
           </button>
         ))}
       </div>
-    </div>
+      </div>
+    </details>
   )
 }

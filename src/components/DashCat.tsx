@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import {
   CAT_ITEMS,
   availableCoins,
@@ -11,7 +11,8 @@ import {
   toggleEquipCatItem,
 } from '../lib/companion'
 import { useProgress } from '../store/ProgressContext'
-import CatSprite from './CatSprite'
+import { CAT_STAGES } from '../lib/companion'
+import { todayStr } from '../lib/storage'
 
 export default function DashCat() {
   const { progress, update } = useProgress()
@@ -19,6 +20,10 @@ export default function DashCat() {
   const [shopOpen, setShopOpen] = useState(false)
   const [editingName, setEditingName] = useState(false)
   const [draftName, setDraftName] = useState('')
+  const [previewAdult, setPreviewAdult] = useState(false)
+  const petTimer = useRef<number | undefined>(undefined)
+
+  useEffect(() => () => window.clearTimeout(petTimer.current), [])
 
   const c = getCompanion(progress)
   const coins = availableCoins(progress)
@@ -28,7 +33,8 @@ export default function DashCat() {
   const handlePet = () => {
     setPurring(true)
     update((p) => petCat(p))
-    window.setTimeout(() => setPurring(false), 700)
+    window.clearTimeout(petTimer.current)
+    petTimer.current = window.setTimeout(() => setPurring(false), 1800)
   }
 
   const saveName = () => {
@@ -37,18 +43,25 @@ export default function DashCat() {
   }
 
   return (
-    <section className="space-y-4 rounded-xl border border-line bg-surface p-5 md:p-6">
-      <div className="flex flex-col items-center gap-4 md:flex-row md:items-start">
+    <section className="overflow-hidden rounded-3xl border border-line bg-surface shadow-sm">
+      <div className="grid md:grid-cols-[240px_1fr]">
         <button
           type="button"
           onClick={handlePet}
           title="摸摸貓咪"
-          className="cursor-pointer rounded-xl bg-bg p-2 transition-colors hover:bg-surface2"
+          aria-label={`摸摸${c.name}`}
+          className="relative flex h-52 items-end justify-center overflow-hidden bg-[#e6e9dc] pt-3 transition-colors hover:bg-[#dfe6d8] md:h-full md:min-h-72"
         >
-          <CatSprite stage={current.id} equipped={c.equipped} purring={purring} />
+          <span className="absolute left-4 top-3 rounded-full bg-surface/80 px-3 py-1 text-xs font-medium text-strong">一起慢慢長大</span>
+          <span className={`cat-motion ${purring ? 'cat-motion--petting' : ''}`}>
+            <img src={`${import.meta.env.BASE_URL}images/${current.id === 'newborn' && !previewAdult ? 'cat-kitten-awake.png' : 'cat-companion.png'}`} alt="" className="cat-motion__image" />
+            <img src={`${import.meta.env.BASE_URL}images/${current.id === 'newborn' && !previewAdult ? 'cat-kitten.png' : 'cat-blink.png'}`} alt="" aria-hidden="true" className={`cat-motion__blink ${current.id === 'newborn' && !previewAdult ? 'cat-motion__blink--kitten' : ''} ${purring ? 'cat-motion__blink--petting' : ''}`} />
+          </span>
+          {purring && <span aria-hidden="true" className="cat-affection">♥</span>}
+          <span className="absolute bottom-2 right-3 rounded-full bg-surface/85 px-2 py-1 text-xs text-strong">點我摸摸</span>
         </button>
 
-        <div className="w-full flex-1 space-y-3">
+        <div className="w-full space-y-3 p-4 md:p-6">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex flex-wrap items-center gap-2">
               {editingName ? (
@@ -85,41 +98,46 @@ export default function DashCat() {
             <span className="font-mono text-sm text-strong">喵幣 {coins}</span>
           </div>
 
-          <p className="rounded-xl bg-bg px-4 py-3 text-base text-fg">
+          <p className="h-28 overflow-y-auto rounded-2xl bg-bg px-4 py-3 text-sm text-fg sm:h-24">
             {purring ? `呼嚕呼嚕～ ${c.name}好開心！（已摸 ${c.pets} 次）` : msg}
           </p>
+          <div className="flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted"><span>連續學習 <strong className="text-strong">{progress.streak} 天</strong></span><span>今天已練 <strong className="text-strong">{progress.heatmap[todayStr()] ?? 0} 題</strong></span></div>
 
-          <p className="text-sm text-muted">{current.desc}</p>
+          {c.equipped.length > 0 && <p className="text-xs text-muted">已穿戴：{CAT_ITEMS.filter((item) => c.equipped.includes(item.id)).map((item) => item.name).join('、')}</p>}
 
           <div className="space-y-1">
             <div className="flex items-center justify-between text-xs text-muted">
-              <span>{next ? `距離進化「${next.title}」(${next.minScore} 分)` : '已達成最高進化形態！'}</span>
+              <span>{next ? `下一階段：${next.title}` : '已達成最高進化形態！'}</span>
               <span className="font-mono">{pct}%</span>
             </div>
             <div className="h-2.5 overflow-hidden rounded-full bg-surface2">
               <div className="h-full rounded-full bg-accent transition-[width] duration-300" style={{ width: `${pct}%` }} />
             </div>
+            {next && <p className="text-xs text-muted">預估 {progress.estScore} 分 / {next.minScore} 分・還差 {Math.max(0, next.minScore - progress.estScore)} 分</p>}
           </div>
 
-          <div className="flex flex-wrap gap-2 pt-1">
-            <button type="button" onClick={handlePet} className="min-h-11 rounded-xl bg-accent px-4 text-sm text-bg">
+          <div className="grid grid-cols-2 gap-2 pt-1">
+            <button type="button" onClick={handlePet} className="min-h-11 rounded-xl bg-accent px-3 text-sm text-bg">
               摸摸{c.name}
             </button>
             <button
               type="button"
               onClick={() => setShopOpen((o) => !o)}
-              className="min-h-11 rounded-xl border border-line bg-surface2 px-4 text-sm text-strong hover:bg-bg"
+              aria-expanded={shopOpen}
+              className="min-h-11 rounded-xl border border-line bg-surface2 px-3 text-sm text-strong hover:bg-bg"
             >
-              {shopOpen ? '收起喵幣小舖' : `喵幣小舖（裝扮 ${c.unlocked.length}/${CAT_ITEMS.length}）`}
+              {shopOpen ? '收起裝扮' : `裝扮小舖 ${c.unlocked.length}/${CAT_ITEMS.length}`}
             </button>
           </div>
+          {current.id === 'newborn' && <button type="button" onClick={() => setPreviewAdult((show) => !show)} aria-pressed={previewAdult} className="min-h-11 text-sm text-accent underline underline-offset-4">{previewAdult ? '回到目前的小奶貓' : '看看長大後的樣子'}</button>}
+          <details className="text-xs text-muted"><summary className="cursor-pointer py-1">查看成長階段</summary><p className="pt-1">{current.desc}</p><p className="pt-1">{CAT_STAGES.map((stage) => `${stage.minScore} 分 ${stage.title}`).join(' · ')}</p></details>
         </div>
       </div>
 
       {shopOpen && (
-        <div className="space-y-3 border-t border-line pt-4">
+        <div className="space-y-3 border-t border-line p-4 md:p-6">
           <p className="text-sm text-muted">每累積 5 XP 自動獲得 1 喵幣，幫{c.name}買配件一起陪考吧！</p>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-2 lg:grid-cols-3">
             {CAT_ITEMS.map((item) => {
               const owned = c.unlocked.includes(item.id)
               const worn = c.equipped.includes(item.id)
@@ -127,7 +145,7 @@ export default function DashCat() {
               return (
                 <div key={item.id} className="flex flex-col justify-between gap-2 rounded-xl border border-line bg-bg p-3">
                   <div>
-                    <div className="flex items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-medium text-strong">{item.name}</span>
                       <span className="font-mono text-xs text-muted">{owned ? '已擁有' : `${item.cost} 喵幣`}</span>
                     </div>

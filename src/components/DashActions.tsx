@@ -14,7 +14,7 @@ const ENTRIES = [
   { to: '/grammar', title: '基礎文法課', desc: '12 單元從零建立句型觀念' },
 ]
 
-export default function DashActions() {
+export default function DashActions({ full = false }: { full?: boolean }) {
   const { progress } = useProgress()
   const todayCount = progress.heatmap[todayStr()] ?? 0
   const done = todayCount >= SURVIVAL_SIZE
@@ -32,17 +32,17 @@ export default function DashActions() {
         </Link>
       </section>
 
-      <section className="rounded-xl border border-line bg-surface p-5 md:p-6">
-        <h2 className="text-lg text-strong">也可以自己挑</h2>
-        <div className="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-          {ENTRIES.map((e) => (
+      <section className="rounded-2xl border border-line bg-surface p-5 md:p-6">
+        <div className="flex items-center justify-between gap-3"><h2 className="text-lg font-semibold text-strong">選擇學習內容</h2>{!full && <Link className="text-sm text-accent underline underline-offset-4" to="/learn">查看全部</Link>}</div>
+        <div className="mt-4 grid grid-cols-2 gap-2 md:gap-3">
+          {(full ? ENTRIES : [ENTRIES[0], ENTRIES[1], ENTRIES[4], ENTRIES[2]]).map((e) => (
             <Link
               key={e.to}
               to={e.to}
-              className="flex min-h-11 flex-col gap-1 rounded-xl border border-line bg-bg p-4 hover:bg-surface2"
+              className="flex min-h-24 flex-col gap-1 rounded-xl bg-bg p-3 hover:bg-surface2 md:p-4"
             >
-              <span className="text-lg text-strong">{e.title}</span>
-              <span className="text-base text-muted">{e.desc}</span>
+              <span className="text-base font-medium text-strong">{e.title}</span>
+              <span className="text-sm text-muted">{e.desc}</span>
             </Link>
           ))}
         </div>

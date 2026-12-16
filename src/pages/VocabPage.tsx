@@ -207,6 +207,16 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
             <p className="text-sm text-muted">Lv.{progress.level}・預估多益 {progress.estScore} 分</p>
           </div>
 
+          <div className="grid gap-3 md:grid-cols-2">
+            <button onClick={() => startRound(false)} className="min-h-12 rounded-xl bg-accent px-4 text-bg">開始學習</button>
+            <button onClick={() => startRound(true)} className="min-h-12 rounded-xl bg-surface2 px-4 text-strong">今天好累（5 分鐘極簡模式）</button>
+          </div>
+          <p className="text-sm text-muted">{MODE_OPTIONS.find((option) => option.id === mode)?.label}・{STAGE_OPTIONS.find((option) => option.value === stagePick)?.label}・{lockValue ? DOMAIN_LABEL[lockValue as Domain] : '全部領域'}</p>
+          {notice && <p className="rounded-xl bg-warn-soft p-3 text-sm text-warn">{notice}</p>}
+
+          <details className="rounded-xl border border-line p-4">
+            <summary className="cursor-pointer font-medium text-strong">調整練習設定</summary>
+            <div className="mt-4 space-y-5">
           <label className="block space-y-2">
             <span className="text-sm text-muted">領域鎖定</span>
             <select
@@ -266,17 +276,8 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
               ))}
             </div>
           </div>
-
-          <div className="grid gap-3 md:grid-cols-2">
-            <button onClick={() => startRound(false)} className="min-h-11 rounded-xl bg-accent px-4 text-bg">
-              開始學習
-            </button>
-            <button onClick={() => startRound(true)} className="min-h-11 rounded-xl bg-surface2 px-4 text-strong">
-              今天好累(5 分鐘極簡模式)
-            </button>
-          </div>
-
-          {notice && <p className="rounded-xl bg-warn-soft p-3 text-sm text-warn">{notice}</p>}
+            </div>
+          </details>
         </section>
       )}
 

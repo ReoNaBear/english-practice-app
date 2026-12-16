@@ -6,7 +6,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { ProgressProvider, useProgress } from '../store/ProgressContext'
 import { defaultProgress, saveProgress } from '../lib/storage'
 import type { UserProgress } from '../types'
-import DashboardPage from './DashboardPage'
+import DashboardPage, { ProgressPage } from './DashboardPage'
 import DrillPage from './DrillPage'
 
 let latest: { progress: UserProgress; ready: boolean } | null = null
@@ -23,6 +23,7 @@ function renderAt(route: string) {
         <Probe />
         <Routes>
           <Route path="/" element={<DashboardPage />} />
+          <Route path="/progress" element={<ProgressPage />} />
           <Route path="/drill" element={<DrillPage />} />
         </Routes>
       </MemoryRouter>
@@ -55,9 +56,9 @@ beforeEach(async () => {
 })
 
 describe('弱點特訓真實操作流程', () => {
-  it('儀表板顯示 Top 3 弱點卡片,且每張都有「立即特訓」連結', async () => {
+  it('進度頁顯示 Top 3 弱點卡片,且每張都有「立即特訓」連結', async () => {
     await saveProgress(weakProgress())
-    renderAt('/')
+    renderAt('/progress')
     await waitReady()
 
     const section = (await screen.findByRole('heading', { name: 'Top 3 弱點診斷' })).closest('section')!
@@ -67,8 +68,8 @@ describe('弱點特訓真實操作流程', () => {
     expect(links[0]).toHaveAttribute('href', '/drill?kind=domain&key=Software_Dev')
   })
 
-  it('樣本不足時儀表板不列出弱點', async () => {
-    renderAt('/')
+  it('樣本不足時進度頁不列出弱點', async () => {
+    renderAt('/progress')
     await waitReady()
     const section = (await screen.findByRole('heading', { name: 'Top 3 弱點診斷' })).closest('section')!
     expect(within(section).getByText('再多練一些題目就能分析弱點')).toBeInTheDocument()
@@ -80,6 +81,7 @@ describe('弱點特訓真實操作流程', () => {
     await saveProgress(weakProgress())
     renderAt('/')
     await waitReady()
+    await user.click(screen.getByRole('link', { name: /查看學習進度與成就/ }))
 
     const section = (await screen.findByRole('heading', { name: 'Top 3 弱點診斷' })).closest('section')!
     await user.click(within(section).getAllByRole('link', { name: '立即特訓此弱點(10 題)' })[0])

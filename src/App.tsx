@@ -1,8 +1,9 @@
 import { Suspense, lazy } from 'react'
-import { HashRouter, NavLink, Route, Routes } from 'react-router-dom'
+import { HashRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { ProgressProvider, useProgress } from './store/ProgressContext'
 import { useApplyTheme } from './store/useTheme'
-import DashboardPage from './pages/DashboardPage'
+import DashboardPage, { ProgressPage } from './pages/DashboardPage'
+import DashActions from './components/DashActions'
 
 const VocabPage = lazy(() => import('./pages/VocabPage'))
 const ReadingPage = lazy(() => import('./pages/ReadingPage'))
@@ -18,32 +19,32 @@ const PhonicsPage = lazy(() => import('./pages/PhonicsPage'))
 const GrammarLessonsPage = lazy(() => import('./pages/GrammarLessonsPage'))
 
 const tabs = [
-  { to: '/', label: '總覽', end: true },
+  { to: '/', label: '首頁', end: true },
+  { to: '/learn', label: '學習' },
   { to: '/daily', label: '今日任務' },
-  { to: '/vocab', label: '單字' },
-  { to: '/reading', label: '閱讀' },
-  { to: '/part5', label: '文法' },
+  { to: '/progress', label: '進度' },
   { to: '/save', label: '存檔' },
 ]
 
 function Shell() {
   const { progress, replace, update, ready } = useProgress()
+  const { pathname } = useLocation()
   useApplyTheme()
   const cycle = () =>
     update((p) => {
       const next = { light: 'dark', dark: 'system', system: 'light' } as const
       return { ...p, settings: { ...p.settings, theme: next[p.settings.theme] } }
     })
-  const themeLabel = { light: '淺色', dark: '夜間', system: '跟隨系統' }[progress.settings.theme]
+  const themeLabel = { light: '暖白', dark: '柔霧', system: '跟隨系統' }[progress.settings.theme]
   if (!ready) return <div className="p-6 text-muted">載入中…</div>
   return (
     <div className="min-h-screen md:flex">
-      <nav className="fixed bottom-0 inset-x-0 z-10 flex justify-around border-t border-line bg-surface md:sticky md:top-0 md:h-screen md:shrink-0 md:self-start md:overflow-y-auto md:w-44 md:flex-col md:justify-start md:gap-1 md:border-t-0 md:border-r md:p-4">
+      <nav aria-label="主要導覽" className="fixed bottom-0 inset-x-0 z-10 flex justify-around border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] md:sticky md:top-0 md:h-screen md:shrink-0 md:self-start md:overflow-y-auto md:w-44 md:flex-col md:justify-start md:gap-1 md:border-t-0 md:border-r md:p-4 md:pb-4">
         <div className="hidden md:block mb-4 font-mono text-strong text-lg">DevTOEIC</div>
         {tabs.map((t) => (
           <NavLink key={t.to} to={t.to} end={t.end}
             className={({ isActive }) =>
-              `min-h-11 flex-1 md:flex-none flex items-center justify-center md:justify-start px-3 rounded-xl text-sm md:text-base ${isActive ? 'bg-accent-soft text-strong' : 'text-fg hover:bg-surface2'}`}>
+              `min-h-14 flex-1 md:flex-none flex items-center justify-center md:justify-start px-1 md:px-3 rounded-xl text-xs sm:text-sm md:text-base ${isActive || (t.to === '/learn' && ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam'].includes(pathname)) ? 'bg-accent-soft font-semibold text-strong' : 'text-fg hover:bg-surface2'}`}>
             {t.label}
           </NavLink>
         ))}
@@ -57,6 +58,8 @@ function Shell() {
           <Suspense fallback={<div className="p-6 text-muted">頁面載入中…</div>}>
             <Routes>
               <Route path="/" element={<DashboardPage />} />
+              <Route path="/learn" element={<DashActions full />} />
+              <Route path="/progress" element={<ProgressPage />} />
               <Route path="/daily" element={<DailyPage />} />
               <Route path="/exam" element={<ExamPage />} />
               <Route path="/vocab" element={<VocabPage />} />
