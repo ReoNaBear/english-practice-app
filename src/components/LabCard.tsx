@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useProgress } from '../store/ProgressContext'
 import { LAB_SKILLS, MIN_SKILL, RECALL_BUCKETS, daysSinceBackup, getLab, insights, lastDays, logExam, toCsv, weekly } from '../lib/lab'
+import { abilityScore } from '../lib/score'
 import { todayStr } from '../lib/storage'
 import type { LabState } from '../types'
 import { DashCard } from './DashShared'
@@ -169,7 +170,10 @@ export default function LabCard() {
                 <input type="date" className={field} value={lab.examDate ?? ''} onChange={(e) => setLab((s) => ({ ...s, examDate: e.target.value || undefined }))} />
               </label>
             </div>
-            <ExamForm onAdd={(date, listening, reading) => update((p) => logExam(p, { date, listening, reading, score: listening + reading, source: 'official' }))} />
+            <p className="text-sm text-muted">填寫最近 60 天內的正式成績，預估分數就會照它校正。</p>
+            <ExamForm onAdd={(date, listening, reading) => update((p) => logExam(p, { date, listening, reading, score: listening + reading, source: 'official',
+              // 太久以前的成績不能代表現在的程度,只記錄不校正
+              ...(Date.parse(today) - Date.parse(date) <= 60 * 86_400_000 ? { base: Math.round(abilityScore(p)) } : {}) }))} />
             {official.length > 0 && (
               <ul className="space-y-2">
                 {official.map((e, i) => (

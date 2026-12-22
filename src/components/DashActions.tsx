@@ -1,8 +1,10 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { unfinishedPaths } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { SURVIVAL_SIZE } from '../lib/gamify'
 import { DAILY_LABEL, dailyPlan, loadDaily } from '../lib/daily'
-import { todayStr } from '../lib/storage'
+import { loadMock, todayStr } from '../lib/storage'
 
 const ENTRIES = [
   { to: '/vocab', title: '單字卡與測驗', desc: '翻卡、挖空與聽音測驗' },
@@ -44,6 +46,12 @@ export default function DashActions({ full = false }: { full?: boolean }) {
   const { progress } = useProgress()
   const todayCount = progress.heatmap[todayStr()] ?? 0
   const done = todayCount >= SURVIVAL_SIZE
+  const [half, setHalf] = useState(unfinishedPaths)
+  useEffect(() => {
+    let cancelled = false
+    void loadMock().then((m) => { if (m && !cancelled) setHalf((s) => new Set([...s, '/exam'])) })
+    return () => { cancelled = true }
+  }, [])
 
   return (
     <div className="space-y-6">
@@ -59,6 +67,7 @@ export default function DashActions({ full = false }: { full?: boolean }) {
               className="flex min-h-24 flex-col gap-1 rounded-xl bg-bg p-3 hover:bg-surface2 md:p-4"
             >
               <span className="text-base font-medium text-strong">{e.title}</span>
+              {half.has(e.to) && <span className="self-start rounded-lg bg-warn-soft px-2 text-sm text-strong">做到一半</span>}
               <span className="text-sm text-muted">{e.desc}</span>
             </Link>
           ))}

@@ -111,6 +111,7 @@ export function recordAnswer(p: UserProgress, input: AnswerInput, now: Date = ne
   }
 
   let wrongItems = p.wrongItems
+  let wrongWhy = p.wrongWhy
   if (input.itemId) {
     const id = input.itemId
     const prev = p.wrongItems[id] ?? 0
@@ -119,14 +120,17 @@ export function recordAnswer(p: UserProgress, input: AnswerInput, now: Date = ne
     } else if (prev > 0) {
       wrongItems = { ...p.wrongItems }
       if (prev - 1 > 0) wrongItems[id] = prev - 1
-      else delete wrongItems[id]
+      else {
+        delete wrongItems[id]
+        if (wrongWhy?.[id]) wrongWhy = Object.fromEntries(Object.entries(wrongWhy).filter(([k]) => k !== id))
+      }
     }
   }
 
   const today = todayStr(now)
   const heatmap = { ...p.heatmap, [today]: (p.heatmap[today] ?? 0) + 1 }
 
-  const withStats = logAnswer({ ...p, domainStats, typeStats, wrongItems, heatmap }, input.itemId, input.correct, now)
+  const withStats = logAnswer({ ...p, domainStats, typeStats, wrongItems, ...(wrongWhy ? { wrongWhy } : {}), heatmap }, input.itemId, input.correct, now)
   const { progress } = addXp(withStats, answerXp(input))
   return touchStreak(progress, now)
 }

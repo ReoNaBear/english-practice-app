@@ -109,6 +109,17 @@ export function renameCat(p: UserProgress, name: string): UserProgress {
   return { ...p, companion: { ...c, name: clean } }
 }
 
+export type CatPose = 'sit' | 'wave' | 'loaf' | 'stretch' | 'yarn'
+export const CAT_POSES: CatPose[] = ['sit', 'wave', 'yarn', 'stretch', 'loaf']
+
+/** 剛打開時的姿勢:深夜在睡覺、今天練很多就玩毛線、有練就揮手、早上還沒開始就伸懶腰 */
+export function catPoseFor(todayDone: number, hour: number): CatPose {
+  if (hour >= 23 || hour < 5) return 'loaf'
+  if (todayDone >= 20) return 'yarn'
+  if (todayDone > 0) return 'wave'
+  return hour < 11 ? 'stretch' : 'sit'
+}
+
 export function catDialogue(p: Pick<UserProgress, 'estScore' | 'streak' | 'heatmap' | 'companion'>, today: string = todayStr()): string {
   const c = getCompanion(p)
   const todayDone = p.heatmap[today] ?? 0

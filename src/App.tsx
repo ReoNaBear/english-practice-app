@@ -49,6 +49,9 @@ function Shell() {
       return { ...p, settings: { ...p.settings, theme: next[p.settings.theme] } }
     })
   const themeLabel = { light: '暖白', dark: '柔霧', system: '跟隨系統' }[progress.settings.theme]
+  const cycleFont = () =>
+    update((p) => ({ ...p, settings: { ...p.settings, fontSize: ({ m: 'l', l: 'xl', xl: 'm' } as const)[p.settings.fontSize ?? 'm'] } }))
+  const fontLabel = { m: '標準', l: '大', xl: '特大' }[progress.settings.fontSize ?? 'm']
   if (!ready) return <div className="p-6 text-muted">載入中…</div>
   return (
     <div className="min-h-screen md:flex">
@@ -64,10 +67,16 @@ function Shell() {
         <button onClick={cycle} className="hidden md:block mt-auto min-h-11 rounded-xl px-3 text-left text-muted hover:bg-surface2">
           主題:{themeLabel}
         </button>
+        <button onClick={cycleFont} className="hidden md:block min-h-11 rounded-xl px-3 text-left text-muted hover:bg-surface2">
+          字體:{fontLabel}
+        </button>
       </nav>
       <main className="flex-1 p-4 pb-24 md:p-8">
         <div className="mx-auto max-w-3xl">
-          <button onClick={cycle} className="md:hidden mb-3 text-sm text-muted">主題:{themeLabel}</button>
+          <div className="mb-1 flex justify-between text-sm text-muted md:hidden">
+            <button onClick={cycle} className="min-h-11">主題:{themeLabel}</button>
+            <button onClick={cycleFont} className="min-h-11">字體:{fontLabel}</button>
+          </div>
           <Suspense fallback={<div className="p-6 text-muted">頁面載入中…</div>}>
             <Routes>
               <Route path="/" element={<DashboardPage />} />

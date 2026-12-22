@@ -2,6 +2,7 @@ import type { Part5Question } from '../types'
 import { comboMessage, wrongMessage } from '../lib/gamify'
 import { LETTERS } from './Part5Pick'
 import PaceTimer from './PaceTimer'
+import WhyWrong from './WhyWrong'
 import ReportButton from './ReportButton'
 
 export interface Answered {
@@ -9,6 +10,8 @@ export interface Answered {
   chosen: number
   correct: boolean
   xp: number
+  /** 這題花了幾秒 */
+  sec?: number
 }
 
 /** 工程師 Debug 視角解析卡:考點標籤 + explanation_zh;答錯附 wrongMessage 與正確答案 */
@@ -52,10 +55,12 @@ interface QuizProps {
   onPick: (i: number) => void
   onNext: () => void
   isLast: boolean
+  /** 每題幾秒內要選好;預設 45 */
+  limit?: number
 }
 
 /** 單題作答畫面:句子(空格以底線方塊呈現)+ 四個選項 + 作答後的解析卡 */
-export default function Part5Quiz({ answered, question: q, index, total, combo, onPick, onNext, isLast }: QuizProps) {
+export default function Part5Quiz({ answered, question: q, index, total, combo, onPick, onNext, isLast, limit }: QuizProps) {
   const parts = q.sentence.split('____')
   const picked = answered !== null
   const pct = Math.round((index / total) * 100)
@@ -73,7 +78,7 @@ export default function Part5Quiz({ answered, question: q, index, total, combo, 
       </div>
 
       <div className="flex justify-end">
-        <PaceTimer resetKey={q.id} active={!picked} />
+        <PaceTimer resetKey={q.id} active={!picked} limit={limit} />
       </div>
 
       <div className="rounded-xl border border-line bg-surface p-5 md:p-6">
@@ -125,6 +130,7 @@ export default function Part5Quiz({ answered, question: q, index, total, combo, 
       {answered && (
         <div className="space-y-4">
           <DebugCard answered={answered} />
+          {!answered.correct && <WhyWrong id={q.id} />}
           <ReportButton key={q.id} id={q.id} title={q.sentence} />
           {answered.correct && combo >= 3 && (
             <p className="text-center text-muted">{comboMessage(combo)}</p>

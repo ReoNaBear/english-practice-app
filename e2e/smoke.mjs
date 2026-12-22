@@ -1,0 +1,97 @@
+// 用真的瀏覽器走一遍主要流程；先 npm run build，再 npm run e2e
+import { chromium } from 'playwright-core'
+import { preview } from 'vite'
+
+const server = await preview({ preview: { port: 5210, strictPort: true } })
+const base = 'http://localhost:5210/'
+const browser = await chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] })
+const failed = []
+const check = (name, ok) => { console.log(ok ? '通過' : '失敗', name); if (!ok) failed.push(name) }
+
+/** 每個流程用全新的瀏覽器資料，互不影響 */
+async function flow(name, fn) {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'zh-TW' })
+  const page = await context.newPage()
+  page.setDefaultTimeout(10_000)
+  const errors = []
+  page.on('pageerror', (e) => errors.push(String(e)))
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()) })
+  const go = async (path) => {
+    await page.goto(`${base}#/${path}`)
+    await page.locator('main').waitFor()
+    await page.waitForFunction(() => !/載入中/.test(document.querySelector('main')?.textContent ?? '載入中'))
+  }
+  try {
+    await fn(page, go)
+  } catch (e) {
+    check(`${name}：${String(e).split('\n')[0]}`, false)
+  }
+  check(`${name}：沒有錯誤訊息${errors.length ? ` ${errors.slice(0, 3).join(' / ')}` : ''}`, errors.length === 0)
+  await context.close()
+}
+
+const PAGES = ['', 'learn', 'daily', 'progress', 'save', 'vocab', 'listening', 'part5', 'part6', 'reading', 'exam', 'mistakes', 'words', 'reports', 'phonics', 'grammar', 'shadow']
+
+await Promise.all([
+  flow('每一頁', async (page, go) => {
+    for (const size of ['標準', '特大']) {
+      const wide = []
+      for (const p of PAGES) {
+        await go(p)
+        if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) wide.push(p || '首頁')
+      }
+      check(`${size}字體沒有頁面超出螢幕 ${wide.join('、')}`, wide.length === 0)
+      await page.getByRole('button', { name: /字體/ }).first().click()
+      await page.getByRole('button', { name: /字體/ }).first().click()
+    }
+  }),
+  flow('文法', async (page, go) => {
+    await go('part5')
+    await page.getByRole('button', { name: '開始速刷' }).click()
+    await page.getByRole('group', { name: '選項' }).getByRole('button').first().click()
+    await page.getByRole('button', { name: /下一題/ }).click()
+    await page.getByRole('link', { name: '進度' }).click()
+    await page.getByRole('link', { name: '學習', exact: true }).click()
+    await page.getByText('第 2 / 10 題').waitFor()
+    check('換頁簽回來接著做', true)
+    await page.reload()
+    await page.getByText('第 2 / 10 題').waitFor()
+    check('重新整理後接著做', true)
+  }),
+  flow('聽力', async (page, go) => {
+    await go('listening')
+    await page.getByRole('button', { name: /Part 2/ }).click()
+    await page.getByRole('button', { name: /開始聽力/ }).click()
+    await page.locator('main button', { hasText: '(A)' }).click()
+    await page.getByRole('button', { name: '這題怪怪的' }).waitFor()
+    await page.getByRole('button', { name: '逐句精聽與原文' }).click()
+    await page.getByRole('button', { name: '播放第 1 句' }).click()
+    await page.getByText('播放中').waitFor()
+    await page.getByText('播放中').waitFor({ state: 'detached' })
+    const at = await page.locator('section[aria-label="逐句精聽"] audio').evaluate((a) => [a.currentTime, a.duration])
+    check('單句播完會停在句尾', at[0] > 0.5 && at[0] < at[1] - 1)
+  }),
+  flow('閱讀', async (page, go) => {
+    await go('reading')
+    await page.getByRole('button', { name: /Quick Review Request/ }).click()
+    await page.locator('[data-word="review"]').first().click()
+    await page.getByRole('dialog').getByRole('button', { name: '加入複習' }).first().click()
+    await page.getByRole('dialog').getByRole('button', { name: '已在複習' }).first().waitFor()
+    check('點字查意思並加入複習', true)
+  }),
+  flow('模擬考', async (page, go) => {
+    await go('exam')
+    await page.getByRole('button', { name: /半回/ }).click()
+    await page.getByRole('radio').first().click()
+    await page.waitForTimeout(500)
+    await page.reload()
+    await page.getByText(/剩餘/).waitFor()
+    check('重新整理後直接接著考，答案還在', (await page.getByRole('radio', { checked: true }).count()) === 1)
+  }),
+])
+
+await browser.close()
+await server.close()
+if (failed.length) { console.error(`共 ${failed.length} 項失敗`); process.exit(1) }
+console.log('全部通過')
+process.exit(0)

@@ -15,4 +15,6 @@ export function useApplyTheme() {
     mq.addEventListener('change', apply)
     return () => mq.removeEventListener('change', apply)
   }, [t])
+  const size = progress.settings.fontSize ?? 'm'
+  useEffect(() => { document.documentElement.dataset.font = size }, [size])
 }

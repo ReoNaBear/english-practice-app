@@ -1,0 +1,47 @@
+# 附圖表與「說話者的言外之意」
+= l3_041|US|AU|4
+A: Hi, I'd like to send this box to Osaka. It needs to be there by Friday.|嗨，我想把這個箱子寄到大阪，星期五前要到。
+B: Let me see. Today is Tuesday, so you have a few choices. Here's our price list.|我看看。今天是星期二，所以有幾種選擇。這是我們的價目表。
+A: Economy is the cheapest, but it takes a week. That won't work.|經濟件最便宜，可是要一個星期，這樣不行。
+B: Right. The two-day service would get it there on Thursday, but the three-day one is cheaper and still arrives in time.|對。兩天件星期四會到，不過三天件比較便宜，也來得及。
+A: Then I'll take that one. Do I have to fill out a customs form?|那我選那個。我要填海關表格嗎？
+B: Yes, but don't worry. It's only one page, and I can help you with it.|要，不過別擔心，只有一頁，我可以幫您。
+T: Shipping to Japan|Service,Delivery time,Price|Express,1 day,$62|Priority,2 days,$48|Standard,3 days,$35|Economy,7 days,$19
+Q: Where most likely are the speakers?|At a shipping office|At an airport gate|At a furniture store|At a travel agency|女士要寄箱子到大阪，男士介紹寄件服務和價格，場景是寄件公司。
+Q: Look at the graphic. How much will the woman pay?|$35|$48|$62|$19|她選三天會到的那種，對照表格是 Standard，35 元。
+Q: What does the man offer to do?|Help with some paperwork|Give a discount|Carry a heavy box to a car|Call a customs officer|I can help you with it，it 指的是海關表格，也就是幫忙填文件。
+= l3_042|GB|CA|4
+B: Emma, have you chosen a room for the training session on the ninth?|Emma，九號的教育訓練你選好會議室了嗎？
+A: Not yet. Thirty-five people have signed up so far, so the Pine Room is too small.|還沒。目前有三十五人報名，所以 Pine 會議室太小了。
+B: What about the one that holds forty?|那容納四十人的那間呢？
+A: I thought about that, but more people may join this week. And we need a projector.|我有考慮，可是這週可能還會有人加入，而且我們需要投影機。
+B: Well, the biggest room has one, but it's booked until noon that day.|嗯，最大的那間有投影機，不過那天中午前都有人訂了。
+A: That's fine. We can start at one o'clock. Could you reserve it for me?|沒關係，我們可以一點開始。可以幫我預約嗎？
+B: Consider it done.|包在我身上。
+T: Meeting Rooms|Room,Seats,Projector|Pine,20,Yes|Oak,40,No|Cedar,60,Yes|Birch,30,Yes
+Q: What are the speakers preparing for?|A training session|A job interview|A company party|A client's visit|男士一開始就問 training session 的場地。
+Q: Look at the graphic. Which room will the speakers most likely use?|Cedar|Oak|Pine|Birch|他們決定用最大的那間，對照表格是 60 人的 Cedar，也有投影機。
+Q: What does the man mean when he says, "Consider it done"?|He will make the reservation right away.|He has already finished his training.|He thinks that the room is too expensive.|He wants the woman to decide.|女士請他幫忙預約，Consider it done 是「包在我身上」，表示他會馬上處理。
+= l3_043|AU|US|5
+A: Marco, did you see the latest customer survey? I just put the results on this chart.|Marco，你看了最新的顧客調查嗎？我剛把結果做成這張表。
+B: Yes. I'm glad people like our food, but look at the lowest score.|看了。很高興大家喜歡我們的餐點，可是你看最低的那項。
+A: I know. And that's after we hired two more waiters in March.|我知道，而且這還是三月多請兩位服務生之後的結果。
+B: Maybe the kitchen is the real problem. On Saturday, some tables waited forty minutes for their meals.|也許問題出在廚房。星期六有幾桌等餐等了四十分鐘。
+A: You could be right. Why don't we make the weekend menu shorter?|你說得可能對。我們把週末菜單縮短怎麼樣？
+B: It's worth a try. I'll talk to the chef tonight.|值得一試，我今晚跟主廚談談。
+T: Customer Survey (out of 5)|Area,Score|Food,4.7|Atmosphere,4.3|Price,4.0|Speed of service,2.9
+Q: Where do the speakers most likely work?|At a restaurant|At a supermarket|At a hotel front desk|At a cooking school|提到 waiters、kitchen、chef 和 menu，是在餐廳工作。
+Q: Look at the graphic. Which area are the speakers worried about?|Speed of service|Price|Atmosphere|Food|他們討論分數最低的項目，對照表格是 2.9 分的 Speed of service，後面也說客人等很久。
+Q: What does the woman suggest?|Offering fewer dishes on weekends|Hiring another two waiters|Asking customers to answer more questions|Closing the restaurant earlier|make the weekend menu shorter 就是週末少一點菜色。
+= l3_044|CA|GB|5
+B: Hi, Priya. I'm looking at the program for Thursday. When are you giving your talk?|嗨，Priya，我在看星期四的議程。你什麼時候演講？
+A: I was supposed to go first, but my train doesn't get in until ten fifteen.|本來是第一個，可是我的火車十點十五分才到。
+B: So you'll need to trade with someone.|那你得跟人換一下。
+A: I already did. Mr. Lund has kindly agreed to take my place, and I'll speak at his time.|已經換好了。Lund 先生很好心，答應換到我的時段，我用他的時間。
+B: That's right before lunch. People will be getting hungry!|那剛好是午餐前，大家會開始餓了！
+A: Then I'd better keep it short. By the way, could you check whether the printed programs can still be changed?|那我最好講短一點。對了，你可以確認印好的議程還能不能改嗎？
+B: They went to the printer this morning. I'll put up a sign at the door instead.|今天早上已經送印了，我改在門口貼告示。
+T: Thursday Program|Time,Speaker|9:30,Priya Nair|10:30,Olga Petrov|11:15,Peter Lund|1:30,Sam Ortiz
+Q: Why did the woman change her speaking time?|Her train arrives too late.|She has not finished her slides.|She wants to speak after lunch.|Another speaker is sick.|她的火車十點十五分才到，趕不上九點半的場次。
+Q: Look at the graphic. When will the woman speak?|At 11:15|At 9:30|At 10:30|At 1:30|她和 Mr. Lund 交換，對照表格 Peter Lund 的時間是 11:15。
+Q: What does the man imply about the printed programs?|It is too late to correct them.|They are too expensive to print.|They contain several spelling mistakes.|They will be given out at lunch.|早上已經送印，所以他改成在門口貼告示，暗示來不及改了。

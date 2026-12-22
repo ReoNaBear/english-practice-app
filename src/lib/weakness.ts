@@ -1,5 +1,5 @@
 import type { MockQuestion } from './exam'
-import { DOMAINS, type Domain, type Part5Question, type UserProgress, type Vocab } from '../types'
+import { DOMAINS, type Domain, type Part5Question, type UserProgress, type Vocab, type WrongWhy } from '../types'
 
 // 弱點分析與特訓出題(純函式,不依賴 React)
 
@@ -146,11 +146,11 @@ export function mistakeGroup(id: string): MistakeGroup | null {
   return null
 }
 
-export interface Mistake { id: string; group: MistakeGroup; count: number; item: DrillItem }
+export interface Mistake { id: string; group: MistakeGroup; count: number; item: DrillItem; why?: WrongWhy }
 
 /** 目前還沒補起來的錯題,錯越多次排越前面;題庫裡已經沒有的題目不列 */
 export function listMistakes(
-  progress: Pick<UserProgress, 'wrongItems'>, vocab: Vocab[], part5: Part5Question[], questions: MockQuestion[],
+  progress: Pick<UserProgress, 'wrongItems' | 'wrongWhy'>, vocab: Vocab[], part5: Part5Question[], questions: MockQuestion[],
 ): Mistake[] {
   const items = new Map<string, DrillItem>([
     ...vocab.map((v): [string, DrillItem] => [v.id, { kind: 'vocab', vocab: v }]),
@@ -161,7 +161,7 @@ export function listMistakes(
     .flatMap(([id, count]) => {
       const group = mistakeGroup(id)
       const item = items.get(id)
-      return group && item && count > 0 ? [{ id, group, count, item }] : []
+      return group && item && count > 0 ? [{ id, group, count, item, ...(progress.wrongWhy?.[id] ? { why: progress.wrongWhy[id] } : {}) }] : []
     })
     .sort((a, b) => b.count - a.count)
 }

@@ -40,6 +40,27 @@ function writeField(slot: string, field: string, value: unknown): void {
   }
 }
 
+/** 看一下某個練習留著什麼,不影響內容 */
+export function peekKept(slot: string): Record<string, unknown> {
+  return readSlot(slot)?.v ?? {}
+}
+
+/** 哪些練習做到一半(回傳頁面路徑) */
+export function unfinishedPaths(): Set<string> {
+  const round = peekKept('vocab').round as { done?: boolean } | null | undefined
+  const quick = peekKept('exam-quick')
+  const checks: [string, boolean][] = [
+    ['/vocab', !!round && !round.done],
+    ['/listening', !!peekKept('listening').queue],
+    ['/part5', peekKept('part5').phase === 'play'],
+    ['/part6', !!peekKept('part6').activeId],
+    ['/reading', !!peekKept('reading').active],
+    ['/grammar', !!peekKept('lesson').activeId],
+    ['/exam', !!quick.items && !quick.done],
+  ]
+  return new Set(checks.filter(([, on]) => on).map(([path]) => path))
+}
+
 /** 只清掉這一格 */
 function dropSlot(slot: string): void {
   memory.delete(slot)

@@ -1,7 +1,6 @@
 import { useId, type ReactNode } from 'react'
 
-export type CatPose = 'sit' | 'wave' | 'loaf'
-export const CAT_POSES: CatPose[] = ['sit', 'wave', 'loaf']
+import type { CatPose } from '../lib/companion'
 
 const INK = '#4b3f38'
 const FUR = '#fffaf0'
@@ -10,6 +9,9 @@ const STRIPE = '#de935d'
 const PINK = '#eaa596'
 const line = { fill: 'none', stroke: INK, strokeWidth: 3.4, strokeLinecap: 'round', strokeLinejoin: 'round' } as const
 const solid = { stroke: INK, strokeWidth: 3.4, strokeLinejoin: 'round' } as const
+
+/** 伸懶腰的身體:胸口貼地、屁股翹高,外側後腳連在一起 */
+const STRETCH = 'M-36,-8 C-34,-54 14,-128 72,-132 C112,-134 126,-104 120,-70 C117,-48 114,-26 116,-10 C116,2 86,2 86,-10 C86,-28 84,-42 74,-52 C52,-42 34,-12 2,-4 C-14,0 -34,2 -36,-8Z'
 
 /** 旁邊的盆栽，跟著階段多長葉子 */
 function Plant({ stage }: { stage: number }) {
@@ -148,6 +150,8 @@ export default function CatArt({ stage, pose, items, happy }: Props) {
   const size = 0.8 + t * 0.2
   const w = 54 + t * 24
   const h = 66 + t * 50
+  /** 右前腳離地:舉手或搭在毛線球上 */
+  const pawUp = pose === 'wave' || pose === 'yarn'
   const wornScarf = items.includes('scarf')
   const asleep = pose === 'loaf'
   const body = `M-38,${-h} C${-w},${-h * 0.72} ${-w * 1.28},-6 ${-w * 0.72},0 L${w * 0.72},0 C${w * 1.28},-6 ${w},${-h * 0.72} 38,${-h}Z`
@@ -179,6 +183,36 @@ export default function CatArt({ stage, pose, items, happy }: Props) {
               <path d="M76,-138 h17 l-17,18 h17" />
             </g>
           </g>
+        ) : pose === 'stretch' ? (
+          <g transform="translate(24 0)">
+            <g className="cat-tail" style={{ transformOrigin: '98px -112px' }}>
+              <path d="M98,-112 C128,-122 136,-154 116,-178" fill="none" stroke={INK} strokeWidth="25" strokeLinecap="round" />
+              <path d="M98,-112 C128,-122 136,-154 116,-178" fill="none" stroke={ORANGE} strokeWidth="18" strokeLinecap="round" />
+              <path d="M118,-146 l16,-3 M112,-166 l14,-8" {...line} stroke={STRIPE} strokeWidth="6" />
+            </g>
+            {/* 後腳兩隻:裡側的先畫,被身體蓋住一部分 */}
+            <path d="M70,-50 L66,-10" fill="none" stroke={INK} strokeWidth="31" strokeLinecap="round" />
+            <path d="M70,-50 L66,-10" fill="none" stroke={FUR} strokeWidth="24" strokeLinecap="round" />
+            {/* 前腳兩隻往前伸 */}
+            {[[-92, -22], [-104, -9]].map(([x, y]) => (
+              <g key={y}>
+                <path d={`M-10,${y - 6} L${x},${y}`} fill="none" stroke={INK} strokeWidth="25" strokeLinecap="round" />
+                <path d={`M-10,${y - 6} L${x},${y}`} fill="none" stroke={FUR} strokeWidth="18" strokeLinecap="round" />
+              </g>
+            ))}
+            <clipPath id={`${id}-stretch`}><path d={STRETCH} /></clipPath>
+            <path d={STRETCH} fill={FUR} />
+            <g clipPath={`url(#${id}-stretch)`}>
+              <path d="M-30,-70 C10,-140 70,-150 140,-140 L140,-40 C104,-62 84,-84 56,-78 C24,-72 4,-52 -30,-44Z" fill={ORANGE} />
+              <path d="M34,-116 q6,12 5,24 M58,-130 q6,14 5,28 M84,-132 q4,14 0,30 M126,-92 q-14,2 -20,10" {...line} stroke={STRIPE} strokeWidth="6" />
+            </g>
+            <path d={STRETCH} {...line} />
+            <path d="M-108,-12 v6 M-100,-12 v6 M96,-8 v6 M104,-8 v6" {...line} strokeWidth="2" />
+            <g transform="translate(-34 -84) rotate(-6)">
+              {!wornScarf && <Collar stage={stage} />}
+              <Head happy items={items} id={id} />
+            </g>
+          </g>
         ) : (
           <g>
             <g className="cat-tail" style={{ transformOrigin: `${w * 0.7}px -13px` }}>
@@ -196,15 +230,25 @@ export default function CatArt({ stage, pose, items, happy }: Props) {
             <path d={body} {...line} />
             <ellipse cx={-w * 0.68} cy="-5" rx="17" ry="9" fill={FUR} {...solid} />
             <ellipse cx={w * 0.68} cy="-5" rx="17" ry="9" fill={FUR} {...solid} />
-            <path d={`M0,-8 L0,${-h * 0.32} M-30,-10 Q-33,${-h * 0.28} -27,${-h * 0.42}${pose === 'wave' ? '' : ` M30,-10 Q33,${-h * 0.28} 27,${-h * 0.42}`}`} {...line} strokeWidth="2.8" />
+            <path d={`M0,-8 L0,${-h * 0.32} M-30,-10 Q-33,${-h * 0.28} -27,${-h * 0.42}${pawUp ? '' : ` M30,-10 Q33,${-h * 0.28} 27,${-h * 0.42}`}`} {...line} strokeWidth="2.8" />
             <ellipse cx="-16" cy="-6" rx="17" ry="10" fill={FUR} {...solid} />
-            {/* 舉手時右前腳抬起來了,地上不能再畫一隻 */}
-            {pose !== 'wave' && <ellipse cx="16" cy="-6" rx="17" ry="10" fill={FUR} {...solid} />}
-            <path d={`M-20,-4 v5 M-12,-4 v5${pose === 'wave' ? '' : ' M12,-4 v5 M20,-4 v5'}`} {...line} strokeWidth="2" />
-            <g transform={`translate(0 ${-h - 34}) rotate(${pose === 'wave' ? -5 : 0})`}>
+            {/* 右前腳抬起來時,地上不能再畫一隻 */}
+            {!pawUp && <ellipse cx="16" cy="-6" rx="17" ry="10" fill={FUR} {...solid} />}
+            <path d={`M-20,-4 v5 M-12,-4 v5${pawUp ? '' : ' M12,-4 v5 M20,-4 v5'}`} {...line} strokeWidth="2" />
+            <g transform={`translate(0 ${-h - 34}) rotate(${pose === 'wave' ? -5 : pose === 'yarn' ? 6 : 0})`}>
               {!wornScarf && <Collar stage={stage} />}
               <Head happy={happy} items={items} id={id} />
             </g>
+            {pose === 'yarn' && (
+              <g>
+                <path d="M84,-6 q26,8 44,-1 q14,-7 26,2" {...line} stroke="#5f8f86" strokeWidth="3" />
+                <circle cx="62" cy="-25" r="26" fill="#a9cbc2" {...solid} />
+                <path d="M40,-36 Q62,-20 86,-32 M38,-22 Q60,-4 84,-14 M50,-48 Q46,-24 58,-1 M68,-50 Q82,-28 74,-3" {...line} stroke="#5f8f86" strokeWidth="2.6" />
+                <path d={`M30,${-h * 0.6} Q48,${-h * 0.62} 56,-51`} fill="none" stroke={INK} strokeWidth="30" strokeLinecap="round" />
+                <path d={`M30,${-h * 0.6} Q48,${-h * 0.62} 56,-51`} fill="none" stroke={FUR} strokeWidth="23" strokeLinecap="round" />
+                <path d="M52,-47 v6 M60,-47 v6" {...line} strokeWidth="2" />
+              </g>
+            )}
             {pose === 'wave' && (
               <g>
                 <path d={`M36,${-h * 0.62} Q70,${-h * 0.66} 84,${-h - 16}`} fill="none" stroke={INK} strokeWidth="33" strokeLinecap="round" />

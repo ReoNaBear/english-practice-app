@@ -962,5 +962,453 @@
     "explanation_zh": "2 月 10 日起試用 30 天，約 3 月中結束，新功能 3 月 20 日才推出。"
    }
   ]
+ },
+ {
+  "id": "read_ch4_12",
+  "chapter": 4,
+  "title": "Moving Day: Estimate, Policy, and E-mail",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5,
+  "estimated_seconds": 420,
+  "passages": [
+   {
+    "type": "estimate",
+    "content_en": "Swift Movers, estimate number 4471, prepared for Dana Whitfield on March 2. Moving date: Saturday, March 21. Two workers and one truck, four hours: $480. Packing service, kitchen only: $90. Weekend charge: $60. Total: $630. This estimate is good for 30 days. A payment of $100 is due when you book; the rest is due on the day of the move.",
+    "content_zh": "Swift 搬家公司，估價單 4471 號，3 月 2 日為 Dana Whitfield 製作。搬家日期：3 月 21 日星期六。兩名工人、一輛貨車、四小時：480 元。打包服務（僅廚房）：90 元。週末加價：60 元。總計：630 元。本估價單 30 天內有效。預訂時需付 100 元，其餘於搬家當天支付。",
+    "grammar_highlights": [
+     {
+      "sentence": "the rest is due on the day of the move",
+      "structure": "[S: the rest] [V: is] [C: due] [Time: on the day of the move]"
+     }
+    ]
+   },
+   {
+    "type": "web page",
+    "content_en": "Changing or canceling your move. You may change the date of your move free of charge up to seven days before the move. Changes made later than that cost $50. If you cancel, your booking payment will be returned only if we hear from you at least fourteen days before the move. Moves on weekdays are not subject to the weekend charge. If your move takes longer than planned, each extra hour costs $120.",
+    "content_zh": "更改或取消搬家。搬家七天前可以免費更改日期，之後更改需付 50 元。取消時，只有在搬家至少十四天前通知我們，才會退還預訂金。平日搬家不收週末加價。如果搬家時間比原定長，每多一小時加收 120 元。",
+    "grammar_highlights": [
+     {
+      "sentence": "Changes made later than that cost $50",
+      "structure": "[S: Changes made later than that] [V: cost] [O: $50]"
+     }
+    ]
+   },
+   {
+    "type": "e-mail",
+    "content_en": "To: bookings@swiftmovers.example. From: Dana Whitfield. Date: March 17. Hello, I booked a move for this Saturday, but the painters at my new apartment need two more days. Could we move on Tuesday, March 24, instead? I have also finished packing my kitchen myself, so please take that service off my bill. Everything else stays the same. I hope the elevator will be working by then; my new place is on the sixth floor. Thank you, Dana Whitfield",
+    "content_zh": "收件人：bookings@swiftmovers.example。寄件人：Dana Whitfield。日期：3 月 17 日。您好，我訂了這星期六搬家，但新公寓的油漆師傅還需要兩天。可以改成 3 月 24 日星期二嗎？廚房我也自己打包好了，請把那項服務從帳單扣掉，其他都不變。希望到時候電梯能用，我的新家在六樓。謝謝，Dana Whitfield",
+    "grammar_highlights": [
+     {
+      "sentence": "I have also finished packing my kitchen myself",
+      "structure": "[S: I] [V: have finished] [O: packing my kitchen]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "Why did Ms. Whitfield write the e-mail?",
+    "options": [
+     "To change some details of a booking",
+     "To cancel her move",
+     "To ask for a new estimate from another company",
+     "To complain about some workers"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她想改搬家日期，並取消廚房打包服務。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "cross_passage",
+    "question_en": "How much will Ms. Whitfield have to pay for changing the date?",
+    "options": [
+     "$60",
+     "$100",
+     "Nothing",
+     "$50"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "原定 3 月 21 日，她 3 月 17 日才通知，只剩四天。網頁說七天內更改要付 50 元。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "cross_passage",
+    "question_en": "Which charges will most likely be removed from the bill?",
+    "options": [
+     "The workers and the elevator fee",
+     "The packing service and the truck",
+     "The packing service and the weekend charge",
+     "The weekend charge and the booking payment"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "她自己打包了廚房，新日期 3 月 24 日是星期二，平日不收週末加價，所以兩項都會拿掉。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "detail_scan",
+    "question_en": "What caused the delay?",
+    "options": [
+     "Ms. Whitfield has not finished packing.",
+     "The elevator is broken.",
+     "Work at the new apartment is not finished.",
+     "The truck is not available on Saturday."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "油漆師傅還需要兩天（the painters need two more days）。"
+   },
+   {
+    "q_id": "q5",
+    "question_type": "inference",
+    "question_en": "What is suggested about the move?",
+    "options": [
+     "It cannot take place on a weekday.",
+     "It could cost more if it takes over four hours.",
+     "It must be paid for in full before the day.",
+     "It will be done by three workers."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "估價單包含四小時，網頁說每多一小時加收 120 元。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_13",
+  "chapter": 4,
+  "title": "Staff Award: Announcement, Nomination, and Schedule",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5,
+  "estimated_seconds": 420,
+  "passages": [
+   {
+    "type": "announcement",
+    "content_en": "Nominations are now open for the Bright Idea Award. The award goes to an employee whose idea has saved the company time or money during the past year. Anyone who has worked here for at least two years can be nominated, but managers may not nominate people on their own team. Please send your letter to Human Resources by October 9. The winner will receive three extra days of vacation and will speak at the staff dinner in November.",
+    "content_zh": "「好點子獎」開始接受提名。這個獎頒給過去一年中，點子為公司省下時間或金錢的員工。任職滿兩年的人都可以被提名，但主管不能提名自己團隊的成員。請在 10 月 9 日前把推薦信寄到人力資源部。得獎者會獲得三天額外休假，並在十一月的員工晚宴上致詞。",
+    "grammar_highlights": [
+     {
+      "sentence": "managers may not nominate people on their own team",
+      "structure": "[S: managers] [V: may not nominate] [O: people on their own team]"
+     }
+    ]
+   },
+   {
+    "type": "letter",
+    "content_en": "Dear Human Resources, I would like to nominate Isaac Boateng, who works in the warehouse. I manage the customer service team, and I have seen the results of his work every day. Last winter, we received about ninety calls a week from customers asking where their orders were. Isaac suggested putting a small code on each box so that customers could follow it online. Since the codes were introduced in February, those calls have dropped to about twenty a week. He joined the company only three years ago, but he has already changed the way we work. Sincerely, Teresa Malik",
+    "content_zh": "人力資源部您好：我想提名在倉庫工作的 Isaac Boateng。我負責管理客服團隊，每天都看得到他的成果。去年冬天，我們每星期接到大約九十通電話，都是顧客在問訂單到哪裡了。Isaac 建議在每個箱子貼上小條碼，讓顧客可以上網追蹤。二月開始使用條碼後，這類電話降到每週約二十通。他進公司才三年，卻已經改變了我們的工作方式。Teresa Malik 敬上",
+    "grammar_highlights": [
+     {
+      "sentence": "Isaac suggested putting a small code on each box",
+      "structure": "[S: Isaac] [V: suggested] [O: putting a small code on each box]"
+     }
+    ]
+   },
+   {
+    "type": "schedule",
+    "content_en": "Staff Dinner, November 20, Garden Hotel. 6:00 Welcome drinks. 6:30 Opening words from the president, Ruth Adler. 6:45 Dinner is served. 8:00 A look back at the year (video). 8:20 Talk by Isaac Boateng: Listening to the Boxes. 8:40 Live music and dancing. Buses to the city center will leave at 10:30.",
+    "content_zh": "員工晚宴，11 月 20 日，Garden Hotel。6:00 迎賓飲料。6:30 總經理 Ruth Adler 開場致詞。6:45 用餐。8:00 年度回顧（影片）。8:20 Isaac Boateng 演講「聽箱子說話」。8:40 現場音樂與舞會。開往市中心的巴士 10:30 發車。",
+    "grammar_highlights": [
+     {
+      "sentence": "Buses to the city center will leave at 10:30",
+      "structure": "[S: Buses to the city center] [V: will leave] [Time: at 10:30]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "inference",
+    "question_en": "What is suggested about Mr. Boateng?",
+    "options": [
+     "He is the president of the company.",
+     "He won the Bright Idea Award.",
+     "He organized the staff dinner.",
+     "He has been at the company for one year."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "公告說得獎者會在員工晚宴致詞，議程上致詞的就是他。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "cross_passage",
+    "question_en": "Why was Ms. Malik allowed to nominate Mr. Boateng?",
+    "options": [
+     "He asked her to write a letter.",
+     "He is not a member of her team.",
+     "She works in Human Resources.",
+     "She has won the award before."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "公告說主管不能提名自己團隊的人；她管客服，他在倉庫。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What problem did Mr. Boateng's idea solve?",
+    "options": [
+     "Boxes were being damaged.",
+     "The warehouse was too small.",
+     "Orders were sent to the wrong address.",
+     "Too many customers were calling about orders."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "每星期九十通問訂單到哪裡的電話，降到二十通。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "cross_passage",
+    "question_en": "What will Mr. Boateng receive?",
+    "options": [
+     "A promotion to manager",
+     "Free tickets to a hotel",
+     "Additional time off",
+     "A cash payment"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "公告說得獎者有三天額外休假（three extra days of vacation）。"
+   },
+   {
+    "q_id": "q5",
+    "question_type": "vocab_in_context",
+    "question_en": "In the letter, the word \"dropped\" is closest in meaning to",
+    "options": [
+     "fallen over",
+     "decreased",
+     "stopped",
+     "delivered"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "電話從九十通變成二十通，這裡的 dropped 是「減少」。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_14",
+  "chapter": 4,
+  "title": "A Hotel Stay: Web Page, Review, and Reply",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5,
+  "estimated_seconds": 420,
+  "passages": [
+   {
+    "type": "web page",
+    "content_en": "The Alder Inn has three kinds of rooms. Garden Rooms look out on our quiet courtyard. City Rooms are larger and have a desk, but they face a busy street. Family Rooms sleep four people and are next to the playground. All guests can use the gym. Breakfast is included for guests who book directly on our Web site; for all others it is $15 per person. Check-in starts at 3 p.m.",
+    "content_zh": "Alder Inn 有三種房型。花園房面對安靜的中庭。城市房比較大，有書桌，但面對熱鬧的街道。家庭房可住四人，在遊戲區旁邊。所有房客都可以使用健身房。直接在我們網站訂房的房客附早餐，其他房客每人 15 元。下午三點開始辦理入住。",
+    "grammar_highlights": [
+     {
+      "sentence": "City Rooms are larger and have a desk",
+      "structure": "[S: City Rooms] [V: are / have] [C: larger] [O: a desk]"
+     }
+    ]
+   },
+   {
+    "type": "review",
+    "content_en": "I stayed at the Alder Inn for two nights while attending a trade fair. The staff were friendly, and my room was clean, with a big desk where I could prepare my presentation. However, I hardly slept because of the noise outside. I was also surprised to be charged $30 for breakfast, since a friend who stayed there last year told me it was free. I had used a travel app to make my booking because it was a little cheaper. The location is perfect for the exhibition center, but next time I will choose more carefully. Posted by Kevin Lau",
+    "content_zh": "我去參加商展時在 Alder Inn 住了兩晚。員工很親切，房間很乾淨，有一張大書桌可以準備簡報。可是外面太吵，我幾乎沒睡。早餐被收了 30 元也讓我很意外，因為去年住過的朋友說早餐是免費的。我是用旅遊 app 訂的，因為便宜一點。飯店離展覽中心很近，位置很好，但下次我會挑仔細一點。Kevin Lau 發表",
+    "grammar_highlights": [
+     {
+      "sentence": "I had used a travel app to make my booking",
+      "structure": "[S: I] [V: had used] [O: a travel app] [Purpose: to make my booking]"
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "content_en": "Dear Mr. Lau, Thank you for your honest review. I am sorry that you did not sleep well. The next time you visit, please write to me directly and I will be happy to put you in a room on the courtyard side at no extra cost. As for breakfast, I understand your surprise. We will ask our partner sites to show the price more clearly. I have also returned the $30 to your card as a sign of our thanks. We hope to welcome you back. Marie Dubois, Manager",
+    "content_zh": "Lau 先生您好：謝謝您誠實的評論。很抱歉您沒有睡好。下次來訪請直接寫信給我，我很樂意幫您安排中庭那一側的房間，不加價。至於早餐，我能理解您的意外，我們會請合作網站把價格標示得更清楚。我也已將 30 元退回您的信用卡，表達我們的謝意。期待您再次光臨。經理 Marie Dubois",
+    "grammar_highlights": [
+     {
+      "sentence": "I will be happy to put you in a room on the courtyard side",
+      "structure": "[S: I] [V: will be happy to put] [O: you]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "cross_passage",
+    "question_en": "What type of room did Mr. Lau most likely stay in?",
+    "options": [
+     "A Family Room",
+     "A City Room",
+     "A Garden Room",
+     "A room with a playground view"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他的房間有大書桌、外面很吵，網頁上有書桌又面對街道的是城市房。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "cross_passage",
+    "question_en": "Why did Mr. Lau have to pay for breakfast?",
+    "options": [
+     "He arrived before 3 p.m.",
+     "He ate in his room.",
+     "He brought a friend with him.",
+     "He did not book on the hotel's Web site."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "直接在官網訂房才附早餐，他是用旅遊 app 訂的。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "inference",
+    "question_en": "Why did Mr. Lau travel to the city?",
+    "options": [
+     "For a family vacation",
+     "To take part in a sports event",
+     "To visit a friend",
+     "For work"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他去參加商展（trade fair），還要準備簡報，是出差。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "cross_passage",
+    "question_en": "What kind of room does Ms. Dubois offer Mr. Lau for his next visit?",
+    "options": [
+     "A City Room with a larger desk",
+     "A Family Room",
+     "A Garden Room",
+     "A room near the gym"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "courtyard side 是中庭那一側，網頁說花園房面對中庭。"
+   },
+   {
+    "q_id": "q5",
+    "question_type": "detail_scan",
+    "question_en": "What has Ms. Dubois already done?",
+    "options": [
+     "Moved the breakfast area",
+     "Changed the price of rooms",
+     "Closed an account on a travel app",
+     "Returned some money"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "I have also returned the $30 to your card，已經退了 30 元。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_15",
+  "chapter": 4,
+  "title": "New Supplier: Memo, Price List, and Message",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5,
+  "estimated_seconds": 420,
+  "passages": [
+   {
+    "type": "memo",
+    "content_en": "To: Kitchen managers. From: Owen Blake, Purchasing. Our coffee supplier, Monte Beans, will raise its prices in January, so we are looking for a new one. Any supplier we choose must be able to deliver twice a week, must sell coffee that is grown without chemicals, and must cost no more than $14 per kilogram. I have asked four companies for their prices and will order samples from the ones that meet all of our needs. A tasting will be held on December 5 at the Mill Street cafe.",
+    "content_zh": "收件人：各廚房主管。寄件人：採購部 Owen Blake。我們的咖啡供應商 Monte Beans 一月要漲價，所以我們在找新的供應商。選擇的供應商必須能一週送貨兩次、販售無化學栽種的咖啡，而且每公斤不超過 14 元。我已向四家公司詢價，會向符合所有條件的公司訂樣品。試喝會在 12 月 5 日於 Mill Street 咖啡店舉行。",
+    "grammar_highlights": [
+     {
+      "sentence": "Any supplier we choose must be able to deliver twice a week",
+      "structure": "[S: Any supplier we choose] [V: must be able to deliver] [Time: twice a week]"
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "content_en": "Supplier comparison. Harvest Roasters: $13.50 per kilogram, two deliveries a week, chemical-free. Blue Door Coffee: $12.00 per kilogram, one delivery a week, chemical-free. Summit Trading: $11.50 per kilogram, three deliveries a week, not chemical-free. Casa Verde: $13.80 per kilogram, three deliveries a week, chemical-free.",
+    "content_zh": "供應商比較。Harvest Roasters：每公斤 13.50 元，每週送貨兩次，無化學栽種。Blue Door Coffee：每公斤 12.00 元，每週送貨一次，無化學栽種。Summit Trading：每公斤 11.50 元，每週送貨三次，非無化學栽種。Casa Verde：每公斤 13.80 元，每週送貨三次，無化學栽種。",
+    "grammar_highlights": [
+     {
+      "sentence": "Blue Door Coffee: $12.00 per kilogram, one delivery a week",
+      "structure": "[S: Blue Door Coffee] [V: (costs)] [O: $12.00 per kilogram]"
+     }
+    ]
+   },
+   {
+    "type": "text message",
+    "content_en": "Owen, it's Nina from the Mill Street cafe. The tasting went well. Almost everyone liked the first coffee, but the second one was a clear favorite. I know it costs 30 cents more per kilogram, but customers will notice the difference. Also, they can come on Mondays, Wednesdays, and Fridays, so we won't need to keep so much in our little storage room. Shall I tell them we're interested, or would you rather do it yourself?",
+    "content_zh": "Owen，我是 Mill Street 咖啡店的 Nina。試喝很順利。幾乎每個人都喜歡第一種咖啡，不過第二種明顯最受歡迎。我知道它每公斤貴 30 分，但客人喝得出差別。而且他們星期一、三、五都能送貨，我們的小儲藏室就不用放那麼多。要我跟他們說我們有興趣，還是你想自己聯絡？",
+    "grammar_highlights": [
+     {
+      "sentence": "customers will notice the difference",
+      "structure": "[S: customers] [V: will notice] [O: the difference]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "Why is the company looking for a new supplier?",
+    "options": [
+     "The current one is closing.",
+     "The current one will charge more.",
+     "The current one delivers late.",
+     "The current one sells only tea."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "Monte Beans 一月要漲價（raise its prices）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "cross_passage",
+    "question_en": "How many of the suppliers in the table meet all of Mr. Blake's needs?",
+    "options": [
+     "Four",
+     "Three",
+     "One",
+     "Two"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "要一週兩次以上、無化學、14 元以下：只有 Harvest Roasters 和 Casa Verde 符合。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "cross_passage",
+    "question_en": "Which coffee does Nina recommend?",
+    "options": [
+     "Blue Door Coffee",
+     "Casa Verde",
+     "Summit Trading",
+     "Harvest Roasters"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她推薦的每公斤貴 30 分（13.80 比 13.50），每週送三次，是 Casa Verde。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "inference",
+    "question_en": "What is suggested about the Mill Street cafe?",
+    "options": [
+     "It opened in December.",
+     "It is closed on Tuesdays.",
+     "It sells coffee beans to other cafes.",
+     "It does not have much storage space."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "our little storage room，送貨次數多就不用囤那麼多，表示空間不大。"
+   },
+   {
+    "q_id": "q5",
+    "question_type": "detail_scan",
+    "question_en": "What does Nina offer to do?",
+    "options": [
+     "Clean the storage room",
+     "Pay for the samples",
+     "Contact a supplier",
+     "Organize another tasting"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "Shall I tell them we're interested，她願意去聯絡供應商。"
+   }
+  ]
  }
 ]

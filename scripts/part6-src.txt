@@ -83,3 +83,59 @@ Q: grammar|greatly|great|greater|greatness|修飾動詞 enjoyed 用副詞 greatl
 Q: vocab|all|each|every|whole|at all times 是「隨時、全程」，times 是複數所以不能用 each 或 every
 Q: sentence_insertion|Any Friday in May would be ideal for us|The students were not interested in the talk|Our school has a new swimming pool|The factory was closed last year|後面說 however 其他日子也可以，前面要先提出一個日期
 Q: grammar|building|built|build|to build|before 在這裡是介系詞，後面接 V-ing
+= Parking Permits for the New Year|Memo|2
+E: To: All employees\nFrom: Building Services\n\nYour current parking permit will no longer be valid [1] December 31. To get a new one, please fill out the short form on the staff Web site. You will need your employee number and your car's license plate number.\n\nNew permits will be ready within three working days. [2]. Please remember to put the permit [3] it can be seen through the front window.\n\nCars without a valid permit may be moved at the [4] expense.
+Z: 收件人：全體員工\n寄件人：大樓管理部\n\n您目前的停車證在 12 月 31 日之後就失效了。要申請新的，請填寫員工網站上的簡短表格，需要員工編號和車牌號碼。\n\n新的停車證會在三個工作天內準備好。您可以到一樓的服務台領取。請記得把停車證放在從前擋風玻璃看得到的地方。\n\n沒有有效停車證的車輛可能會被拖走，費用由車主負擔。
+Q: grammar|after|while|among|during|「在某個日期之後」用 after
+Q: sentence_insertion|You can pick yours up at the front desk|The outside of the building was painted last summer|Many employees come to work by train|Staff meetings are held in the lobby|前一句說停車證三天內會準備好，接著說明去哪裡領，yours 指的就是您的停車證
+Q: grammar|where|what|which|who|後面是完整句子，表示「放在…的地方」用 where
+Q: grammar|owner's|owner|owning|owned|名詞 expense 前面要用所有格，owner's expense 是「由車主付費」
+= Cooking Classes at Maple Kitchen|Advertisement|2
+E: Do you want to cook better meals at home? Maple Kitchen is [1] three new evening classes this fall. Each class is small, so our teachers can help every student.\n\nNo experience is [2]. We will give you everything you need, including aprons and fresh ingredients. [3].\n\nClasses fill up quickly, so we suggest that you sign up [4]. Visit our Web site or call 555-0177 today.
+Z: 想在家煮出更好吃的菜嗎？Maple Kitchen 今年秋天推出三門新的晚間課程。每班人數不多，老師可以照顧到每位學員。\n\n不需要任何經驗。我們會準備您需要的一切，包括圍裙和新鮮食材。您只要帶一個盒子把菜裝回家就好。\n\n課程很快就會額滿，建議您早點報名。請上我們的網站，或今天就來電 555-0177。
+Q: grammar|offering|offered|offers|offer|前面有 is，表示正在進行或已安排的事，用 offering
+Q: vocab|necessary|careful|recent|familiar|No experience is necessary 是「不需要經驗」
+Q: sentence_insertion|Just bring a box to take your food home|Our restaurant on Hill Street is closed on Mondays|The teachers have all moved away|Aprons are not sold in this store|前一句說我們準備一切，接著說您只要帶什麼
+Q: grammar|early|earliest|earlier than|more early|sign up early 是「早點報名」，early 本身就可以當副詞
+= Thank You for Your Interview|E-mail|3
+E: Dear Mr. Santos,\n\nThank you for meeting with us last Tuesday to discuss the sales manager position. We enjoyed learning about your [1] at Northfield Foods.\n\nWe were impressed by your ideas, and we would like to invite you to a second interview. [2]. At this meeting, you will be asked [3] a ten-minute presentation on a product of your choice.\n\nPlease let us know which day you prefer by Friday. If neither date is [4], we will be glad to find another time.\n\nSincerely,\nPaula Kent
+Z: Santos 先生您好：\n\n感謝您上星期二來和我們談業務經理的職位。很高興了解您在 Northfield Foods 的工作經驗。\n\n您的想法讓我們印象深刻，想邀請您參加第二次面試。時間可以選 3 月 8 日或 3 月 10 日上午。這次面試會請您針對自選產品做十分鐘的簡報。\n\n請在星期五前告訴我們您偏好哪一天。如果兩天都不方便，我們很樂意另外安排時間。\n\nPaula Kent 敬上
+Q: vocab|experience|experiment|expert|expense|談到在前公司的「經驗」用 experience；experiment 是實驗
+Q: sentence_insertion|It can be held on the morning of March 8 or March 10|The position was filled several months ago|Our products are sold in twenty countries|Mr. Kent will be on vacation in March|後面問偏好哪一天、又說兩個日期都不行怎麼辦，所以前面要先給兩個日期
+Q: grammar|to give|giving|gave|give|be asked 後面接 to 加原形動詞
+Q: vocab|convenient|confident|complete|constant|日期「方便」用 convenient
+= City Museum Extends Its Hours|Article|3
+E: The City Museum announced yesterday that it will stay open until 9 p.m. on Fridays, [1] on June 6. The change follows a survey in which many visitors said they could not come during the day because of work.\n\n"We listened to our visitors," said museum director Helen Osei. "[2]."\n\nOn Friday evenings, tickets will be sold [3] half the usual price, and there will be live music in the main hall. The museum hopes the new hours will [4] more young people to its exhibits.
+Z: 市立博物館昨天宣布，從 6 月 6 日開始，星期五會開放到晚上九點。會做這項改變，是因為一項調查中許多訪客表示白天要上班，沒辦法來。\n\n館長 Helen Osei 說：「我們聽到了訪客的聲音。現在大家下班後也能來看我們的收藏了。」\n\n星期五晚上門票半價，大廳還有現場音樂。博物館希望新的開放時間能吸引更多年輕人來看展。
+Q: grammar|starting|started|starts|to be started|補充說明從何時開始，用 starting on 加日期
+Q: sentence_insertion|Now people can see our collection after work|We are sorry that the museum has to close|The survey about the new building will be carried out next year|Our director has worked here for a week|前面說訪客白天要上班不能來，所以館長說現在下班後也能來
+Q: grammar|at|in|by|with|「以某個價格」用 at
+Q: vocab|attract|attach|attack|attend|「吸引」人來用 attract；attend 是「參加」
+= Change to the Expense Policy|Memo|4
+E: To: All sales staff\nFrom: Finance Department\n\nBeginning on October 1, travel expenses must be reported within two weeks of the [1] of each trip. Reports that arrive after this time will be paid only with a director's approval.\n\nReceipts are required for any purchase [2] $20. [3]. A clear photograph taken with your phone is enough.\n\nWe realize that this is a change for many of you. [4], we believe it will allow us to pay you back faster. Please contact Joan Park with any questions.
+Z: 收件人：全體業務人員\n寄件人：財務部\n\n從 10 月 1 日開始，出差費用必須在每次出差結束後兩週內申報。逾期的申報需要主管核准才會付款。\n\n超過 20 元的消費都需要收據。您不必再把紙本寄給我們，用手機拍一張清楚的照片就可以。\n\n我們知道這對許多人來說是個改變。不過，我們相信這樣可以更快把錢還給您。如有疑問，請聯絡 Joan Park。
+Q: vocab|completion|competition|complaint|completely|the completion of each trip 是「每次出差結束」；competition 是比賽
+Q: grammar|over|above all|on top|upper|「超過」某個金額用 over
+Q: sentence_insertion|You no longer need to mail us the paper copies|Hotels must be booked by the finance team|The price of travel has gone up this year|Most purchases are made in the afternoon|後一句說手機照片就夠了，所以前面要說不用再寄紙本
+Q: vocab|However|Therefore|For example|Otherwise|前面說是個改變、後面說有好處，意思轉折，用 However
+= Your Subscription Is Ending Soon|E-mail|4
+E: Dear Ms. Howard,\n\nYour one-year subscription to Garden World will end on May 31. We hope you have enjoyed the magazine as much as we have enjoyed [1] it.\n\nIf you renew before May 15, you will pay the same price as last year. [2]. In addition, you will receive a free book of seasonal recipes, [3] was written by our own editors.\n\nTo renew, simply reply to this message. You do not need to send any payment now; we will [4] you in June.\n\nWarm regards,\nGarden World Subscriber Services
+Z: Howard 女士您好：\n\n您訂閱的《Garden World》一年期將在 5 月 31 日到期。希望您讀得開心，就像我們做得開心一樣。\n\n如果在 5 月 15 日前續訂，價格和去年相同。那天之後，價格會調漲百分之十。此外，您會收到一本免費的當季食譜，由我們的編輯親自撰寫。\n\n只要回覆這封信就能續訂。現在不需要付款，我們會在六月寄帳單給您。\n\nGarden World 訂戶服務部 敬上
+Q: grammar|producing|to produce|produce|produced|enjoy 後面接 V-ing
+Q: sentence_insertion|After that date, the price will go up by ten percent|The magazine was first printed in another country|You have already renewed your subscription|Recipes are not included in the magazine|前面說 5 月 15 日前維持原價，接著說那天之後會漲價，that date 指的就是 5 月 15 日
+Q: grammar|which|who|where|what|補充說明前面的書，前有逗號，用 which
+Q: vocab|bill|pay|buy|cost|公司六月會「寄帳單給」您，用 bill
+= Winter Travel Notice|Notice|4
+E: Heavy snow is expected in the northern region from Thursday night. As a [1], some trains may be delayed or canceled on Friday.\n\nPassengers who have tickets for Friday may travel on any other day this week [2] paying a change fee. [3]. Those who decide not to travel can ask for a full refund at any ticket office.\n\nWe strongly recommend that you [4] the latest information on our Web site before leaving home. Thank you for your understanding.
+Z: 北部地區預計從星期四晚上開始下大雪。因此，星期五部分列車可能延誤或取消。\n\n持有星期五車票的旅客，可以在本週其他任何一天搭車，不需付改票手續費。上車時請向站務人員出示原本的車票。決定不出門的旅客，可以在任何售票處申請全額退費。\n\n強烈建議您出門前先到我們的網站查看最新消息。謝謝您的體諒。
+Q: vocab|result|reason|cause|rule|as a result 是「因此」
+Q: grammar|without|unless|instead|except|後面接 V-ing，「不必付費」用 without paying
+Q: sentence_insertion|Just show your original ticket to the staff when you board|Snow is not very common in the southern part of the region|New trains will be built next winter|Ticket offices will be closed all week|前面說可以改天搭車，接著說明要怎麼做
+Q: grammar|check|checks|checked|checking|recommend that 後面的動詞用原形
+= Partnership Between Two Local Firms|Press release|5
+E: Hartwell Furniture and Greenline Delivery have agreed to work together to improve service for customers in the region. Under the agreement, [1] was signed on Monday, Greenline will handle all of Hartwell's home deliveries.\n\nHartwell has grown quickly over the past three years, and its own drivers have [2] been able to keep up with orders. [3]. With Greenline's fleet of sixty trucks, most items should now arrive within two days.\n\nThe agreement will last for three years, [4] which time the two companies will decide whether to continue.
+Z: Hartwell 家具與 Greenline 貨運已同意合作，改善對本地區顧客的服務。根據星期一簽訂的協議，Hartwell 的到府配送將全部由 Greenline 負責。\n\nHartwell 過去三年成長快速，自家司機幾乎跟不上訂單量。有些顧客甚至要等三星期才收到家具。有了 Greenline 的六十輛貨車，大部分商品現在應該兩天內就能送達。\n\n協議為期三年，屆時兩家公司會決定是否繼續合作。
+Q: grammar|which|that|it|what|逗號後面補充說明 agreement，用 which；that 不能放在逗號後面這樣用
+Q: vocab|hardly|hard|near|highly|have hardly been able to 是「幾乎沒辦法」
+Q: sentence_insertion|Some customers had to wait three weeks for their furniture|Hartwell has decided to close most of its stores|The trucks were painted green last year|Greenline also sells tables and chairs|前面說司機跟不上訂單，這句說明結果；後一句說「現在」兩天內就能到，形成對比
+Q: grammar|after|until|since|while|after which time 是「在那段時間之後」

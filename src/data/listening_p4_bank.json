@@ -2676,5 +2676,426 @@
     "explanation_zh": "關鍵句：try one of our electric bikes on the path behind the store。這段的意思是「想買新車的話，歡迎到店後方的車道試騎電動腳踏車。我們在 Mill Road，星期一公休」。"
    }
   ]
+ },
+ {
+  "id": "l4_041",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_041_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Welcome aboard the Harbor Line. My name is Fiona, and I'll be your guide today.",
+    "zh": "歡迎搭乘 Harbor Line，我是今天的導覽 Fiona。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "You can follow our trip on the map card in your seat pocket.",
+    "zh": "座位口袋裡有地圖卡，可以跟著看我們的行程。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "We'll stop at each place on the list, but there is one change. The lighthouse is being painted, so we won't be able to go inside.",
+    "zh": "清單上的每個地方都會停，不過有一個變動：燈塔正在油漆，所以沒辦法進去。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Instead, we'll spend that extra time at the next stop, where you can have lunch. I recommend the fish soup.",
+    "zh": "多出來的時間會留在下一站，您可以在那裡吃午餐，我推薦魚湯。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Please be back on the boat ten minutes before we leave. The sea doesn't wait for anyone!",
+    "zh": "請在開船前十分鐘回到船上，大海是不等人的！"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely are the listeners?",
+    "options": [
+     "Boat builders",
+     "Restaurant workers",
+     "Painters",
+     "Tourists"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "導覽員在船上介紹停靠地點，聽眾是遊客。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. Where will the listeners have lunch?",
+    "options": [
+     "At the Old Fort",
+     "At Fisherman's Village",
+     "At Bird Island",
+     "At the lighthouse"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "午餐在燈塔的下一站，對照表格第 3 站是 Fisherman's Village。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why does the speaker say, \"The sea doesn't wait for anyone\"?",
+    "options": [
+     "To invite listeners to go swimming",
+     "To remind listeners to be on time",
+     "To warn listeners about bad weather",
+     "To explain why a stop was canceled"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她請大家開船前十分鐘回來，這句是在提醒要準時。"
+   }
+  ],
+  "chart": {
+   "title": "Harbor Line Stops",
+   "headers": [
+    "Stop",
+    "Place"
+   ],
+   "rows": [
+    [
+     "1",
+     "Old Fort"
+    ],
+    [
+     "2",
+     "Lighthouse"
+    ],
+    [
+     "3",
+     "Fisherman's Village"
+    ],
+    [
+     "4",
+     "Bird Island"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l4_042",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_042_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Hi, this is Greg from Tower Fitness, returning your call about our memberships.",
+    "zh": "您好，我是 Tower 健身房的 Greg，回覆您詢問會員方案的電話。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "You said you usually exercise before work and that you'd like to use the pool.",
+    "zh": "您說通常在上班前運動，而且想用游泳池。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "The morning plan is our cheapest one, but I'm afraid it doesn't include swimming. For both, you'd need the one that costs fifteen dollars more.",
+    "zh": "早晨方案最便宜，但不包含游泳。兩個都要的話，您需要貴 15 元的那個方案。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "If you sign up this week, we'll also give you one free lesson with a personal trainer.",
+    "zh": "如果這星期報名，還會送您一堂免費的個人教練課。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I'm here until six today. After that, just leave a message and I'll call you back tomorrow.",
+    "zh": "我今天到六點都在。之後請留言，我明天會回電。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the speaker calling?",
+    "options": [
+     "To report a problem with the pool",
+     "To change the time of a lesson",
+     "To ask for a late payment",
+     "To answer a question about memberships"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "returning your call about our memberships，是回覆會員方案的詢問。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. How much is the plan the speaker recommends?",
+    "options": [
+     "$40",
+     "$25",
+     "$95",
+     "$75"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "早晨方案 25 元，貴 15 元的就是 40 元的 Active 方案，也包含游泳池。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the listener receive by joining this week?",
+    "options": [
+     "A lower price for a friend",
+     "A new swimsuit",
+     "A month without payment",
+     "A free training session"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "one free lesson with a personal trainer 就是免費的訓練課。"
+   }
+  ],
+  "chart": {
+   "title": "Monthly Plans",
+   "headers": [
+    "Plan",
+    "Includes",
+    "Price"
+   ],
+   "rows": [
+    [
+     "Morning",
+     "Gym until noon",
+     "$25"
+    ],
+    [
+     "Active",
+     "Gym and pool",
+     "$40"
+    ],
+    [
+     "Family",
+     "Two adults and two children",
+     "$75"
+    ],
+    [
+     "Gold",
+     "All classes and pool",
+     "$95"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l4_043",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_043_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Good morning, everyone. Let's look at how our four stores did last quarter.",
+    "zh": "大家早安，來看看上一季四間分店的表現。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "As you can see, one store sold far more than the others. I'd like its manager to share a few ideas with us after this.",
+    "zh": "大家可以看到，有一間賣得比其他店多很多，等一下想請那間的店長跟我們分享。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "The Westside store had the lowest sales, but remember, it only opened in the middle of the quarter.",
+    "zh": "Westside 店的業績最低，不過別忘了，它是季中才開幕的。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "So I wouldn't lose any sleep over that number.",
+    "zh": "所以那個數字我一點都不擔心。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "What does worry me is the Airport store. Two years ago, it was our best one. I'd like each of you to send me one suggestion for it by Thursday.",
+    "zh": "我真正擔心的是機場店，兩年前它是我們最好的店。請每個人星期四前給我一個建議。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Look at the graphic. Which store's manager will share ideas?",
+    "options": [
+     "Airport",
+     "Downtown",
+     "Lakeside",
+     "Westside"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "賣得最多的店，對照表格是 Downtown，41 萬元。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker mean when she says, \"I wouldn't lose any sleep over that number\"?",
+    "options": [
+     "She worked on the report until late.",
+     "She thinks a figure has been typed incorrectly.",
+     "She wants the store to open earlier.",
+     "She is not worried about a result."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "Westside 季中才開幕，業績低很正常，所以她不擔心。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are the listeners asked to do by Thursday?",
+    "options": [
+     "Correct a sales report",
+     "Choose a new manager",
+     "Visit the airport",
+     "Send in an idea"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "send me one suggestion，也就是交一個建議。"
+   }
+  ],
+  "chart": {
+   "title": "Sales Last Quarter",
+   "headers": [
+    "Store",
+    "Sales"
+   ],
+   "rows": [
+    [
+     "Downtown",
+     "$410K"
+    ],
+    [
+     "Airport",
+     "$230K"
+    ],
+    [
+     "Lakeside",
+     "$260K"
+    ],
+    [
+     "Westside",
+     "$95K"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l4_044",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_044_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Hello, this is a message for the volunteers helping at Sunday's city run.",
+    "zh": "您好，這是給星期日城市路跑志工的訊息。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "The weather report says it will be very hot, so we've decided to start one hour earlier than planned.",
+    "zh": "氣象預報說會很熱，所以我們決定比原定時間提早一小時起跑。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "That means every time on your sheet moves up by an hour. If you're giving out water, please don't use the old time.",
+    "zh": "也就是說，工作表上的每個時間都提早一小時。負責發水的人，請不要照舊的時間。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "We also need three more people at the finish line. If you can stay a little longer, please text me.",
+    "zh": "終點線還需要三個人，如果可以多留一會兒，請傳簡訊給我。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "And one last thing. I know it's early, but there will be plenty of coffee!",
+    "zh": "最後一件事，我知道很早，不過會準備很多咖啡！"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why has the schedule changed?",
+    "options": [
+     "A road will be closed.",
+     "The coffee has not arrived.",
+     "The weather will be hot.",
+     "Too few runners signed up."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "the weather report says it will be very hot，因為天氣會很熱。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. When should people giving out water arrive?",
+    "options": [
+     "At 7:30",
+     "At 11:00",
+     "At 6:00",
+     "At 7:00"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "表上寫 7:00，但所有時間提早一小時，所以是 6:00。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the speaker ask some volunteers to do?",
+    "options": [
+     "Run in the race",
+     "Call him before the weekend",
+     "Stay longer to help at the finish line",
+     "Bring their own coffee"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "終點線還需要三個人，請能多留一會兒的人幫忙。"
+   }
+  ],
+  "chart": {
+   "title": "Volunteer Sheet",
+   "headers": [
+    "Job",
+    "Arrive at"
+   ],
+   "rows": [
+    [
+     "Set up tables",
+     "6:00"
+    ],
+    [
+     "Give out water",
+     "7:00"
+    ],
+    [
+     "Guide runners",
+     "7:30"
+    ],
+    [
+     "Clean up",
+     "11:00"
+    ]
+   ]
+  }
  }
 ]

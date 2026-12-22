@@ -119,6 +119,7 @@ for (const [f, textOf] of [
   ['listening_p1_bank.json', (x) => x.script.map((l) => l.text).join(' ')],
   ['listening_p2_bank.json', (x) => x.script[0].text],
   ['part5_bank.json', (x) => x.sentence],
+  ['part5_bank2.json', (x) => x.sentence],
   ['part6_03.json', (x) => x.content_en],
 ]) {
   const items = load(f)
@@ -133,7 +134,7 @@ for (const [f, textOf] of [
   for (const i of [0, 1, 2, 3]) if (qs.filter((q) => q.answer_index === i).length > qs.length * 0.45) err(f, '-', `正解過度集中在選項 ${'ABCD'[i]}`)
 }
 // 正解不能靠「選最長的」猜中；每個聽力音檔都要有切好的逐句時間
-for (const f of ['listening_p1_bank.json', 'listening_p2_bank.json', 'listening_p3_bank.json', 'listening_p4_bank.json', 'part5_bank.json']) {
+for (const f of ['listening_p1_bank.json', 'listening_p2_bank.json', 'listening_p3_bank.json', 'listening_p4_bank.json', 'part5_bank.json', 'part5_bank2.json']) {
   const qs = load(f).flatMap((x) => x.questions ?? [x])
   const longest = qs.filter((q) => q.options.every((o, i) => i === q.answer_index || o.length < q.options[q.answer_index].length)).length
   if (longest > qs.length * 0.45) err(f, '-', `正解剛好最長的佔 ${Math.round((longest / qs.length) * 100)}%，太好猜`)

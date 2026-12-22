@@ -1,0 +1,41 @@
+# 附圖表與「說話者的言外之意」
+= l4_041|GB|4|F
+S: Welcome aboard the Harbor Line. My name is Fiona, and I'll be your guide today.|歡迎搭乘 Harbor Line，我是今天的導覽 Fiona。
+S: You can follow our trip on the map card in your seat pocket.|座位口袋裡有地圖卡，可以跟著看我們的行程。
+S: We'll stop at each place on the list, but there is one change. The lighthouse is being painted, so we won't be able to go inside.|清單上的每個地方都會停，不過有一個變動：燈塔正在油漆，所以沒辦法進去。
+S: Instead, we'll spend that extra time at the next stop, where you can have lunch. I recommend the fish soup.|多出來的時間會留在下一站，您可以在那裡吃午餐，我推薦魚湯。
+S: Please be back on the boat ten minutes before we leave. The sea doesn't wait for anyone!|請在開船前十分鐘回到船上，大海是不等人的！
+T: Harbor Line Stops|Stop,Place|1,Old Fort|2,Lighthouse|3,Fisherman's Village|4,Bird Island
+Q: Who most likely are the listeners?|Tourists|Boat builders|Painters|Restaurant workers|導覽員在船上介紹停靠地點，聽眾是遊客。
+Q: Look at the graphic. Where will the listeners have lunch?|At Fisherman's Village|At Bird Island|At the Old Fort|At the lighthouse|午餐在燈塔的下一站，對照表格第 3 站是 Fisherman's Village。
+Q: Why does the speaker say, "The sea doesn't wait for anyone"?|To remind listeners to be on time|To warn listeners about bad weather|To explain why a stop was canceled|To invite listeners to go swimming|她請大家開船前十分鐘回來，這句是在提醒要準時。
+= l4_042|US|4|M
+S: Hi, this is Greg from Tower Fitness, returning your call about our memberships.|您好，我是 Tower 健身房的 Greg，回覆您詢問會員方案的電話。
+S: You said you usually exercise before work and that you'd like to use the pool.|您說通常在上班前運動，而且想用游泳池。
+S: The morning plan is our cheapest one, but I'm afraid it doesn't include swimming. For both, you'd need the one that costs fifteen dollars more.|早晨方案最便宜，但不包含游泳。兩個都要的話，您需要貴 15 元的那個方案。
+S: If you sign up this week, we'll also give you one free lesson with a personal trainer.|如果這星期報名，還會送您一堂免費的個人教練課。
+S: I'm here until six today. After that, just leave a message and I'll call you back tomorrow.|我今天到六點都在。之後請留言，我明天會回電。
+T: Monthly Plans|Plan,Includes,Price|Morning,Gym until noon,$25|Active,Gym and pool,$40|Family,Two adults and two children,$75|Gold,All classes and pool,$95
+Q: Why is the speaker calling?|To answer a question about memberships|To change the time of a lesson|To ask for a late payment|To report a problem with the pool|returning your call about our memberships，是回覆會員方案的詢問。
+Q: Look at the graphic. How much is the plan the speaker recommends?|$40|$25|$75|$95|早晨方案 25 元，貴 15 元的就是 40 元的 Active 方案，也包含游泳池。
+Q: What will the listener receive by joining this week?|A free training session|A month without payment|A new swimsuit|A lower price for a friend|one free lesson with a personal trainer 就是免費的訓練課。
+= l4_043|CA|5|F
+S: Good morning, everyone. Let's look at how our four stores did last quarter.|大家早安，來看看上一季四間分店的表現。
+S: As you can see, one store sold far more than the others. I'd like its manager to share a few ideas with us after this.|大家可以看到，有一間賣得比其他店多很多，等一下想請那間的店長跟我們分享。
+S: The Westside store had the lowest sales, but remember, it only opened in the middle of the quarter.|Westside 店的業績最低，不過別忘了，它是季中才開幕的。
+S: So I wouldn't lose any sleep over that number.|所以那個數字我一點都不擔心。
+S: What does worry me is the Airport store. Two years ago, it was our best one. I'd like each of you to send me one suggestion for it by Thursday.|我真正擔心的是機場店，兩年前它是我們最好的店。請每個人星期四前給我一個建議。
+T: Sales Last Quarter|Store,Sales|Downtown,$410K|Airport,$230K|Lakeside,$260K|Westside,$95K
+Q: Look at the graphic. Which store's manager will share ideas?|Downtown|Airport|Lakeside|Westside|賣得最多的店，對照表格是 Downtown，41 萬元。
+Q: What does the speaker mean when she says, "I wouldn't lose any sleep over that number"?|She is not worried about a result.|She worked on the report until late.|She thinks a figure has been typed incorrectly.|She wants the store to open earlier.|Westside 季中才開幕，業績低很正常，所以她不擔心。
+Q: What are the listeners asked to do by Thursday?|Send in an idea|Visit the airport|Correct a sales report|Choose a new manager|send me one suggestion，也就是交一個建議。
+= l4_044|AU|5|M
+S: Hello, this is a message for the volunteers helping at Sunday's city run.|您好，這是給星期日城市路跑志工的訊息。
+S: The weather report says it will be very hot, so we've decided to start one hour earlier than planned.|氣象預報說會很熱，所以我們決定比原定時間提早一小時起跑。
+S: That means every time on your sheet moves up by an hour. If you're giving out water, please don't use the old time.|也就是說，工作表上的每個時間都提早一小時。負責發水的人，請不要照舊的時間。
+S: We also need three more people at the finish line. If you can stay a little longer, please text me.|終點線還需要三個人，如果可以多留一會兒，請傳簡訊給我。
+S: And one last thing. I know it's early, but there will be plenty of coffee!|最後一件事，我知道很早，不過會準備很多咖啡！
+T: Volunteer Sheet|Job,Arrive at|Set up tables,6:00|Give out water,7:00|Guide runners,7:30|Clean up,11:00
+Q: Why has the schedule changed?|The weather will be hot.|A road will be closed.|Too few runners signed up.|The coffee has not arrived.|the weather report says it will be very hot，因為天氣會很熱。
+Q: Look at the graphic. When should people giving out water arrive?|At 6:00|At 7:00|At 7:30|At 11:00|表上寫 7:00，但所有時間提早一小時，所以是 6:00。
+Q: What does the speaker ask some volunteers to do?|Stay longer to help at the finish line|Bring their own coffee|Call him before the weekend|Run in the race|終點線還需要三個人，請能多留一會兒的人幫忙。

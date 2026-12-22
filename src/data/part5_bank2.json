@@ -1,0 +1,682 @@
+[
+ {
+  "id": "p5_415",
+  "sentence": "The new schedule will ____ all of the night-shift workers.",
+  "options": [
+   "effectively",
+   "affect",
+   "effect",
+   "effective"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "affect 是動詞「影響」，effect 通常是名詞，所以選 affect。句意：新的班表會影響所有夜班員工。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_416",
+  "sentence": "The price change had no ____ on our sales.",
+  "options": [
+   "effect",
+   "effective",
+   "affect",
+   "affected"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "have an effect on 是「對…有影響」，effect 是名詞，所以選 effect。句意：價格調整對我們的銷售沒有影響。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_417",
+  "sentence": "Could you ____ me your umbrella until tomorrow?",
+  "options": [
+   "owe",
+   "borrow",
+   "lend",
+   "belong"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "lend 是「借出去給別人」，borrow 是「向別人借」，所以選 lend。句意：你的傘可以借我到明天嗎？",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_418",
+  "sentence": "May I ____ your calculator for a minute?",
+  "options": [
+   "borrow",
+   "lend",
+   "owe",
+   "loan"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "borrow 是「向別人借進來」，所以選 borrow。句意：計算機可以借我用一下嗎？",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_419",
+  "sentence": "Please ____ your hand if you have a question.",
+  "options": [
+   "raise",
+   "rose",
+   "rise",
+   "arise"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "raise 後面要接受詞，rise 是自己上升，不接受詞，所以選 raise。句意：有問題請舉手。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_420",
+  "sentence": "House prices continue to ____ every year.",
+  "options": [
+   "arouse",
+   "rise",
+   "raise",
+   "raising"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "rise 不接受詞，表示「自己上升」，所以選 rise。句意：房價每年持續上漲。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_421",
+  "sentence": "Ms. Ito gave me some useful ____ about the interview.",
+  "options": [
+   "advise",
+   "advice",
+   "advised",
+   "adviser"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "advice 是名詞「建議」，advise 是動詞，所以選 advice。句意：Ito 女士給了我一些關於面試的實用建議。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_422",
+  "sentence": "We ____ you to book your hotel early.",
+  "options": [
+   "adviser",
+   "advise",
+   "advisory",
+   "advice"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "主詞 We 後面要動詞，advise 是動詞「建議」，所以選 advise。句意：我們建議您早點訂飯店。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_423",
+  "sentence": "Do not ____ your passport when you travel.",
+  "options": [
+   "loose",
+   "lost",
+   "lose",
+   "loss"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "lose 是動詞「弄丟」，loose 是形容詞「鬆的」，所以選 lose。句意：旅行時別弄丟護照。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_424",
+  "sentence": "The hotel is ____ near the airport; it takes only five minutes.",
+  "options": [
+   "quietly",
+   "quit",
+   "quiet",
+   "quite"
+  ],
+  "answer_index": 3,
+  "tested": "易混淆字",
+  "explanation_zh": "quite 是「相當」，quiet 是「安靜的」，所以選 quite。句意：飯店離機場相當近，只要五分鐘。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_425",
+  "sentence": "Each guest will receive a ____ breakfast at no extra charge.",
+  "options": [
+   "complimentary",
+   "complaining",
+   "complementary",
+   "complemented"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "complimentary 是「免費贈送的」，complementary 是「互補的」，所以選 complimentary。句意：每位客人都可享免費早餐。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_426",
+  "sentence": "The company moved its ____ department to the second floor.",
+  "options": [
+   "personal",
+   "personality",
+   "personally",
+   "personnel"
+  ],
+  "answer_index": 3,
+  "tested": "易混淆字",
+  "explanation_zh": "personnel 是「人事、全體員工」，personal 是「個人的」，所以選 personnel。句意：公司把人事部搬到二樓。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_427",
+  "sentence": "Please make sure your ____ information is up to date.",
+  "options": [
+   "person",
+   "personnel",
+   "personal",
+   "personality"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "personal information 是「個人資料」，所以選 personal。句意：請確認您的個人資料是最新的。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_428",
+  "sentence": "The two plans are similar, but the ____ costs less than the former.",
+  "options": [
+   "late",
+   "latter",
+   "later",
+   "lately"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "the former 和 the latter 是「前者、後者」，所以選 latter。句意：兩個方案很像，但後者比前者便宜。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_429",
+  "sentence": "Sales have been slow ____, so we are planning a promotion.",
+  "options": [
+   "late",
+   "latter",
+   "latest",
+   "lately"
+  ],
+  "answer_index": 3,
+  "tested": "易混淆字",
+  "explanation_zh": "lately 是「最近」，late 是「晚、遲」，所以選 lately。句意：最近銷售很慢，所以我們在規劃促銷。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_430",
+  "sentence": "The manager worked ____ on the report all week.",
+  "options": [
+   "hardly",
+   "hardness",
+   "hard",
+   "harden"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "hard 當副詞是「努力地」，hardly 是「幾乎不」，所以選 hard。句意：經理整個星期都很努力寫那份報告。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_431",
+  "sentence": "It was so noisy that I could ____ hear the speaker.",
+  "options": [
+   "harder",
+   "hardest",
+   "hardly",
+   "hard"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "hardly 是「幾乎不」，放在動詞前面，所以選 hardly。句意：太吵了，我幾乎聽不到講者說話。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_432",
+  "sentence": "We need a more ____ way to heat the building.",
+  "options": [
+   "economical",
+   "economic",
+   "economy",
+   "economically"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "economical 是「省錢的」，economic 是「經濟方面的」，所以選 economical。句意：我們需要更省錢的方式讓大樓保暖。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_433",
+  "sentence": "The first item on the list ____ the others in importance.",
+  "options": [
+   "accepts",
+   "exceeds",
+   "excepts",
+   "accesses"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "exceed 是「超過」，except 是「除了」，所以選 exceeds。句意：清單上的第一項比其他項目更重要。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_434",
+  "sentence": "All staff have ____ to the online training library.",
+  "options": [
+   "access",
+   "excess",
+   "success",
+   "assess"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "have access to 是「可以使用」，所以選 access。句意：所有員工都能使用線上訓練資料庫。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_435",
+  "sentence": "The bank will ____ the value of the building before approving the loan.",
+  "options": [
+   "assign",
+   "access",
+   "assess",
+   "assist"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "assess 是「評估」，access 是「使用、進入」，所以選 assess。句意：銀行核准貸款前會先評估大樓的價值。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_436",
+  "sentence": "Mr. Hale's ideas were praised as highly ____ and creative.",
+  "options": [
+   "imagine",
+   "imaginable",
+   "imaginative",
+   "imaginary"
+  ],
+  "answer_index": 2,
+  "tested": "易混淆字",
+  "explanation_zh": "imaginative 是「有想像力的」，imaginary 是「虛構的」，所以選 imaginative。句意：Hale 先生的點子被稱讚很有想像力又有創意。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_437",
+  "sentence": "The two events happened in three ____ years: 2021, 2022, and 2023.",
+  "options": [
+   "success",
+   "successive",
+   "successful",
+   "succeeding in"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "successive 是「連續的」，successful 是「成功的」，所以選 successive。句意：這些活動在 2021、2022、2023 連續三年舉行。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_438",
+  "sentence": "Visitors must be ____ of the noise rules after 10 p.m.",
+  "options": [
+   "considerate",
+   "consideration",
+   "considering",
+   "considerable"
+  ],
+  "answer_index": 0,
+  "tested": "易混淆字",
+  "explanation_zh": "be considerate of 是「體諒、顧及」，considerable 是「相當多的」，所以選 considerate。句意：晚上十點後，訪客必須顧及噪音規定。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_439",
+  "sentence": "The repairs will require a ____ amount of time and money.",
+  "options": [
+   "considerate",
+   "considerable",
+   "considerably",
+   "considering"
+  ],
+  "answer_index": 1,
+  "tested": "易混淆字",
+  "explanation_zh": "a considerable amount of 是「相當多的」，所以選 considerable。句意：維修會需要相當多的時間和金錢。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_440",
+  "sentence": "We need to ____ a decision before Friday.",
+  "options": [
+   "have done",
+   "do",
+   "take on",
+   "make"
+  ],
+  "answer_index": 3,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "「做決定」固定說 make a decision，所以選 make。句意：我們必須在星期五前做決定。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_441",
+  "sentence": "Our company has ____ business with them for ten years.",
+  "options": [
+   "made",
+   "done",
+   "taken",
+   "given"
+  ],
+  "answer_index": 1,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "「做生意、往來」固定說 do business with，所以選 done。句意：我們公司和他們往來十年了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_442",
+  "sentence": "Please ____ attention to the safety signs.",
+  "options": [
+   "make",
+   "give up",
+   "do",
+   "pay"
+  ],
+  "answer_index": 3,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "pay attention to 是「注意」，所以選 pay。句意：請注意安全標示。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_443",
+  "sentence": "The meeting will ____ place in Room 12.",
+  "options": [
+   "have",
+   "hold",
+   "take",
+   "make"
+  ],
+  "answer_index": 2,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "take place 是「舉行、發生」，所以選 take。句意：會議將在 12 號室舉行。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_444",
+  "sentence": "Ms. Grant will ____ a speech at the opening event.",
+  "options": [
+   "say",
+   "tell",
+   "give",
+   "talk"
+  ],
+  "answer_index": 2,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "「演講」固定說 give a speech，所以選 give。句意：Grant 女士會在開幕活動上致詞。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_445",
+  "sentence": "Let's ____ a short break before the next speaker.",
+  "options": [
+   "take",
+   "pay",
+   "make",
+   "do"
+  ],
+  "answer_index": 0,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "「休息」固定說 take a break，所以選 take。句意：下一位講者上台前，我們休息一下吧。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_446",
+  "sentence": "The factory must ____ the new safety standards by June.",
+  "options": [
+   "catch",
+   "meet",
+   "arrive",
+   "reach out"
+  ],
+  "answer_index": 1,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "meet the standards 是「符合標準」，所以選 meet。句意：工廠必須在六月前符合新的安全標準。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_447",
+  "sentence": "Our team worked all weekend to ____ the deadline.",
+  "options": [
+   "meet",
+   "arrive",
+   "touch",
+   "join"
+  ],
+  "answer_index": 0,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "meet the deadline 是「趕上期限」，所以選 meet。句意：我們團隊整個週末都在趕期限。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_448",
+  "sentence": "The two companies have ____ an agreement on shipping costs.",
+  "options": [
+   "arrived",
+   "gotten to",
+   "met with",
+   "reached"
+  ],
+  "answer_index": 3,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "reach an agreement 是「達成協議」，所以選 reached。句意：兩家公司對運費達成協議。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_449",
+  "sentence": "The city council will ____ a survey of local shop owners.",
+  "options": [
+   "behave",
+   "conduct",
+   "perform on",
+   "act"
+  ],
+  "answer_index": 1,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "conduct a survey 是「進行調查」，所以選 conduct。句意：市議會將對當地店家進行調查。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_450",
+  "sentence": "Customers can ____ a complaint by phone or online.",
+  "options": [
+   "fall",
+   "fill",
+   "fulfill",
+   "file"
+  ],
+  "answer_index": 3,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "file a complaint 是「提出客訴」，fill 是「填寫、裝滿」，所以選 file。句意：顧客可以用電話或上網提出客訴。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_451",
+  "sentence": "The airline will ____ responsibility for the lost bags.",
+  "options": [
+   "assume",
+   "presume",
+   "resume",
+   "consume"
+  ],
+  "answer_index": 0,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "assume responsibility 是「承擔責任」，所以選 assume。句意：航空公司會為遺失的行李承擔責任。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_452",
+  "sentence": "Please ____ caution when you open the oven.",
+  "options": [
+   "educate",
+   "exercise",
+   "train",
+   "operate"
+  ],
+  "answer_index": 1,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "exercise caution 是「小心謹慎」，所以選 exercise。句意：打開烤箱時請小心。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_453",
+  "sentence": "The charity hopes to ____ funds for a new children's library.",
+  "options": [
+   "grow up",
+   "rise",
+   "raise",
+   "lift"
+  ],
+  "answer_index": 2,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "raise funds 是「募款」，rise 不能接受詞，所以選 raise。句意：這個慈善團體希望為新的兒童圖書館募款。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_454",
+  "sentence": "The new law will ____ effect at the beginning of next year.",
+  "options": [
+   "take",
+   "do",
+   "bring",
+   "make"
+  ],
+  "answer_index": 0,
+  "tested": "固定搭配：動詞與名詞",
+  "explanation_zh": "take effect 是「開始生效」，所以選 take。句意：新法明年年初開始生效。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ }
+]

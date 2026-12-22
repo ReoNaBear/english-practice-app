@@ -1,16 +1,18 @@
 import { useEffect, useRef, useState } from 'react'
 import {
   CAT_ITEMS,
+  CAT_POSES,
   availableCoins,
   buyCatItem,
   catDialogue,
+  catPoseFor,
   catStageOf,
   getCompanion,
   petCat,
   renameCat,
   toggleEquipCatItem,
 } from '../lib/companion'
-import CatArt, { CAT_POSES, CatItemIcon } from './CatArt'
+import CatArt, { CatItemIcon } from './CatArt'
 import { useProgress } from '../store/ProgressContext'
 import { CAT_STAGES } from '../lib/companion'
 import { todayStr } from '../lib/storage'
@@ -22,7 +24,7 @@ export default function DashCat() {
   const [editingName, setEditingName] = useState(false)
   const [draftName, setDraftName] = useState('')
   const [previewScore, setPreviewScore] = useState<number | null>(null)
-  const [pose, setPose] = useState(0)
+  const [pose, setPose] = useState(() => CAT_POSES.indexOf(catPoseFor(progress.heatmap[todayStr()] ?? 0, new Date().getHours())))
   const petTimer = useRef<number | undefined>(undefined)
 
   useEffect(() => () => window.clearTimeout(petTimer.current), [])

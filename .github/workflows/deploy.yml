@@ -28,6 +28,7 @@ jobs:
       - run: node scripts/check-tw-terms.mjs
       - run: npx vitest run
       - run: npm run build
+      - run: npm run e2e
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

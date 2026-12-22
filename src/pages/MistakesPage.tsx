@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { allPart5, getLoadedVocab, loadVocabFor, questionBank } from '../lib/data'
 import { MISTAKE_GROUPS, MISTAKE_LABEL, listMistakes, type Mistake, type MistakeGroup } from '../lib/weakness'
+import { WHY_ADVICE, WHY_KEYS, WHY_LABEL } from '../lib/why'
 import { useProgress } from '../store/ProgressContext'
 
 function titleOf({ item }: Mistake): string {
@@ -34,6 +35,7 @@ export default function MistakesPage() {
 
   const all = useMemo(() => listMistakes(progress, vocab, allPart5, questionBank()), [progress, vocab])
   const shown = all.filter((m) => group === 'all' || m.group === group)
+  const reasons = WHY_KEYS.map((w) => ({ w, n: all.filter((m) => m.why === w).length })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n)
   if (!ready) return <p className="p-6 text-muted">整理錯題中…</p>
 
   return (
@@ -46,6 +48,20 @@ export default function MistakesPage() {
         <p className="rounded-xl bg-good-soft p-4 text-strong">目前沒有錯題，繼續保持！</p>
       ) : (
         <>
+          {reasons.length > 0 && (
+            <div className="space-y-3 rounded-xl bg-accent-soft p-4">
+              <h2 className="text-strong">為什麼錯</h2>
+              {reasons.map(({ w, n }, i) => (
+                <div key={w} className="space-y-1">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="text-strong">{WHY_LABEL[w]}：{n} 題</span>
+                    <Link to={`/drill?kind=mistakes&key=why-${w}`} className="inline-flex min-h-11 items-center text-accent underline">重做這些</Link>
+                  </div>
+                  {i === 0 && <p>{WHY_ADVICE[w].text}<Link to={WHY_ADVICE[w].to} className="ml-1 text-accent underline">{WHY_ADVICE[w].label}</Link></p>}
+                </div>
+              ))}
+            </div>
+          )}
           <div className="flex flex-wrap gap-2">
             {(['all', ...MISTAKE_GROUPS] as const).map((g) => {
               const n = g === 'all' ? all.length : all.filter((m) => m.group === g).length

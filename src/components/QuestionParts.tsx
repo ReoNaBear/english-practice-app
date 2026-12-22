@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { pauseOthers } from '../lib/audio'
 import type { MockQuestion } from '../lib/exam'
 import ReportButton from './ReportButton'
+import WhyWrong from './WhyWrong'
 import SentenceListen from './SentenceListen'
 import WordLookup, { Words } from './WordLookup'
 
@@ -117,6 +118,7 @@ export function PracticeQuestionCard({ q, picked, onPick, onNext, isLast }: {
           <p className={`rounded-xl px-4 py-3 text-strong ${picked === q.answerIndex ? 'bg-good-soft' : 'bg-warn-soft'}`}>
             {picked === q.answerIndex ? '答對了！' : `正確答案是 (${LETTERS[q.answerIndex]})，看一下解析。`}
           </p>
+          {picked !== q.answerIndex && <WhyWrong id={q.id} audio={!!q.audio} />}
           <QuestionExplain q={q} />
           <div className="flex justify-end">
             <button type="button" onClick={onNext} className="min-h-12 rounded-xl bg-accent px-6 text-bg">{isLast ? '看本組摘要' : '下一題'}</button>

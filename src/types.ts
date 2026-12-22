@@ -136,7 +136,7 @@ export interface SpeechSettings { accent: 'en-US' | 'en-GB'; rate: 1 | 0.75 }
 
 /** SRS 單字狀態 (簡化 SM-2) */
 export interface SrsState {
-  ease: number // 預設 2.5
+  ease: number // 1.3(很難)~3.46(很簡單),由 FSRS 的難度換算
   interval: number // 天
   reps: number
   due: number // epoch ms
@@ -144,6 +144,8 @@ export interface SrsState {
   seen: number
   /** 最近一次作答時間(epoch ms);舊存檔沒有此欄位 */
   lastSeen?: number
+  /** 記憶穩定度(天):隔這麼多天後還有九成機率記得;沒有時用 interval 代替 */
+  stab?: number
 }
 
 export const SAVE_VERSION = 1
@@ -175,6 +177,8 @@ export interface LabExam {
   source: 'app' | 'official'
   listening?: number
   reading?: number
+  /** 正式成績:填寫當時的實力分,用來校正預估分數 */
+  base?: number
 }
 
 /** 長期學習實驗的紀錄 */
@@ -190,6 +194,9 @@ export interface LabState {
 }
 
 export type ReportReason = 'audio' | 'answer' | 'text' | 'other'
+/** 答錯的原因 */
+export type WrongWhy = 'vocab' | 'grammar' | 'listen' | 'careless'
+export type FontSize = 'm' | 'l' | 'xl'
 /** 使用者覺得有問題的題目 */
 export interface QuestionReport { at: string; title: string; why: ReportReason[]; note?: string }
 
@@ -221,7 +228,7 @@ export interface UserProgress {
   typeStats: Record<string, { right: number; total: number }>
   /** item id(vocab/read q/p5)→ 累計答錯次數,用於弱點特訓 */
   wrongItems: Record<string, number>
-  settings: { theme: 'light' | 'dark' | 'system'; lockedDomain: Domain | null; speech: SpeechSettings }
+  settings: { theme: 'light' | 'dark' | 'system'; lockedDomain: Domain | null; speech: SpeechSettings; fontSize?: FontSize }
   milestonesShown: number[] // 已顯示過的百字里程碑
   /** 選填:最近一次段考;沒有代表還沒考過 */
   exam?: ExamRecord
@@ -231,4 +238,6 @@ export interface UserProgress {
   lab?: LabState
   /** 選填:標記「這題怪怪的」的題目,題目 id → 內容 */
   reports?: Record<string, QuestionReport>
+  /** 選填:錯題的原因,題目 id → 原因;題目補起來後一起移除 */
+  wrongWhy?: Record<string, WrongWhy>
 }

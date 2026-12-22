@@ -1,6 +1,7 @@
 import { compressToEncodedURIComponent, decompressFromEncodedURIComponent } from 'lz-string'
 import { DOMAINS, SAVE_VERSION, type Domain, type SrsState, type UserProgress } from '../types'
 import { REPORT_REASONS } from './report'
+import { WHY_LABEL } from './why'
 import { defaultProgress, todayStr } from './storage'
 
 export type ParseResult = { ok: true; progress: UserProgress } | { ok: false; error: string }
@@ -44,6 +45,7 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
   settings: (v) =>
     isObj(v) &&
     (v.theme === 'light' || v.theme === 'dark' || v.theme === 'system') &&
+    (v.fontSize === undefined || v.fontSize === 'm' || v.fontSize === 'l' || v.fontSize === 'xl') &&
     (v.lockedDomain === null || (isStr(v.lockedDomain) && DOMAINS.includes(v.lockedDomain as Domain))),
   milestonesShown: isNumArr,
   typeStats: (v) => isObj(v) && Object.values(v).every((x) => isObj(x) && isNum(x.right) && isNum(x.total)),
@@ -62,6 +64,7 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
     isObj(v) &&
     Object.values(v).every((x) => isObj(x) && isStr(x.at) && isStr(x.title) && Array.isArray(x.why) &&
       x.why.every((w) => isStr(w) && Object.hasOwn(REPORT_REASONS, w)) && (x.note === undefined || isStr(x.note))),
+  wrongWhy: (v) => isObj(v) && Object.values(v).every((w) => isStr(w) && Object.hasOwn(WHY_LABEL, w)),
   companion: (v) =>
     isObj(v) &&
     isStr(v.name) &&
@@ -334,6 +337,7 @@ export function parseSave(raw: unknown): ParseResult {
   out.settings = {
     theme: settings.theme,
     lockedDomain: settings.lockedDomain ?? null,
+    ...(settings.fontSize ? { fontSize: settings.fontSize } : {}),
     speech: {
       accent: sp?.accent === 'en-GB' ? 'en-GB' : 'en-US',
       rate: sp?.rate === 0.75 ? 0.75 : 1,

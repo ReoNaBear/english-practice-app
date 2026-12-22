@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
@@ -8,6 +8,9 @@ import type { Part5Question } from '../types'
 import { ROUND_SIZE, pickPart5, pushRecent, readRecent } from '../components/Part5Pick'
 import Part5Quiz, { type Answered } from '../components/Part5Quiz'
 import Part5Summary from '../components/Part5Summary'
+
+/** 正式考試 Part 5 建議的速度:30 題約 10 分鐘 */
+const TIMED_SEC = 20
 
 type Phase = 'intro' | 'play' | 'done'
 
@@ -21,6 +24,9 @@ export default function Part5Page({ daily }: { daily?: { slot?: string; nextLabe
   const [results, setResults] = useKept<Answered[]>(slot, 'results', [])
   const [index, setIndex] = useKept(slot, 'index', 0)
   const [combo, setCombo] = useKept(slot, 'combo', 0)
+  const [timed, setTimed] = useKept(slot, 'timed', false)
+  const shownAt = useRef(0)
+  useEffect(() => { shownAt.current = Date.now() }, [index, phase])
 
   useDropWhenDone(slot, !daily && phase === 'done')
 
@@ -44,7 +50,7 @@ export default function Part5Page({ daily }: { daily?: { slot?: string; nextLabe
     if (!question || answered) return
     const correct = i === question.answer_index
     const nextCombo = correct ? combo + 1 : 0
-    const ans: Answered = { q: question, chosen: i, correct, xp: answerXp({ correct, combo: nextCombo }) }
+    const ans: Answered = { q: question, chosen: i, correct, xp: answerXp({ correct, combo: nextCombo }), sec: Math.round((Date.now() - shownAt.current) / 1000) }
     update((p) => {
       const r = recordAnswer(p, {
         correct, domains: question.domains, combo: nextCombo,
@@ -101,6 +107,10 @@ export default function Part5Page({ daily }: { daily?: { slot?: string; nextLabe
             每題都有解析,會告訴你空格要填哪種詞性或時態。
             題目難度會跟著你的等級走。
           </p>
+          <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border border-line bg-bg px-4 py-2">
+            <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} className="h-4 w-4 shrink-0" />
+            <span className="text-strong">限時模式：{TIMED_SEC} 秒內選好，練習考試的速度</span>
+          </label>
           <p className="text-sm text-muted">作答時可用鍵盤 1-4 或 A-D 選擇,Enter 進下一題。</p>
           <p className="text-sm">
             <Link to="/grammar" className="text-strong underline">
@@ -128,6 +138,7 @@ export default function Part5Page({ daily }: { daily?: { slot?: string; nextLabe
       <Part5Summary
         results={results}
         total={questions.length}
+        limit={timed ? TIMED_SEC : undefined}
         onAgain={start}
         next={daily ? { label: daily.nextLabel, onClick: daily.onDone } : undefined}
       />
@@ -151,6 +162,7 @@ export default function Part5Page({ daily }: { daily?: { slot?: string; nextLabe
       onPick={pick}
       onNext={next}
       isLast={index + 1 >= questions.length}
+      limit={timed ? TIMED_SEC : undefined}
     />
     </div>
   )

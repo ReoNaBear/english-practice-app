@@ -3108,5 +3108,467 @@
     "explanation_zh": "關鍵句：I'll call them。這段的意思是「那我打電話請他們開一張更正過的請款單」。"
    }
   ]
+ },
+ {
+  "id": "l3_041",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_041_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hi, I'd like to send this box to Osaka. It needs to be there by Friday.",
+    "zh": "嗨，我想把這個箱子寄到大阪，星期五前要到。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Let me see. Today is Tuesday, so you have a few choices. Here's our price list.",
+    "zh": "我看看。今天是星期二，所以有幾種選擇。這是我們的價目表。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Economy is the cheapest, but it takes a week. That won't work.",
+    "zh": "經濟件最便宜，可是要一個星期，這樣不行。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Right. The two-day service would get it there on Thursday, but the three-day one is cheaper and still arrives in time.",
+    "zh": "對。兩天件星期四會到，不過三天件比較便宜，也來得及。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Then I'll take that one. Do I have to fill out a customs form?",
+    "zh": "那我選那個。我要填海關表格嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Yes, but don't worry. It's only one page, and I can help you with it.",
+    "zh": "要，不過別擔心，只有一頁，我可以幫您。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where most likely are the speakers?",
+    "options": [
+     "At a furniture store",
+     "At a travel agency",
+     "At a shipping office",
+     "At an airport gate"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "女士要寄箱子到大阪，男士介紹寄件服務和價格，場景是寄件公司。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. How much will the woman pay?",
+    "options": [
+     "$62",
+     "$19",
+     "$48",
+     "$35"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "她選三天會到的那種，對照表格是 Standard，35 元。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man offer to do?",
+    "options": [
+     "Give a discount",
+     "Help with some paperwork",
+     "Carry a heavy box to a car",
+     "Call a customs officer"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "I can help you with it，it 指的是海關表格，也就是幫忙填文件。"
+   }
+  ],
+  "chart": {
+   "title": "Shipping to Japan",
+   "headers": [
+    "Service",
+    "Delivery time",
+    "Price"
+   ],
+   "rows": [
+    [
+     "Express",
+     "1 day",
+     "$62"
+    ],
+    [
+     "Priority",
+     "2 days",
+     "$48"
+    ],
+    [
+     "Standard",
+     "3 days",
+     "$35"
+    ],
+    [
+     "Economy",
+     "7 days",
+     "$19"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l3_042",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_042_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Emma, have you chosen a room for the training session on the ninth?",
+    "zh": "Emma，九號的教育訓練你選好會議室了嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Not yet. Thirty-five people have signed up so far, so the Pine Room is too small.",
+    "zh": "還沒。目前有三十五人報名，所以 Pine 會議室太小了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "What about the one that holds forty?",
+    "zh": "那容納四十人的那間呢？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "I thought about that, but more people may join this week. And we need a projector.",
+    "zh": "我有考慮，可是這週可能還會有人加入，而且我們需要投影機。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Well, the biggest room has one, but it's booked until noon that day.",
+    "zh": "嗯，最大的那間有投影機，不過那天中午前都有人訂了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "That's fine. We can start at one o'clock. Could you reserve it for me?",
+    "zh": "沒關係，我們可以一點開始。可以幫我預約嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Consider it done.",
+    "zh": "包在我身上。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers preparing for?",
+    "options": [
+     "A job interview",
+     "A client's visit",
+     "A training session",
+     "A company party"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "男士一開始就問 training session 的場地。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. Which room will the speakers most likely use?",
+    "options": [
+     "Birch",
+     "Cedar",
+     "Oak",
+     "Pine"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他們決定用最大的那間，對照表格是 60 人的 Cedar，也有投影機。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man mean when he says, \"Consider it done\"?",
+    "options": [
+     "He will make the reservation right away.",
+     "He has already finished his training.",
+     "He thinks that the room is too expensive.",
+     "He wants the woman to decide."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "女士請他幫忙預約，Consider it done 是「包在我身上」，表示他會馬上處理。"
+   }
+  ],
+  "chart": {
+   "title": "Meeting Rooms",
+   "headers": [
+    "Room",
+    "Seats",
+    "Projector"
+   ],
+   "rows": [
+    [
+     "Pine",
+     "20",
+     "Yes"
+    ],
+    [
+     "Oak",
+     "40",
+     "No"
+    ],
+    [
+     "Cedar",
+     "60",
+     "Yes"
+    ],
+    [
+     "Birch",
+     "30",
+     "Yes"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l3_043",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_043_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Marco, did you see the latest customer survey? I just put the results on this chart.",
+    "zh": "Marco，你看了最新的顧客調查嗎？我剛把結果做成這張表。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Yes. I'm glad people like our food, but look at the lowest score.",
+    "zh": "看了。很高興大家喜歡我們的餐點，可是你看最低的那項。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I know. And that's after we hired two more waiters in March.",
+    "zh": "我知道，而且這還是三月多請兩位服務生之後的結果。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Maybe the kitchen is the real problem. On Saturday, some tables waited forty minutes for their meals.",
+    "zh": "也許問題出在廚房。星期六有幾桌等餐等了四十分鐘。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "You could be right. Why don't we make the weekend menu shorter?",
+    "zh": "你說得可能對。我們把週末菜單縮短怎麼樣？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "It's worth a try. I'll talk to the chef tonight.",
+    "zh": "值得一試，我今晚跟主廚談談。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where do the speakers most likely work?",
+    "options": [
+     "At a supermarket",
+     "At a restaurant",
+     "At a cooking school",
+     "At a hotel front desk"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "提到 waiters、kitchen、chef 和 menu，是在餐廳工作。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. Which area are the speakers worried about?",
+    "options": [
+     "Food",
+     "Atmosphere",
+     "Price",
+     "Speed of service"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他們討論分數最低的項目，對照表格是 2.9 分的 Speed of service，後面也說客人等很久。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman suggest?",
+    "options": [
+     "Offering fewer dishes on weekends",
+     "Hiring another two waiters",
+     "Closing the restaurant earlier",
+     "Asking customers to answer more questions"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "make the weekend menu shorter 就是週末少一點菜色。"
+   }
+  ],
+  "chart": {
+   "title": "Customer Survey (out of 5)",
+   "headers": [
+    "Area",
+    "Score"
+   ],
+   "rows": [
+    [
+     "Food",
+     "4.7"
+    ],
+    [
+     "Atmosphere",
+     "4.3"
+    ],
+    [
+     "Price",
+     "4.0"
+    ],
+    [
+     "Speed of service",
+     "2.9"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l3_044",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_044_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Hi, Priya. I'm looking at the program for Thursday. When are you giving your talk?",
+    "zh": "嗨，Priya，我在看星期四的議程。你什麼時候演講？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I was supposed to go first, but my train doesn't get in until ten fifteen.",
+    "zh": "本來是第一個，可是我的火車十點十五分才到。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "So you'll need to trade with someone.",
+    "zh": "那你得跟人換一下。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I already did. Mr. Lund has kindly agreed to take my place, and I'll speak at his time.",
+    "zh": "已經換好了。Lund 先生很好心，答應換到我的時段，我用他的時間。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "That's right before lunch. People will be getting hungry!",
+    "zh": "那剛好是午餐前，大家會開始餓了！"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Then I'd better keep it short. By the way, could you check whether the printed programs can still be changed?",
+    "zh": "那我最好講短一點。對了，你可以確認印好的議程還能不能改嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "They went to the printer this morning. I'll put up a sign at the door instead.",
+    "zh": "今天早上已經送印了，我改在門口貼告示。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why did the woman change her speaking time?",
+    "options": [
+     "She wants to speak after lunch.",
+     "Another speaker is sick.",
+     "Her train arrives too late.",
+     "She has not finished her slides."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "她的火車十點十五分才到，趕不上九點半的場次。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. When will the woman speak?",
+    "options": [
+     "At 1:30",
+     "At 10:30",
+     "At 9:30",
+     "At 11:15"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "她和 Mr. Lund 交換，對照表格 Peter Lund 的時間是 11:15。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man imply about the printed programs?",
+    "options": [
+     "They contain several spelling mistakes.",
+     "It is too late to correct them.",
+     "They will be given out at lunch.",
+     "They are too expensive to print."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "早上已經送印，所以他改成在門口貼告示，暗示來不及改了。"
+   }
+  ],
+  "chart": {
+   "title": "Thursday Program",
+   "headers": [
+    "Time",
+    "Speaker"
+   ],
+   "rows": [
+    [
+     "9:30",
+     "Priya Nair"
+    ],
+    [
+     "10:30",
+     "Olga Petrov"
+    ],
+    [
+     "11:15",
+     "Peter Lund"
+    ],
+    [
+     "1:30",
+     "Sam Ortiz"
+    ]
+   ]
+  }
  }
 ]

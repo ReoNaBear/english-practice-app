@@ -4,6 +4,7 @@ import { useProgress } from '../store/ProgressContext'
 import { answerXp, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
 import type { QuestionType, Reading } from '../types'
 import PaceTimer from './PaceTimer'
+import WhyWrong from './WhyWrong'
 import ReportButton from './ReportButton'
 import ReadingPassages from './ReadingPassages'
 
@@ -214,6 +215,12 @@ export default function ReadingSession({ reading: fresh, slot, onExit, onRetry, 
           <p className="text-base leading-7 text-fg">
             {correctCount === total ? '全部答對,好厲害!' : '答錯的題目再看一次解析,下次就會更穩。'}
           </p>
+          {total > 0 && (
+            <p className="rounded-xl bg-surface2 p-4 text-base leading-7">
+              平均每題 {Math.round(elapsed / total)} 秒（含讀文章）。正式考試的閱讀大約要 60 秒一題，
+              {elapsed / total <= 60 ? '這個速度來得及寫完。' : '先求看懂，之後再慢慢加快。'}
+            </p>
+          )}
           <div className="flex flex-wrap gap-2">
             <button onClick={onExit} className="min-h-11 rounded-xl bg-accent-soft px-5 text-strong">
               {exitLabel}
@@ -300,7 +307,8 @@ export default function ReadingSession({ reading: fresh, slot, onExit, onRetry, 
                   </div>
                 </div>
               )}
-              <ReportButton key={q.q_id} id={`${reading.id}_${q.q_id}`} title={`${reading.title}：${q.question_en}`} />
+              {!lastCorrect && <WhyWrong id={`${reading.id}:${q.q_id}`} />}
+              <ReportButton key={q.q_id} id={`${reading.id}:${q.q_id}`} title={`${reading.title}：${q.question_en}`} />
               {qIdx + 1 < total ? (
                 <button onClick={nextQuestion} className="min-h-11 rounded-xl bg-accent-soft px-5 text-strong">
                   下一題

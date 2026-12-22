@@ -7,6 +7,7 @@ import { useProgress } from '../store/ProgressContext'
 import { LISTENING_ROUND, isBeginner, loadHeard, orderListening, pickDailyListening, pushHeard } from '../lib/daily'
 import { pauseOthers } from '../lib/audio'
 import ReportButton from '../components/ReportButton'
+import WhyWrong from '../components/WhyWrong'
 import SentenceListen from '../components/SentenceListen'
 import type { ListeningPart, ListeningSet } from '../types'
 
@@ -340,6 +341,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                         換句話說：{q.paraphrase_note}
                       </p>
                     )}
+                    {!ok && <WhyWrong id={`${currentSet.id}_${q.q_id}`} audio />}
                     <ReportButton key={`${currentSet.id}_${q.q_id}`} id={`${currentSet.id}_${q.q_id}`} title={q.question_en} audio />
                   </div>
                 )}
@@ -409,6 +411,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                 換句話說：{currentQ.paraphrase_note}
               </p>
             )}
+            {!isCorrect && <WhyWrong id={`${currentSet.id}_${currentQ.q_id}`} audio />}
             <ReportButton key={textKey} id={`${currentSet.id}_${currentQ.q_id}`} title={currentSet.image_alt ?? currentSet.script[0].text} audio />
 
             <div className="flex flex-wrap gap-3">

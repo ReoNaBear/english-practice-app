@@ -8,14 +8,15 @@ import { PracticeQuestionCard } from '../components/QuestionParts'
 import { allPart5, allVocab, getLoadedVocab, loadVocabFor, questionBank } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, recordQuestion, wrongMessage } from '../lib/gamify'
 import { MISTAKE_GROUPS, MISTAKE_LABEL, buildDrill, listMistakes, typeLabel, type MistakeGroup, type DrillItem, type WeakItem } from '../lib/weakness'
-import { DOMAINS, type Domain, type UserProgress } from '../types'
+import { DOMAINS, type Domain, type UserProgress, type WrongWhy } from '../types'
+import { WHY_KEYS, WHY_LABEL } from '../lib/why'
 import Part5Quiz, { type Answered } from '../components/Part5Quiz'
 import VocabCard, { type VocabTab } from '../components/VocabCard'
 import { DOMAIN_LABEL } from '../components/DashShared'
 
 /** 由 URL 查詢參數還原弱點;格式不符時回傳 null */
 /** 錯題本的特訓:kind=mistakes,key 是 all 或某一類 */
-const MISTAKE_KEYS = ['all', ...MISTAKE_GROUPS]
+const MISTAKE_KEYS = ['all', ...MISTAKE_GROUPS, ...WHY_KEYS.map((w) => `why-${w}`)]
 type DrillTarget = WeakItem | { kind: 'mistakes'; key: string; label: string }
 
 function parseWeak(kind: string | null, key: string | null): DrillTarget | null {
@@ -24,7 +25,7 @@ function parseWeak(kind: string | null, key: string | null): DrillTarget | null 
     return { kind, key, label: DOMAIN_LABEL[key as Domain], errorRate: 0, total: 0 }
   }
   if (kind === 'mistakes' && MISTAKE_KEYS.includes(key)) {
-    return { kind, key, label: key === 'all' ? '錯題重做' : `${MISTAKE_LABEL[key as MistakeGroup]}錯題重做` }
+    return { kind, key, label: key === 'all' ? '錯題重做' : key.startsWith('why-') ? `「${WHY_LABEL[key.slice(4) as WrongWhy]}」的錯題` : `${MISTAKE_LABEL[key as MistakeGroup]}錯題重做` }
   }
   if (kind === 'type') return { kind, key, label: typeLabel(key), errorRate: 0, total: 0 }
   return null
@@ -59,7 +60,7 @@ interface Result { correct: boolean }
 function buildItems(weak: DrillTarget, progress: UserProgress): DrillItem[] {
   if (weak.kind !== 'mistakes') return buildDrill(weak, { allVocab, allPart5, allQuestions: questionBank(), progress, count: 10 })
   return listMistakes(progress, getLoadedVocab(), allPart5, questionBank())
-    .filter((m) => weak.key === 'all' || m.group === weak.key)
+    .filter((m) => weak.key === 'all' || m.group === weak.key || `why-${m.why}` === weak.key)
     .slice(0, 10)
     .map((m) => m.item)
 }

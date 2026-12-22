@@ -56,13 +56,15 @@
 }
 
 html { background: var(--bg); }
+html[data-font="l"] { font-size: 112.5%; }
+html[data-font="xl"] { font-size: 125%; }
 body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-sans);
   line-height: 1.7;
-  font-size: 16px;
+  font-size: 1rem;
   transition: background-color .25s ease, color .25s ease;
 }
 button { font: inherit; cursor: pointer; }

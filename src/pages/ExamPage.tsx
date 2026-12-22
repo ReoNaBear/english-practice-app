@@ -31,7 +31,19 @@ export default function ExamPage() {
   const [loading, setLoading] = useState(false)
   const wait = daysUntilExam(progress, todayStr())
 
-  useEffect(() => { void loadMock<MockState>().then(setSaved) }, [])
+  // 模考考到一半離開,回來直接接著考(計時從這一刻繼續)
+  useEffect(() => {
+    let cancelled = false
+    void loadMock<MockState>().then((m) => {
+      if (cancelled) return
+      setSaved(m)
+      if (!m || items) return
+      setKind(m.mode)
+      setMock(m)
+    })
+    return () => { cancelled = true }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   const startQuick = async () => {
     setLoading(true)

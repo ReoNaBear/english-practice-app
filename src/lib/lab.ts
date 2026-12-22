@@ -233,7 +233,7 @@ export function insights(lab: LabState, today: string = todayStr()): string[] {
     out.push(
       Math.abs(gap) <= 50
         ? `正式成績 ${official.score} 分，和當時 app 的預估只差 ${Math.abs(gap)} 分，預估算準。`
-        : `正式成績 ${official.score} 分，當時 app 預估 ${lab.days[near].est} 分，${gap > 0 ? '估得太高' : '估得太低'}，看預估分數時記得打個折扣。`,
+        : `正式成績 ${official.score} 分，當時 app 預估 ${lab.days[near].est} 分，${gap > 0 ? '估得太高' : '估得太低'}，${official.base !== undefined ? '之後的預估已經照正式成績校正。' : '看預估分數時記得打個折扣。'}`,
     )
   }
   return out

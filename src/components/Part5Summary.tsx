@@ -7,12 +7,14 @@ interface SummaryProps {
   results: Answered[]
   total: number
   onAgain: () => void
+  /** 限時模式的每題秒數 */
+  limit?: number
   /** 每日任務模式:改顯示「繼續」按鈕 */
   next?: { label: string; onClick: () => void }
 }
 
 /** 回合結束摘要:答對數、XP、各考點答對情況,答錯題可再看解析 */
-export default function Part5Summary({ results, total, onAgain, next }: SummaryProps) {
+export default function Part5Summary({ results, total, onAgain, next, limit }: SummaryProps) {
   const correct = results.filter((r) => r.correct).length
   const xp = results.reduce((s, r) => s + r.xp, 0)
   const accuracy = results.length ? Math.round((correct / results.length) * 100) : 0
@@ -23,6 +25,7 @@ export default function Part5Summary({ results, total, onAgain, next }: SummaryP
     byTag.set(r.q.tested, { right: cur.right + (r.correct ? 1 : 0), total: cur.total + 1 })
   }
   const wrong = results.filter((r) => !r.correct)
+  const secs = results.flatMap((r) => (r.sec === undefined ? [] : [r.sec]))
 
   return (
     <section className="space-y-6">
@@ -33,6 +36,13 @@ export default function Part5Summary({ results, total, onAgain, next }: SummaryP
         <Stat label="XP" value={`+${xp}`} />
         <Stat label="準確率" value={`${accuracy}%`} />
       </div>
+
+      {limit !== undefined && secs.length > 0 && (
+        <p className="rounded-xl bg-accent-soft p-4 text-strong">
+          平均每題 {Math.round(secs.reduce((a, b) => a + b, 0) / secs.length)} 秒，
+          {secs.every((s) => s <= limit) ? `全部都在 ${limit} 秒內，速度很好。` : `有 ${secs.filter((s) => s > limit).length} 題超過 ${limit} 秒。考試時遇到這種題，先選一個再往下。`}
+        </p>
+      )}
 
       <div className="rounded-xl border border-line bg-surface p-5 space-y-3">
         <h3 className="font-semibold text-strong">各考點</h3>

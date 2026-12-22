@@ -75,7 +75,7 @@ export function abilityScore(
 
 /** 雙科估分（Listening 0~495 + Reading 0~495），加總對齊 estScore */
 export function estimateSectionScores(
-  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam'>,
+  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam' | 'lab'>,
   vocabTotal?: number,
 ): { listening: number; reading: number; total: number } {
   const total = computeEstScore(p, vocabTotal)
@@ -92,12 +92,22 @@ export function scoreCap(p: Pick<UserProgress, 'exam'>): number {
   return p.exam?.cap ?? DEFAULT_CAP
 }
 
+/** 填寫過正式成績後,用「正式成績 − 當時的實力分」校正之後的預估;沒有就是 0 */
+function officialAnchor(p: Pick<UserProgress, 'lab'>): { score: number; offset: number } | null {
+  const e = p.lab?.exams.filter((x) => x.source === 'official' && x.base !== undefined).at(-1)
+  return e ? { score: e.score, offset: e.score - (e.base ?? 0) } : null
+}
+
 /** 目前預估分數 = min(實力分, 段考上限),四捨五入到 5 的倍數 */
 export function computeEstScore(
-  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam'>,
+  p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats' | 'exam' | 'lab'>,
   vocabTotal?: number,
 ): number {
-  return round5(Math.min(abilityScore(p, vocabTotal), scoreCap(p)))
+  const anchor = officialAnchor(p)
+  if (!anchor) return round5(Math.min(abilityScore(p, vocabTotal), scoreCap(p)))
+  // 正式考過的分數就是最好的證明,段考上限不能低於它
+  const cap = Math.min(990, Math.max(scoreCap(p), anchor.score + CAP_HEADROOM))
+  return round5(clamp(abilityScore(p, vocabTotal) + anchor.offset, 0, cap))
 }
 
 /** 段考成績換算:答對率扣掉四選一的瞎猜成分 */
