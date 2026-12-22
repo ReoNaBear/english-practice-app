@@ -1,6 +1,7 @@
-import { Suspense, lazy } from 'react'
+import { Suspense, lazy, useEffect, useState } from 'react'
 import { HashRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { ProgressProvider, useProgress } from './store/ProgressContext'
+import { clearKept, pruneKept } from './lib/keep'
 import { useApplyTheme } from './store/useTheme'
 import DashboardPage, { ProgressPage } from './pages/DashboardPage'
 import DashActions from './components/DashActions'
@@ -28,9 +29,18 @@ const tabs = [
   { to: '/save', label: '存檔' },
 ]
 
+const LEARN_PATHS = ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam', '/mistakes', '/words']
+
 function Shell() {
   const { progress, replace, update, ready } = useProgress()
-  const { pathname } = useLocation()
+  const { pathname, search } = useLocation()
+  const learning = LEARN_PATHS.includes(pathname)
+  // 記住剛才在哪個練習:從別的頁簽按「學習」直接回去,已經在練習裡再按一次才回選單
+  const [lastLearn, setLastLearn] = useState('/learn')
+  useEffect(() => {
+    if (learning || pathname === '/learn') setLastLearn(pathname + search)
+  }, [learning, pathname, search])
+  useEffect(pruneKept, [])
   useApplyTheme()
   const cycle = () =>
     update((p) => {
@@ -44,9 +54,9 @@ function Shell() {
       <nav aria-label="主要導覽" className="fixed bottom-0 inset-x-0 z-10 flex justify-around border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] md:sticky md:top-0 md:h-screen md:shrink-0 md:self-start md:overflow-y-auto md:w-44 md:flex-col md:justify-start md:gap-1 md:border-t-0 md:border-r md:p-4 md:pb-4">
         <div className="hidden md:block mb-4 font-mono text-strong text-lg">DevTOEIC</div>
         {tabs.map((t) => (
-          <NavLink key={t.to} to={t.to} end={t.end}
+          <NavLink key={t.to} to={t.to !== '/learn' ? t.to : learning ? '/learn' : lastLearn} end={t.end}
             className={({ isActive }) =>
-              `min-h-14 flex-1 md:flex-none flex items-center justify-center md:justify-start px-1 md:px-3 rounded-xl text-xs sm:text-sm md:text-base ${isActive || (t.to === '/learn' && ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam', '/mistakes', '/words'].includes(pathname)) ? 'bg-accent-soft font-semibold text-strong' : 'text-fg hover:bg-surface2'}`}>
+              `min-h-14 flex-1 md:flex-none flex items-center justify-center md:justify-start px-1 md:px-3 rounded-xl text-xs sm:text-sm md:text-base ${isActive || (t.to === '/learn' && learning) ? 'bg-accent-soft font-semibold text-strong' : 'text-fg hover:bg-surface2'}`}>
             {t.label}
           </NavLink>
         ))}
@@ -75,7 +85,7 @@ function Shell() {
               <Route path="/part6" element={<Part6Page />} />
               <Route path="/mistakes" element={<MistakesPage />} />
               <Route path="/words" element={<WordsPage />} />
-              <Route path="/save" element={<SaveCenter progress={progress} onReplace={replace} />} />
+              <Route path="/save" element={<SaveCenter progress={progress} onReplace={(p) => { clearKept(); replace(p) }} />} />
             </Routes>
           </Suspense>
         </div>

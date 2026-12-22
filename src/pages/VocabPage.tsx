@@ -1,6 +1,7 @@
 import { useSearchParams } from 'react-router-dom'
 import { useEffect, useRef, useState, type TouchEvent } from 'react'
 import { getLab, logRecall, newWordFactor } from '../lib/lab'
+import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { allVocab, getLoadedVocab, loadVocabFor, type VocabStage } from '../lib/data'
 import { buildSession, stageOf, type SessionItem } from '../lib/curriculum'
@@ -39,6 +40,8 @@ interface Round {
 export interface DailyProps {
   /** 每日任務模式:自動開始,結束後顯示「繼續」按鈕 */
   nextLabel: string
+  /** 保留作答狀態的位置 */
+  slot?: string
   onDone: () => void
 }
 
@@ -68,14 +71,18 @@ function requeue(items: SessionItem[], item: SessionItem, correct: boolean): Ses
 export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const { progress, update } = useProgress()
   const [params] = useSearchParams()
-  const [mode, setMode] = useState<PracticeMode>('flashcard')
-  const [stagePick, setStagePick] = useState<'' | `${VocabStage}`>('')
+  const [slot] = useState(() => daily ? daily.slot ?? 'daily:vocab' : params.get('quick') ? 'vocab-quick' : 'vocab')
+  const [mode, setMode] = useKept<PracticeMode>(slot, 'mode', 'flashcard')
+  const [stagePick, setStagePick] = useKept<'' | `${VocabStage}`>(slot, 'stagePick', '')
   const [vocabPool, setVocabPool] = useState(() => getLoadedVocab())
-  const [round, setRound] = useState<Round | null>(null)
+  const [round, setRound] = useKept<Round | null>(slot, 'round', null)
   const [notice, setNotice] = useState<string | null>(null)
   // 字庫載入完才能出題,不然新手會拿到內建的進階單字
   const [poolReady, setPoolReady] = useState(false)
-  const [pending, setPending] = useState<null | 'normal' | 'survival'>(daily ? 'normal' : params.get('quick') ? 'survival' : null)
+  /** 接著做上次的練習時,也要等字庫載入過一次,選項才不會變來變去 */
+  const [poolSeen, setPoolSeen] = useState(false)
+  useDropWhenDone(slot, !daily && round !== null && round.done)
+  const [pending, setPending] = useState<null | 'normal' | 'survival'>(round ? null : daily ? 'normal' : params.get('quick') ? 'survival' : null)
   const touchStart = useRef<{ x: number; y: number } | null>(null)
 
   // 依目前等級動態載入對應分級的擴充字庫（0~stageOf(level)），支援 12,000+ 字不拖慢首頁
@@ -88,6 +95,7 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
       if (cancelled) return
       setVocabPool(pool)
       setPoolReady(true)
+      setPoolSeen(true)
     })
     return () => { cancelled = true }
     // 只在等級或分級改變時重新載入,不必每答一題就檢查
@@ -228,7 +236,7 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
         </div>
       )}
 
-      {round === null && pending !== null && <p className="p-6 text-muted">單字準備中…</p>}
+      {(round === null ? pending !== null : !round.done && !poolSeen) && <p className="p-6 text-muted">單字準備中…</p>}
 
       {round === null && pending === null && (
         <section className="space-y-6 rounded-xl border border-line bg-surface p-6 md:p-8">
@@ -311,11 +319,14 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
         </section>
       )}
 
-      {round !== null && !round.done && (
+      {round !== null && !round.done && poolSeen && (
         <section className="space-y-4">
           <div className="flex items-center justify-between text-sm text-muted">
             <span>第 {round.idx + 1} / {round.items.length} 題</span>
-            <span>Lv.{progress.level}</span>
+            <span className="flex items-center gap-3">
+              Lv.{progress.level}
+              {!daily && <button type="button" onClick={() => setRound(null)} className="min-h-11 underline">結束本輪</button>}
+            </span>
           </div>
 
           <div className="space-y-1">

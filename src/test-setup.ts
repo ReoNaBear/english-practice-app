@@ -9,5 +9,8 @@ if (typeof window !== 'undefined') {
   afterEach(async () => {
     const { cleanup } = await import('@testing-library/react')
     cleanup()
+    // 做到一半的練習不要帶到下一個測試
+    const { clearKept } = await import('./lib/keep')
+    clearKept()
   })
 }

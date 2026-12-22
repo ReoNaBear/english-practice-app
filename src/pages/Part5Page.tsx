@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { allPart5 } from '../lib/data'
 import { answerXp, checkBadges, recordAnswer } from '../lib/gamify'
@@ -12,16 +13,19 @@ type Phase = 'intro' | 'play' | 'done'
 
 const KEYS: Record<string, number> = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 }
 
-export default function Part5Page({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
+export default function Part5Page({ daily }: { daily?: { slot?: string; nextLabel: string; onDone: () => void } } = {}) {
   const { progress, update } = useProgress()
-  const [phase, setPhase] = useState<Phase>('intro')
-  const [questions, setQuestions] = useState<Part5Question[]>([])
-  const [results, setResults] = useState<Answered[]>([])
-  const [index, setIndex] = useState(0)
-  const [combo, setCombo] = useState(0)
+  const slot = daily ? daily.slot ?? 'daily:grammar' : 'part5'
+  const [phase, setPhase] = useKept<Phase>(slot, 'phase', 'intro')
+  const [questions, setQuestions] = useKept<Part5Question[]>(slot, 'questions', [])
+  const [results, setResults] = useKept<Answered[]>(slot, 'results', [])
+  const [index, setIndex] = useKept(slot, 'index', 0)
+  const [combo, setCombo] = useKept(slot, 'combo', 0)
+
+  useDropWhenDone(slot, !daily && phase === 'done')
 
   useEffect(() => {
-    if (daily && allPart5.length > 0) start()
+    if (daily && phase === 'intro' && allPart5.length > 0) start()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -132,6 +136,12 @@ export default function Part5Page({ daily }: { daily?: { nextLabel: string; onDo
 
   if (!question) return null
   return (
+    <div className="space-y-2">
+    {!daily && (
+      <div className="flex justify-end">
+        <button type="button" onClick={() => setPhase('intro')} className="min-h-11 text-sm text-muted underline">結束本輪</button>
+      </div>
+    )}
     <Part5Quiz
       answered={answered}
       question={question}
@@ -142,5 +152,6 @@ export default function Part5Page({ daily }: { daily?: { nextLabel: string; onDo
       onNext={next}
       isLast={index + 1 >= questions.length}
     />
+    </div>
   )
 }

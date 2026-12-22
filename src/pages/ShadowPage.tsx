@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import RecordButton from '../components/RecordButton'
 import { getLoadedVocab, loadVocabFor } from '../lib/data'
@@ -52,12 +53,12 @@ export default function ShadowingPage() {
     return () => { cancelled = true }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [progress.level])
-  const [scope, setScope] = useState<Scope>('today')
+  const [scope, setScope] = useKept<Scope>('shadow', 'scope', 'today')
   const [pauseMs, setPauseMs] = useState<1000 | 3000>(3000)
   const [playing, setPlaying] = useState(false)
-  const [pos, setPos] = useState(0)
+  const [pos, setPos] = useKept('shadow', 'pos', 0)
   /** 按過播放;在第一個字暫停時畫面也要留著 */
-  const [begun, setBegun] = useState(false)
+  const [begun, setBegun] = useKept('shadow', 'begun', false)
 
   // 已學過的單字(reps>=1 或 seen>=1),依最近作答時間新到舊排序
   const sorted = useMemo(() => {

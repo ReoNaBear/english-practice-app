@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { clearKept, useKept } from '../lib/keep'
 import { Link } from 'react-router-dom'
 import { allPart6 } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
@@ -12,11 +12,14 @@ const KIND_LABEL = {
   sentence_insertion: '句子插入題',
 } as const
 
-function PassageSession({ passage, onBack }: { passage: Part6Passage; onBack: () => void }) {
+function PassageSession({ passage: fresh, onBack }: { passage: Part6Passage; onBack: () => void }) {
   const { update } = useProgress()
-  const [answers, setAnswers] = useState<(number | null)[]>([null, null, null, null])
-  const [showZh, setShowZh] = useState(false)
-  const [combo, setCombo] = useState(0)
+  const slot = `part6:${fresh.id}`
+  // 選項順序每次開 App 都會重洗,所以連題目一起留著,答案才對得上
+  const [passage] = useKept(slot, 'passage', fresh)
+  const [answers, setAnswers] = useKept<(number | null)[]>(slot, 'answers', [null, null, null, null])
+  const [showZh, setShowZh] = useKept(slot, 'showZh', false)
+  const [combo, setCombo] = useKept(slot, 'combo', 0)
 
   const allDone = answers.every((a) => a !== null)
   const correctCount = answers.filter((a, i) => a === passage.questions[i].answer_index).length
@@ -153,11 +156,11 @@ function PassageSession({ passage, onBack }: { passage: Part6Passage; onBack: ()
 
 export default function Part6Page() {
   const { progress } = useProgress()
-  const [activeId, setActiveId] = useState<string | null>(null)
+  const [activeId, setActiveId] = useKept<string | null>('part6', 'activeId', null)
   const doneMap = progress.part6Done ?? {}
   const active = allPart6.find((p) => p.id === activeId)
 
-  if (active) return <PassageSession passage={active} onBack={() => setActiveId(null)} />
+  if (active) return <PassageSession passage={active} onBack={() => { clearKept('part6:'); setActiveId(null) }} />
 
   return (
     <div className="space-y-6">

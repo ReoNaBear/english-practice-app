@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useKept } from '../lib/keep'
 import { Link } from 'react-router-dom'
 import { AFFIX_RULES, CONSONANTS, MINIMAL_PAIRS, VOWELS, type PhonicsItem } from '../data/phonics'
 import { useProgress } from '../store/ProgressContext'
@@ -36,12 +37,12 @@ function PhonicsGroup({ items }: { items: PhonicsItem[] }) {
   )
 }
 
-function EarQuiz() {
+function EarQuiz({ slot }: { slot: string }) {
   const { speak, supported } = useSpeech()
-  const [idx, setIdx] = useState(0)
-  const [targetSide, setTargetSide] = useState<'a' | 'b'>(() => (Math.random() < 0.5 ? 'a' : 'b'))
-  const [picked, setPicked] = useState<'a' | 'b' | null>(null)
-  const [score, setScore] = useState(0)
+  const [idx, setIdx] = useKept(slot, 'idx', 0)
+  const [targetSide, setTargetSide] = useKept<'a' | 'b'>(slot, 'targetSide', () => (Math.random() < 0.5 ? 'a' : 'b'))
+  const [picked, setPicked] = useKept<'a' | 'b' | null>(slot, 'picked', null)
+  const [score, setScore] = useKept(slot, 'score', 0)
 
   const pair = MINIMAL_PAIRS[idx % MINIMAL_PAIRS.length]
   const target = pair[targetSide]
@@ -124,10 +125,11 @@ function EarQuiz() {
 
 const DAILY_TABS: Tab[] = ['vowels', 'consonants', 'affixes', 'quiz']
 
-export default function PhonicsPage({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
+export default function PhonicsPage({ daily }: { daily?: { slot?: string; nextLabel: string; onDone: () => void } } = {}) {
   const { progress, update } = useProgress()
+  const slot = daily ? daily.slot ?? 'daily:phonics' : 'phonics'
   const [lessonIdx] = useState(() => Math.min(DAILY_TABS.length - 1, progress.phonicsDone ?? 0))
-  const [tab, setTab] = useState<Tab>(daily ? DAILY_TABS[lessonIdx] : 'vowels')
+  const [tab, setTab] = useKept<Tab>(slot, 'tab', daily ? DAILY_TABS[lessonIdx] : 'vowels')
   const finishDaily = () => {
     update((p) => ({ ...touchStreak(p), phonicsDone: Math.max(p.phonicsDone ?? 0, lessonIdx + 1) }))
     daily?.onDone()
@@ -193,7 +195,7 @@ export default function PhonicsPage({ daily }: { daily?: { nextLabel: string; on
           ))}
         </div>
       )}
-      {tab === 'quiz' && <EarQuiz />}
+      {tab === 'quiz' && <EarQuiz slot={slot} />}
 
       {daily && (
         <button type="button" onClick={finishDaily} className="min-h-11 w-full rounded-xl bg-accent px-4 text-bg">

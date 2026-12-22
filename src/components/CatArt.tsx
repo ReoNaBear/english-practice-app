@@ -198,8 +198,9 @@ export default function CatArt({ stage, pose, items, happy }: Props) {
             <ellipse cx={w * 0.68} cy="-5" rx="17" ry="9" fill={FUR} {...solid} />
             <path d={`M0,-8 L0,${-h * 0.32} M-30,-10 Q-33,${-h * 0.28} -27,${-h * 0.42}${pose === 'wave' ? '' : ` M30,-10 Q33,${-h * 0.28} 27,${-h * 0.42}`}`} {...line} strokeWidth="2.8" />
             <ellipse cx="-16" cy="-6" rx="17" ry="10" fill={FUR} {...solid} />
-            <ellipse cx="16" cy="-6" rx="17" ry="10" fill={FUR} {...solid} />
-            <path d="M-20,-4 v5 M-12,-4 v5 M12,-4 v5 M20,-4 v5" {...line} strokeWidth="2" />
+            {/* 舉手時右前腳抬起來了,地上不能再畫一隻 */}
+            {pose !== 'wave' && <ellipse cx="16" cy="-6" rx="17" ry="10" fill={FUR} {...solid} />}
+            <path d={`M-20,-4 v5 M-12,-4 v5${pose === 'wave' ? '' : ' M12,-4 v5 M20,-4 v5'}`} {...line} strokeWidth="2" />
             <g transform={`translate(0 ${-h - 34}) rotate(${pose === 'wave' ? -5 : 0})`}>
               {!wornScarf && <Collar stage={stage} />}
               <Head happy={happy} items={items} id={id} />

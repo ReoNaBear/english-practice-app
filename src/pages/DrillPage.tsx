@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { part5Question } from '../lib/exam'
 import { review } from '../lib/srs'
@@ -67,32 +68,36 @@ const keyOf = (i: DrillItem) => (i.kind === 'vocab' ? i.vocab.id : i.question.id
 
 function DrillSession({ weak }: { weak: DrillTarget }) {
   const { progress, update } = useProgress()
+  const slot = `drill:${weak.kind}:${weak.key}`
   // 題組只在進入時產生一次,作答後的進度變化不會重新洗牌
-  const [items, setItems] = useState<DrillItem[]>(() => buildItems(weak, progress))
-  const [loading, setLoading] = useState(weak.kind === 'mistakes')
+  const [items, setItems] = useKept<DrillItem[]>(slot, 'items', () => buildItems(weak, progress))
+  const [ready, setReady] = useKept(slot, 'ready', weak.kind !== 'mistakes')
   // 錯的單字可能在還沒載入的字庫裡
   useEffect(() => {
-    if (weak.kind !== 'mistakes') return
+    // 接著做上次的題組時不重新出題
+    if (ready) return
     let cancelled = false
     void loadVocabFor(-1, Object.keys(progress.wrongItems)).then(() => {
       if (cancelled) return
       setItems(buildItems(weak, progress))
-      setLoading(false)
+      setReady(true)
     })
     return () => { cancelled = true }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
-  const [idx, setIdx] = useState(0)
-  const [results, setResults] = useState<Result[]>([])
-  const [combo, setCombo] = useState(0)
-  const [xpGained, setXpGained] = useState(0)
-  const [answered, setAnswered] = useState<Answered | null>(null) // Part 5
-  const [picked, setPicked] = useState<number | null>(null) // 聽力、Part 6、閱讀
-  const [revealed, setRevealed] = useState(false) // 單字卡
-  const [rated, setRated] = useState<boolean | null>(null) // 單字卡自評結果
-  const [tab, setTab] = useState<VocabTab>('toeic')
+  const [idx, setIdx] = useKept(slot, 'idx', 0)
+  const [results, setResults] = useKept<Result[]>(slot, 'results', [])
+  const [combo, setCombo] = useKept(slot, 'combo', 0)
+  const [xpGained, setXpGained] = useKept(slot, 'xpGained', 0)
+  const [answered, setAnswered] = useKept<Answered | null>(slot, 'answered', null) // Part 5
+  const [picked, setPicked] = useKept<number | null>(slot, 'picked', null) // 聽力、Part 6、閱讀
+  const [revealed, setRevealed] = useKept(slot, 'revealed', false) // 單字卡
+  const [rated, setRated] = useKept<boolean | null>(slot, 'rated', null) // 單字卡自評結果
+  const [tab, setTab] = useKept<VocabTab>(slot, 'tab', 'toeic')
 
-  if (loading) return <p className="p-6 text-muted">題目準備中…</p>
+  useDropWhenDone(slot, ready && idx >= items.length)
+
+  if (!ready) return <p className="p-6 text-muted">題目準備中…</p>
 
   if (items.length === 0) {
     return (

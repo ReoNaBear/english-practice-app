@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { clearKept, useKept } from '../lib/keep'
 import { Link } from 'react-router-dom'
 import { GRAMMAR_LESSONS, type GrammarLesson } from '../data/grammar_lessons'
 import { addXp, checkBadges, touchStreak } from '../lib/gamify'
@@ -7,22 +7,25 @@ import SpeechButton from '../components/SpeechButton'
 
 const LETTERS = ['A', 'B', 'C', 'D']
 
-interface DailyProps { nextLabel: string; onDone: () => void }
+interface DailyProps { slot?: string; nextLabel: string; onDone: () => void }
 
 /** 每日任務用:自動接續下一個還沒完成的單元 */
 export function DailyLesson({ daily }: { daily: DailyProps }) {
   const { progress } = useProgress()
-  // 進來時就決定單元,過關後不會馬上跳到下一單元
-  const [lesson] = useState(
-    () => GRAMMAR_LESSONS.find((l) => !(progress.grammarLessonsDone ?? []).includes(l.id)) ?? GRAMMAR_LESSONS[0],
+  // 進來時就決定單元,過關後或離開再回來都不會跳到下一單元
+  const [lessonId] = useKept(
+    `${daily.slot ?? 'daily:lesson'}:pick`, 'lessonId',
+    () => (GRAMMAR_LESSONS.find((l) => !(progress.grammarLessonsDone ?? []).includes(l.id)) ?? GRAMMAR_LESSONS[0]).id,
   )
+  const lesson = GRAMMAR_LESSONS.find((l) => l.id === lessonId) ?? GRAMMAR_LESSONS[0]
   return <LessonView lesson={lesson} daily={daily} />
 }
 
 function LessonView({ lesson, onBack, daily }: { lesson: GrammarLesson; onBack?: () => void; daily?: DailyProps }) {
   const { progress, update } = useProgress()
-  const [answers, setAnswers] = useState<(number | null)[]>(() => lesson.quiz.map(() => null))
-  const [savedDone, setSavedDone] = useState(false)
+  const slot = `${daily ? daily.slot ?? 'daily:lesson' : 'lesson'}:${lesson.id}`
+  const [answers, setAnswers] = useKept<(number | null)[]>(slot, 'answers', () => lesson.quiz.map(() => null))
+  const [savedDone, setSavedDone] = useKept(slot, 'savedDone', false)
 
   const doneSet = new Set(progress.grammarLessonsDone ?? [])
   const alreadyDone = doneSet.has(lesson.id)
@@ -168,12 +171,12 @@ function LessonView({ lesson, onBack, daily }: { lesson: GrammarLesson; onBack?:
 
 export default function GrammarLessonsPage() {
   const { progress } = useProgress()
-  const [activeId, setActiveId] = useState<string | null>(null)
+  const [activeId, setActiveId] = useKept<string | null>('lesson', 'activeId', null)
   const doneSet = new Set(progress.grammarLessonsDone ?? [])
   const active = GRAMMAR_LESSONS.find((l) => l.id === activeId)
 
   if (active) {
-    return <LessonView lesson={active} onBack={() => setActiveId(null)} />
+    return <LessonView lesson={active} onBack={() => { clearKept('lesson:'); setActiveId(null) }} />
   }
 
   return (

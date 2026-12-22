@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { answerXp, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
 import type { QuestionType, Reading } from '../types'
@@ -7,6 +8,8 @@ import ReadingPassages from './ReadingPassages'
 
 interface Props {
   reading: Reading
+  /** 保留作答狀態的位置 */
+  slot: string
   onExit: () => void
   onRetry: () => void
   /** 結束按鈕文字,預設「回地圖」(每日任務會改成「繼續下一項」) */
@@ -35,23 +38,25 @@ function fmt(sec: number): string {
   return `${m}:${String(s).padStart(2, '0')}`
 }
 
-export default function ReadingSession({ reading, onExit, onRetry, exitLabel = '回地圖' }: Props) {
+export default function ReadingSession({ reading: fresh, slot, onExit, onRetry, exitLabel = '回地圖' }: Props) {
   const { update } = useProgress()
-  const [startedAt] = useState(() => Date.now())
-  const [now, setNow] = useState(startedAt)
-  const [finishedAt, setFinishedAt] = useState<number | null>(null)
-  const [showZh, setShowZh] = useState(false)
-  const [showHi, setShowHi] = useState(false)
-  const [examMode, setExamMode] = useState(false)
-  const [qIdx, setQIdx] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [results, setResults] = useState<boolean[]>([])
-  const [combo, setCombo] = useState(0)
-  const [xpGained, setXpGained] = useState(0)
+  // 選項順序每次開 App 都會重洗,所以連題目一起留著,答案才對得上
+  const [reading] = useKept(slot, 'reading', fresh)
+  /** 已經讀了幾秒;離開頁面的時間不算 */
+  const [spent, setSpent] = useKept(slot, 'spent', 0)
+  const [startedAt] = useState(() => Date.now() - spent * 1000)
+  const [finished, setFinished] = useKept(slot, 'finished', false)
+  const [showZh, setShowZh] = useKept(slot, 'showZh', false)
+  const [showHi, setShowHi] = useKept(slot, 'showHi', false)
+  const [examMode, setExamMode] = useKept(slot, 'examMode', false)
+  const [qIdx, setQIdx] = useKept(slot, 'qIdx', 0)
+  const [picked, setPicked] = useKept<number | null>(slot, 'picked', null)
+  const [results, setResults] = useKept<boolean[]>(slot, 'results', [])
+  const [combo, setCombo] = useKept(slot, 'combo', 0)
+  const [xpGained, setXpGained] = useKept(slot, 'xpGained', 0)
   const questionRef = useRef<HTMLElement>(null)
 
   const total = reading.questions.length
-  const finished = finishedAt !== null
   // 模擬考場模式僅在作答中生效;題目作答後或結算時自動恢復所有輔助
   const examActive = examMode && !finished && picked === null
   const correctCount = results.filter(Boolean).length
@@ -60,11 +65,11 @@ export default function ReadingSession({ reading, onExit, onRetry, exitLabel = '
   // 計時器:結算後停止
   useEffect(() => {
     if (finished) return
-    const id = window.setInterval(() => setNow(Date.now()), 1000)
+    const id = window.setInterval(() => setSpent(Math.floor((Date.now() - startedAt) / 1000)), 1000)
     return () => window.clearInterval(id)
-  }, [finished])
+  }, [finished, startedAt, setSpent])
 
-  const elapsed = Math.floor(((finishedAt ?? now) - startedAt) / 1000)
+  const elapsed = spent
   const overtime = elapsed > reading.estimated_seconds
   const q = reading.questions[qIdx]
 
@@ -110,7 +115,8 @@ export default function ReadingSession({ reading, onExit, onRetry, exitLabel = '
   }
 
   function finish() {
-    setFinishedAt(Date.now())
+    setSpent(Math.floor((Date.now() - startedAt) / 1000))
+    setFinished(true)
   }
 
   const toggleBase = 'min-h-11 rounded-xl border px-4 text-base transition-colors duration-300'

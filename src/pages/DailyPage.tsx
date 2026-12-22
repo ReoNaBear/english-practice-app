@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { allReading } from '../lib/data'
 import { useProgress } from '../store/ProgressContext'
+import { clearKept, useKept } from '../lib/keep'
+import { todayStr } from '../lib/storage'
 import { DAILY_LABEL, dailyPlan, isBeginner, loadDaily, pickDailyReading, saveDaily } from '../lib/daily'
 import { getLab, newWordFactor } from '../lib/lab'
 import VocabPage, { DAILY_VOCAB_SIZE } from './VocabPage'
@@ -15,13 +17,25 @@ import { DailyLesson } from './GrammarLessonsPage'
 export default function DailyPage() {
   const { progress, update } = useProgress()
   const [{ step, plan }, setDaily] = useState(() => loadDaily() ?? { step: 0, plan: dailyPlan(progress) })
-  // 閱讀題目在進入本頁時就決定,做完一關後不會中途換題
-  const [reading] = useState(() => pickDailyReading(allReading, progress.readingDone))
+  const [day] = useState(() => todayStr())
+  const slotOf = (s: string) => `daily:${day}:${s}`
+  // 閱讀題目當天第一次進來就決定,做完一關或離開再回來都不會中途換題
+  const [readingId, setReadingId] = useKept(`daily-reading:${day}`, 'id', () => pickDailyReading(allReading, progress.readingDone)?.id ?? null)
+  const reading = allReading.find((r) => r.id === readingId)
   const steps = plan.filter((s) => s !== 'reading' || reading)
 
   const go = (n: number) => {
     saveDaily(n, plan)
     setDaily({ step: n, plan })
+  }
+
+  /** 再做一輪:清掉剛才的作答,重新出題 */
+  const again = () => {
+    clearKept('daily:')
+    const plan = dailyPlan(progress)
+    setReadingId(pickDailyReading(allReading, progress.readingDone)?.id ?? null)
+    saveDaily(0, plan)
+    setDaily({ step: 0, plan })
   }
 
   if (step >= steps.length) {
@@ -39,7 +53,7 @@ export default function DailyPage() {
           {Object.keys(progress.wrongItems).length > 0 && (
             <Link to="/mistakes" className="inline-flex min-h-11 items-center rounded-xl bg-surface2 px-5 text-strong">重做錯題</Link>
           )}
-          <button onClick={() => setDaily({ step: 0, plan: dailyPlan(progress) })} className="min-h-11 rounded-xl border border-line px-5 text-fg">
+          <button onClick={again} className="min-h-11 rounded-xl border border-line px-5 text-fg">
             再做一輪
           </button>
         </div>
@@ -81,14 +95,14 @@ export default function DailyPage() {
         )}
       </header>
 
-      {current === 'phonics' && <PhonicsPage key="phonics" daily={{ nextLabel, onDone }} />}
-      {current === 'lesson' && <DailyLesson key="lesson" daily={{ nextLabel, onDone }} />}
-      {current === 'vocab' && <VocabPage key="vocab" daily={{ nextLabel, onDone }} />}
-      {current === 'listening' && <ListeningPage key="listening" daily={{ nextLabel, onDone }} />}
+      {current === 'phonics' && <PhonicsPage key="phonics" daily={{ slot: slotOf('phonics'), nextLabel, onDone }} />}
+      {current === 'lesson' && <DailyLesson key="lesson" daily={{ slot: slotOf('lesson'), nextLabel, onDone }} />}
+      {current === 'vocab' && <VocabPage key="vocab" daily={{ slot: slotOf('vocab'), nextLabel, onDone }} />}
+      {current === 'listening' && <ListeningPage key="listening" daily={{ slot: slotOf('listening'), nextLabel, onDone }} />}
       {current === 'reading' && reading && (
-        <ReadingPage key="reading" daily={{ readingId: reading.id, nextLabel, onDone }} />
+        <ReadingPage key="reading" daily={{ slot: slotOf('reading'), readingId: reading.id, nextLabel, onDone }} />
       )}
-      {current === 'grammar' && <Part5Page key="grammar" daily={{ nextLabel, onDone }} />}
+      {current === 'grammar' && <Part5Page key="grammar" daily={{ slot: slotOf('grammar'), nextLabel, onDone }} />}
     </div>
   )
 }

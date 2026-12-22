@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { allListening } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
+import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { LISTENING_ROUND, isBeginner, loadHeard, orderListening, pickDailyListening, pushHeard } from '../lib/daily'
 import type { ListeningPart, ListeningSet } from '../types'
@@ -15,23 +16,24 @@ const PART_LABEL: Record<ListeningPart, string> = {
   4: 'Part 4 簡短獨白',
 }
 
-export default function ListeningPage({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
+export default function ListeningPage({ daily }: { daily?: { slot?: string; nextLabel: string; onDone: () => void } } = {}) {
   const { progress, update } = useProgress()
-  const [partFilter, setPartFilter] = useState<'all' | ListeningPart>('all')
-  const [examMode, setExamMode] = useState(false)
+  const slot = daily ? daily.slot ?? 'daily:listening' : 'listening'
+  const [partFilter, setPartFilter] = useKept<'all' | ListeningPart>(slot, 'partFilter', 'all')
+  const [examMode, setExamMode] = useKept(slot, 'examMode', false)
   /** Part 1/2 按了「看文字」的題目 */
-  const [textShownFor, setTextShownFor] = useState('')
-  const [rate, setRate] = useState<(typeof RATES)[number]>(1)
-  const [queue, setQueue] = useState<ListeningSet[] | null>(() => (daily ? pickDailyListening(allListening, isBeginner(progress), loadHeard()) : null))
-  const [setIdx, setSetIdx] = useState(0)
-  const [qIdx, setQIdx] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [multiPicked, setMultiPicked] = useState<Record<string, number>>({})
-  const [combo, setCombo] = useState(0)
-  const [correctTotal, setCorrectTotal] = useState(0)
-  const [answeredTotal, setAnsweredTotal] = useState(0)
-  const [playCount, setPlayCount] = useState(0)
-  const [showScript, setShowScript] = useState(false)
+  const [textShownFor, setTextShownFor] = useKept(slot, 'textShownFor', '')
+  const [rate, setRate] = useKept<(typeof RATES)[number]>(slot, 'rate', 1)
+  const [queue, setQueue] = useKept<ListeningSet[] | null>(slot, 'queue', () => (daily ? pickDailyListening(allListening, isBeginner(progress), loadHeard()) : null))
+  const [setIdx, setSetIdx] = useKept(slot, 'setIdx', 0)
+  const [qIdx, setQIdx] = useKept(slot, 'qIdx', 0)
+  const [picked, setPicked] = useKept<number | null>(slot, 'picked', null)
+  const [multiPicked, setMultiPicked] = useKept<Record<string, number>>(slot, 'multiPicked', {})
+  const [combo, setCombo] = useKept(slot, 'combo', 0)
+  const [correctTotal, setCorrectTotal] = useKept(slot, 'correctTotal', 0)
+  const [answeredTotal, setAnsweredTotal] = useKept(slot, 'answeredTotal', 0)
+  const [playCount, setPlayCount] = useKept(slot, 'playCount', 0)
+  const [showScript, setShowScript] = useKept(slot, 'showScript', false)
   const audioRef = useRef<HTMLAudioElement | null>(null)
 
   const filtered = useMemo(
@@ -42,6 +44,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
   const currentSet = queue ? queue[setIdx] : undefined
   const currentQ = currentSet?.questions[qIdx]
   const done = queue !== null && setIdx >= queue.length
+  useDropWhenDone(slot, !daily && done)
 
   useEffect(() => {
     if (audioRef.current) audioRef.current.playbackRate = rate

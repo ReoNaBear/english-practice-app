@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { allListening, allPart5, allPart6, allReading, allVocab, loadVocabFor } from '../lib/data'
 import MockExam, { type MockState } from '../components/MockExam'
@@ -7,6 +7,7 @@ import { recordExamAnswers } from '../lib/gamify'
 import { buildExam, buildMockExam, part5Question, type ExamItem, type MockMode } from '../lib/exam'
 import { EXAM_PASS_ACC, HALF_MAX_CAP, QUICK_MAX_CAP, applyExam, daysUntilExam, scoreCap } from '../lib/score'
 import { loadMock, saveMock, todayStr } from '../lib/storage'
+import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -15,14 +16,18 @@ type ExamKind = 'quick' | MockMode
 
 export default function ExamPage() {
   const { progress, update } = useProgress()
-  const [kind, setKind] = useState<ExamKind | null>(null)
-  const [items, setItems] = useState<ExamItem[] | null>(null)
-  const [answers, setAnswers] = useState<number[]>([])
-  const [done, setDone] = useState(false)
+  const [items, setItems] = useKept<ExamItem[] | null>('exam-quick', 'items', null)
+  const [answers, setAnswers] = useKept<number[]>('exam-quick', 'answers', [])
+  const [done, setDone] = useKept('exam-quick', 'done', false)
+  // 快速段考做到一半離開,回來直接接著考
+  const [kind, setKind] = useState<ExamKind | null>(items ? 'quick' : null)
+  useDropWhenDone('exam-quick', done)
   const [mock, setMock] = useState<MockState | null>(null)
   const [saved, setSaved] = useState<MockState | null>(null)
-  const [counted, setCounted] = useState(true)
-  const [startedAt, setStartedAt] = useState(0)
+  const [counted, setCounted] = useKept('exam-quick', 'counted', true)
+  /** 實際作答的時間;離開頁面的時間不算 */
+  const [spentMs, setSpentMs] = useKept('exam-quick', 'spentMs', 0)
+  const since = useRef(Date.now())
   const [loading, setLoading] = useState(false)
   const wait = daysUntilExam(progress, todayStr())
 
@@ -39,7 +44,8 @@ export default function ExamPage() {
     setAnswers([])
     setDone(false)
     setCounted(wait === 0)
-    setStartedAt(Date.now())
+    setSpentMs(0)
+    since.current = Date.now()
   }
 
   const startMock = (mode: MockMode) => {
@@ -55,6 +61,9 @@ export default function ExamPage() {
   const pickQuick = (i: number) => {
     if (!items) return
     const next = [...answers, i]
+    const spent = spentMs + (Date.now() - since.current)
+    since.current = Date.now()
+    setSpentMs(spent)
     setAnswers(next)
     if (next.length < items.length) return
     const correct = next.filter((a, k) => a === items[k].answerIndex).length
@@ -64,7 +73,7 @@ export default function ExamPage() {
         const g = it.kind === 'grammar' ? allPart5.find((q) => q.id === it.id) : undefined
         return g ? part5Question(g) : { id: it.id, domains: [], part: 7 as const }
       })
-      return recordExamAnswers(base, qs, next, (k) => next[k] === items[k].answerIndex, Math.min(3600, (Date.now() - startedAt) / 1000))
+      return recordExamAnswers(base, qs, next, (k) => next[k] === items[k].answerIndex, Math.min(3600, spent / 1000))
     })
     setDone(true)
   }
@@ -179,6 +188,7 @@ export default function ExamPage() {
     <section className="space-y-5 rounded-xl border border-line bg-surface p-6 md:p-8">
       <div className="flex items-center justify-between text-sm text-muted">
         <span>{q.kind === 'grammar' ? '文法' : '單字'}・第 {idx + 1} / {items.length} 題</span>
+        <button type="button" onClick={() => { setItems(null); setAnswers([]); setKind(null) }} className="min-h-11 underline">不考了</button>
       </div>
       <div className="h-2 overflow-hidden rounded-full bg-surface2">
         <div className="h-full bg-accent" style={{ width: `${Math.round((idx / items.length) * 100)}%` }} />
