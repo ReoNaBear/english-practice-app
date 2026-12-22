@@ -15,6 +15,7 @@ const ENTRIES = [
   { to: '/grammar', title: '基礎文法課', desc: '12 單元從零建立句型觀念' },
   { to: '/mistakes', title: '錯題本', desc: '把答錯的題目重做到會' },
   { to: '/words', title: '查單字', desc: '搜尋一萬多字,加入複習或標記已會' },
+  { to: '/reports', title: '怪怪的題目', desc: '你標記過的題目,可以整份複製' },
   { to: '/exam', title: '模擬考與段考', desc: '題數比照正式多益,也有短版' },
 ]
 

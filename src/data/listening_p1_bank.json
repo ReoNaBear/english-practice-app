@@ -414,7 +414,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l1_013_v2.mp3",
+  "audio": "audio/l1_013_v3.mp3",
   "image": "images/part1/s_boats.svg",
   "image_alt": "幾艘小船停靠在碼頭旁，水面平靜",
   "script": [
@@ -433,8 +433,8 @@
    {
     "speaker": "A",
     "accent": "en-AU",
-    "text": "C. Some people are fishing from a dock.",
-    "zh": "(C) 有些人正在碼頭釣魚。"
+    "text": "C. Some people are fishing from the end of a dock.",
+    "zh": "(C) 有些人正在碼頭盡頭釣魚。"
    },
    {
     "speaker": "A",
@@ -450,7 +450,7 @@
     "options": [
      "Passengers are boarding a ship.",
      "A boat is passing under a bridge.",
-     "Some people are fishing from a dock.",
+     "Some people are fishing from the end of a dock.",
      "Some boats are floating on the water."
     ],
     "answer_index": 3,
@@ -873,7 +873,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l1_022_v2.mp3",
+  "audio": "audio/l1_022_v3.mp3",
   "image": "images/part1/s_umbrellas.svg",
   "image_alt": "戶外有兩張撐著陽傘的桌子，沒有人坐",
   "script": [
@@ -892,8 +892,8 @@
    {
     "speaker": "A",
     "accent": "en-CA",
-    "text": "C. Customers are sitting outside.",
-    "zh": "(C) 顧客正坐在戶外。"
+    "text": "C. Customers are sitting outside at small tables.",
+    "zh": "(C) 顧客正坐在戶外的小桌旁。"
    },
    {
     "speaker": "A",
@@ -909,7 +909,7 @@
     "options": [
      "The umbrellas are being folded up.",
      "A waiter is clearing the tables.",
-     "Customers are sitting outside.",
+     "Customers are sitting outside at small tables.",
      "The tables are shaded by umbrellas."
     ],
     "answer_index": 3,
@@ -924,15 +924,15 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l1_023_v2.mp3",
+  "audio": "audio/l1_023_v3.mp3",
   "image": "images/part1/s_truck.svg",
   "image_alt": "一位男士把箱子搬上貨車後車廂",
   "script": [
    {
     "speaker": "B",
     "accent": "en-US",
-    "text": "A. He's opening a package.",
-    "zh": "(A) 他正在拆包裹。"
+    "text": "A. He's opening a package on a table.",
+    "zh": "(A) 他正在桌上拆包裹。"
    },
    {
     "speaker": "B",
@@ -958,7 +958,7 @@
     "q_id": "q1",
     "question_en": "Choose the statement that best describes the picture.",
     "options": [
-     "He's opening a package.",
+     "He's opening a package on a table.",
      "He's loading boxes into a truck.",
      "He's repairing an engine.",
      "He's driving a truck."
@@ -1077,15 +1077,15 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l1_026_v2.mp3",
+  "audio": "audio/l1_026_v3.mp3",
   "image": "images/part1/s_clothes.svg",
   "image_alt": "店裡的衣架上掛著幾件衣服",
   "script": [
    {
     "speaker": "B",
     "accent": "en-AU",
-    "text": "A. A customer is trying on a shirt.",
-    "zh": "(A) 一位顧客正在試穿襯衫。"
+    "text": "A. A customer is trying on a shirt in front of a mirror.",
+    "zh": "(A) 一位顧客正在鏡子前試穿襯衫。"
    },
    {
     "speaker": "B",
@@ -1111,7 +1111,7 @@
     "q_id": "q1",
     "question_en": "Choose the statement that best describes the picture.",
     "options": [
-     "A customer is trying on a shirt.",
+     "A customer is trying on a shirt in front of a mirror.",
      "Some clothes are hanging on a rack.",
      "Some shoes are on display.",
      "Some clothes are being folded."
@@ -1179,7 +1179,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l1_028_v2.mp3",
+  "audio": "audio/l1_028_v3.mp3",
   "image": "images/part1/s_train.svg",
   "image_alt": "火車停在月台旁，一位女士拉著行李箱站在車門前",
   "script": [
@@ -1192,8 +1192,8 @@
    {
     "speaker": "A",
     "accent": "en-GB",
-    "text": "B. A woman is packing a suitcase.",
-    "zh": "(B) 一位女士正在打包行李箱。"
+    "text": "B. A woman is packing some clothes in a suitcase.",
+    "zh": "(B) 一位女士正把衣服裝進行李箱。"
    },
    {
     "speaker": "A",
@@ -1214,7 +1214,7 @@
     "question_en": "Choose the statement that best describes the picture.",
     "options": [
      "A woman is standing beside a train.",
-     "A woman is packing a suitcase.",
+     "A woman is packing some clothes in a suitcase.",
      "A train is leaving the station.",
      "Passengers are sitting on a train."
     ],
@@ -1230,7 +1230,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l1_029_v2.mp3",
+  "audio": "audio/l1_029_v3.mp3",
   "image": "images/part1/s_picture.svg",
   "image_alt": "一位男士把一幅畫掛到牆上，下方有沙發",
   "script": [
@@ -1243,8 +1243,8 @@
    {
     "speaker": "B",
     "accent": "en-CA",
-    "text": "B. He's moving a sofa.",
-    "zh": "(B) 他正在搬沙發。"
+    "text": "B. He's moving a sofa to another room.",
+    "zh": "(B) 他正把沙發搬到別的房間。"
    },
    {
     "speaker": "B",
@@ -1265,7 +1265,7 @@
     "question_en": "Choose the statement that best describes the picture.",
     "options": [
      "He's lying on a sofa.",
-     "He's moving a sofa.",
+     "He's moving a sofa to another room.",
      "He's painting a picture.",
      "He's hanging a picture on the wall."
     ],

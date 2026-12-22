@@ -76,7 +76,7 @@ def build_part2() -> list[dict]:
             diff = int(line.split("|")[1])
             continue
         f = line.split("|")
-        assert len(f) == 9 and all(f), f"part2:{no}"
+        assert len(f) in (9, 10) and all(f), f"part2:{no}"
         i = len(sets)
         sid = f"l2_{5 + i:03d}"
         opts = [(f[2], f[3]), (f[4], f[5]), (f[6], f[7])]
@@ -85,7 +85,7 @@ def build_part2() -> list[dict]:
         # 一男一女對答，口音與性別輪流
         ask, reply = ("A", "narrator") if (i // 4) % 2 == 0 else ("B", "C")
         sets.append({
-            "id": sid, "part": 2, "difficulty": diff, "domains": ["TOEIC_Core"], "audio": f"audio/{sid}_v2.mp3",
+            "id": sid, "part": 2, "difficulty": diff, "domains": ["TOEIC_Core"], "audio": f"audio/{sid}_{f[9] if len(f) > 9 else 'v2'}.mp3",
             "script": [{"speaker": ask, "accent": accent, "text": f[0], "zh": f[1]}]
             + [{"speaker": reply, "accent": accent, "text": f"{'ABC'[k]}. {o[0]}", "zh": f"({'ABC'[k]}) {o[1]}"} for k, o in enumerate(opts)],
             "questions": [{"q_id": "q1", "question_en": "Listen to the question and choose the best response.",

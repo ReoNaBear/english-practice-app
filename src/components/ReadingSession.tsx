@@ -4,6 +4,7 @@ import { useProgress } from '../store/ProgressContext'
 import { answerXp, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
 import type { QuestionType, Reading } from '../types'
 import PaceTimer from './PaceTimer'
+import ReportButton from './ReportButton'
 import ReadingPassages from './ReadingPassages'
 
 interface Props {
@@ -299,6 +300,7 @@ export default function ReadingSession({ reading: fresh, slot, onExit, onRetry, 
                   </div>
                 </div>
               )}
+              <ReportButton key={q.q_id} id={`${reading.id}_${q.q_id}`} title={`${reading.title}：${q.question_en}`} />
               {qIdx + 1 < total ? (
                 <button onClick={nextQuestion} className="min-h-11 rounded-xl bg-accent-soft px-5 text-strong">
                   下一題

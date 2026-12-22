@@ -17,6 +17,7 @@ const ExamPage = lazy(() => import('./pages/ExamPage'))
 const DailyPage = lazy(() => import('./pages/DailyPage'))
 const MistakesPage = lazy(() => import('./pages/MistakesPage'))
 const WordsPage = lazy(() => import('./pages/WordsPage'))
+const ReportsPage = lazy(() => import('./pages/ReportsPage'))
 const SaveCenter = lazy(() => import('./pages/SaveCenter'))
 const PhonicsPage = lazy(() => import('./pages/PhonicsPage'))
 const GrammarLessonsPage = lazy(() => import('./pages/GrammarLessonsPage'))
@@ -29,7 +30,7 @@ const tabs = [
   { to: '/save', label: '存檔' },
 ]
 
-const LEARN_PATHS = ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam', '/mistakes', '/words']
+const LEARN_PATHS = ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam', '/mistakes', '/words', '/reports']
 
 function Shell() {
   const { progress, replace, update, ready } = useProgress()
@@ -85,6 +86,7 @@ function Shell() {
               <Route path="/part6" element={<Part6Page />} />
               <Route path="/mistakes" element={<MistakesPage />} />
               <Route path="/words" element={<WordsPage />} />
+              <Route path="/reports" element={<ReportsPage />} />
               <Route path="/save" element={<SaveCenter progress={progress} onReplace={(p) => { clearKept(); replace(p) }} />} />
             </Routes>
           </Suspense>

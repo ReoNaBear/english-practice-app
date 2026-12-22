@@ -66,7 +66,7 @@
         },
         "question_en": "When will the customer receive a tracking number?",
         "options": [
-          "Before the order is placed",
+          "Before the order is placed on the company website",
           "After the goods leave the warehouse",
           "When the payment is made",
           "After the delivery is complete"
@@ -114,7 +114,7 @@
         "question_en": "What is the main benefit of the new caching layer?",
         "options": [
           "Faster responses for read-heavy endpoints",
-          "Lower costs for file uploads",
+          "Lower storage costs for large file uploads",
           "Automatic login for all users",
           "Removal of the v1 endpoint"
         ],
@@ -145,7 +145,7 @@
         "options": [
           "Delete all file uploads",
           "Report the bug in person",
-          "Open a new cache server",
+          "Open a new cache server for each user",
           "Migrate to the OAuth 2.0 flow"
         ],
         "answer_index": 3,
@@ -193,7 +193,7 @@
           "A data breach has been confirmed",
           "The company is changing its name",
           "Suspicious login attempts were detected",
-          "The IT department is moving offices"
+          "The IT department is moving to a new office"
         ],
         "answer_index": 2,
         "explanation_zh": "文中 'Our security team detected several login attempts from unrecognized devices last week' 指資安團隊偵測到來自未知裝置的登入嘗試，對應 (C)。文中同時說明 'no data breach has been confirmed'，所以 (A) 不正確。"

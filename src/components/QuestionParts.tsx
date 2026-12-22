@@ -1,5 +1,9 @@
 import { useRef, useState } from 'react'
+import { pauseOthers } from '../lib/audio'
 import type { MockQuestion } from '../lib/exam'
+import ReportButton from './ReportButton'
+import SentenceListen from './SentenceListen'
+import WordLookup, { Words } from './WordLookup'
 
 export const LETTERS = ['A', 'B', 'C', 'D']
 
@@ -19,6 +23,7 @@ export function QuestionMedia({ q, once }: { q: MockQuestion; once?: { played: b
             onClick={() => {
               const el = ref.current
               if (!el || locked) return
+              pauseOthers(el)
               el.currentTime = 0
               setError(false)
               // 播放失敗(例如斷線)就不算用掉這一次
@@ -48,24 +53,31 @@ export function QuestionMedia({ q, once }: { q: MockQuestion; once?: { played: b
       {q.passageEn && (
         <div className="max-h-96 overflow-y-auto rounded-xl border border-line bg-bg p-4">
           {q.passageTitle && <p className="mb-2 text-sm font-medium text-muted">{q.passageTitle}</p>}
-          <p className="whitespace-pre-line text-base leading-7 text-strong">{q.passageEn}</p>
+          {once
+            ? <p className="whitespace-pre-line text-base leading-7 text-strong">{q.passageEn}</p>
+            : <WordLookup><p className="whitespace-pre-line text-base leading-7 text-strong"><Words text={q.passageEn} /></p></WordLookup>}
         </div>
       )}
     </>
   )
 }
 
-/** 解析、逐字稿與文章翻譯 */
+/** Part 1/2/6 的題目文字都一樣,換成看得出是哪一題的內容 */
+function reportTitle(q: MockQuestion): string {
+  if (q.part === 1) return q.imageAlt ?? q.prompt
+  if (q.part === 2) return q.script?.[0]?.text ?? q.prompt
+  return q.passageTitle ? `${q.passageTitle}：${q.prompt}` : q.prompt
+}
+
+/** 解析、逐句精聽與文章翻譯 */
 export function QuestionExplain({ q }: { q: MockQuestion }) {
   return (
     <div className="space-y-3">
       <p className="text-base leading-7">{q.note}</p>
       {q.script && (
         <details>
-          <summary className="min-h-8 cursor-pointer text-accent">逐字稿與翻譯</summary>
-          <div className="mt-2 space-y-2 rounded-xl bg-bg p-4">
-            {q.script.map((l, i) => <div key={i}><p className="text-strong">{l.text}</p><p className="text-sm text-muted">{l.zh}</p></div>)}
-          </div>
+          <summary className="min-h-8 cursor-pointer text-accent">逐句精聽與原文</summary>
+          <div className="mt-2">{q.audio && <SentenceListen key={q.audio} audio={q.audio} script={q.script} />}</div>
         </details>
       )}
       {q.passageZh && (
@@ -74,6 +86,7 @@ export function QuestionExplain({ q }: { q: MockQuestion }) {
           <p className="mt-2 whitespace-pre-line rounded-xl bg-bg p-4 leading-7">{q.passageZh}</p>
         </details>
       )}
+      <ReportButton key={q.id} id={q.id} title={reportTitle(q)} audio={!!q.audio} />
     </div>
   )
 }

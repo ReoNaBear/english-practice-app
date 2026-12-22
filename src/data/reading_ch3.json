@@ -39,7 +39,7 @@
           "To cancel a future order",
           "To complain about defective products and request compensation",
           "To ask for a price discount on a new order",
-          "To announce a change in the production schedule"
+          "To announce a change in the production schedule for the coming year"
         ],
         "answer_index": 1,
         "explanation_zh": "全文多處描述瑕疵與損失（如 nearly 12 percent of the units failed、we request a full replacement），主要目的是客訴並要求補償，對應選項 (B)。"
@@ -134,7 +134,7 @@
         "question_type": "main_idea",
         "question_en": "What is the main purpose of this guide?",
         "options": [
-          "To compare prices among insurance companies",
+          "To compare prices among several insurance companies",
           "To advertise a new hospital network",
           "To explain how to file overseas medical claims",
           "To describe the history of health insurance"

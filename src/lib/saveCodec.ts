@@ -1,5 +1,6 @@
 import { compressToEncodedURIComponent, decompressFromEncodedURIComponent } from 'lz-string'
 import { DOMAINS, SAVE_VERSION, type Domain, type SrsState, type UserProgress } from '../types'
+import { REPORT_REASONS } from './report'
 import { defaultProgress, todayStr } from './storage'
 
 export type ParseResult = { ok: true; progress: UserProgress } | { ok: false; error: string }
@@ -57,6 +58,10 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
     isNum(v.count) &&
     (v.listeningScore === undefined || isNum(v.listeningScore)) &&
     (v.readingScore === undefined || isNum(v.readingScore)),
+  reports: (v) =>
+    isObj(v) &&
+    Object.values(v).every((x) => isObj(x) && isStr(x.at) && isStr(x.title) && Array.isArray(x.why) &&
+      x.why.every((w) => isStr(w) && Object.hasOwn(REPORT_REASONS, w)) && (x.note === undefined || isStr(x.note))),
   companion: (v) =>
     isObj(v) &&
     isStr(v.name) &&

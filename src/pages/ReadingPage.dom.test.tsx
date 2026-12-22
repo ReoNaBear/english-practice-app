@@ -94,7 +94,7 @@ describe('ReadingPage 真實操作流程', () => {
     await user.click(toggle)
     expect(toggle).toHaveAttribute('aria-pressed', 'true')
 
-    const hl = screen.getAllByText('I already fixed the login bug').find((el) => el.tagName === 'SPAN')!
+    const hl = screen.getAllByText((_, el) => el?.tagName === 'SPAN' && el.textContent === 'I already fixed the login bug')[0]
     expect(hl.className).toMatch(/underline/)
     expect(screen.getByRole('heading', { name: '長難句主幹拆解' })).toBeInTheDocument()
 

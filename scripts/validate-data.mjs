@@ -132,6 +132,16 @@ for (const [f, textOf] of [
   const qs = items.flatMap((x) => x.questions ?? [x])
   for (const i of [0, 1, 2, 3]) if (qs.filter((q) => q.answer_index === i).length > qs.length * 0.45) err(f, '-', `正解過度集中在選項 ${'ABCD'[i]}`)
 }
+// 正解不能靠「選最長的」猜中；每個聽力音檔都要有切好的逐句時間
+for (const f of ['listening_p1_bank.json', 'listening_p2_bank.json', 'listening_p3_bank.json', 'listening_p4_bank.json', 'part5_bank.json']) {
+  const qs = load(f).flatMap((x) => x.questions ?? [x])
+  const longest = qs.filter((q) => q.options.every((o, i) => i === q.answer_index || o.length < q.options[q.answer_index].length)).length
+  if (longest > qs.length * 0.45) err(f, '-', `正解剛好最長的佔 ${Math.round((longest / qs.length) * 100)}%，太好猜`)
+}
+const cues = JSON.parse(fs.readFileSync('src/lib/audioCues.json', 'utf8'))
+for (const f of files.filter((x) => x.startsWith('listening_'))) for (const x of load(f)) {
+  if (cues[x.audio]?.length !== x.script.length) err(f, x.id, '逐句時間對不上，請重跑 scripts/gen-audio-cues.py')
+}
 for (const f of ['stage_0_01.json', 'stage_0_02.json']) {
   for (const w of JSON.parse(fs.readFileSync(path.resolve('public/data/vocab', f), 'utf8'))) {
     if (!str(w.contexts?.toeic_business?.en) || !str(w.contexts?.toeic_business?.zh)) err(f, w.word, '基礎單字缺例句')

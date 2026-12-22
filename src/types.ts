@@ -189,6 +189,10 @@ export interface LabState {
   backupAt?: string
 }
 
+export type ReportReason = 'audio' | 'answer' | 'text' | 'other'
+/** 使用者覺得有問題的題目 */
+export interface QuestionReport { at: string; title: string; why: ReportReason[]; note?: string }
+
 export interface UserProgress {
   version: number
   xp: number
@@ -225,4 +229,6 @@ export interface UserProgress {
   companion?: CompanionState
   /** 選填:長期學習實驗紀錄 */
   lab?: LabState
+  /** 選填:標記「這題怪怪的」的題目,題目 id → 內容 */
+  reports?: Record<string, QuestionReport>
 }

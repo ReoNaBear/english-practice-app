@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { GrammarHighlight, Passage } from '../types'
 import SpeechButton from './SpeechButton'
+import WordLookup, { Words } from './WordLookup'
 
 export interface StructureTag {
   label: string
@@ -64,6 +65,22 @@ export default function ReadingPassages({ passages, showZh, showHighlights, exam
   const passage = passages[idx]
   if (!passage) return null
   const segments = splitByHighlights(passage.content_en, passage.grammar_highlights)
+  const body = (
+    <p className="text-lg leading-8 text-strong">
+      {segments.map((s, i) =>
+        s.highlight && !examMode ? (
+          <span
+            key={i}
+            className="rounded-sm bg-accent-soft/60 underline decoration-accent decoration-2 underline-offset-4"
+          >
+            <Words text={s.text} />
+          </span>
+        ) : (
+          <span key={i}>{examMode ? s.text : <Words text={s.text} />}</span>
+        ),
+      )}
+    </p>
+  )
 
   return (
     <section className="space-y-4">
@@ -94,20 +111,7 @@ export default function ReadingPassages({ passages, showZh, showHighlights, exam
           </span>
           <SpeechButton text={passage.content_en} />
         </div>
-        <p className="text-lg leading-8 text-strong">
-          {segments.map((s, i) =>
-            s.highlight && !examMode ? (
-              <span
-                key={i}
-                className="rounded-sm bg-accent-soft/60 underline decoration-accent decoration-2 underline-offset-4"
-              >
-                {s.text}
-              </span>
-            ) : (
-              <span key={i}>{s.text}</span>
-            ),
-          )}
-        </p>
+        {examMode ? body : <WordLookup key={idx}>{body}</WordLookup>}
         {showZh && (
           <p className="border-t border-line pt-4 text-lg leading-8 text-fg">{passage.content_zh}</p>
         )}

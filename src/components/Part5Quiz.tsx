@@ -2,6 +2,7 @@ import type { Part5Question } from '../types'
 import { comboMessage, wrongMessage } from '../lib/gamify'
 import { LETTERS } from './Part5Pick'
 import PaceTimer from './PaceTimer'
+import ReportButton from './ReportButton'
 
 export interface Answered {
   q: Part5Question
@@ -124,6 +125,7 @@ export default function Part5Quiz({ answered, question: q, index, total, combo, 
       {answered && (
         <div className="space-y-4">
           <DebugCard answered={answered} />
+          <ReportButton key={q.id} id={q.id} title={q.sentence} />
           {answered.correct && combo >= 3 && (
             <p className="text-center text-muted">{comboMessage(combo)}</p>
           )}

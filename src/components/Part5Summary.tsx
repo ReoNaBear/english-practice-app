@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { DebugCard, type Answered } from './Part5Quiz'
+import ReportButton from './ReportButton'
 import { LETTERS } from './Part5Pick'
 
 interface SummaryProps {
@@ -101,7 +102,7 @@ function WrongItem({ answered }: { answered: Answered }) {
       >
         {open ? '收起解析' : '再看一次解析'}
       </button>
-      {open && <DebugCard answered={answered} />}
+      {open && <><DebugCard answered={answered} /><ReportButton id={answered.q.id} title={answered.q.sentence} /></>}
     </div>
   )
 }

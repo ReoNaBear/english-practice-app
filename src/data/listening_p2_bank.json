@@ -6,7 +6,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_005_v2.mp3",
+  "audio": "audio/l2_005_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -17,8 +17,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "A. Yes, I have an account.",
-    "zh": "(A) 對，我有帳戶。"
+    "text": "A. Yes, I opened an account last week.",
+    "zh": "(A) 對，我上週開了帳戶。"
    },
    {
     "speaker": "narrator",
@@ -29,8 +29,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "C. At nine o'clock.",
-    "zh": "(C) 九點。"
+    "text": "C. The bank closes at nine o'clock tonight.",
+    "zh": "(C) 銀行今晚九點關門。"
    }
   ],
   "questions": [
@@ -38,9 +38,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Yes, I have an account.",
+     "Yes, I opened an account last week.",
      "Just around the corner.",
-     "At nine o'clock."
+     "The bank closes at nine o'clock tonight."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「最近的銀行在哪裡？」where 問地點，回答位置最自然。"
@@ -54,7 +54,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_006_v2.mp3",
+  "audio": "audio/l2_006_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -77,8 +77,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "C. It was very cheap.",
-    "zh": "(C) 很便宜。"
+    "text": "C. It was much cheaper than I expected.",
+    "zh": "(C) 比我想的便宜很多。"
    }
   ],
   "questions": [
@@ -88,7 +88,7 @@
     "options": [
      "At a shop near my house.",
      "Last Saturday.",
-     "It was very cheap."
+     "It was much cheaper than I expected."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「你那件外套在哪裡買的？」where 問地點，回答在哪間店。"
@@ -102,7 +102,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_007_v2.mp3",
+  "audio": "audio/l2_007_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -125,8 +125,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "C. There are six of them.",
-    "zh": "(C) 總共六個。"
+    "text": "C. There are six of them in total.",
+    "zh": "(C) 總共有六個。"
    }
   ],
   "questions": [
@@ -136,7 +136,7 @@
     "options": [
      "In the storage room, please.",
      "By this evening.",
-     "There are six of them."
+     "There are six of them in total."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「這些箱子要放哪裡？」where 問地點，回答要放的位置。"
@@ -150,7 +150,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_008_v2.mp3",
+  "audio": "audio/l2_008_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -161,8 +161,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "A. By train, I think.",
-    "zh": "(A) 我想是搭火車。"
+    "text": "A. By train, because it's cheaper.",
+    "zh": "(A) 搭火車，因為比較便宜。"
    },
    {
     "speaker": "narrator",
@@ -173,8 +173,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "C. For two weeks.",
-    "zh": "(C) 兩個星期。"
+    "text": "C. For two weeks, starting on Monday.",
+    "zh": "(C) 兩個星期，從星期一開始。"
    }
   ],
   "questions": [
@@ -182,9 +182,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "By train, I think.",
+     "By train, because it's cheaper.",
      "To my parents' house.",
-     "For two weeks."
+     "For two weeks, starting on Monday."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「你要去哪裡度假？」where 問目的地；兩個星期是回答多久，搭火車是回答怎麼去。"
@@ -246,7 +246,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_010_v2.mp3",
+  "audio": "audio/l2_010_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -263,8 +263,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "B. It's made of wood.",
-    "zh": "(B) 是木頭做的。"
+    "text": "B. It's made of wood and very heavy.",
+    "zh": "(B) 是木頭做的，很重。"
    },
    {
     "speaker": "C",
@@ -279,7 +279,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "A new computer.",
-     "It's made of wood.",
+     "It's made of wood and very heavy.",
      "She's working from home today."
     ],
     "answer_index": 2,
@@ -342,7 +342,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_012_v2.mp3",
+  "audio": "audio/l2_012_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -353,14 +353,14 @@
    {
     "speaker": "C",
     "accent": "en-CA",
-    "text": "A. On Main Street.",
-    "zh": "(A) 在 Main Street。"
+    "text": "A. On Main Street, next to the bank.",
+    "zh": "(A) 在 Main Street，銀行旁邊。"
    },
    {
     "speaker": "C",
     "accent": "en-CA",
-    "text": "B. It's a shoe store.",
-    "zh": "(B) 是鞋店。"
+    "text": "B. It sells shoes and handbags.",
+    "zh": "(B) 它賣鞋子和手提包。"
    },
    {
     "speaker": "C",
@@ -374,8 +374,8 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "On Main Street.",
-     "It's a shoe store.",
+     "On Main Street, next to the bank.",
+     "It sells shoes and handbags.",
      "At ten in the morning."
     ],
     "answer_index": 2,
@@ -390,7 +390,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_013_v2.mp3",
+  "audio": "audio/l2_013_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -401,8 +401,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "A. I walk to work.",
-    "zh": "(A) 我走路上班。"
+    "text": "A. I walk to work every morning.",
+    "zh": "(A) 我每天早上走路上班。"
    },
    {
     "speaker": "narrator",
@@ -422,7 +422,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "I walk to work.",
+     "I walk to work every morning.",
      "In the sales team.",
      "About three years ago."
     ],
@@ -438,7 +438,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_014_v2.mp3",
+  "audio": "audio/l2_014_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -449,8 +449,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "A. A chocolate cake.",
-    "zh": "(A) 巧克力蛋糕。"
+    "text": "A. He wants a chocolate cake.",
+    "zh": "(A) 他想要巧克力蛋糕。"
    },
    {
     "speaker": "narrator",
@@ -470,7 +470,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "A chocolate cake.",
+     "He wants a chocolate cake.",
      "He is thirty years old.",
      "It's next Tuesday."
     ],
@@ -486,7 +486,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_015_v2.mp3",
+  "audio": "audio/l2_015_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -497,14 +497,14 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "A. From platform two.",
-    "zh": "(A) 從二號月台。"
+    "text": "A. From platform two, over there.",
+    "zh": "(A) 從那邊的二號月台。"
    },
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "B. A one-way ticket.",
-    "zh": "(B) 單程票。"
+    "text": "B. I'd like a one-way ticket.",
+    "zh": "(B) 我要一張單程票。"
    },
    {
     "speaker": "narrator",
@@ -518,8 +518,8 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "From platform two.",
-     "A one-way ticket.",
+     "From platform two, over there.",
+     "I'd like a one-way ticket.",
      "In about five minutes."
     ],
     "answer_index": 2,
@@ -582,7 +582,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_017_v2.mp3",
+  "audio": "audio/l2_017_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -593,8 +593,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "A. Fifty pages a minute.",
-    "zh": "(A) 一分鐘五十頁。"
+    "text": "A. It prints fifty pages a minute.",
+    "zh": "(A) 它一分鐘可以印五十頁。"
    },
    {
     "speaker": "C",
@@ -614,7 +614,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Fifty pages a minute.",
+     "It prints fifty pages a minute.",
      "In black and white.",
      "Haven't you seen the e-mail?"
     ],
@@ -678,7 +678,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_019_v2.mp3",
+  "audio": "audio/l2_019_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -701,8 +701,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. The door is open.",
-    "zh": "(C) 門是開的。"
+    "text": "C. The door has been open all day.",
+    "zh": "(C) 門整天都開著。"
    }
   ],
   "questions": [
@@ -712,7 +712,7 @@
     "options": [
      "At the front desk.",
      "He's our new manager.",
-     "The door is open."
+     "The door has been open all day."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「門口那位男士是誰？」who 問人，回答身分。"
@@ -726,7 +726,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_020_v2.mp3",
+  "audio": "audio/l2_020_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -743,8 +743,8 @@
    {
     "speaker": "C",
     "accent": "en-CA",
-    "text": "B. With milk, please.",
-    "zh": "(B) 請加牛奶。"
+    "text": "B. With milk and sugar, please.",
+    "zh": "(B) 請加牛奶和糖。"
    },
    {
     "speaker": "C",
@@ -759,7 +759,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "I did. Do you like it?",
-     "With milk, please.",
+     "With milk and sugar, please.",
      "From Brazil."
     ],
     "answer_index": 0,
@@ -870,7 +870,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_023_v2.mp3",
+  "audio": "audio/l2_023_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -881,8 +881,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "A. About forty people.",
-    "zh": "(A) 大約四十人。"
+    "text": "A. About forty people signed up.",
+    "zh": "(A) 大約四十人報名。"
    },
    {
     "speaker": "narrator",
@@ -902,7 +902,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "About forty people.",
+     "About forty people signed up.",
      "I think it's been canceled.",
      "In the main hall."
     ],
@@ -918,7 +918,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_024_v2.mp3",
+  "audio": "audio/l2_024_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -935,14 +935,14 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "B. Yes, she has one.",
-    "zh": "(B) 對，她有一個。"
+    "text": "B. Yes, she has a key to her car.",
+    "zh": "(B) 對，她有自己的車鑰匙。"
    },
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "C. Pens and paper.",
-    "zh": "(C) 筆和紙。"
+    "text": "C. We need more pens and paper.",
+    "zh": "(C) 我們需要更多筆和紙。"
    }
   ],
   "questions": [
@@ -951,8 +951,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "It should be unlocked.",
-     "Yes, she has one.",
-     "Pens and paper."
+     "Yes, she has a key to her car.",
+     "We need more pens and paper."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「誰有用品室的鑰匙？」暗示不需要鑰匙。who 問句不能用 yes 回答。"
@@ -1014,7 +1014,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_026_v2.mp3",
+  "audio": "audio/l2_026_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1031,14 +1031,14 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "B. No, I didn't.",
-    "zh": "(B) 沒有，我沒做。"
+    "text": "B. No, I didn't drink it.",
+    "zh": "(B) 沒有，我沒喝。"
    },
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "C. At the cafe.",
-    "zh": "(C) 在咖啡店。"
+    "text": "C. At the cafe on the corner.",
+    "zh": "(C) 在轉角的咖啡店。"
    }
   ],
   "questions": [
@@ -1047,8 +1047,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Just water, thanks.",
-     "No, I didn't.",
-     "At the cafe."
+     "No, I didn't drink it.",
+     "At the cafe on the corner."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「你想喝什麼？」what 問想喝的東西，回答飲料。"
@@ -1062,7 +1062,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_027_v2.mp3",
+  "audio": "audio/l2_027_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1085,8 +1085,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. It's very fast.",
-    "zh": "(C) 很快。"
+    "text": "C. It's faster than my old one.",
+    "zh": "(C) 比我的舊車快。"
    }
   ],
   "questions": [
@@ -1096,7 +1096,7 @@
     "options": [
      "In the parking lot.",
      "It's dark blue.",
-     "It's very fast."
+     "It's faster than my old one."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「你的新車是什麼顏色？」what color 問顏色。"
@@ -1206,7 +1206,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_030_v2.mp3",
+  "audio": "audio/l2_030_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1217,8 +1217,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "A. It's an old station.",
-    "zh": "(A) 那是舊車站。"
+    "text": "A. It was built a hundred years ago.",
+    "zh": "(A) 它是一百年前蓋的。"
    },
    {
     "speaker": "narrator",
@@ -1238,7 +1238,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "It's an old station.",
+     "It was built a hundred years ago.",
      "Every ten minutes.",
      "Taking the subway, probably."
     ],
@@ -1254,7 +1254,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_031_v2.mp3",
+  "audio": "audio/l2_031_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1271,8 +1271,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "B. A design company.",
-    "zh": "(B) 一家設計公司。"
+    "text": "B. A local design company made it.",
+    "zh": "(B) 是本地一家設計公司做的。"
    },
    {
     "speaker": "narrator",
@@ -1287,7 +1287,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "It's simple, and I like it.",
-     "A design company.",
+     "A local design company made it.",
      "Next month."
     ],
     "answer_index": 0,
@@ -1302,7 +1302,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_032_v2.mp3",
+  "audio": "audio/l2_032_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1313,14 +1313,14 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "A. Yes, it was expensive.",
-    "zh": "(A) 對，很貴。"
+    "text": "A. Yes, it was quite expensive.",
+    "zh": "(A) 對，相當貴。"
    },
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "B. On my desk.",
-    "zh": "(B) 在我桌上。"
+    "text": "B. I left it on my desk at home.",
+    "zh": "(B) 我把它放在家裡的桌上。"
    },
    {
     "speaker": "narrator",
@@ -1334,8 +1334,8 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Yes, it was expensive.",
-     "On my desk.",
+     "Yes, it was quite expensive.",
+     "I left it on my desk at home.",
      "The battery was dead."
     ],
     "answer_index": 2,
@@ -1350,7 +1350,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_033_v2.mp3",
+  "audio": "audio/l2_033_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1373,8 +1373,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "C. At eight thirty.",
-    "zh": "(C) 八點半。"
+    "text": "C. At eight thirty in the morning.",
+    "zh": "(C) 早上八點半。"
    }
   ],
   "questions": [
@@ -1384,7 +1384,7 @@
     "options": [
      "I usually take the bus.",
      "It's hard work.",
-     "At eight thirty."
+     "At eight thirty in the morning."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「你怎麼去上班？」how do you get to 問交通方式。"
@@ -1398,7 +1398,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_034_v2.mp3",
+  "audio": "audio/l2_034_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1409,8 +1409,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "A. It's not very heavy.",
-    "zh": "(A) 不太重。"
+    "text": "A. It's lighter than it looks.",
+    "zh": "(A) 比看起來還輕。"
    },
    {
     "speaker": "C",
@@ -1421,8 +1421,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "C. In the bedroom.",
-    "zh": "(C) 在臥室。"
+    "text": "C. I put it in the bedroom.",
+    "zh": "(C) 我把它放在臥室。"
    }
   ],
   "questions": [
@@ -1430,9 +1430,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "It's not very heavy.",
+     "It's lighter than it looks.",
      "It's forty dollars.",
-     "In the bedroom."
+     "I put it in the bedroom."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「這盞燈多少錢？」how much 問價錢。"
@@ -1446,7 +1446,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_035_v2.mp3",
+  "audio": "audio/l2_035_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1463,14 +1463,14 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "B. Fish and rice.",
-    "zh": "(B) 魚和飯。"
+    "text": "B. We're having fish and rice.",
+    "zh": "(B) 我們要吃魚和飯。"
    },
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. At my house.",
-    "zh": "(C) 在我家。"
+    "text": "C. At my house, around seven.",
+    "zh": "(C) 在我家，七點左右。"
    }
   ],
   "questions": [
@@ -1479,8 +1479,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Six, including us.",
-     "Fish and rice.",
-     "At my house."
+     "We're having fish and rice.",
+     "At my house, around seven."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「有幾個人要來吃晚餐？」how many 問數量。"
@@ -1542,7 +1542,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_037_v2.mp3",
+  "audio": "audio/l2_037_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1553,14 +1553,14 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "A. Yes, I'd love to.",
-    "zh": "(A) 好，我很樂意。"
+    "text": "A. Yes, I'd love to go.",
+    "zh": "(A) 好，我很想去。"
    },
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "B. For ten days.",
-    "zh": "(B) 十天。"
+    "text": "B. For ten days in April.",
+    "zh": "(B) 四月去了十天。"
    },
    {
     "speaker": "narrator",
@@ -1574,8 +1574,8 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Yes, I'd love to.",
-     "For ten days.",
+     "Yes, I'd love to go.",
+     "For ten days in April.",
      "It was wonderful."
     ],
     "answer_index": 2,
@@ -1590,7 +1590,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_038_v2.mp3",
+  "audio": "audio/l2_038_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1601,8 +1601,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "A. At the gym.",
-    "zh": "(A) 在健身房。"
+    "text": "A. At the gym near my office.",
+    "zh": "(A) 在我公司附近的健身房。"
    },
    {
     "speaker": "narrator",
@@ -1622,7 +1622,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "At the gym.",
+     "At the gym near my office.",
      "Twice a week.",
      "For an hour."
     ],
@@ -1734,7 +1734,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_041_v2.mp3",
+  "audio": "audio/l2_041_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1745,8 +1745,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "A. At nine fifteen.",
-    "zh": "(A) 九點十五分。"
+    "text": "A. At nine fifteen this morning.",
+    "zh": "(A) 今天早上九點十五分。"
    },
    {
     "speaker": "C",
@@ -1766,7 +1766,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "At nine fifteen.",
+     "At nine fifteen this morning.",
      "Yes, a little later.",
      "I missed the bus."
     ],
@@ -1782,7 +1782,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_042_v2.mp3",
+  "audio": "audio/l2_042_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1793,8 +1793,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "A. It's close to the park.",
-    "zh": "(A) 離公園很近。"
+    "text": "A. Yes, it's very close to the park.",
+    "zh": "(A) 對，離公園很近。"
    },
    {
     "speaker": "C",
@@ -1814,7 +1814,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "It's close to the park.",
+     "Yes, it's very close to the park.",
      "It's a national holiday.",
      "Until six o'clock."
     ],
@@ -1830,7 +1830,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_043_v2.mp3",
+  "audio": "audio/l2_043_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -1841,8 +1841,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "A. Her home is in the city.",
-    "zh": "(A) 她家在市區。"
+    "text": "A. Her home is in the city center.",
+    "zh": "(A) 她家在市中心。"
    },
    {
     "speaker": "C",
@@ -1862,7 +1862,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Her home is in the city.",
+     "Her home is in the city center.",
      "She wasn't feeling well.",
      "At three o'clock."
     ],
@@ -1926,7 +1926,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_045_v2.mp3",
+  "audio": "audio/l2_045_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1937,8 +1937,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "A. It took an hour.",
-    "zh": "(A) 花了一小時。"
+    "text": "A. It took about an hour.",
+    "zh": "(A) 大約花了一小時。"
    },
    {
     "speaker": "narrator",
@@ -1958,7 +1958,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "It took an hour.",
+     "It took about an hour.",
      "Because it was broken.",
      "That's a good idea."
     ],
@@ -1974,7 +1974,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_046_v2.mp3",
+  "audio": "audio/l2_046_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -1991,8 +1991,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "B. Thank you for your help.",
-    "zh": "(B) 謝謝你的幫忙。"
+    "text": "B. Thank you so much for your help.",
+    "zh": "(B) 非常謝謝你的幫忙。"
    },
    {
     "speaker": "narrator",
@@ -2007,7 +2007,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "He's too busy right now.",
-     "Thank you for your help.",
+     "Thank you so much for your help.",
      "To the help desk."
     ],
     "answer_index": 0,
@@ -2022,7 +2022,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_047_v2.mp3",
+  "audio": "audio/l2_047_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2033,8 +2033,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "A. I'll carry it.",
-    "zh": "(A) 我來拿。"
+    "text": "A. I'll carry it for you.",
+    "zh": "(A) 我幫你拿。"
    },
    {
     "speaker": "narrator",
@@ -2045,8 +2045,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "C. It's very useful.",
-    "zh": "(C) 很實用。"
+    "text": "C. It's very useful for travel.",
+    "zh": "(C) 旅行時很好用。"
    }
   ],
   "questions": [
@@ -2054,9 +2054,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "I'll carry it.",
+     "I'll carry it for you.",
      "The small brown one.",
-     "It's very useful."
+     "It's very useful for travel."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「哪個包包是你的？」which 問哪一個，回答特徵。"
@@ -2070,7 +2070,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_048_v2.mp3",
+  "audio": "audio/l2_048_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2081,8 +2081,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "A. Two adults, please.",
-    "zh": "(A) 兩位成人。"
+    "text": "A. Two adult tickets, please.",
+    "zh": "(A) 請給我兩張成人票。"
    },
    {
     "speaker": "narrator",
@@ -2093,8 +2093,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "C. It opens at ten.",
-    "zh": "(C) 十點開門。"
+    "text": "C. It opens at ten on Sundays.",
+    "zh": "(C) 星期天十點開門。"
    }
   ],
   "questions": [
@@ -2102,9 +2102,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Two adults, please.",
+     "Two adult tickets, please.",
      "Number twenty-two.",
-     "It opens at ten."
+     "It opens at ten on Sundays."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「哪班公車到博物館？」which bus 問哪一班。"
@@ -2118,7 +2118,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_049_v2.mp3",
+  "audio": "audio/l2_049_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2135,8 +2135,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "B. A double room.",
-    "zh": "(B) 雙人房。"
+    "text": "B. I'd like a double room, please.",
+    "zh": "(B) 我要一間雙人房，麻煩您。"
    },
    {
     "speaker": "C",
@@ -2151,7 +2151,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "The one by the river.",
-     "A double room.",
+     "I'd like a double room, please.",
      "For three nights."
     ],
     "answer_index": 0,
@@ -2166,7 +2166,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_050_v2.mp3",
+  "audio": "audio/l2_050_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2177,8 +2177,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "A. I use it every day.",
-    "zh": "(A) 我每天用。"
+    "text": "A. I use a computer every day.",
+    "zh": "(A) 我每天用電腦。"
    },
    {
     "speaker": "C",
@@ -2198,7 +2198,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "I use it every day.",
+     "I use a computer every day.",
      "He's my friend.",
      "Sure, here you are."
     ],
@@ -2214,7 +2214,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_051_v2.mp3",
+  "audio": "audio/l2_051_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2231,14 +2231,14 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "B. It's a nice table.",
+    "text": "B. It's a very nice table.",
     "zh": "(B) 這張桌子很棒。"
    },
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. I'll take the train.",
-    "zh": "(C) 我會搭火車。"
+    "text": "C. I'll take the next train.",
+    "zh": "(C) 我會搭下一班火車。"
    }
   ],
   "questions": [
@@ -2247,8 +2247,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "No, please sit down.",
-     "It's a nice table.",
-     "I'll take the train."
+     "It's a very nice table.",
+     "I'll take the next train."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「這個位子有人坐嗎？」回答沒有人坐。"
@@ -2262,7 +2262,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_052_v2.mp3",
+  "audio": "audio/l2_052_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2279,8 +2279,8 @@
    {
     "speaker": "C",
     "accent": "en-CA",
-    "text": "B. The key is silver.",
-    "zh": "(B) 鑰匙是銀色的。"
+    "text": "B. The key is silver and very small.",
+    "zh": "(B) 鑰匙是銀色的，很小。"
    },
    {
     "speaker": "C",
@@ -2295,7 +2295,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Yes, I checked it twice.",
-     "The key is silver.",
+     "The key is silver and very small.",
      "Next door."
     ],
     "answer_index": 0,
@@ -2358,7 +2358,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_054_v2.mp3",
+  "audio": "audio/l2_054_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2375,8 +2375,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "B. A table for two.",
-    "zh": "(B) 兩人的桌子。"
+    "text": "B. We'd like a table for two, please.",
+    "zh": "(B) 我們要兩人的桌子，麻煩您。"
    },
    {
     "speaker": "narrator",
@@ -2391,7 +2391,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "It moved very fast.",
-     "A table for two.",
+     "We'd like a table for two, please.",
      "Of course. Where to?"
     ],
     "answer_index": 2,
@@ -2406,7 +2406,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_055_v2.mp3",
+  "audio": "audio/l2_055_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2429,8 +2429,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "C. It's a new house.",
-    "zh": "(C) 是新房子。"
+    "text": "C. It's a brand-new house.",
+    "zh": "(C) 是全新的房子。"
    }
   ],
   "questions": [
@@ -2440,7 +2440,7 @@
     "options": [
      "The meeting is at ten.",
      "Not yet. Is she nice?",
-     "It's a new house."
+     "It's a brand-new house."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「你見過我們的新鄰居嗎？」回答還沒見過。"
@@ -2550,7 +2550,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_058_v2.mp3",
+  "audio": "audio/l2_058_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2567,8 +2567,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "B. She's a news reporter.",
-    "zh": "(B) 她是記者。"
+    "text": "B. She works as a news reporter in London.",
+    "zh": "(B) 她在倫敦當記者。"
    },
    {
     "speaker": "C",
@@ -2583,7 +2583,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "They're on sale today.",
-     "She's a news reporter.",
+     "She works as a news reporter in London.",
      "I'm just checking the numbers now."
     ],
     "answer_index": 2,
@@ -2598,7 +2598,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_059_v2.mp3",
+  "audio": "audio/l2_059_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2609,14 +2609,14 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "A. Three times a day.",
-    "zh": "(A) 一天三次。"
+    "text": "A. Take it three times a day.",
+    "zh": "(A) 一天吃三次。"
    },
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "B. He's a farmer.",
-    "zh": "(B) 他是農夫。"
+    "text": "B. He used to be a farmer.",
+    "zh": "(B) 他以前是農夫。"
    },
    {
     "speaker": "C",
@@ -2630,8 +2630,8 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Three times a day.",
-     "He's a farmer.",
+     "Take it three times a day.",
+     "He used to be a farmer.",
      "I'm new to this area."
     ],
     "answer_index": 2,
@@ -2742,7 +2742,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_062_v2.mp3",
+  "audio": "audio/l2_062_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2759,14 +2759,14 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "B. He's male.",
-    "zh": "(B) 他是男性。"
+    "text": "B. There are two male nurses.",
+    "zh": "(B) 有兩位男護理師。"
    },
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "C. Yes, I'm coming.",
-    "zh": "(C) 對，我要過去了。"
+    "text": "C. Yes, I'm coming right away.",
+    "zh": "(C) 對，我馬上過去。"
    }
   ],
   "questions": [
@@ -2775,8 +2775,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "It's on your desk.",
-     "He's male.",
-     "Yes, I'm coming."
+     "There are two male nurses.",
+     "Yes, I'm coming right away."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「郵件來了嗎？」在桌上表示已經送來。male 和 mail 發音一樣，是陷阱。"
@@ -2790,7 +2790,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_063_v2.mp3",
+  "audio": "audio/l2_063_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2801,14 +2801,14 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "A. After dinner.",
-    "zh": "(A) 晚餐後。"
+    "text": "A. At half past seven.",
+    "zh": "(A) 七點半。"
    },
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "B. Let's take a rest.",
-    "zh": "(B) 我們休息一下。"
+    "text": "B. Let's take a rest after dinner.",
+    "zh": "(B) 我們晚餐後休息一下。"
    },
    {
     "speaker": "narrator",
@@ -2822,8 +2822,8 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "After dinner.",
-     "Let's take a rest.",
+     "At half past seven.",
+     "Let's take a rest after dinner.",
      "Yes, two or three times."
     ],
     "answer_index": 2,
@@ -2838,7 +2838,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_064_v2.mp3",
+  "audio": "audio/l2_064_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -2855,8 +2855,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "B. I have a cold drink.",
-    "zh": "(B) 我有冷飲。"
+    "text": "B. I'd like a cold drink with ice.",
+    "zh": "(B) 我想要加冰的冷飲。"
    },
    {
     "speaker": "narrator",
@@ -2871,7 +2871,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "No, over there.",
-     "I have a cold drink.",
+     "I'd like a cold drink with ice.",
      "Yes, I'll close the window."
     ],
     "answer_index": 2,
@@ -2886,7 +2886,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_065_v2.mp3",
+  "audio": "audio/l2_065_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2903,13 +2903,13 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "B. I'll close the door.",
-    "zh": "(B) 我會關門。"
+    "text": "B. I'll close the door for you.",
+    "zh": "(B) 我幫你關門。"
    },
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "C. He's an officer.",
+    "text": "C. He's a police officer.",
     "zh": "(C) 他是警官。"
    }
   ],
@@ -2919,8 +2919,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "No, that's next week.",
-     "I'll close the door.",
-     "He's an officer."
+     "I'll close the door for you.",
+     "He's a police officer."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「辦公室星期一不是休息嗎？」回答不是這週一，是下週。"
@@ -2934,7 +2934,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_066_v2.mp3",
+  "audio": "audio/l2_066_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -2957,7 +2957,7 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "C. It's in alphabetical order.",
+    "text": "C. They're in alphabetical order.",
     "zh": "(C) 按字母順序排。"
    }
   ],
@@ -2968,7 +2968,7 @@
     "options": [
      "No, I asked for the chicken.",
      "He likes fishing.",
-     "It's in alphabetical order."
+     "They're in alphabetical order."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「你不是點了魚嗎？」說明點的是別的餐。"
@@ -2982,7 +2982,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_067_v2.mp3",
+  "audio": "audio/l2_067_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3005,8 +3005,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. I like the leaves.",
-    "zh": "(C) 我喜歡那些葉子。"
+    "text": "C. I like the color of the leaves.",
+    "zh": "(C) 我喜歡那些葉子的顏色。"
    }
   ],
   "questions": [
@@ -3016,7 +3016,7 @@
     "options": [
      "It's raining.",
      "Actually, it's six thirty.",
-     "I like the leaves."
+     "I like the color of the leaves."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「火車六點開，對吧？」更正時間。leaves 也有「葉子」的意思，是陷阱。"
@@ -3078,7 +3078,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_069_v2.mp3",
+  "audio": "audio/l2_069_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3089,8 +3089,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "A. He copied it.",
-    "zh": "(A) 他影印了。"
+    "text": "A. He made ten copies.",
+    "zh": "(A) 他影印了十份。"
    },
    {
     "speaker": "narrator",
@@ -3101,8 +3101,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "C. Yes, I would.",
-    "zh": "(C) 好，我要。"
+    "text": "C. Yes, I would love to.",
+    "zh": "(C) 好，我很樂意。"
    }
   ],
   "questions": [
@@ -3110,9 +3110,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "He copied it.",
+     "He made ten copies.",
      "Tea sounds good.",
-     "Yes, I would."
+     "Yes, I would love to."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「你要茶還是咖啡？」二選一不能用 yes 回答，要選一個。"
@@ -3126,7 +3126,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_070_v2.mp3",
+  "audio": "audio/l2_070_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3137,8 +3137,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "A. I paid the tax.",
-    "zh": "(A) 我繳稅了。"
+    "text": "A. I paid my income tax last week.",
+    "zh": "(A) 我上週繳了所得稅。"
    },
    {
     "speaker": "narrator",
@@ -3158,7 +3158,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "I paid the tax.",
+     "I paid my income tax last week.",
      "She works there.",
      "It's only two blocks away."
     ],
@@ -3174,7 +3174,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_071_v2.mp3",
+  "audio": "audio/l2_071_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3185,8 +3185,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "A. Nice to meet you.",
-    "zh": "(A) 很高興認識你。"
+    "text": "A. It was nice to meet you, too.",
+    "zh": "(A) 我也很高興認識你。"
    },
    {
     "speaker": "narrator",
@@ -3206,7 +3206,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Nice to meet you.",
+     "It was nice to meet you, too.",
      "Tomorrow is better for me.",
      "In the lobby."
     ],
@@ -3222,7 +3222,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_072_v2.mp3",
+  "audio": "audio/l2_072_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3239,8 +3239,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "B. Twelve students.",
-    "zh": "(B) 十二位學生。"
+    "text": "B. There are twelve students in it.",
+    "zh": "(B) 班上有十二位學生。"
    },
    {
     "speaker": "narrator",
@@ -3255,7 +3255,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "It starts at seven p.m.",
-     "Twelve students.",
+     "There are twelve students in it.",
      "Yes, it is."
     ],
     "answer_index": 0,
@@ -3270,7 +3270,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_073_v2.mp3",
+  "audio": "audio/l2_073_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3293,8 +3293,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "C. I read it yesterday.",
-    "zh": "(C) 我昨天讀了。"
+    "text": "C. I read it again yesterday.",
+    "zh": "(C) 我昨天又讀了一遍。"
    }
   ],
   "questions": [
@@ -3304,7 +3304,7 @@
     "options": [
      "It's a new one.",
      "Either is fine with me.",
-     "I read it yesterday."
+     "I read it again yesterday."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「你比較喜歡紅的還是藍的？」either is fine 表示兩個都可以。read 的過去式和 red 發音一樣，是陷阱。"
@@ -3318,7 +3318,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_074_v2.mp3",
+  "audio": "audio/l2_074_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3335,14 +3335,14 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "B. It's my birthday card.",
-    "zh": "(B) 是我的生日卡。"
+    "text": "B. It was my birthday card.",
+    "zh": "(B) 那是我的生日卡。"
    },
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "C. Twenty dollars.",
-    "zh": "(C) 二十元。"
+    "text": "C. About twenty dollars.",
+    "zh": "(C) 大約二十元。"
    }
   ],
   "questions": [
@@ -3351,8 +3351,8 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "By card, please.",
-     "It's my birthday card.",
-     "Twenty dollars."
+     "It was my birthday card.",
+     "About twenty dollars."
     ],
     "answer_index": 0,
     "explanation_zh": "問句是「您付現還是刷卡？」二選一，選了刷卡。"
@@ -3366,7 +3366,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_075_v2.mp3",
+  "audio": "audio/l2_075_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3377,8 +3377,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "A. Turn left here.",
-    "zh": "(A) 在這裡左轉。"
+    "text": "A. Turn left at the corner.",
+    "zh": "(A) 在轉角左轉。"
    },
    {
     "speaker": "C",
@@ -3389,8 +3389,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. I play the piano.",
-    "zh": "(C) 我彈鋼琴。"
+    "text": "C. I play the piano and the guitar.",
+    "zh": "(C) 我彈鋼琴和吉他。"
    }
   ],
   "questions": [
@@ -3398,9 +3398,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Turn left here.",
+     "Turn left at the corner.",
      "Oh, sorry about that.",
-     "I play the piano."
+     "I play the piano and the guitar."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「可以把音樂關小聲一點嗎？」對方請求小聲一點，道歉表示會照做。"
@@ -3414,7 +3414,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_076_v2.mp3",
+  "audio": "audio/l2_076_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3437,8 +3437,8 @@
    {
     "speaker": "C",
     "accent": "en-CA",
-    "text": "C. I need some soap.",
-    "zh": "(C) 我需要肥皂。"
+    "text": "C. I need some soap and a towel.",
+    "zh": "(C) 我需要肥皂和毛巾。"
    }
   ],
   "questions": [
@@ -3448,7 +3448,7 @@
     "options": [
      "It's on the menu.",
      "No, thanks. I'm full.",
-     "I need some soap."
+     "I need some soap and a towel."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「你要再來點湯嗎？」禮貌拒絕。soap 和 soup 發音像，是陷阱。"
@@ -3510,7 +3510,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_078_v2.mp3",
+  "audio": "audio/l2_078_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3527,8 +3527,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "B. At home, usually.",
-    "zh": "(B) 通常在家。"
+    "text": "B. I'm usually at home in the evening.",
+    "zh": "(B) 我晚上通常在家。"
    },
    {
     "speaker": "narrator",
@@ -3543,7 +3543,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Thanks, that would be great.",
-     "At home, usually.",
+     "I'm usually at home in the evening.",
      "I wrote it down."
     ],
     "answer_index": 0,
@@ -3558,7 +3558,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_079_v2.mp3",
+  "audio": "audio/l2_079_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3575,8 +3575,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "B. I took the bus.",
-    "zh": "(B) 我搭了公車。"
+    "text": "B. I took the bus to the museum.",
+    "zh": "(B) 我搭公車去博物館。"
    },
    {
     "speaker": "narrator",
@@ -3591,7 +3591,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Sure. Stand a little closer.",
-     "I took the bus.",
+     "I took the bus to the museum.",
      "It's a nice picture."
     ],
     "answer_index": 0,
@@ -3702,7 +3702,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_082_v2.mp3",
+  "audio": "audio/l2_082_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3725,8 +3725,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "C. She likes prints.",
-    "zh": "(C) 她喜歡印花。"
+    "text": "C. She likes clothes with prints.",
+    "zh": "(C) 她喜歡有印花的衣服。"
    }
   ],
   "questions": [
@@ -3736,7 +3736,7 @@
     "options": [
      "In a blue folder.",
      "Yes, two copies, please.",
-     "She likes prints."
+     "She likes clothes with prints."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「要我把文件印出來嗎？」接受幫忙並說明份數。"
@@ -3750,7 +3750,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_083_v2.mp3",
+  "audio": "audio/l2_083_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -3773,8 +3773,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "C. It has ten chairs.",
-    "zh": "(C) 裡面有十張椅子。"
+    "text": "C. It has ten chairs and a screen.",
+    "zh": "(C) 裡面有十張椅子和一個螢幕。"
    }
   ],
   "questions": [
@@ -3784,7 +3784,7 @@
     "options": [
      "The show was good.",
      "I'll take her there now.",
-     "It has ten chairs."
+     "It has ten chairs and a screen."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「誰可以帶 Diaz 女士去會議室？」自願幫忙。"
@@ -3894,7 +3894,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_086_v2.mp3",
+  "audio": "audio/l2_086_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -3905,8 +3905,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "A. Two glasses of water.",
-    "zh": "(A) 兩杯水。"
+    "text": "A. I drank two glasses of water.",
+    "zh": "(A) 我喝了兩杯水。"
    },
    {
     "speaker": "narrator",
@@ -3926,7 +3926,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "Two glasses of water.",
+     "I drank two glasses of water.",
      "It's fine with me.",
      "They're on top of your head."
     ],
@@ -3990,7 +3990,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_088_v2.mp3",
+  "audio": "audio/l2_088_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -4007,8 +4007,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "B. I'll show you.",
-    "zh": "(B) 我示範給你看。"
+    "text": "B. I'll show you how to use the machine.",
+    "zh": "(B) 我教你怎麼用這台機器。"
    },
    {
     "speaker": "narrator",
@@ -4023,7 +4023,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Me too. The actors were great.",
-     "I'll show you.",
+     "I'll show you how to use the machine.",
      "At eight o'clock."
     ],
     "answer_index": 0,
@@ -4038,7 +4038,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_089_v2.mp3",
+  "audio": "audio/l2_089_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -4055,8 +4055,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "B. It lasted for an hour.",
-    "zh": "(B) 持續了一小時。"
+    "text": "B. It lasted for more than an hour.",
+    "zh": "(B) 持續了一個多小時。"
    },
    {
     "speaker": "C",
@@ -4071,7 +4071,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Every Friday.",
-     "It lasted for an hour.",
+     "It lasted for more than an hour.",
      "Let's take her out to lunch."
     ],
     "answer_index": 2,
@@ -4086,7 +4086,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_090_v2.mp3",
+  "audio": "audio/l2_090_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -4097,8 +4097,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "A. It suits you.",
-    "zh": "(A) 很適合你。"
+    "text": "A. It fits in the car.",
+    "zh": "(A) 車子放得下。"
    },
    {
     "speaker": "C",
@@ -4109,8 +4109,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "C. In that case.",
-    "zh": "(C) 那樣的話。"
+    "text": "C. A suit and two shirts.",
+    "zh": "(C) 一套西裝和兩件襯衫。"
    }
   ],
   "questions": [
@@ -4118,9 +4118,9 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "It suits you.",
+     "It fits in the car.",
      "Let me carry it.",
-     "In that case."
+     "A suit and two shirts."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「這個行李箱對我來說太重了。」主動幫忙。"
@@ -4230,7 +4230,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_093_v2.mp3",
+  "audio": "audio/l2_093_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -4247,8 +4247,8 @@
    {
     "speaker": "narrator",
     "accent": "en-US",
-    "text": "B. He's working hard.",
-    "zh": "(B) 他工作很努力。"
+    "text": "B. He's been working hard all week.",
+    "zh": "(B) 他整個星期都很努力工作。"
    },
    {
     "speaker": "narrator",
@@ -4263,7 +4263,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "I guess we'll take the stairs.",
-     "He's working hard.",
+     "He's been working hard all week.",
      "On the fifth floor."
     ],
     "answer_index": 0,
@@ -4278,7 +4278,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_094_v2.mp3",
+  "audio": "audio/l2_094_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -4301,8 +4301,8 @@
    {
     "speaker": "narrator",
     "accent": "en-GB",
-    "text": "C. The light is on.",
-    "zh": "(C) 燈是亮的。"
+    "text": "C. Please turn off the light in the hall.",
+    "zh": "(C) 請關掉走廊的燈。"
    }
   ],
   "questions": [
@@ -4312,7 +4312,7 @@
     "options": [
      "Yes, for two people.",
      "Let's find somewhere to eat.",
-     "The light is on."
+     "Please turn off the light in the hall."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「我們的班機延誤兩小時。」順著要等兩小時，提議去吃東西。"
@@ -4326,7 +4326,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_095_v2.mp3",
+  "audio": "audio/l2_095_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -4337,8 +4337,8 @@
    {
     "speaker": "narrator",
     "accent": "en-AU",
-    "text": "A. He moved to Boston.",
-    "zh": "(A) 他搬到波士頓了。"
+    "text": "A. He moved to Boston last year.",
+    "zh": "(A) 他去年搬到波士頓了。"
    },
    {
     "speaker": "narrator",
@@ -4358,7 +4358,7 @@
     "q_id": "q1",
     "question_en": "Listen to the question and choose the best response.",
     "options": [
-     "He moved to Boston.",
+     "He moved to Boston last year.",
      "Who told you that?",
      "I'll get it for you."
     ],
@@ -4374,7 +4374,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_096_v2.mp3",
+  "audio": "audio/l2_096_v3.mp3",
   "script": [
    {
     "speaker": "A",
@@ -4397,8 +4397,8 @@
    {
     "speaker": "narrator",
     "accent": "en-CA",
-    "text": "C. A small cup, please.",
-    "zh": "(C) 請給我小杯。"
+    "text": "C. A small cup with no sugar, please.",
+    "zh": "(C) 小杯、不加糖，麻煩您。"
    }
   ],
   "questions": [
@@ -4408,7 +4408,7 @@
     "options": [
      "I went outside.",
      "I'm going to the store later.",
-     "A small cup, please."
+     "A small cup with no sugar, please."
     ],
     "answer_index": 1,
     "explanation_zh": "問句是「咖啡快沒了。」暗示會順便買。"
@@ -4422,7 +4422,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_097_v2.mp3",
+  "audio": "audio/l2_097_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -4439,8 +4439,8 @@
    {
     "speaker": "C",
     "accent": "en-US",
-    "text": "B. I washed the car.",
-    "zh": "(B) 我洗了車。"
+    "text": "B. I washed the car yesterday.",
+    "zh": "(B) 我昨天洗了車。"
    },
    {
     "speaker": "C",
@@ -4455,7 +4455,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "About two hours.",
-     "I washed the car.",
+     "I washed the car yesterday.",
      "It looks great on you."
     ],
     "answer_index": 2,
@@ -4470,7 +4470,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_098_v2.mp3",
+  "audio": "audio/l2_098_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -4487,8 +4487,8 @@
    {
     "speaker": "C",
     "accent": "en-GB",
-    "text": "B. The train was full.",
-    "zh": "(B) 火車客滿了。"
+    "text": "B. The train was full this morning.",
+    "zh": "(B) 今天早上火車客滿了。"
    },
    {
     "speaker": "C",
@@ -4503,7 +4503,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "We'll hold the event indoors.",
-     "The train was full.",
+     "The train was full this morning.",
      "Yes, I saw it."
     ],
     "answer_index": 0,
@@ -4518,7 +4518,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_099_v2.mp3",
+  "audio": "audio/l2_099_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -4535,8 +4535,8 @@
    {
     "speaker": "C",
     "accent": "en-AU",
-    "text": "B. It's raining hard.",
-    "zh": "(B) 雨下得很大。"
+    "text": "B. It's raining hard outside.",
+    "zh": "(B) 外面雨下得很大。"
    },
    {
     "speaker": "C",
@@ -4551,7 +4551,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "Under the table.",
-     "It's raining hard.",
+     "It's raining hard outside.",
      "I think it's Mr. Lee's."
     ],
     "answer_index": 2,
@@ -4566,7 +4566,7 @@
   "domains": [
    "TOEIC_Core"
   ],
-  "audio": "audio/l2_100_v2.mp3",
+  "audio": "audio/l2_100_v3.mp3",
   "script": [
    {
     "speaker": "B",
@@ -4583,8 +4583,8 @@
    {
     "speaker": "C",
     "accent": "en-CA",
-    "text": "B. For three nights.",
-    "zh": "(B) 三個晚上。"
+    "text": "B. We're staying for three nights.",
+    "zh": "(B) 我們要住三晚。"
    },
    {
     "speaker": "C",
@@ -4599,7 +4599,7 @@
     "question_en": "Listen to the question and choose the best response.",
     "options": [
      "About a ten-minute walk.",
-     "For three nights.",
+     "We're staying for three nights.",
      "It has a big pool."
     ],
     "answer_index": 0,

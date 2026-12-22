@@ -135,7 +135,7 @@
         "options": [
           "A late checkout",
           "A complimentary room upgrade",
-          "A discount on dinner",
+          "A discount on dinner at the restaurant",
           "Free airport parking"
         ],
         "answer_index": 1,
@@ -163,7 +163,7 @@
         "options": [
           "They cannot log into the web dashboard.",
           "The mobile application closes unexpectedly during file export.",
-          "Their monthly subscription was billed twice.",
+          "Their monthly subscription fee was billed twice by mistake last week.",
           "Android 14 is no longer supported."
         ],
         "answer_index": 1,
@@ -248,7 +248,7 @@
           "Its unit cost was too high.",
           "Its product quality failed to meet standards.",
           "It refused a one-year contract.",
-          "It could not supply aluminum enclosures."
+          "It could not supply aluminum enclosures by the deadline."
         ],
         "answer_index": 1,
         "explanation_zh": "獨白指出 Nordic Tech 的 defect rate exceeds our one-percent quality threshold（不良率超過品質標準）。"

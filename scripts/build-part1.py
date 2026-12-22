@@ -128,7 +128,7 @@ S = [
  ("emptytable", "空會議室裡，桌子兩旁擺著椅子，沒有人", "CA", "B", 2, G + rect(210, 50, 220, 100, "#fffdf6") + chair(150, 246, 1) + chair(230, 246, 1) + chair(410, 246, -1) + chair(490, 246, -1) + table(170, 214, 300, 78),
   "Some chairs have been placed around a table.", "桌子四周擺了一些椅子。", [("Some chairs have been stacked in a corner.", "一些椅子疊在角落。"), ("Some people are gathered around a table.", "有些人聚在桌子旁。"), ("A table is being moved out of a room.", "一張桌子正被搬出房間。")]),
  ("boats", "幾艘小船停靠在碼頭旁，水面平靜", "AU", "A", 2, '<rect y="210" width="640" height="150" fill="#bcd6d8"/>' + rect(0, 226, 250, 14, WOOD) + "".join(rect(20 + i * 60, 240, 10, 60, WOOD) for i in range(4)) + "".join(path(f"M{x},{y} L{x+120},{y} L{x+100},{y+30} L{x+18},{y+30}Z", c) + line([(x + 58, y), (x + 58, y - 100)], WOOD, 5) + path(f"M{x+64},{y-96} L{x+64},{y-14} L{x+110},{y-14}Z", CREAM) for x, y, c in ((270, 240, RUST), (420, 268, TEAL), (120, 300, GOLD))),
-  "Some boats are floating on the water.", "幾艘船浮在水面上。", [("Some people are fishing from a dock.", "有些人正在碼頭釣魚。"), ("A boat is passing under a bridge.", "一艘船正從橋下通過。"), ("Passengers are boarding a ship.", "乘客正在登船。")]),
+  "Some boats are floating on the water.", "幾艘船浮在水面上。", [("Some people are fishing from the end of a dock.", "有些人正在碼頭盡頭釣魚。"), ("A boat is passing under a bridge.", "一艘船正從橋下通過。"), ("Passengers are boarding a ship.", "乘客正在登船。")]),
  ("reading", "一位女士坐在公園長椅上看書", "US", "A", 1, G + tree(520, 300, 1.2) + rect(170, 238, 220, 12, WOOD) + rect(170, 190, 220, 12, WOOD) + rect(170, 212, 220, 12, WOOD) + rect(184, 250, 8, 50, INK) + rect(368, 250, 8, 50, INK) + person(260, 242, GOLD, (44, 26), (28, 26), "long", sit=1) + path("M288,204 L312,212 L336,204 L336,232 L312,240 L288,232Z M312,212 L312,240", CREAM),
   "She's reading a book on a bench.", "她正坐在長椅上看書。", [("She's standing under a tree.", "她正站在樹下。"), ("She's putting a book on a shelf.", "她正把書放到架上。"), ("She's painting a bench.", "她正在油漆長椅。")]),
  ("chef", "一位戴廚師帽的男士在爐子前攪拌鍋子", "GB", "B", 1, G + rect(330, 212, 200, 88, GREY) + "".join(circ(360 + i * 46, 236, 8, INK) for i in range(4)) + rect(370, 166, 90, 44, BLUE) + line([(360, 178), (370, 178)], INK, 7) + line([(460, 178), (470, 178)], INK, 7) + person(270, 300, "#fffaf0", (30, 48), (112, 4), hat="chef", apron=True) + line([(400, 185), (410, 140)], WOOD, 6) + "".join(path(f"M{400+i*20},130 q-8,-12 0,-22 q8,-10 0,-22", "none", GREY) for i in range(1, 3)),
@@ -146,24 +146,27 @@ S = [
  ("carwash", "一位男士用水管沖洗汽車", "AU", "B", 2, G + tree(580, 300, .9) + car(330, 306, BLUE) + person(200, 300, RUST, (50, 34), (40, 30)) + line([(255, 206), (282, 200)], INK, 7) + "".join(line([(290, 200), (344 + i * 14, 226 + i * 12)], "#8fbccb", 3) for i in range(4)) + path("M250,210 Q200,290 90,304", "none", LEAF, 5),
   "He's washing a car.", "他正在洗車。", [("He's getting into a car.", "他正要上車。"), ("He's watering a garden.", "他正在替花園澆水。"), ("He's changing a tire.", "他正在換輪胎。")]),
  ("umbrellas", "戶外有兩張撐著陽傘的桌子，沒有人坐", "CA", "A", 3, G + "".join(line([(x, 300), (x, 90)], WOOD, 7) + path(f"M{x-100},126 Q{x},40 {x+100},126Z", c) + table(x - 70, 224, 140, 68) + chair(x - 100, 246, 1) + chair(x + 100, 246, -1) for x, c in ((170, RUST), (470, TEAL))),
-  "The tables are shaded by umbrellas.", "桌子上方有陽傘遮陽。", [("The umbrellas are being folded up.", "陽傘正在被收起來。"), ("Customers are sitting outside.", "顧客正坐在戶外。"), ("A waiter is clearing the tables.", "服務生正在收拾桌子。")]),
+  "The tables are shaded by umbrellas.", "桌子上方有陽傘遮陽。", [("The umbrellas are being folded up.", "陽傘正在被收起來。"), ("Customers are sitting outside at small tables.", "顧客正坐在戶外的小桌旁。"), ("A waiter is clearing the tables.", "服務生正在收拾桌子。")]),
  ("truck", "一位男士把箱子搬上貨車後車廂", "US", "B", 2, G + rect(300, 110, 200, 160, CREAM) + rect(306, 120, 80, 142, "#8b8f86") + path("M500,160 L560,160 L590,212 L590,270 L500,270Z", TEAL) + path("M514,172 L552,172 L572,210 L514,210Z", SKY) + circ(350, 278, 24, INK) + circ(350, 278, 9, GREY) + circ(546, 278, 24, INK) + circ(546, 278, 9, GREY) + box(330, 262, 50, 40) + person(210, 300, GOLD, (62, 14), (34, 14)) + box(238, 214, 62, 44) + box(90, 300) + box(110, 258),
-  "He's loading boxes into a truck.", "他正把箱子搬上貨車。", [("He's driving a truck.", "他正在開貨車。"), ("He's opening a package.", "他正在拆包裹。"), ("He's repairing an engine.", "他正在修引擎。")]),
+  "He's loading boxes into a truck.", "他正把箱子搬上貨車。", [("He's driving a truck.", "他正在開貨車。"), ("He's opening a package on a table.", "他正在桌上拆包裹。"), ("He's repairing an engine.", "他正在修引擎。")]),
  ("guitar", "一位男士坐在椅子上彈吉他", "GB", "B", 1, G + rect(256, 246, 60, 10, WOOD) + rect(262, 256, 7, 44, WOOD) + rect(302, 256, 7, 44, WOOD) + circ(306, 212, 28, RUST) + circ(338, 208, 21, RUST) + circ(322, 210, 8, INK) + line([(350, 204), (440, 168)], WOOD, 9) + rect(434, 154, 26, 16, INK) + person(286, 248, PLUM, (40, 30), (84, -4), sit=1),
   "A man is playing the guitar.", "一位男士正在彈吉他。", [("A man is singing on a stage.", "一位男士正在舞台上唱歌。"), ("A man is moving a chair.", "一位男士正在搬椅子。"), ("A man is listening to a radio.", "一位男士正在聽收音機。")]),
  ("desk", "一位女士坐在辦公桌前用電腦，桌上有檯燈", "CA", "A", 1, G + chair(208, 246, 1) + table(270, 206, 250, 84) + rect(372, 122, 100, 66, INK) + rect(378, 128, 88, 54, SKY) + rect(414, 188, 16, 18, GREY) + rect(296, 198, 60, 8, GREY) + line([(500, 206), (500, 150), (478, 134)], RUST, 5) + path("M462,128 L488,122 L486,146Z", GOLD) + person(214, 244, TEAL, (112, 10), (84, 10), "bun", sit=1),
   "She's working at a computer.", "她正在用電腦工作。", [("She's turning on a lamp.", "她正在開檯燈。"), ("She's speaking to a group.", "她正在對一群人說話。"), ("She's arranging some chairs.", "她正在排椅子。")]),
  ("clothes", "店裡的衣架上掛著幾件衣服", "AU", "B", 2, G + line([(130, 100), (510, 100)], INK, 7) + line([(150, 100), (150, 296)], INK, 7) + line([(490, 100), (490, 296)], INK, 7) + "".join(line([(x, 100), (x, 116)]) + path(f"M{x-12},116 L{x+12},116 L{x+34},136 L{x+24},152 L{x+17},146 L{x+17},212 L{x-17},212 L{x-17},146 L{x-24},152 L{x-34},136Z", c) for x, c in ((200, BLUE), (270, RUST), (340, GOLD), (410, TEAL))),
-  "Some clothes are hanging on a rack.", "一些衣服掛在衣架上。", [("Some clothes are being folded.", "一些衣服正在被摺好。"), ("A customer is trying on a shirt.", "一位顧客正在試穿襯衫。"), ("Some shoes are on display.", "陳列著一些鞋子。")]),
+  "Some clothes are hanging on a rack.", "一些衣服掛在衣架上。", [("Some clothes are being folded.", "一些衣服正在被摺好。"), ("A customer is trying on a shirt in front of a mirror.", "一位顧客正在鏡子前試穿襯衫。"), ("Some shoes are on display.", "陳列著一些鞋子。")]),
  ("line", "幾個人在櫃台前排隊，櫃台後有店員", "US", "A", 2, G + person(500, 300, TEAL, (-30, 40), (4, 40), "bun", look=-1, apron=True) + rect(420, 212, 170, 88, WOOD) + rect(440, 180, 40, 32, INK) + person(350, 300, BLUE, (0, 50), (4, 48)) + person(250, 300, RUST, (0, 50), (0, 50), "long") + person(150, 300, GOLD, (0, 50), (0, 50)),
   "Some people are standing in line.", "有些人正在排隊。", [("Some people are leaving a store.", "有些人正離開商店。"), ("A clerk is wrapping a gift.", "一位店員正在包裝禮物。"), ("A clerk is cleaning a counter.", "一位店員正在擦櫃台。")]),
  ("train", "火車停在月台旁，一位女士拉著行李箱站在車門前", "GB", "A", 2, rect(-10, 70, 520, 200, TEAL, 24) + "".join(rect(30 + i * 90, 104, 66, 56, SKY) for i in range(3)) + rect(330, 100, 70, 164, CREAM) + line([(365, 100), (365, 264)]) + rect(-10, 190, 340, 14, GOLD, 0) + ground("#d8d3c2", 270) + line([(0, 282), (640, 282)], GOLD, 5) + person(470, 330, PLUM, (4, 46), (30, 44), "long", look=-1) + rect(506, 270, 40, 56, RUST) + line([(518, 270), (518, 246)], INK, 3) + line([(518, 246), (530, 246)], INK, 3),
-  "A woman is standing beside a train.", "一位女士正站在火車旁。", [("A woman is packing a suitcase.", "一位女士正在打包行李箱。"), ("A train is leaving the station.", "一列火車正離開車站。"), ("Passengers are sitting on a train.", "乘客正坐在火車上。")]),
+  "A woman is standing beside a train.", "一位女士正站在火車旁。", [("A woman is packing some clothes in a suitcase.", "一位女士正把衣服裝進行李箱。"), ("A train is leaving the station.", "一列火車正離開車站。"), ("Passengers are sitting on a train.", "乘客正坐在火車上。")]),
  ("picture", "一位男士把一幅畫掛到牆上，下方有沙發", "CA", "B", 2, G + rect(330, 226, 230, 60, BLUE, 14) + rect(340, 186, 210, 50, BLUE, 14) + rect(320, 66, 130, 92, CREAM) + path("M330,148 L366,104 L392,132 L412,114 L440,148Z", LEAF) + circ(420, 90, 9, GOLD) + person(270, 300, RUST, (60, -28), (40, -10)),
-  "He's hanging a picture on the wall.", "他正把畫掛到牆上。", [("He's painting a picture.", "他正在畫畫。"), ("He's lying on a sofa.", "他正躺在沙發上。"), ("He's moving a sofa.", "他正在搬沙發。")]),
+  "He's hanging a picture on the wall.", "他正把畫掛到牆上。", [("He's painting a picture.", "他正在畫畫。"), ("He's lying on a sofa.", "他正躺在沙發上。"), ("He's moving a sofa to another room.", "他正把沙發搬到別的房間。")]),
  ("bikes", "幾輛腳踏車靠著圍欄停放", "AU", "A", 3, G + "".join(rect(40 + i * 56, 170, 14, 130, CREAM) for i in range(11)) + rect(30, 196, 584, 12, CREAM) + rect(30, 254, 584, 12, CREAM) + bike(160, 318, TEAL) + bike(330, 318, RUST) + bike(500, 318, BLUE),
   "Bicycles have been left next to a fence.", "幾輛腳踏車停在圍欄旁。", [("People are riding along a path.", "人們正沿著小路騎車。"), ("A fence is being painted.", "圍欄正在被油漆。"), ("A wheel is being taken off a bicycle.", "正有人把腳踏車的輪子拆下。")]),
 ]
+
+# 改過選項的題目:音檔換新檔名,避免手機快取到舊音檔
+V3 = {"boats", "picture", "train", "clothes", "truck", "umbrellas"}
 
 # 最早的 4 題（l1_001 ~ l1_004）沿用原本的檔名，只換圖
 REDRAW = {
@@ -194,7 +197,7 @@ def main() -> None:
         random.Random(sid + slug).shuffle(opts)
         ans = opts.index((en, zh))
         out.append({
-            "id": sid, "part": 1, "difficulty": diff, "domains": ["TOEIC_Core"], "audio": f"audio/{sid}_v2.mp3", "image": img, "image_alt": alt,
+            "id": sid, "part": 1, "difficulty": diff, "domains": ["TOEIC_Core"], "audio": f"audio/{sid}_{'v3' if slug in V3 else 'v2'}.mp3", "image": img, "image_alt": alt,
             "script": [{"speaker": who, "accent": f"en-{acc}", "text": f"{'ABCD'[k]}. {o[0]}", "zh": f"({'ABCD'[k]}) {o[1]}"} for k, o in enumerate(opts)],
             "questions": [{"q_id": "q1", "question_en": "Choose the statement that best describes the picture.", "options": [o[0] for o in opts],
                            "answer_index": ans, "explanation_zh": f"圖中是{alt}，所以選「{zh.rstrip('。')}」。"}],

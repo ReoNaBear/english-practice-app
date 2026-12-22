@@ -5,6 +5,9 @@ import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from 
 import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { LISTENING_ROUND, isBeginner, loadHeard, orderListening, pickDailyListening, pushHeard } from '../lib/daily'
+import { pauseOthers } from '../lib/audio'
+import ReportButton from '../components/ReportButton'
+import SentenceListen from '../components/SentenceListen'
 import type { ListeningPart, ListeningSet } from '../types'
 
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -68,6 +71,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
     const el = audioRef.current
     if (!el) return
     if (examMode && playCount >= 1) return
+    pauseOthers(el)
     el.playbackRate = rate
     el.currentTime = 0
     void el.play()
@@ -336,6 +340,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                         換句話說：{q.paraphrase_note}
                       </p>
                     )}
+                    <ReportButton key={`${currentSet.id}_${q.q_id}`} id={`${currentSet.id}_${q.q_id}`} title={q.question_en} audio />
                   </div>
                 )}
               </div>
@@ -350,25 +355,13 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                   onClick={() => setShowScript((s) => !s)}
                   className="min-h-11 rounded-xl border border-line bg-surface2 px-4 text-sm text-strong"
                 >
-                  {showScript ? '隱藏逐字稿' : '查看逐字稿與翻譯'}
+                  {showScript ? '收起逐句精聽' : '逐句精聽與原文'}
                 </button>
                 <button type="button" onClick={next} className="min-h-11 flex-1 rounded-xl bg-accent px-5 text-bg">
                   {setIdx + 1 < queue.length ? '下一組' : '完成本輪'}
                 </button>
               </div>
-              {showScript && (
-                <div className="space-y-2 rounded-xl border border-line bg-bg p-4">
-                  {currentSet.script.map((line, li) => (
-                    <div key={li} className="text-sm">
-                      <span className="mr-2 rounded bg-surface2 px-1.5 py-0.5 font-mono text-xs text-muted">
-                        {line.speaker} · {line.accent}
-                      </span>
-                      <span className="font-mono text-strong">{line.text}</span>
-                      <p className="mt-0.5 text-muted">{line.zh}</p>
-                    </div>
-                  ))}
-                </div>
-              )}
+              {showScript && <SentenceListen key={currentSet.audio} audio={currentSet.audio} script={currentSet.script} />}
             </div>
           )}
         </section>
@@ -416,6 +409,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                 換句話說：{currentQ.paraphrase_note}
               </p>
             )}
+            <ReportButton key={textKey} id={`${currentSet.id}_${currentQ.q_id}`} title={currentSet.image_alt ?? currentSet.script[0].text} audio />
 
             <div className="flex flex-wrap gap-3">
               <button
@@ -423,26 +417,14 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                 onClick={() => setShowScript((s) => !s)}
                 className="min-h-11 rounded-xl border border-line bg-surface2 px-4 text-sm text-strong"
               >
-                {showScript ? '隱藏逐字稿' : '查看逐字稿與翻譯'}
+                {showScript ? '收起逐句精聽' : '逐句精聽與原文'}
               </button>
               <button type="button" onClick={next} className="min-h-11 flex-1 rounded-xl bg-accent px-5 text-bg">
                 {qIdx + 1 < currentSet.questions.length ? '下一題' : '下一組'}
               </button>
             </div>
 
-            {showScript && (
-              <div className="space-y-2 rounded-xl border border-line bg-bg p-4">
-                {currentSet.script.map((line, li) => (
-                  <div key={li} className="text-sm">
-                    <span className="mr-2 rounded bg-surface2 px-1.5 py-0.5 font-mono text-xs text-muted">
-                      {line.speaker} · {line.accent}
-                    </span>
-                    <span className="font-mono text-strong">{line.text}</span>
-                    <p className="mt-0.5 text-muted">{line.zh}</p>
-                  </div>
-                ))}
-              </div>
-            )}
+            {showScript && <SentenceListen key={currentSet.audio} audio={currentSet.audio} script={currentSet.script} />}
           </div>
         )}
       </section>

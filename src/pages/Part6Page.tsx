@@ -2,6 +2,8 @@ import { clearKept, useKept } from '../lib/keep'
 import { Link } from 'react-router-dom'
 import { allPart6 } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
+import ReportButton from '../components/ReportButton'
+import WordLookup, { Words } from '../components/WordLookup'
 import { useProgress } from '../store/ProgressContext'
 import type { Part6Passage } from '../types'
 
@@ -74,9 +76,9 @@ function PassageSession({ passage: fresh, onBack }: { passage: Part6Passage; onB
           </button>
         </div>
 
-        <p className="whitespace-pre-line font-mono text-base leading-8 text-strong">
-          {passage.content_en}
-        </p>
+        <WordLookup>
+          <p className="whitespace-pre-line font-mono text-base leading-8 text-strong"><Words text={passage.content_en} /></p>
+        </WordLookup>
 
         {showZh && (
           <p className="whitespace-pre-line rounded-xl bg-bg p-4 text-sm leading-7 text-fg">
@@ -126,6 +128,7 @@ function PassageSession({ passage: fresh, onBack }: { passage: Part6Passage; onB
                     {isRight ? `${comboMessage(combo)}（+${answerXp({ correct: true, combo })} XP）` : wrongMessage()}
                   </p>
                   <p className="text-sm leading-6 text-fg">{q.explanation_zh}</p>
+                  <ReportButton id={`${passage.id}_${q.q_id}`} title={`${passage.title}：空格 [${q.blank_num}]`} />
                 </div>
               )}
             </div>
