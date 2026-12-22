@@ -1,0 +1,119 @@
+# = 題型|難度   題目|中文|正解|中文|錯|中文|錯|中文|解說
+= Where 地點|1
+Where is the nearest bank?|最近的銀行在哪裡？|Just around the corner.|轉角就是。|At nine o'clock.|九點。|Yes, I have an account.|對，我有帳戶。|where 問地點，回答位置最自然
+Where did you buy that jacket?|你那件外套在哪裡買的？|At a shop near my house.|我家附近的一間店。|It was very cheap.|很便宜。|Last Saturday.|上星期六。|where 問地點，回答在哪間店
+Where should I put these boxes?|這些箱子要放哪裡？|In the storage room, please.|請放儲藏室。|There are six of them.|總共六個。|By this evening.|今晚以前。|where 問地點，回答要放的位置
+Where are you going for your vacation?|你要去哪裡度假？|To my parents' house.|去我爸媽家。|For two weeks.|兩個星期。|By train, I think.|我想是搭火車。|where 問目的地；兩個星期是回答多久，搭火車是回答怎麼去
+Where can I find the meeting room?|會議室在哪裡？|It's on the third floor.|在三樓。|The meeting was long.|會議很久。|At two thirty.|兩點半。|where 問地點，回答樓層
+= Where 地點|3
+Where is Ms. Tanaka's desk?|Tanaka 女士的座位在哪裡？|She's working from home today.|她今天在家工作。|It's made of wood.|是木頭做的。|A new computer.|一台新電腦。|沒有直接說位置，而是告訴你她今天不在，這是常見的間接回答
+Where do you keep the extra paper?|備用的紙放在哪裡？|Isn't there any in the cabinet?|櫃子裡沒有嗎？|I read it this morning.|我今天早上讀了。|Two hundred sheets.|兩百張。|用反問暗示紙應該在櫃子裡
+= When 時間|1
+When does the store open?|這間店幾點開？|At ten in the morning.|早上十點。|On Main Street.|在 Main Street。|It's a shoe store.|是鞋店。|when 問時間，回答幾點
+When did you start working here?|你什麼時候開始在這裡工作？|About three years ago.|大概三年前。|In the sales team.|在業務團隊。|I walk to work.|我走路上班。|when 問時間，回答多久以前
+When is Tom's birthday?|Tom 的生日是什麼時候？|It's next Tuesday.|下星期二。|A chocolate cake.|巧克力蛋糕。|He is thirty years old.|他三十歲。|when 問時間，回答星期幾
+When will the train arrive?|火車什麼時候到？|In about five minutes.|大概五分鐘後。|From platform two.|從二號月台。|A one-way ticket.|單程票。|when 問時間，回答再過多久
+When do you usually have lunch?|你通常幾點吃午餐？|Around noon.|中午左右。|A sandwich and some soup.|三明治和湯。|With my coworkers.|和同事一起。|when 問時間，不是問吃什麼或跟誰吃
+= When 時間|3
+When will the new printer be delivered?|新印表機什麼時候送到？|Haven't you seen the e-mail?|你沒看到那封信嗎？|In black and white.|黑白的。|Fifty pages a minute.|一分鐘五十頁。|用反問暗示時間寫在信裡
+When are you moving to the new office?|你們什麼時候搬到新辦公室？|The date hasn't been decided yet.|日期還沒決定。|It has large windows.|有大窗戶。|A moving company.|一家搬家公司。|還沒決定也是合理的回答
+= Who 人物|1
+Who is that man at the door?|門口那位男士是誰？|He's our new manager.|他是我們的新經理。|The door is open.|門是開的。|At the front desk.|在櫃台。|who 問人，回答身分
+Who made this coffee?|這咖啡是誰煮的？|I did. Do you like it?|是我，你喜歡嗎？|With milk, please.|請加牛奶。|From Brazil.|來自巴西。|who 問人，回答是誰做的
+Who is going to the airport with you?|誰要和你一起去機場？|My brother is.|我哥哥。|At six in the morning.|早上六點。|It's far from here.|離這裡很遠。|who 問人，回答我哥哥
+Who should I call about the broken window?|窗戶破了，我該打給誰？|Mr. Green in the maintenance office.|維修辦公室的 Green 先生。|It broke last night.|昨晚破的。|Please close it.|請把它關上。|who 問人，回答負責的人
+= Who 人物|3
+Who's leading the training session today?|今天的訓練由誰主持？|I think it's been canceled.|我想已經取消了。|In the main hall.|在大廳。|About forty people.|大約四十人。|沒有回答人名，而是說訓練取消了，也是合理的回答
+Who has the key to the supply room?|誰有用品室的鑰匙？|It should be unlocked.|應該沒鎖。|Pens and paper.|筆和紙。|Yes, she has one.|對，她有一個。|暗示不需要鑰匙。who 問句不能用 yes 回答
+= What 什麼|1
+What time does the movie start?|電影幾點開始？|At seven fifteen.|七點十五分。|It was really funny.|真的很好笑。|Two tickets, please.|請給我兩張票。|what time 問幾點
+What would you like to drink?|你想喝什麼？|Just water, thanks.|水就好，謝謝。|At the cafe.|在咖啡店。|No, I didn't.|沒有，我沒做。|what 問想喝的東西，回答飲料
+What color is your new car?|你的新車是什麼顏色？|It's dark blue.|深藍色。|It's very fast.|很快。|In the parking lot.|在停車場。|what color 問顏色
+What did you do last weekend?|你上週末做了什麼？|I went hiking with friends.|和朋友去爬山。|On Saturday and Sunday.|星期六和星期日。|It will be sunny.|會是晴天。|what did you do 問做了什麼事
+What's the weather like in London?|倫敦天氣如何？|Cold and rainy, as usual.|跟平常一樣，又冷又下雨。|I like it very much.|我非常喜歡。|A two-hour flight.|兩小時的飛行。|what…like 問「怎麼樣」，不是問喜不喜歡
+= What 什麼|2
+What's the fastest way to the station?|去車站最快的方法是什麼？|Taking the subway, probably.|大概是搭捷運。|It's an old station.|那是舊車站。|Every ten minutes.|每十分鐘一班。|問方法，回答交通工具
+What do you think of the new logo?|你覺得新標誌怎麼樣？|It's simple, and I like it.|很簡單，我喜歡。|A design company.|一家設計公司。|Next month.|下個月。|what do you think of 問看法
+What was the problem with the computer?|電腦出了什麼問題？|The battery was dead.|電池沒電了。|On my desk.|在我桌上。|Yes, it was expensive.|對，很貴。|問問題是什麼，回答原因
+= How 如何|1
+How do you get to work?|你怎麼去上班？|I usually take the bus.|我通常搭公車。|At eight thirty.|八點半。|It's hard work.|工作很辛苦。|how do you get to 問交通方式
+How much is this lamp?|這盞燈多少錢？|It's forty dollars.|四十元。|It's not very heavy.|不太重。|In the bedroom.|在臥室。|how much 問價錢
+How many people are coming to dinner?|有幾個人要來吃晚餐？|Six, including us.|連我們六個。|At my house.|在我家。|Fish and rice.|魚和飯。|how many 問數量
+How long does the flight take?|飛行要多久？|A little over three hours.|三個小時多一點。|From Gate Five.|從五號登機門。|It was on time.|很準時。|how long 問多久
+How was your trip to Japan?|你的日本之旅如何？|It was wonderful.|非常棒。|For ten days.|十天。|Yes, I'd love to.|好，我很樂意。|how was 問感想
+How often do you exercise?|你多久運動一次？|Twice a week.|一週兩次。|For an hour.|一小時。|At the gym.|在健身房。|how often 問頻率
+= How 如何|3
+How did the job interview go?|工作面試如何？|They asked me to come back on Friday.|他們請我星期五再去一次。|By taxi.|搭計程車。|It's on Park Avenue.|在 Park Avenue。|沒有直接說好或不好，但請他再去表示順利
+How soon can you finish the poster?|海報你多快能完成？|I'm still waiting for the photos.|我還在等照片。|On the wall by the door.|門邊的牆上。|It's a nice color.|顏色很漂亮。|間接表示還沒辦法完成
+= Why 原因|1
+Why are you late?|你為什麼遲到？|I missed the bus.|我錯過公車了。|At nine fifteen.|九點十五分。|Yes, a little later.|對，再晚一點。|why 問原因
+Why is the store closed?|這間店為什麼沒開？|It's a national holiday.|今天是國定假日。|It's close to the park.|離公園很近。|Until six o'clock.|到六點。|why 問原因。close to 是「靠近」，發音和 closed 像，是陷阱
+Why did Anna go home early?|Anna 為什麼提早回家？|She wasn't feeling well.|她不舒服。|At three o'clock.|三點。|Her home is in the city.|她家在市區。|why 問原因
+= Why 原因|2
+Why was the meeting moved to Thursday?|會議為什麼改到星期四？|The director is away until then.|主任那之前都不在。|In Room Twelve.|在 12 號室。|No, on the second floor.|不，在二樓。|why 問原因，回答主任不在
+Why don't we take a short break?|我們休息一下好嗎？|That's a good idea.|好主意。|Because it was broken.|因為壞掉了。|It took an hour.|花了一小時。|why don't we 是提議，不是問原因
+Why don't you ask Kevin for help?|你怎麼不找 Kevin 幫忙？|He's too busy right now.|他現在太忙了。|Thank you for your help.|謝謝你的幫忙。|To the help desk.|到服務台。|對建議說明為什麼不可行
+= Which 哪一個|2
+Which bag is yours?|哪個包包是你的？|The small brown one.|咖啡色的小包。|It's very useful.|很實用。|I'll carry it.|我來拿。|which 問哪一個，回答特徵
+Which bus goes to the museum?|哪班公車到博物館？|Number twenty-two.|22 號。|It opens at ten.|十點開門。|Two adults, please.|兩位成人。|which bus 問哪一班
+Which hotel did you choose?|你選了哪間飯店？|The one by the river.|河邊那間。|For three nights.|住三晚。|A double room.|雙人房。|which hotel 問哪一間
+= 是非問句|1
+Do you have a pen I could use?|你有筆可以借我用嗎？|Sure, here you are.|有，給你。|I use it every day.|我每天用。|He's my friend.|他是我朋友。|借東西，回答並遞給對方
+Is this seat taken?|這個位子有人坐嗎？|No, please sit down.|沒有，請坐。|I'll take the train.|我會搭火車。|It's a nice table.|這張桌子很棒。|回答沒有人坐
+Did you lock the door?|你鎖門了嗎？|Yes, I checked it twice.|鎖了，我檢查了兩次。|The key is silver.|鑰匙是銀色的。|Next door.|隔壁。|是非問句，回答有鎖
+Are you ready to order?|可以點餐了嗎？|Could we have a few more minutes?|可以再給我們幾分鐘嗎？|It's already dark.|天已經黑了。|The order arrived today.|訂單今天到了。|表示還沒準備好
+Can you help me move this table?|你可以幫我搬這張桌子嗎？|Of course. Where to?|當然，搬去哪裡？|It moved very fast.|它動得很快。|A table for two.|兩人的桌子。|答應幫忙並問要搬去哪裡
+Have you met our new neighbor?|你見過我們的新鄰居嗎？|Not yet. Is she nice?|還沒，她人好嗎？|The meeting is at ten.|會議十點。|It's a new house.|是新房子。|回答還沒見過
+Does this bus stop at the library?|這班公車有停圖書館嗎？|No, you need number nine.|沒有，你要搭 9 號。|I borrowed three books.|我借了三本書。|Please stop talking.|請不要說話。|回答沒有，並告訴正確的車號
+Will you be at the party tonight?|你今晚會去派對嗎？|Yes, but I'll be a little late.|會，但會晚一點到。|It was a great party.|那是很棒的派對。|At my sister's place.|在我姊姊家。|回答會去
+= 是非問句|3
+Did you finish the sales report?|你完成業績報告了嗎？|I'm just checking the numbers now.|我正在核對數字。|They're on sale today.|今天特價。|She's a news reporter.|她是記者。|表示快完成了。sale 和 reporter 是發音相似的陷阱
+Is there a pharmacy around here?|這附近有藥局嗎？|I'm new to this area.|我剛來這一帶。|He's a farmer.|他是農夫。|Three times a day.|一天三次。|暗示他不知道。farmer 和 pharmacy 開頭聽起來像
+Do you know if Mr. Park is in his office?|你知道 Park 先生在辦公室嗎？|I just saw him in the cafeteria.|我剛在員工餐廳看到他。|The park is beautiful.|公園很漂亮。|It's a small office.|辦公室很小。|暗示他不在辦公室
+Can we still get tickets for the concert?|我們還買得到音樂會的票嗎？|I heard they sold out yesterday.|我聽說昨天賣完了。|The music was loud.|音樂很大聲。|He's a singer.|他是歌手。|sold out 是賣完，表示買不到
+Has the mail come yet?|郵件來了嗎？|It's on your desk.|在你桌上。|He's male.|他是男性。|Yes, I'm coming.|對，我要過去了。|在桌上表示已經送來。male 和 mail 發音一樣，是陷阱
+= 否定與附加問句|2
+You've been to this restaurant before, haven't you?|你來過這間餐廳，對吧？|Yes, two or three times.|對，兩三次。|Let's take a rest.|我們休息一下。|After dinner.|晚餐後。|確認有沒有來過，回答次數
+It's cold in here, isn't it?|這裡很冷，對吧？|Yes, I'll close the window.|對，我來關窗。|I have a cold drink.|我有冷飲。|No, over there.|不，在那裡。|同意並主動關窗
+Isn't the office closed on Monday?|辦公室星期一不是休息嗎？|No, that's next week.|不是，是下週。|I'll close the door.|我會關門。|He's an officer.|他是警官。|回答不是這週一，是下週
+Didn't you order the fish?|你不是點了魚嗎？|No, I asked for the chicken.|不是，我點的是雞肉。|It's in alphabetical order.|按字母順序排。|He likes fishing.|他喜歡釣魚。|說明點的是別的餐
+The train leaves at six, doesn't it?|火車六點開，對吧？|Actually, it's six thirty.|其實是六點半。|I like the leaves.|我喜歡那些葉子。|It's raining.|正在下雨。|更正時間。leaves 也有「葉子」的意思，是陷阱
+You're not leaving already, are you?|你不會現在就要走吧？|I have an early meeting tomorrow.|我明天一早要開會。|I'm ready to eat.|我準備好要吃了。|On the left side.|在左邊。|說明為什麼要先走
+= 選擇問句|2
+Would you like tea or coffee?|你要茶還是咖啡？|Tea sounds good.|茶好了。|Yes, I would.|好，我要。|He copied it.|他影印了。|二選一不能用 yes 回答，要選一個
+Should we walk or take a taxi?|我們要走路還是搭計程車？|It's only two blocks away.|只有兩條街遠。|I paid the tax.|我繳稅了。|She works there.|她在那裡工作。|只有兩條街，暗示走路就好
+Do you want to meet today or tomorrow?|你想今天還是明天見面？|Tomorrow is better for me.|明天對我比較方便。|Nice to meet you.|很高興認識你。|In the lobby.|在大廳。|二選一，選了明天
+Is the class in the morning or in the evening?|課是早上還是晚上？|It starts at seven p.m.|晚上七點開始。|Yes, it is.|是的。|Twelve students.|十二位學生。|晚上七點就是 evening
+Would you prefer the red one or the blue one?|你比較喜歡紅的還是藍的？|Either is fine with me.|我都可以。|I read it yesterday.|我昨天讀了。|It's a new one.|是新的。|either is fine 表示兩個都可以。read 的過去式和 red 發音一樣，是陷阱
+Are you paying by cash or by card?|您付現還是刷卡？|By card, please.|刷卡，麻煩您。|It's my birthday card.|是我的生日卡。|Twenty dollars.|二十元。|二選一，選了刷卡
+= 請求與提議|1
+Could you turn down the music?|可以把音樂關小聲一點嗎？|Oh, sorry about that.|喔，抱歉。|Turn left here.|在這裡左轉。|I play the piano.|我彈鋼琴。|對方請求小聲一點，道歉表示會照做
+Would you like some more soup?|你要再來點湯嗎？|No, thanks. I'm full.|不用了，謝謝，我飽了。|I need some soap.|我需要肥皂。|It's on the menu.|在菜單上。|禮貌拒絕。soap 和 soup 發音像，是陷阱
+Let's go to the beach this weekend.|我們這週末去海邊吧。|I'd love to.|我很想去。|It's on the beach.|在海灘上。|Last weekend.|上週末。|對提議表示答應
+Can I give you a ride home?|我載你回家好嗎？|Thanks, that would be great.|謝謝，太好了。|I wrote it down.|我寫下來了。|At home, usually.|通常在家。|接受對方的好意
+Could you take a picture of us?|可以幫我們拍照嗎？|Sure. Stand a little closer.|好啊，站近一點。|It's a nice picture.|那張照片很好看。|I took the bus.|我搭了公車。|答應並請他們站近一點
+Would you mind opening the window?|你介意開窗嗎？|Not at all.|一點也不。|It opens at nine.|九點開門。|In my opinion.|依我看。|would you mind 的回答 not at all 表示不介意，也就是願意
+= 請求與提議|2
+Why don't I call you later this afternoon?|我今天下午晚一點打給你好嗎？|I'll be in a meeting until four.|我會開會到四點。|He was late.|他遲到了。|It's cold today.|今天很冷。|告訴對方四點以後才方便
+Would you like me to print the documents?|要我把文件印出來嗎？|Yes, two copies, please.|好，請印兩份。|In a blue folder.|在藍色資料夾裡。|She likes prints.|她喜歡印花。|接受幫忙並說明份數
+Can someone show Ms. Diaz to the conference room?|誰可以帶 Diaz 女士去會議室？|I'll take her there now.|我現在帶她去。|The show was good.|表演很好看。|It has ten chairs.|裡面有十張椅子。|自願幫忙
+How about having the meeting outside?|在戶外開會怎麼樣？|It looks like it's going to rain.|看起來快下雨了。|About twenty people.|大約二十人。|He's inside.|他在裡面。|暗示不適合在戶外
+Could you check this letter for me?|可以幫我看一下這封信嗎？|I have some time after lunch.|我午餐後有空。|A bank check.|一張支票。|Two stamps.|兩張郵票。|表示午餐後可以幫忙
+= 直述句|2
+I can't find my glasses.|我找不到眼鏡。|They're on top of your head.|在你頭頂上。|Two glasses of water.|兩杯水。|It's fine with me.|我沒問題。|告訴對方眼鏡在哪裡。glasses 也是「杯子」，是陷阱
+The printer is out of paper.|印表機沒紙了。|I'll get some from the closet.|我去櫃子拿。|He's out of the office.|他不在辦公室。|I read the newspaper.|我看報紙。|聽到問題後主動解決
+I really enjoyed the show.|我很喜歡這場表演。|Me too. The actors were great.|我也是，演員很棒。|I'll show you.|我示範給你看。|At eight o'clock.|八點。|表示有同感
+It's Sarah's last day on Friday.|星期五是 Sarah 上班的最後一天。|Let's take her out to lunch.|我們帶她去吃午餐吧。|It lasted for an hour.|持續了一小時。|Every Friday.|每週五。|聽到消息後提議替她餞別
+This suitcase is too heavy for me.|這個行李箱對我來說太重了。|Let me carry it.|我來拿。|It suits you.|很適合你。|In that case.|那樣的話。|主動幫忙
+The weather is supposed to be nice tomorrow.|明天天氣應該會很好。|Then let's eat in the garden.|那我們在花園吃飯吧。|I don't know whether to go.|我不知道該不該去。|It's nice to see you.|很高興見到你。|順著好天氣提議。whether 和 weather 發音一樣，是陷阱
+= 直述句|3
+I think we should hire another assistant.|我覺得我們該再請一位助理。|Do we have enough money for that?|我們有足夠的錢嗎？|It's higher than that.|比那個還高。|She was very helpful.|她幫了很多忙。|用反問表示對預算有疑慮。higher 和 hire 聽起來像
+The elevator isn't working again.|電梯又壞了。|I guess we'll take the stairs.|看來我們得走樓梯了。|He's working hard.|他工作很努力。|On the fifth floor.|在五樓。|電梯壞了就改走樓梯
+Our flight has been delayed for two hours.|我們的班機延誤兩小時。|Let's find somewhere to eat.|我們找個地方吃東西吧。|The light is on.|燈是亮的。|Yes, for two people.|對，兩個人。|順著要等兩小時，提議去吃東西
+I heard you're getting a promotion.|聽說你要升職了。|Who told you that?|誰告訴你的？|I'll get it for you.|我去幫你拿。|He moved to Boston.|他搬到波士頓了。|聽到傳聞時很自然的反應
+We're almost out of coffee.|咖啡快沒了。|I'm going to the store later.|我晚點會去商店。|I went outside.|我去了外面。|A small cup, please.|請給我小杯。|暗示會順便買
+= 其他常見問法|2
+How about this blue shirt?|這件藍襯衫怎麼樣？|It looks great on you.|你穿起來很好看。|I washed the car.|我洗了車。|About two hours.|大約兩小時。|how about 在問看法，回答好不好看
+What if it rains tomorrow?|如果明天下雨怎麼辦？|We'll hold the event indoors.|我們會在室內辦活動。|The train was full.|火車客滿了。|Yes, I saw it.|對，我看到了。|what if 問「萬一…怎麼辦」，回答備案
+Whose umbrella is this?|這是誰的傘？|I think it's Mr. Lee's.|我想是 Lee 先生的。|It's raining hard.|雨下得很大。|Under the table.|在桌子底下。|whose 問是誰的東西
+How far is the hotel from here?|飯店離這裡多遠？|About a ten-minute walk.|走路大約十分鐘。|For three nights.|三個晚上。|It has a big pool.|有大泳池。|how far 問距離，常用走路幾分鐘回答

@@ -1,7 +1,7 @@
 import type { CompanionState, UserProgress } from '../types'
 import { todayStr } from './storage'
 
-export type CatStageId = 'newborn' | 'kitten' | 'junior' | 'adult' | 'pro' | 'king'
+export type CatStageId = 'newborn' | 'kitten' | 'curious' | 'junior' | 'growing' | 'adult' | 'mature' | 'pro' | 'veteran' | 'king'
 
 export interface CatStage {
   id: CatStageId
@@ -11,12 +11,16 @@ export interface CatStage {
 }
 
 export const CAT_STAGES: CatStage[] = [
-  { id: 'newborn', minScore: 0, title: '剛出生的小奶貓', desc: '剛睜開眼睛，正趴在軟墊上等著跟你一起認識第一個英文字。' },
-  { id: 'kitten', minScore: 450, title: '學步好奇幼貓', desc: '已經站穩了！開始對多益音標跟基本句型充滿好奇。' },
-  { id: 'junior', minScore: 600, title: '聽力少年貓', desc: '長出帥氣貓鬚，每天陪你練習商務對話與閱讀。' },
-  { id: 'adult', minScore: 750, title: '職場大貓咪', desc: '體型修長穩重，已經能應付大部分商務書信與會議了！' },
-  { id: 'pro', minScore: 860, title: '跨國特派貓', desc: '具備外派實力的菁英大貓，離金色最高殿堂只差臨門一腳。' },
-  { id: 'king', minScore: 900, title: '900+ 金色貓王', desc: '傳說級大貓咪！陪你拿下多益 900 分以上的金色榮耀。' },
+  { id: 'newborn', minScore: 0, title: '小小幼貓', desc: '剛開始認識世界的小貓，陪你踏出第一步。' },
+  { id: 'kitten', minScore: 100, title: '學步幼貓', desc: '開始探索身邊的新事物。' },
+  { id: 'curious', minScore: 200, title: '好奇幼貓', desc: '越來越好奇，也越來越有精神。' },
+  { id: 'junior', minScore: 300, title: '少年貓', desc: '長大了一點，正陪你建立學習習慣。' },
+  { id: 'growing', minScore: 400, title: '成長中的貓', desc: '每天練習，也每天長大一點。' },
+  { id: 'adult', minScore: 500, title: '年輕成貓', desc: '一步步長成可靠的讀書夥伴。' },
+  { id: 'mature', minScore: 600, title: '穩重成貓', desc: '陪你挑戰更長的文章與對話。' },
+  { id: 'pro', minScore: 700, title: '熟練的夥伴', desc: '一起累積的練習已經很可觀。' },
+  { id: 'veteran', minScore: 800, title: '資深大貓', desc: '離下一個目標越來越近了。' },
+  { id: 'king', minScore: 900, title: '900+ 大貓', desc: '一路陪你走到多益 900 分以上！' },
 ]
 
 export interface CatItem {
@@ -112,6 +116,6 @@ export function catDialogue(p: Pick<UserProgress, 'estScore' | 'streak' | 'heatm
   if (todayDone >= 20) return `今天已經練了 ${todayDone} 題，${c.name}覺得你超強，記得喝水休息喔！`
   if (todayDone > 0) return `太棒了，今天已經推進 ${todayDone} 題！再多餵我幾題就離進化更近了喵～`
   if (p.streak >= 3) return `已經連續 ${p.streak} 天一起唸書了！今天就算累，做個 5 題也很讚喔。`
-  if (p.estScore < 450) return `喵…我是剛出生的${c.name}，帶我從音標或 Stage 0 單字開始認識世界吧！`
+  if (p.estScore < 100) return `喵…我是小小的${c.name}，一起從音標或 Stage 0 單字開始吧！`
   return `嗨！我是${c.name}，今天想先練單字、聽力還是閱讀呢？`
 }

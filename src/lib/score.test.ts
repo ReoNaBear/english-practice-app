@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { defaultProgress } from './storage'
 import {
-  CAP_HEADROOM, DEFAULT_CAP, abilityScore, applyExam, computeEstScore, daysUntilExam, estimateSectionScores, examScoreFromAccuracy,
+  CAP_HEADROOM, DEFAULT_CAP, QUICK_MAX_CAP, VOCAB_TARGET, abilityScore, applyExam, computeEstScore, daysUntilExam, estimateSectionScores, examScoreFromAccuracy,
 } from './score'
 import type { SrsState, UserProgress } from '../types'
 
@@ -9,10 +9,10 @@ const stable = (): SrsState => ({ ease: 2.5, interval: 10, reps: 4, due: 0, laps
 
 function strong(): UserProgress {
   const p = defaultProgress()
-  for (let i = 0; i < 215; i++) p.srs[`vocab_${i}`] = stable()
-  p.part5Stats = { answered: 100, correct: 90 }
+  for (let i = 0; i < VOCAB_TARGET; i++) p.srs[`vocab_${i}`] = stable()
+  p.part5Stats = { answered: 200, correct: 180 }
   p.readingDone = Object.fromEntries(
-    Array.from({ length: 6 }, (_, i) => [`r${i}`, { best: 3, total: 3 }]),
+    Array.from({ length: 30 }, (_, i) => [`r${i}`, { best: 3, total: 3 }]),
   )
   return p
 }
@@ -48,7 +48,7 @@ describe('預估分數看實力', () => {
   })
   it('通過段考後上限可達 990,不再被鎖死在 860', () => {
     const p = strong()
-    p.listeningStats = { answered: 100, correct: 95 }
+    p.listeningStats = { answered: 200, correct: 190 }
     const r = applyExam(p, 40, 40, '2026-12-07')
     expect(r.exam?.score).toBe(990)
     expect(r.exam?.cap).toBe(990)
@@ -56,6 +56,22 @@ describe('預估分數看實力', () => {
     const sec = estimateSectionScores(r, 215)
     expect(sec.listening).toBeLessThanOrEqual(495)
     expect(sec.reading).toBeLessThanOrEqual(495)
+  })
+})
+
+describe('預估分數不灌水', () => {
+  it('只背 215 字、每種題目練一點點,全對段考也不會顯示高分', () => {
+    const p = defaultProgress()
+    for (let i = 0; i < 215; i++) p.srs[`vocab_${i}`] = stable()
+    p.part5Stats = { answered: 50, correct: 50 }
+    p.listeningStats = { answered: 50, correct: 50 }
+    p.readingDone = Object.fromEntries(Array.from({ length: 5 }, (_, i) => [`r${i}`, { best: 3, total: 3 }]))
+    expect(applyExam(p, 40, 40, '2026-12-22').estScore).toBeLessThan(300)
+  })
+  it('快速段考的上限有封頂,而且不會把已經解鎖的上限拉低', () => {
+    expect(applyExam(strong(), 40, 40, '2026-12-22', undefined, QUICK_MAX_CAP).exam?.cap).toBe(QUICK_MAX_CAP)
+    const full = applyExam(strong(), 200, 200, '2026-12-01')
+    expect(applyExam(full, 40, 40, '2026-12-22', undefined, QUICK_MAX_CAP).exam?.cap).toBe(990)
   })
 })
 

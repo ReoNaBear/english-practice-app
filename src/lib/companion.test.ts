@@ -3,14 +3,15 @@ import { defaultProgress } from './storage'
 import { availableCoins, buyCatItem, catDialogue, catStageOf, petCat, renameCat, toggleEquipCatItem } from './companion'
 
 describe('小貓咪養成系統', () => {
-  it('依預估多益分數從剛出生小奶貓一路進化到 900+ 金色貓王', () => {
+  it('依預估多益分數每 100 分成長一階', () => {
     expect(catStageOf(0).current.id).toBe('newborn')
     expect(catStageOf(0).pct).toBe(0)
-    expect(catStageOf(225).pct).toBe(50)
-    expect(catStageOf(450).current.id).toBe('kitten')
-    expect(catStageOf(600).current.id).toBe('junior')
-    expect(catStageOf(750).current.id).toBe('adult')
-    expect(catStageOf(860).current.id).toBe('pro')
+    expect(catStageOf(99).current.id).toBe('newborn')
+    expect(catStageOf(100).current.id).toBe('kitten')
+    expect(catStageOf(225).pct).toBe(25)
+    expect(catStageOf(300).current.id).toBe('junior')
+    expect(catStageOf(500).current.id).toBe('adult')
+    expect(catStageOf(800).current.id).toBe('veteran')
     expect(catStageOf(900).current.id).toBe('king')
     expect(catStageOf(900).next).toBeNull()
   })

@@ -99,6 +99,44 @@ for (const f of files) {
     }
   }
 }
+// 防止套版內容再次出現：同一題庫的開場白不可重複、正解不可集中在同一個選項、基礎單字都要有例句
+const load = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
+for (const group of [['listening_p3_bank.json'], ['listening_p4_bank.json'], [1, 2, 3, 4].map((c) => `reading_ch${c}b.json`)]) {
+  const items = group.flatMap(load)
+  const openings = new Map()
+  for (const x of items) {
+    const text = x.script ? x.script.map((l) => l.text).join(' ') : x.passages.map((p) => p.content_en).join(' ')
+    const key = text.split(/\s+/).slice(0, 8).join(' ').toLowerCase()
+    if (openings.has(key)) err(group[0], x.id, `開場白與 ${openings.get(key)} 重複`)
+    openings.set(key, x.id)
+    if (x.audio && !fs.existsSync(path.resolve('public', x.audio))) err(group[0], x.id, '缺音檔 ' + x.audio)
+  }
+  const qs = items.flatMap((x) => x.questions)
+  for (const i of [0, 1, 2, 3]) if (qs.filter((q) => q.answer_index === i).length > qs.length * 0.4) err(group[0], '-', `正解過度集中在選項 ${'ABCD'[i]}`)
+}
+// Part 1/2/5/6：題目文字不可重複、正解要分散、音檔與圖片都要在
+for (const [f, textOf] of [
+  ['listening_p1_bank.json', (x) => x.script.map((l) => l.text).join(' ')],
+  ['listening_p2_bank.json', (x) => x.script[0].text],
+  ['part5_bank.json', (x) => x.sentence],
+  ['part6_03.json', (x) => x.content_en],
+]) {
+  const items = load(f)
+  const texts = new Map()
+  for (const x of items) {
+    const key = textOf(x).toLowerCase()
+    if (texts.has(key)) err(f, x.id, `題目與 ${texts.get(key)} 重複`)
+    texts.set(key, x.id)
+    for (const file of [x.audio, x.image]) if (file && !fs.existsSync(path.resolve('public', file.replace(/^\//, '')))) err(f, x.id, '缺檔案 ' + file)
+  }
+  const qs = items.flatMap((x) => x.questions ?? [x])
+  for (const i of [0, 1, 2, 3]) if (qs.filter((q) => q.answer_index === i).length > qs.length * 0.45) err(f, '-', `正解過度集中在選項 ${'ABCD'[i]}`)
+}
+for (const f of ['stage_0_01.json', 'stage_0_02.json']) {
+  for (const w of JSON.parse(fs.readFileSync(path.resolve('public/data/vocab', f), 'utf8'))) {
+    if (!str(w.contexts?.toeic_business?.en) || !str(w.contexts?.toeic_business?.zh)) err(f, w.word, '基礎單字缺例句')
+  }
+}
 console.log(`vocab=${count.vocab} reading=${count.reading} part5=${count.part5} part6=${count.part6} listening=${count.listening}`)
 if (errs.length) { console.error(errs.slice(0, 60).join('\n')); console.error(`共 ${errs.length} 個錯誤`); process.exit(1) }
 console.log('OK')

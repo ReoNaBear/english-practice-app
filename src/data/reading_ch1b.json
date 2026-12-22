@@ -1,546 +1,514 @@
 [
-  {
-    "id": "read_ch1_04",
-    "chapter": 1,
-    "title": "Operations System Audit #4",
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The operations team has scheduled a system audit before Friday. All participants should verify access logs to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "operations團隊已安排於Friday前進行system audit。所有參與者應verify access logs以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The operations team has scheduled a system audit before Friday.",
-            "structure": "[S: The operations team] [V: has scheduled] [O: a system audit]"
-          }
-        ]
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a system audit",
-          "option_phrase": "arranged a system audit"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged system audit",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 system audit。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before Friday",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before Friday。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Verify access logs",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 verify access logs。"
-      }
+ {
+  "id": "read_ch1_04",
+  "chapter": 1,
+  "title": "Lunch on Friday",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 75,
+  "passages": [
+   {
+    "type": "chat",
+    "content_en": "Hi Anna! Some of us are having lunch at the new Thai restaurant on Friday. It is across from the post office. We are meeting in the lobby at 12:15. Would you like to come? I need to book a table today, so please tell me before five. - Mark",
+    "content_zh": "嗨 Anna！我們幾個人星期五要去新開的泰國餐廳吃午餐，就在郵局對面。我們 12 點 15 分在大廳集合。你要一起來嗎？我今天要訂位，所以請在五點前告訴我。— Mark",
+    "grammar_highlights": [
+     {
+      "sentence": "We are meeting in the lobby at 12:15",
+      "structure": "[S: We] [V: are meeting] [Place: in the lobby] [Time: at 12:15]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_05",
-    "chapter": 1,
-    "title": "Marketing Product Launch #5",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "Why did Mark write to Anna?",
+    "options": [
+     "To ask for directions",
+     "To invite her to lunch",
+     "To change a meeting",
+     "To order some food"
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The marketing team has scheduled a product launch before October 15. All participants should review press kits to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "marketing團隊已安排於October 15前進行product launch。所有參與者應review press kits以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The marketing team has scheduled a product launch before October 15.",
-            "structure": "[S: The marketing team] [V: has scheduled] [O: a product launch]"
-          }
-        ]
-      }
+    "answer_index": 1,
+    "explanation_zh": "Would you like to come? 是邀請她一起吃午餐。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Where will the group meet?",
+    "options": [
+     "At the restaurant",
+     "In the lobby",
+     "In Mark's office",
+     "At the post office"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a product launch",
-          "option_phrase": "arranged a product launch"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged product launch",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 product launch。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before October 15",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before October 15。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Review press kits",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 review press kits。"
-      }
+    "answer_index": 1,
+    "explanation_zh": "文中說 We are meeting in the lobby。郵局只是餐廳的位置。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What should Anna do before five o'clock?",
+    "options": [
+     "Book a table",
+     "Go to the post office",
+     "Give Mark an answer",
+     "Pay for lunch"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "please tell me before five，五點前要回覆 Mark。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_05",
+  "chapter": 1,
+  "title": "Elevator Notice",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 75,
+  "passages": [
+   {
+    "type": "notice",
+    "content_en": "NOTICE: The elevator in Building B will not be working on Monday, May 6, from 8:00 a.m. to 1:00 p.m. Workers will be checking it for safety. Please use the stairs next to the east door. If you need help carrying heavy items, call the front desk at extension 10.",
+    "content_zh": "公告：B 棟電梯將於 5 月 6 日星期一早上 8 點至下午 1 點停止使用，工作人員會進行安全檢查。請使用東側門旁的樓梯。如果搬重物需要協助，請撥分機 10 聯絡櫃台。",
+    "grammar_highlights": [
+     {
+      "sentence": "Workers will be checking it for safety",
+      "structure": "[S: Workers] [V: will be checking] [O: it] [Purpose: for safety]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_06",
-    "chapter": 1,
-    "title": "Procurement Vendor Review #6",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "Why will the elevator be stopped?",
+    "options": [
+     "It will be checked.",
+     "It is too small.",
+     "It will be painted.",
+     "It is too old to use."
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The procurement team has scheduled a vendor review before next Wednesday. All participants should update price sheets to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "procurement團隊已安排於next Wednesday前進行vendor review。所有參與者應update price sheets以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The procurement team has scheduled a vendor review before next Wednesday.",
-            "structure": "[S: The procurement team] [V: has scheduled] [O: a vendor review]"
-          }
-        ]
-      }
+    "answer_index": 0,
+    "explanation_zh": "Workers will be checking it for safety，要做安全檢查。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "When can people use the elevator again?",
+    "options": [
+     "On Monday afternoon",
+     "On Sunday night",
+     "On Monday at 8:00 a.m.",
+     "On Tuesday morning"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a vendor review",
-          "option_phrase": "arranged a vendor review"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged vendor review",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 vendor review。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before next Wednesday",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before next Wednesday。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Update price sheets",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 update price sheets。"
-      }
+    "answer_index": 0,
+    "explanation_zh": "停用到下午 1 點，所以星期一下午就能用。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What should people do if they have heavy items?",
+    "options": [
+     "Call the front desk",
+     "Wait for the elevator",
+     "Use the east door only",
+     "Come back in May"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "call the front desk at extension 10（請撥分機 10 找櫃台）。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_06",
+  "chapter": 1,
+  "title": "A Lost Jacket",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 75,
+  "passages": [
+   {
+    "type": "e-mail",
+    "content_en": "Hello, I stayed in room 412 at your hotel last night. When I got home, I could not find my blue jacket. I think I left it behind the bathroom door. Could you please look for it? If you find it, I can pick it up on Saturday because I will be in the city again. Thank you, Emi Tanaka",
+    "content_zh": "您好，我昨晚住在貴飯店 412 號房。回到家後，我找不到我的藍色外套，我想是忘在浴室門後面了。可以麻煩您找找看嗎？如果找到了，我星期六會再到市區，可以過去拿。謝謝，Emi Tanaka",
+    "grammar_highlights": [
+     {
+      "sentence": "When I got home, I could not find my blue jacket",
+      "structure": "[Time: When I got home] [S: I] [V: could not find] [O: my blue jacket]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_07",
-    "chapter": 1,
-    "title": "Engineering Server Upgrade #7",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "What is the purpose of the e-mail?",
+    "options": [
+     "To ask about a lost item",
+     "To reserve a room",
+     "To buy a jacket",
+     "To complain about a bathroom"
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The engineering team has scheduled a server upgrade before Sunday night. All participants should back up local code to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "engineering團隊已安排於Sunday night前進行server upgrade。所有參與者應back up local code以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The engineering team has scheduled a server upgrade before Sunday night.",
-            "structure": "[S: The engineering team] [V: has scheduled] [O: a server upgrade]"
-          }
-        ]
-      }
+    "answer_index": 0,
+    "explanation_zh": "她請飯店幫忙找遺失的外套。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Where does Emi think the jacket is?",
+    "options": [
+     "At the front desk",
+     "On the bed",
+     "Behind a door",
+     "In her car"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a server upgrade",
-          "option_phrase": "arranged a server upgrade"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged server upgrade",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 server upgrade。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before Sunday night",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before Sunday night。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Back up local code",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 back up local code。"
-      }
+    "answer_index": 2,
+    "explanation_zh": "I left it behind the bathroom door（我把它忘在浴室門後面）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What will Emi do on Saturday?",
+    "options": [
+     "Visit the city",
+     "Buy a new jacket",
+     "Call the hotel",
+     "Clean her room"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "I will be in the city again，星期六她會再到市區。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_07",
+  "chapter": 1,
+  "title": "Weekend Market",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 75,
+  "passages": [
+   {
+    "type": "advertisement",
+    "content_en": "Come to the Riverside Market! Every Sunday from 7 a.m. to noon, local farmers sell fresh fruit, vegetables, eggs, and flowers. Bring your own bag and get a free apple. There is live music at ten o'clock. Parking is free behind the school. If it rains, the market moves inside the school gym.",
+    "content_zh": "歡迎來河畔市集！每週日早上 7 點到中午，在地農夫販售新鮮水果、蔬菜、雞蛋和鮮花。自備購物袋就送一顆蘋果。10 點有現場音樂表演。學校後方可免費停車。如果下雨，市集會移到學校體育館內。",
+    "grammar_highlights": [
+     {
+      "sentence": "local farmers sell fresh fruit, vegetables, eggs, and flowers",
+      "structure": "[S: local farmers] [V: sell] [O: fresh fruit, vegetables, eggs, and flowers]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_08",
-    "chapter": 1,
-    "title": "Facilities Fire Drill #8",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "How can visitors get a free apple?",
+    "options": [
+     "By buying flowers",
+     "By coming at ten o'clock",
+     "By parking at the school",
+     "By bringing a bag"
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The facilities team has scheduled a fire drill before 10:00 a.m.. All participants should use the east stairs to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "facilities團隊已安排於10:00 a.m.前進行fire drill。所有參與者應use the east stairs以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The facilities team has scheduled a fire drill before 10:00 a.m..",
-            "structure": "[S: The facilities team] [V: has scheduled] [O: a fire drill]"
-          }
-        ]
-      }
+    "answer_index": 3,
+    "explanation_zh": "Bring your own bag and get a free apple（自備購物袋就送一顆蘋果）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What happens if it rains?",
+    "options": [
+     "The market is canceled that day.",
+     "The market moves to another place.",
+     "The market opens later.",
+     "Parking is not free."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a fire drill",
-          "option_phrase": "arranged a fire drill"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged fire drill",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 fire drill。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before 10:00 a.m.",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before 10:00 a.m.。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Use the east stairs",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 use the east stairs。"
-      }
+    "answer_index": 1,
+    "explanation_zh": "下雨時會移到學校體育館內。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What is NOT sold at the market?",
+    "options": [
+     "Flowers",
+     "Bread",
+     "Vegetables",
+     "Eggs"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "文中列出水果、蔬菜、雞蛋和鮮花，沒有麵包。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_08",
+  "chapter": 1,
+  "title": "Changing Shifts",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 75,
+  "passages": [
+   {
+    "type": "text message",
+    "content_en": "Kate: Hi Joe, are you working tomorrow evening? Joe: No, I'm off. Why? Kate: My son has a school concert at six. Could you take my shift? It's from four to nine. Joe: Sure, no problem. Can you work for me next Tuesday morning? Kate: Of course. Thank you so much! I'll tell the manager now.",
+    "content_zh": "Kate：嗨 Joe，你明天晚上要上班嗎？Joe：沒有，我休假，怎麼了？Kate：我兒子六點有學校音樂會。你可以幫我代班嗎？四點到九點。Joe：好啊，沒問題。你下星期二早上可以幫我上班嗎？Kate：當然。太謝謝你了！我現在就跟經理說。",
+    "grammar_highlights": [
+     {
+      "sentence": "My son has a school concert at six",
+      "structure": "[S: My son] [V: has] [O: a school concert] [Time: at six]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_09",
-    "chapter": 1,
-    "title": "Finance Tax Filing #9",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What does Kate ask Joe to do?",
+    "options": [
+     "Meet the manager",
+     "Work in her place",
+     "Go to a concert",
+     "Call her son"
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The finance team has scheduled a tax filing before April 30. All participants should upload signed forms to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "finance團隊已安排於April 30前進行tax filing。所有參與者應upload signed forms以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The finance team has scheduled a tax filing before April 30.",
-            "structure": "[S: The finance team] [V: has scheduled] [O: a tax filing]"
-          }
-        ]
-      }
+    "answer_index": 1,
+    "explanation_zh": "Could you take my shift? 就是請他代班。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What will Kate do next Tuesday?",
+    "options": [
+     "Work for Joe",
+     "Go to a school",
+     "Take a day off",
+     "Meet her son"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a tax filing",
-          "option_phrase": "arranged a tax filing"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged tax filing",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 tax filing。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before April 30",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before April 30。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Upload signed forms",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 upload signed forms。"
-      }
+    "answer_index": 0,
+    "explanation_zh": "Joe 請她下星期二早上幫忙上班，她答應了。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "vocab_in_context",
+    "question_en": "What does Joe mean when he says \"I'm off\"?",
+    "options": [
+     "He is not working.",
+     "He is leaving now.",
+     "He is angry.",
+     "He is sick."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "被問到明天是否上班，回答 I'm off 表示休假。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_09",
+  "chapter": 1,
+  "title": "Library Card",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 80,
+  "passages": [
+   {
+    "type": "information",
+    "content_en": "How to get a library card: First, fill out the form at the front desk. Next, show a photo ID and something with your address on it, such as a phone bill. Your card will be ready in five minutes. You can borrow up to eight books for three weeks. The first card is free, but a new one costs three dollars if you lose it.",
+    "content_zh": "如何辦理借書證：首先，在櫃台填寫表格。接著出示附照片的證件，以及印有您地址的文件，例如電話帳單。五分鐘就能拿到借書證。您最多可借八本書，為期三週。第一張借書證免費，遺失補辦則需三元。",
+    "grammar_highlights": [
+     {
+      "sentence": "You can borrow up to eight books for three weeks",
+      "structure": "[S: You] [V: can borrow] [O: up to eight books] [Time: for three weeks]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_10",
-    "chapter": 1,
-    "title": "Logistics Inventory Count #10",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "Why might a person bring a phone bill?",
+    "options": [
+     "To pay for a card",
+     "To call the library",
+     "To show an address",
+     "To borrow a phone"
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The logistics team has scheduled a inventory count before month-end. All participants should scan pallet labels to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "logistics團隊已安排於month-end前進行inventory count。所有參與者應scan pallet labels以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The logistics team has scheduled a inventory count before month-end.",
-            "structure": "[S: The logistics team] [V: has scheduled] [O: a inventory count]"
-          }
-        ]
-      }
+    "answer_index": 2,
+    "explanation_zh": "需要印有地址的文件，phone bill 是舉例。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "How long can people keep the books?",
+    "options": [
+     "Three months",
+     "Five minutes",
+     "Three weeks",
+     "Eight days"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a inventory count",
-          "option_phrase": "arranged a inventory count"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged inventory count",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 inventory count。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before month-end",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before month-end。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Scan pallet labels",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 scan pallet labels。"
-      }
+    "answer_index": 2,
+    "explanation_zh": "borrow up to eight books for three weeks（最多借八本，可借三週）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "Who has to pay three dollars?",
+    "options": [
+     "A person who lost a card",
+     "A person who wants a first card",
+     "A person who returns books late",
+     "A person who has no ID"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "遺失後補辦才要付三元。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_10",
+  "chapter": 1,
+  "title": "Thank You for Your Order",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 80,
+  "passages": [
+   {
+    "type": "e-mail",
+    "content_en": "Dear Mr. Lopez, Thank you for your order. Your desk lamp was sent this morning and should arrive on Wednesday. The coffee cups are not in stock now, so we will send them next Monday. You do not need to pay for the second delivery. You can check your order on our website at any time. Best wishes, Home Plus",
+    "content_zh": "Lopez 先生您好：感謝您的訂購。您的檯燈今天早上已寄出，預計星期三送達。咖啡杯目前缺貨，我們會在下星期一寄出，第二次的運費不用另外支付。您隨時可以在我們的網站查詢訂單。Home Plus 敬上",
+    "grammar_highlights": [
+     {
+      "sentence": "Your desk lamp was sent this morning",
+      "structure": "[S: Your desk lamp] [V: was sent] [Time: this morning]"
+     }
     ]
-  },
-  {
-    "id": "read_ch1_11",
-    "chapter": 1,
-    "title": "Customer Service Workshop #11",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "When will the lamp probably arrive?",
+    "options": [
+     "This morning",
+     "In two weeks",
+     "On Wednesday",
+     "Next Monday"
     ],
-    "difficulty": 1,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Notice",
-        "content_en": "The customer team has scheduled a service workshop before Tuesday. All participants should complete pre-reading to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "customer團隊已安排於Tuesday前進行service workshop。所有參與者應complete pre-reading以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The customer team has scheduled a service workshop before Tuesday.",
-            "structure": "[S: The customer team] [V: has scheduled] [O: a service workshop]"
-          }
-        ]
-      }
+    "answer_index": 2,
+    "explanation_zh": "should arrive on Wednesday（應該星期三會到）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Why will the cups be sent later?",
+    "options": [
+     "They are not available now.",
+     "They have not been paid for.",
+     "They were broken.",
+     "The address is wrong."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a service workshop",
-          "option_phrase": "arranged a service workshop"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged service workshop",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 service workshop。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before Tuesday",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before Tuesday。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Complete pre-reading",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 complete pre-reading。"
-      }
+    "answer_index": 0,
+    "explanation_zh": "not in stock 就是目前缺貨。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What does the store say about the second delivery?",
+    "options": [
+     "It costs more.",
+     "It will come first.",
+     "It is free.",
+     "It must be signed for."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "You do not need to pay for the second delivery（第二次運費不用付）。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch1_11",
+  "chapter": 1,
+  "title": "New Office Hours",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1,
+  "estimated_seconds": 80,
+  "passages": [
+   {
+    "type": "memo",
+    "content_en": "To: All staff. From: Helen Ward. Starting June 1, our office will open at 8:30 instead of 9:00. We will close at 5:30, not 6:00. Many customers have asked us to open earlier. If the new hours are a problem for you, please come and talk to me this week. Lunch time will stay the same.",
+    "content_zh": "收件人：全體員工。寄件人：Helen Ward。從 6 月 1 日起，辦公室將從 9 點改為 8 點半開門，並從 6 點改為 5 點半關門。許多顧客希望我們提早開門。如果新的時間對你有困難，請在這週來找我談。午餐時間不變。",
+    "grammar_highlights": [
+     {
+      "sentence": "Many customers have asked us to open earlier",
+      "structure": "[S: Many customers] [V: have asked] [O: us] [C: to open earlier]"
+     }
     ]
-  }
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What time will the office close in June?",
+    "options": [
+     "At 5:30",
+     "At 8:30",
+     "At 9:00",
+     "At 6:00"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "We will close at 5:30, not 6:00（改成 5 點半關門，不是 6 點）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Why are the hours changing?",
+    "options": [
+     "Lunch is too short.",
+     "Customers asked for it.",
+     "The manager is leaving.",
+     "The staff asked for it."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "Many customers have asked us to open earlier（許多顧客希望提早開門）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What will NOT change?",
+    "options": [
+     "The opening time",
+     "The time for lunch",
+     "The date",
+     "The closing time"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "Lunch time will stay the same（午餐時間不變）。"
+   }
+  ]
+ }
 ]

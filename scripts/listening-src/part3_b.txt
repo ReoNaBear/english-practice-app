@@ -1,0 +1,181 @@
+= l3_023|CA|GB|3
+A: Oliver, I'm trying to book the large meeting room for Thursday, but the system says it's taken all day.|Oliver，我想訂星期四的大會議室，但系統說整天都被訂走了。
+B: That's my team. We're interviewing summer interns.|是我們團隊，我們要面試暑期實習生。
+A: Do you need such a big room? I have twenty clients coming for a product demonstration.|你們需要這麼大的房間嗎？我有二十位客戶要來看產品示範。
+B: Not really. We only see one person at a time. We could use the small room on the fourth floor.|其實不用，我們一次只面試一位，可以用四樓的小會議室。
+A: That would really help me. Thank you so much.|真的幫了大忙，非常謝謝你。
+B: Happy to help. I'll change the booking now, and then you can reserve it.|別客氣，我現在就改預約，然後你就能訂了。
+Q: What is the woman's problem?|A room is not available.|A client canceled a visit.|The booking system is broken.|She has too few interns.|大會議室整天被訂走了。
+Q: What will the man's team do on Thursday?|Interview candidates|Demonstrate a product|Move to the fourth floor permanently|Visit a client|他說 We're interviewing summer interns。
+Q: What does the man agree to do?|Use a smaller room|Help with a demonstration|Change the date of his event|Invite more people|他同意改用四樓的小會議室。
+= l3_024|US|AU|3
+B: Good afternoon, Green Leaf Landscaping.|午安，Green Leaf 園藝公司。
+A: Hi, your team worked on our office garden yesterday, and it looks lovely. But I think someone left a tool here.|嗨，你們的人昨天來整理我們辦公室的花園，很漂亮。不過好像有人把工具忘在這裡了。
+B: Oh, is it a yellow electric trimmer? Carlos has been looking for it all morning.|喔，是黃色的電動修剪機嗎？Carlos 找了一整個早上。
+A: Yes, that's the one. I've put it at the front desk so it's safe.|對，就是那個。我放在櫃台保管了。
+B: Thank you so much. He'll be working near you this afternoon, so he can stop by around four.|非常感謝，他今天下午會在你們附近工作，四點左右可以過去拿。
+A: That's fine, but the building closes at five today, so he shouldn't be late.|可以，不過大樓今天五點關門，請他別太晚。
+Q: Why is the woman calling?|To say that an item was left behind|To complain about the quality of work|To order garden tools|To make an appointment|她打來說有工具忘在他們那裡。
+Q: Where is the trimmer now?|At a reception desk|In a truck|In the garden|At the man's office|front desk 就是 reception desk（櫃台）。
+Q: What does the woman say about the building?|It will close at five.|It has a new garden.|It is difficult to find.|It is near a hardware store.|她說 the building closes at five today。
+= l3_025|AU|CA|4
+A: I've been looking at our store's sales, and the evening numbers are dropping.|我在看門市的銷售數字，晚上的業績一直下降。
+B: I'm not surprised. The office tower across the street is empty now, so fewer people walk by after six.|我不意外，對面的辦公大樓現在空了，六點以後路過的人變少。
+A: Should we close earlier? We could save on staff costs.|我們要不要提早打烊？可以省人事成本。
+B: Maybe, but mornings are getting busier. People from the new apartments come in before work.|也許可以，不過早上越來越忙，新公寓的住戶上班前會過來。
+A: So what if we opened at seven and closed at eight?|那如果改成七點開門、八點打烊呢？
+B: I like that. Let's try it for a month and see what happens to the numbers.|我喜歡，先試一個月，看看數字怎麼變化。
+Q: What problem are the speakers discussing?|Lower sales in the evening|A lack of trained staff|Higher rent|Complaints from neighbors|女士說 the evening numbers are dropping。
+Q: According to the man, why are mornings busier?|New residents live nearby.|An office tower opened.|Prices are lower.|A competitor closed.|新公寓的住戶上班前會來店裡。
+Q: What do the speakers decide to do?|Try different business hours|Move the store|Hire morning staff|Lower prices in the evening|他們決定試行七點開、八點關的新營業時間。
+= l3_026|GB|US|2
+B: Hi, I'm here to pick up a suit. The name is Jordan Blake.|嗨，我來拿西裝，名字是 Jordan Blake。
+A: Let me check. I have the jacket here, but the pants aren't ready yet.|我看一下。外套在這裡，但褲子還沒好。
+B: But the ticket says Wednesday, and I need the suit for a wedding tomorrow.|可是單子上寫星期三，而且我明天參加婚禮要穿。
+A: I'm so sorry. One of our machines broke down. I can have them ready by six this evening.|非常抱歉，我們有一台機器壞了。今天傍晚六點前可以好。
+B: I'm working until seven. Is there any way you could deliver them?|我上班到七點，有辦法幫我送過來嗎？
+A: Of course. Just write down your address, and we won't charge you for the cleaning.|當然，請寫下您的地址，這次的清洗費也不跟您收。
+Q: Where are the speakers?|At a dry cleaner's|At a wedding|At a clothing factory|At a post office|來拿送洗的西裝，提到 cleaning，是洗衣店。
+Q: Why does the man need the suit?|To attend a wedding|To go to an interview|To give a speech|To take a photograph|I need the suit for a wedding tomorrow。
+Q: What does the woman offer to do?|Deliver the pants for free|Lend him a suit for the day|Fix a machine|Call his office|男士問能否外送，她答應了，而且連清洗費都不收。
+= l3_027|US|GB|4
+A: Peter, the train to the airport leaves at two, right?|Peter，去機場的火車是兩點開，對嗎？
+B: Yes, but I was thinking we should take the one at one o'clock. The weather report says there may be snow.|對，不過我在想要不要搭一點的，氣象預報說可能會下雪。
+A: Then we'd miss the end of the workshop. The last speaker is the one I came to hear.|那就會錯過工作坊的尾聲，我就是來聽最後一位講者的。
+B: They're recording all of the sessions. You could watch it online next week.|所有場次都有錄影，你下週可以在網路上看。
+A: Oh, I didn't know that. In that case, let's go early. I don't want to miss our flight.|喔，我不知道。那我們提早走吧，我不想錯過班機。
+B: Great. I'll meet you in the hotel lobby at twelve thirty.|好，十二點半飯店大廳見。
+Q: Why does the man want to leave early?|The weather may be bad.|The workshop is boring.|He has another meeting.|The hotel is far away.|there may be snow，他擔心天氣影響行程。
+Q: What does the man say about the workshop?|It is being recorded.|It has been canceled.|It will be held again next week.|It is full.|They're recording all of the sessions。
+Q: Where will the speakers meet?|In a hotel lobby|At the airport|On the train|In a conference room|他說 I'll meet you in the hotel lobby。
+= l3_028|CA|AU|3
+B: Sofia, are you going to the company picnic on Saturday?|Sofia，你星期六會去公司野餐嗎？
+A: I'd like to, but I don't have a car, and Lakeside Park is so far from the station.|我很想，但我沒車，Lakeside 公園又離車站很遠。
+B: Didn't you see the e-mail? There's a free bus from the office at nine.|你沒看到信嗎？九點有免費接駁車從公司出發。
+A: I must have missed it. Do I have to sign up?|我一定是漏看了。需要報名嗎？
+B: Yes, by five today. Just reply to Nina in human resources.|要，今天五點前。回信給人資的 Nina 就好。
+A: I'll do it now. And I'll bring some of my homemade cookies.|我現在就回，我還會帶自己做的餅乾。
+Q: What is the woman's concern about the picnic?|It is hard to get there.|It costs too much.|She has to work on Saturday.|She does not like the food.|她沒車，公園又離車站遠。
+Q: What did the e-mail explain?|A bus will be provided.|The date has changed.|Food is not allowed.|The park is closed.|信裡提到有 free bus。
+Q: What must the woman do by five o'clock?|Contact a coworker|Bake some cookies|Go to the station|Buy a ticket|要在五點前回信給人資的 Nina。
+= l3_029|AU|GB|3
+A: Thanks for coming to see our kitchen, Mr. Reed. As you can see, it's quite old.|Reed 先生，謝謝您來看我們的廚房。如您所見，它很舊了。
+B: It has a lot of potential, though. What would you like to change?|不過很有潛力。您想改哪些地方？
+A: Mostly the cabinets. And we'd love a bigger window over the sink.|主要是櫥櫃，另外我們很想在水槽上方有個大一點的窗戶。
+B: The cabinets are easy. For the window, you'll need permission from the city, and that takes about a month.|櫥櫃很簡單。窗戶的話需要市政府許可，大概要一個月。
+A: I didn't know that. Could you start with the cabinets while we wait?|我不知道這件事。等待期間可以先做櫥櫃嗎？
+B: Sure. I'll measure everything today and send you a price by Monday.|可以，我今天會量好所有尺寸，星期一前給您報價。
+Q: What are the speakers mainly discussing?|Remodeling a kitchen|Buying a new house|Cleaning some windows|Opening a restaurant|他們在討論廚房要改哪些地方。
+Q: What does the man say about the window?|It requires official approval.|It is too expensive.|It cannot be made any larger.|It will arrive on Monday.|need permission from the city 就是需要官方核准。
+Q: What will the man do by Monday?|Provide a price estimate|Install the cabinets|Contact the city office|Choose a color|send you a price by Monday 就是報價。
+= l3_030|US|CA|4
+B: Did you hear that Linda is transferring to the Toronto branch?|你有聽說 Linda 要調去多倫多分公司嗎？
+A: Yes, she told me yesterday. We'll have to find a new team leader quickly.|有，她昨天跟我說的，我們得趕快找新的組長。
+B: Have you thought about Aaron? He's only been here two years, but he knows the clients well.|你有考慮過 Aaron 嗎？他才來兩年，但跟客戶很熟。
+A: I have, but he's never managed people. He would need some training first.|有，但他沒帶過人，要先受訓。
+B: The head office runs a leadership course every month. The next one starts on the third.|總公司每個月都有領導課程，下一期三號開始。
+A: Good. Let me talk to Aaron this afternoon and see if he's interested.|很好，我今天下午和 Aaron 談談，看他有沒有興趣。
+Q: Why is a new team leader needed?|An employee is moving to another office.|A manager is retiring.|The team has grown.|A client asked for a different manager.|Linda 要調到多倫多分公司。
+Q: What is the woman's concern about Aaron?|He has no management experience.|He does not know the clients.|He wants to leave the company.|He lives too far away.|he's never managed people。
+Q: What will the woman do this afternoon?|Speak with Aaron|Start a course|Call the Toronto branch|Interview clients|Let me talk to Aaron this afternoon。
+= l3_031|GB|AU|2
+A: Hello, I ordered two bookshelves from your website, but only one came today.|你好，我在你們網站訂了兩個書櫃，但今天只來了一個。
+B: I'm sorry about that. Can I have your order number, please?|很抱歉，請問您的訂單編號是？
+A: It's four, seven, zero, two, nine.|四七零二九。
+B: Thank you. I see the second one is still at our warehouse. It was put on a different truck by mistake.|謝謝。第二個還在我們倉庫，被誤放到另一台貨車了。
+A: Can you bring it tomorrow? I'm home until noon.|明天可以送來嗎？我中午前都在家。
+B: Yes, we'll be there between nine and eleven. I'll also send you a coupon for your next order.|可以，我們九點到十一點之間會到。我也會寄一張下次購物的優惠券給您。
+Q: What is the woman calling about?|A missing item|A damaged product|A wrong address|A high price|訂兩個只來一個，少了一件。
+Q: What caused the problem?|A loading mistake|A website error|Bad traffic|A late payment|put on a different truck by mistake，是裝車出錯。
+Q: What will the woman receive?|A coupon|A free bookshelf|A phone call at noon|A new catalog|I'll also send you a coupon。
+= l3_032|CA|US|4
+B: Grace, the magazine wants to print an interview with our chef next month.|Grace，那本雜誌下個月想刊登我們主廚的專訪。
+A: That's wonderful. It's just what we need before the new menu comes out.|太棒了，新菜單推出前我們正需要這個。
+B: The thing is, they want to come this Friday, and that's our busiest night.|問題是他們想星期五來，那是我們最忙的晚上。
+A: What about Friday morning? The chef arrives at nine to check the deliveries.|那星期五早上呢？主廚九點會到，檢查進貨。
+B: That might work. They also need photos of some dishes.|也許可以。他們還需要幾道菜的照片。
+A: I'll ask him to prepare three of the new ones. Can you confirm the time with the reporter?|我請他準備三道新菜。你可以跟記者確認時間嗎？
+Q: Where do the speakers most likely work?|At a restaurant|At a magazine|At a delivery company|At a photo studio|提到 our chef 和 new menu，是餐廳。
+Q: What is the problem with Friday night?|The business will be busy.|The chef will be away.|The reporter is not free.|The menu will not be ready.|that's our busiest night。
+Q: What does the woman ask the man to do?|Contact a reporter|Take some photos|Prepare three dishes|Check a delivery|confirm the time with the reporter。
+= l3_033|AU|CA|3
+A: I'm calling about the electric bicycle you advertised. What's the battery like?|我想詢問你刊登的電動腳踏車，電池狀況如何？
+B: It's almost new. I replaced it in March. You can ride about sixty kilometers on one charge.|幾乎是新的，我三月才換過。充一次電可以騎六十公里左右。
+A: That's more than enough for my trip to work. Why are you selling it?|我通勤綽綽有餘。你為什麼要賣？
+B: I'm moving to an apartment on the fifth floor with no elevator, and it's too heavy to carry.|我要搬到沒電梯的五樓公寓，它太重了搬不動。
+A: I understand. Would you take four hundred for it?|了解。四百元可以嗎？
+B: Let's say four fifty, and I'll include the helmet and lock.|四百五吧，我附安全帽和鎖。
+Q: What does the man say about the battery?|It was recently replaced.|It is difficult to charge.|It must be bought separately.|It only lasts one hour.|I replaced it in March。
+Q: Why is the man selling the bicycle?|He cannot keep it at his new home.|He bought a car.|He works from home most days now.|It is too slow.|新家在沒電梯的五樓，太重搬不上去。
+Q: What does the man offer to add?|Some accessories|Free delivery|A new battery|A repair manual|helmet and lock 就是配件。
+= l3_034|US|AU|4
+B: The new software was supposed to save us time, but my team is still using the old spreadsheets.|新軟體本來是要幫我們省時間，但我的團隊還在用舊的試算表。
+A: I hear that a lot. Did they go to the training session?|很多人都這麼說。他們有參加教育訓練嗎？
+B: Only two of them could. It was on the same day as our trade show.|只有兩個人能去，那天剛好是我們的商展。
+A: Ah, that explains it. I can come to your office and run a short session just for your team.|啊，難怪。我可以到你們辦公室，專門為你們團隊上一堂短課。
+B: Would you? That would be much better than reading the manual.|真的嗎？那比看手冊好多了。
+A: I'm free next Tuesday. Ask everyone to send me their questions beforehand, so I can prepare.|我下星期二有空，請大家先把問題寄給我，我好準備。
+Q: What is the man's concern?|His team is not using a new program.|The software is too expensive.|His computers are too old for the program.|The trade show was canceled.|團隊還在用舊的試算表。
+Q: Why did most of the team miss the training?|They were at another event.|They were on vacation.|They did not receive an invitation.|They thought it was too long.|訓練和 trade show 同一天。
+Q: What does the woman want before Tuesday?|A list of questions|A copy of the manual|A new computer|A payment|send me their questions beforehand。
+= l3_035|GB|CA|3
+A: Hi Leo, I'm at the garden center. They don't have the white roses we wanted for the hotel entrance.|嗨 Leo，我在園藝中心，他們沒有我們想放在飯店門口的白玫瑰。
+B: That's a shame. What else do they have in white?|真可惜，還有什麼白色的花？
+A: There are some lilies, but they cost twice as much.|有百合，但價格是兩倍。
+B: Hmm, we can't go over budget. Are there roses in other colors?|嗯，我們不能超出預算。玫瑰有其他顏色嗎？
+A: They have yellow ones, and they look really fresh.|有黃色的，看起來很新鮮。
+B: Yellow would match the new sign. Let's get those, and ask if they can deliver before the guests arrive at three.|黃色跟新招牌很搭，就買那個吧，再問問能不能在客人三點到之前送來。
+Q: What is the purpose of the call?|To discuss a change of flowers|To book a room at the hotel|To order a new sign|To invite some guests|想買的白玫瑰沒貨，要討論改買什麼。
+Q: Why do the speakers decide against the lilies?|They are too expensive.|They are not fresh.|They are the wrong size.|They are yellow.|cost twice as much，會超出預算。
+Q: What does the man want the woman to ask about?|A delivery time|A discount|A color|A return policy|ask if they can deliver before three。
+= l3_036|CA|GB|4
+B: I've finished reading your report on the customer survey. It's very clear.|我看完你那份顧客問卷的報告了，寫得很清楚。
+A: Thanks. Was there anything you'd like me to change?|謝謝，有需要修改的地方嗎？
+B: Just one thing. You say most customers are happy with delivery, but you don't mention the older customers.|只有一點。你說大部分顧客對配送滿意，但沒提到年長的顧客。
+A: You're right. Only half of the people over sixty said they were satisfied.|你說得對，六十歲以上的只有一半表示滿意。
+B: That's important, because they're our fastest-growing group. Do we know why?|這很重要，因為他們是我們成長最快的客群。知道原因嗎？
+A: Many of them said the tracking page is confusing. I'll add a section about that.|很多人說查詢進度的頁面很難懂，我會加一段說明。
+Q: What are the speakers discussing?|A report|A delivery schedule|A job opening|A new store|他們在討論問卷調查的報告。
+Q: What does the man say about older customers?|Their number is increasing quickly.|They rarely shop online.|They did not want to answer the survey.|They prefer to pay in cash.|our fastest-growing group。
+Q: What will the woman add to the document?|Information about a Web page|The names of all the customers|A delivery map|A list of prices|她要加一段關於查詢頁面難懂的說明。
+= l3_037|AU|US|2
+A: Excuse me, does this bus go to City Hall?|不好意思，這班公車有到市政府嗎？
+B: It does, but not today. The road is closed for the marathon.|平常有，但今天沒有，因為馬拉松封路。
+A: Oh, I forgot about that. What's the best way to get there?|喔，我忘了。怎麼去最方便？
+B: Take the subway to Central Station. From there it's only a ten-minute walk.|搭捷運到中央車站，從那裡走路十分鐘就到。
+A: Is there a subway station near here?|這附近有捷運站嗎？
+B: Yes, right behind that bookstore. You can use the same travel card.|有，就在那間書店後面，用同一張交通卡就可以。
+Q: Why is the bus not going to City Hall?|There is a sports event.|There was an accident.|City Hall is closed.|The bus broke down.|the marathon 是運動賽事。
+Q: How does the man suggest the woman travel?|By subway|By taxi|By bicycle|By bus|Take the subway to Central Station。
+Q: What is behind the bookstore?|A subway station|City Hall|A bus stop|A ticket office|女士問附近的捷運站，男士說就在書店後面。
+= l3_038|US|GB|4
+B: Hannah, the client loved your logo design, but they have a question about the color.|Hannah，客戶很喜歡你的標誌設計，但對顏色有疑問。
+A: Is the blue too dark? I had a feeling they might say that.|是藍色太深嗎？我就覺得他們可能會這麼說。
+B: It's not that. It's very close to the blue their biggest competitor uses.|不是，是和他們最大競爭對手用的藍色太像了。
+A: Oh, I should have checked. I could try a dark green. It would suit an outdoor clothing brand.|喔，我應該先查的。我可以試試深綠色，很適合戶外服飾品牌。
+B: I like that. Could you prepare two or three versions by tomorrow noon?|我喜歡。明天中午前可以準備兩三個版本嗎？
+A: Tomorrow is tight, because I'm finishing the hotel brochure. Could it be Thursday?|明天很趕，我正在收尾飯店的手冊，可以星期四嗎？
+B: Thursday's fine. I'll let them know.|星期四可以，我跟他們說一聲。
+Q: What is the problem with the design?|Its color is similar to a competitor's.|It is too large.|It was finished late.|It would cost too much money to print.|very close to the blue their biggest competitor uses。
+Q: What kind of business is the client?|A clothing company|A hotel|A printing shop|A travel agency|女士說深綠色適合 outdoor clothing brand。
+Q: Why does the woman ask for more time?|She is working on another project.|She is going on vacation.|She needs new software.|She is waiting for the client's reply.|I'm finishing the hotel brochure。
+= l3_039|GB|AU|3
+A: Good morning, I'm here for the factory tour at ten.|早安，我來參加十點的工廠導覽。
+B: Welcome. Before we go in, you'll need to put on these safety glasses.|歡迎。進去之前，請先戴上護目鏡。
+A: Sure. Is it all right if I take pictures?|好的，可以拍照嗎？
+B: Only in the packing area. Photos aren't allowed near the production line.|只有包裝區可以，生產線附近不能拍照。
+A: I understand. How long does the tour take?|了解，導覽要多久？
+B: About an hour. At the end, you can try some of our chocolate for free.|大約一小時，最後可以免費試吃我們的巧克力。
+Q: What does the man ask the woman to wear?|Safety glasses|A name tag|Gloves|A hard helmet|put on these safety glasses。
+Q: Where can visitors take photographs?|In the packing area|On the production line|At the front gate|In the storage room|Only in the packing area。
+Q: What will happen at the end of the tour?|Visitors will taste a product.|A video will be shown.|Visitors will meet the owner.|Gifts will be sold at a discount.|最後可以免費試吃巧克力。
+= l3_040|CA|US|3
+A: I just got the invoice from the cleaning company. It's higher than usual.|我剛收到清潔公司的請款單，比平常高。
+B: Let me see. Oh, they've charged us for five visits, but they only came four times in June.|我看看。喔，他們收了五次的錢，但六月只來了四次。
+A: Are you sure? Maybe they came while we were at the sales conference.|你確定嗎？也許我們去業務會議時他們有來。
+B: No, the building was locked that week. I have the entry records here.|沒有，那週大樓鎖著，我這裡有進出紀錄。
+A: Then I'll call them and ask for a corrected invoice.|那我打電話請他們開一張更正過的請款單。
+B: Good. Don't pay anything until the new one arrives.|好，新的寄到之前先別付款。
+Q: What is wrong with the invoice?|It includes a visit that did not happen.|It was sent to the wrong company address.|It is missing a date.|It was already paid.|只來四次卻收了五次的錢。
+Q: How does the man know about the mistake?|He checked some records.|He met the cleaners.|He called the company.|He was at the building that week.|他說 I have the entry records here。
+Q: What will the woman do next?|Make a phone call|Pay a bill|Lock the building|Go to a conference|I'll call them。

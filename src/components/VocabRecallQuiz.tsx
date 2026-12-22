@@ -15,9 +15,11 @@ interface Props {
 
 function maskWord(sentence: string, word: string): string | null {
   const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-  const re = new RegExp(`\\b${escaped}[a-z]*\\b`, 'i')
-  if (!re.test(sentence)) return null
-  return sentence.replace(re, '＿＿＿＿')
+  // 先找完全相同的字,找不到才找變化形(避免 he 去遮到 help)
+  for (const re of [new RegExp(`\\b${escaped}\\b`, 'i'), new RegExp(`\\b${escaped}[a-z]*\\b`, 'i')]) {
+    if (re.test(sentence)) return sentence.replace(re, '＿＿＿＿')
+  }
+  return null
 }
 
 function buildOptions(target: Vocab, pool: readonly Vocab[], kind: 'word' | 'zh'): { options: string[]; answerIndex: number } {
@@ -67,7 +69,9 @@ export default function VocabRecallQuiz({ item, pool, mode, onAnswer }: Props) {
     }
   }, [v.id, mode, supported, speak])
 
-  const clozeSentence = useMemo(() => maskWord(v.contexts.toeic_business.en, v.word), [v])
+  const clozeSentence = useMemo(() => (v.contexts ? maskWord(v.contexts.toeic_business.en, v.word) : null), [v])
+  // 中文提示裡如果夾著答案,也要一起遮掉
+  const clozeHint = v.contexts ? (maskWord(v.contexts.toeic_business.zh, v.word) ?? v.contexts.toeic_business.zh) : ''
   const choiceData = useMemo(() => {
     if (mode === 'spell') return null
     return buildOptions(v, pool, mode === 'cloze' ? 'word' : 'zh')
@@ -95,7 +99,7 @@ export default function VocabRecallQuiz({ item, pool, mode, onAnswer }: Props) {
         <span>
           {mode === 'cloze' ? '例句挖空選字' : mode === 'listen' ? '聽音選中文意思' : '聽寫拼字測驗'}
         </span>
-        <span>{v.part_of_speech}</span>
+        {v.contexts && <span>{v.part_of_speech}</span>}
       </div>
 
       {mode === 'cloze' && (
@@ -103,7 +107,7 @@ export default function VocabRecallQuiz({ item, pool, mode, onAnswer }: Props) {
           {clozeSentence ? (
             <>
               <p className="font-mono text-lg leading-8 text-strong">{clozeSentence}</p>
-              <p className="text-sm text-muted">{v.contexts.toeic_business.zh}</p>
+              <p className="text-sm text-muted">{clozeHint}</p>
             </>
           ) : (
             <p className="text-xl text-strong">選出對應「{v.meaning_zh}」的英文單字</p>

@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import type { UserProgress } from '../types'
+import { getLab, mergeLab } from '../lib/lab'
+import { todayStr } from '../lib/storage'
 import { decodeShareCode, collectQrPart, encodeShareCode, encodeShareUrls, exportToJson, fileName, parseQrPart, parseSave, summarize, type QrCollect } from '../lib/saveCodec'
+import OfflineCard from '../components/OfflineCard'
 import { QrScan, QrShow } from '../components/SaveQr'
 
 interface Pending {
@@ -64,6 +67,7 @@ export default function SaveCenter({
     a.click()
     a.remove()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
+    onReplace({ ...progress, lab: { ...getLab(progress), backupAt: todayStr() } })
     showNotice('已下載備份檔,請妥善保存')
   }
 
@@ -149,7 +153,9 @@ export default function SaveCenter({
 
   const confirm = () => {
     if (!pending) return
-    onReplace(pending.progress)
+    // 存檔碼只帶最近的實驗紀錄,所以和手機裡原有的紀錄合併;備份檔是完整的,直接還原
+    const lab = pending.source.startsWith('檔案') ? pending.progress.lab : mergeLab(progress.lab, pending.progress.lab)
+    onReplace(lab ? { ...pending.progress, lab } : pending.progress)
     setPending(null)
     setCode('')
     showNotice('已還原進度')
@@ -183,6 +189,8 @@ export default function SaveCenter({
           下載備份檔
         </button>
       </section>
+
+      <OfflineCard />
 
       <section className="space-y-4 rounded-xl border border-line bg-surface p-6">
         <div className="space-y-1">

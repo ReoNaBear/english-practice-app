@@ -89,7 +89,7 @@ describe('VocabPage 真實操作流程', () => {
     const toeicTab = screen.getByRole('tab', { name: '多益例句' })
     expect(toeicTab).toHaveAttribute('aria-selected', 'true')
     const panel = screen.getByRole('tabpanel')
-    expect(within(panel).getByText(vocab.contexts.toeic_business.en)).toBeInTheDocument()
+    expect(within(panel).getByText(vocab.contexts!.toeic_business.en)).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /秒懂/ })).toBeEnabled()
   })
 
@@ -152,6 +152,23 @@ describe('VocabPage 真實操作流程', () => {
     expect(screen.getByText('5 / 5')).toBeInTheDocument()
     // 前 4 題各 10 XP,第 5 題連擊達 5 → 加 50% = 15 XP
     expect(latest!.progress.xp).toBe(55)
+  })
+
+  it('忘記的字會在本回合最後再出現一次', async () => {
+    const user = await renderVocab()
+    await user.click(screen.getByRole('button', { name: /今天好累/ }))
+    const first = currentFrontWord()
+    await user.keyboard(' ')
+    await user.keyboard('3')
+    expect(currentIndexText()).toMatch(/第 2 \/ 6 題/)
+    for (let i = 0; i < 4; i++) {
+      await user.keyboard(' ')
+      await user.keyboard('1')
+    }
+    expect(currentFrontWord().id).toBe(first.id)
+    await user.keyboard(' ')
+    await user.keyboard('3')
+    expect(await screen.findByRole('heading', { name: '本回合完成' })).toBeInTheDocument()
   })
 
   // 回歸測試:領域鎖定時,Boss/錯題/到期複習也必須限制在鎖定領域(曾漏掉 bossPool)。

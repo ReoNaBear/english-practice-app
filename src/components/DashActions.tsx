@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useProgress } from '../store/ProgressContext'
 import { SURVIVAL_SIZE } from '../lib/gamify'
+import { DAILY_LABEL, dailyPlan, loadDaily } from '../lib/daily'
 import { todayStr } from '../lib/storage'
 
 const ENTRIES = [
@@ -12,7 +13,31 @@ const ENTRIES = [
   { to: '/shadow', title: '下班跟讀模式', desc: '已學單字與例句連播' },
   { to: '/phonics', title: '音標與發音入門', desc: '母音子音辨析與字根拼讀' },
   { to: '/grammar', title: '基礎文法課', desc: '12 單元從零建立句型觀念' },
+  { to: '/mistakes', title: '錯題本', desc: '把答錯的題目重做到會' },
+  { to: '/words', title: '查單字', desc: '搜尋一萬多字,加入複習或標記已會' },
+  { to: '/exam', title: '模擬考與段考', desc: '題數比照正式多益,也有短版' },
 ]
+
+/** 今日任務卡:放在首頁最上面,打開就能開始 */
+export function DashMission() {
+  const { progress } = useProgress()
+  const { step, plan } = loadDaily() ?? { step: 0, plan: dailyPlan(progress) }
+  const finished = step >= plan.length
+  return (
+    <section className="rounded-xl border border-accent bg-accent-soft p-5 md:p-6">
+      <h2 className="text-lg text-strong">今日任務{!finished && step > 0 ? `(${step} / ${plan.length})` : ''}</h2>
+      <p className="mt-2 text-base">
+        {finished ? '今天的都做完了,辛苦啦。' : `${plan.map((s) => DAILY_LABEL[s]).join(' → ')}`}
+      </p>
+      <Link
+        to="/daily"
+        className="mt-4 flex min-h-11 items-center justify-center rounded-xl bg-accent px-4 text-bg hover:opacity-90"
+      >
+        {finished ? '看今天的成果' : step > 0 ? '繼續今日任務' : '開始今日任務'}
+      </Link>
+    </section>
+  )
+}
 
 export default function DashActions({ full = false }: { full?: boolean }) {
   const { progress } = useProgress()
@@ -21,16 +46,7 @@ export default function DashActions({ full = false }: { full?: boolean }) {
 
   return (
     <div className="space-y-6">
-      <section className="rounded-xl border border-accent bg-accent-soft p-5 md:p-6">
-        <h2 className="text-lg text-strong">今日任務</h2>
-        <p className="mt-2 text-base">單字 24 張 → 閱讀 1 關 → 文法 10 題,按一下就一項接一項帶你做完。</p>
-        <Link
-          to="/daily"
-          className="mt-4 flex min-h-11 items-center justify-center rounded-xl bg-accent px-4 text-bg hover:opacity-90"
-        >
-          開始今日任務
-        </Link>
-      </section>
+      {full && <DashMission />}
 
       <section className="rounded-2xl border border-line bg-surface p-5 md:p-6">
         <div className="flex items-center justify-between gap-3"><h2 className="text-lg font-semibold text-strong">選擇學習內容</h2>{!full && <Link className="text-sm text-accent underline underline-offset-4" to="/learn">查看全部</Link>}</div>
@@ -62,7 +78,7 @@ export default function DashActions({ full = false }: { full?: boolean }) {
                 : `累的話,只做 ${SURVIVAL_SIZE} 題也可以,有練到就好。`}
             </p>
             <Link
-              to="/vocab"
+              to="/vocab?quick=1"
               className="mt-4 flex min-h-11 items-center justify-center rounded-xl border border-accent bg-accent-soft px-4 text-strong hover:opacity-90"
             >
               只做 {SURVIVAL_SIZE} 題就好

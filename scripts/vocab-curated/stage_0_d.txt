@@ -1,0 +1,179 @@
+# 單字|詞性|意思|例句|例句中文
+benefit|noun|好處；福利|Free lunch is a nice benefit.|免費午餐是不錯的福利。
+thought|noun|想法|Do you have any thought on this plan?|你對這個計畫有什麼想法嗎？
+establish|verb|建立；設立|They plan to establish a new office in Seoul.|他們計畫在首爾設立新辦公室。
+list|noun|清單|Your name is on the list.|你的名字在名單上。
+summer|noun|夏天|We go to the beach every summer.|我們每年夏天都去海邊。
+success|noun|成功|The new product is a big success.|新產品非常成功。
+contain|verb|含有；裝有|Does this cake contain nuts?|這個蛋糕含有堅果嗎？
+individual|adjective|個別的；個人的|Each student gets individual help.|每位學生都會得到個別協助。
+note|noun|筆記；便條|I left a note on your desk.|我在你桌上留了張便條。
+various|adjective|各種的|The shirt comes in various colors.|這款襯衫有多種顏色。
+certainly|adverb|當然；一定|Certainly, I can help you.|當然，我可以幫你。
+region|noun|地區|This region is famous for its tea.|這個地區以茶聞名。
+structure|noun|結構；建築物|The bridge is a strong structure.|這座橋的結構很堅固。
+firm|noun|公司；事務所|She works for a law firm.|她在律師事務所工作。
+treatment|noun|治療；對待|The treatment takes three weeks.|治療需要三週。
+design|noun|設計|I like the design of this chair.|我喜歡這張椅子的設計。
+media|noun|媒體|The media reported the story.|媒體報導了這件事。
+theory|noun|理論|In theory, the plan should work.|理論上，這個計畫應該可行。
+analysis|noun|分析|The analysis shows a clear problem.|分析顯示出明顯的問題。
+recently|adverb|最近|I recently changed jobs.|我最近換了工作。
+response|noun|回應；回覆|Thank you for your quick response.|謝謝你迅速回覆。
+unit|noun|單位；單元；一件|Each unit costs ten dollars.|每件十美元。
+identify|verb|辨認；找出|Can you identify the problem?|你能找出問題嗎？
+bank|noun|銀行；河岸|I need to go to the bank.|我得去銀行一趟。
+knowledge|noun|知識（不可數）|He has a good knowledge of computers.|他對電腦很了解。
+cup|noun|杯子|I would like a cup of tea.|我想要一杯茶。
+soon|adverb|很快；不久|See you soon.|很快再見。
+whatever|pronoun|任何事物；不管什麼|You can order whatever you like.|你想點什麼都可以。
+prove|verb|證明|Can you prove that you paid?|你能證明你付過錢嗎？
+star|noun|星星；明星|It is a five star hotel.|這是一間五星級飯店。
+wide|adjective|寬的|The street is very wide.|這條街很寬。
+lie|verb|躺；說謊|You should lie down and rest.|你應該躺下來休息。
+mile|noun|英里（約 1.6 公里）|The station is a mile from here.|車站離這裡一英里。
+throw|verb|丟；投|Please don't throw away the box.|請不要把箱子丟掉。
+south|noun|南方；南部|We are traveling to the south.|我們要去南部旅行。
+degree|noun|學位；度數|She has a degree in business.|她有商學學位。
+piece|noun|一片；一件|Can I have a piece of cake?|我可以吃一塊蛋糕嗎？
+concern|noun|擔心；關心的事|Safety is our main concern.|安全是我們最在意的事。
+eat|verb|吃|What did you eat for lunch?|你午餐吃了什麼？
+resource|noun|資源|Water is an important resource.|水是重要的資源。
+environment|noun|環境|We must protect the environment.|我們必須保護環境。
+growth|noun|成長|The company had strong growth last year.|公司去年成長強勁。
+bed|noun|床|I go to bed at eleven.|我十一點睡覺。
+method|noun|方法|This method saves a lot of time.|這個方法省下很多時間。
+significant|adjective|重大的；顯著的|There was a significant increase in sales.|銷售量顯著增加。
+serious|adjective|嚴重的；認真的|It is not a serious problem.|這不是嚴重的問題。
+usually|adverb|通常|I usually have lunch at noon.|我通常中午吃午餐。
+detail|noun|細節|He explained every detail.|他解釋了每個細節。
+account|noun|帳戶；帳號|I opened a bank account.|我開了一個銀行帳戶。
+production|noun|生產；產量|Production will start next month.|下個月開始生產。
+therefore|adverb|因此|He was sick; therefore, he stayed home.|他生病了，因此待在家。
+station|noun|車站；站|Which station is this?|這是哪一站？
+news|noun|新聞；消息（不可數）|I have some good news.|我有好消息。
+thank|verb|感謝|Thank you for your help.|謝謝你的幫忙。
+save|verb|儲存；節省；拯救|Don't forget to save the file.|別忘了儲存檔案。
+along|preposition|沿著|We walked along the river.|我們沿著河邊走。
+hair|noun|頭髮|She has long black hair.|她有一頭黑色長髮。
+nation|noun|國家|The whole nation watched the game.|全國都在看那場比賽。
+property|noun|財產；房地產|This is private property.|這是私人土地。
+character|noun|角色；個性|Who is your favorite character in the film?|你最喜歡電影裡的哪個角色？
+fight|verb|打架；對抗|The two brothers often fight.|那兩兄弟常常打架。
+campaign|noun|（宣傳）活動|The sales campaign starts on Monday.|促銷活動星期一開始。
+indicate|verb|指出；顯示|The signs indicate the way out.|標誌指出出口的方向。
+charge|verb|收費；充電|I need to charge my phone.|我的手機需要充電。
+feeling|noun|感覺|I have a good feeling about this.|我覺得這件事會很順利。
+everyone|pronoun|每個人|Everyone is here now.|大家現在都到了。
+dead|adjective|死的；沒電的|My phone is dead.|我的手機沒電了。
+compare|verb|比較|Let's compare the two prices.|我們來比較這兩個價格。
+colour|noun|顏色（英式拼法，美式為 color）|What colour is your car?|你的車是什麼顏色？
+wonder|verb|想知道；納悶|I wonder where she is.|我想知道她在哪裡。
+fund|noun|資金；基金|The school has a fund for new books.|學校有購買新書的基金。
+short|adjective|短的；矮的|Let's take a short break.|我們短暫休息一下。
+goal|noun|目標|My goal is to speak English well.|我的目標是說一口好英文。
+evening|noun|傍晚；晚上|What are you doing this evening?|你今天晚上要做什麼？
+drop|verb|掉落；下降|Don't drop the box.|別把箱子摔到地上。
+determine|verb|決定；查明|The price will determine our choice.|價格會決定我們的選擇。
+skill|noun|技能|Cooking is a useful skill.|烹飪是實用的技能。
+university|noun|大學|She teaches at a university.|她在大學教書。
+statement|noun|聲明；對帳單|I get a bank statement every month.|我每個月都會收到銀行對帳單。
+poor|adjective|貧窮的；差的|The sound quality is poor.|音質很差。
+department|noun|部門|Which department do you work in?|你在哪個部門工作？
+legal|adjective|法律的；合法的|You may need legal advice.|你可能需要法律諮詢。
+wrong|adjective|錯誤的|You have the wrong number.|你打錯電話了。
+cell|noun|細胞；手機（cell phone）|What is your cell phone number?|你的手機號碼幾號？
+glass|noun|玻璃；玻璃杯|He drank a glass of milk.|他喝了一杯牛奶。
+final|adjective|最後的|This is the final page.|這是最後一頁。
+prepare|verb|準備|I need to prepare for the meeting.|我得為會議做準備。
+purpose|noun|目的|What is the purpose of your visit?|你此行的目的是什麼？
+blood|noun|血|The nurse took some blood.|護理師抽了一些血。
+exactly|adverb|正好；確切地|The bus left at exactly nine.|公車九點整離開。
+maybe|adverb|也許|Maybe we can try again tomorrow.|也許我們明天可以再試試。
+organization|noun|組織；機構|She works for a health organization.|她在健康機構工作。
+agreement|noun|協議；同意|Both sides signed the agreement.|雙方簽了協議。
+science|noun|科學|My son likes science.|我兒子喜歡科學。
+beyond|preposition|超過；在…之外|The hotel is just beyond the bridge.|飯店就在過橋的地方。
+pattern|noun|圖案；模式|I like the pattern on your shirt.|我喜歡你襯衫上的圖案。
+sign|verb|簽名|Please sign here.|請在這裡簽名。
+manage|verb|管理；設法做到|She has to manage ten people.|她要管理十個人。
+lot|noun|很多（a lot）；一塊地|Thanks a lot.|非常感謝。
+attack|verb|攻擊|The dog will not attack you.|這隻狗不會攻擊你。
+disease|noun|疾病|The disease is easy to treat.|這種疾病很容易治療。
+page|noun|頁|Please open your book to page ten.|請把書翻到第十頁。
+medical|adjective|醫療的|He needs medical help.|他需要醫療協助。
+affect|verb|影響|The rain may affect the game.|下雨可能會影響比賽。
+herself|pronoun|她自己|She introduced herself to the team.|她向團隊自我介紹。
+rest|verb|休息|You should rest at home today.|你今天應該在家休息。
+official|adjective|官方的；正式的|Please check the official website.|請查看官方網站。
+ability|noun|能力|She has the ability to learn quickly.|她有快速學習的能力。
+agency|noun|代理公司；機構|I booked it through a travel agency.|我透過旅行社預訂的。
+hotel|noun|飯店|The hotel is near the airport.|飯店在機場附近。
+ready|adjective|準備好的|Dinner is ready.|晚餐好了。
+remove|verb|移除；脫掉|Please remove your shoes.|請脫鞋。
+red|adjective|紅色的|She has a red umbrella.|她有一把紅色的傘。
+avoid|verb|避免|We left early to avoid traffic.|我們提早出發，避開塞車。
+garden|noun|花園|There are roses in the garden.|花園裡有玫瑰。
+achieve|verb|達成|You can achieve your goal.|你可以達成目標。
+maintain|verb|維持；保養|It costs a lot to maintain a car.|養一輛車要花很多錢。
+club|noun|俱樂部；社團|I joined a book club.|我加入了讀書會。
+concerned|adjective|擔心的；關心的|I am concerned about the cost.|我擔心費用問題。
+article|noun|文章；物品|I read an article about coffee.|我讀了一篇關於咖啡的文章。
+finish|verb|完成；結束|I finish work at six.|我六點下班。
+style|noun|風格；款式|I like the style of this room.|我喜歡這個房間的風格。
+lay|verb|放置；鋪|Please lay the map on the table.|請把地圖攤在桌上。
+date|noun|日期；約會|What is the date today?|今天幾月幾號？
+television|noun|電視|We bought a new television.|我們買了新電視。
+fail|verb|失敗；不及格|Don't be afraid to fail.|不要害怕失敗。
+machine|noun|機器|The coffee machine is broken.|咖啡機壞了。
+floor|noun|地板；樓層|The shoes are on the third floor.|鞋子在三樓。
+sport|noun|運動|Tennis is a popular sport.|網球是很受歡迎的運動。
+capital|noun|首都；資本|Tokyo is the capital of Japan.|東京是日本的首都。
+near|preposition|在…附近|Is there a hotel near here?|這附近有飯店嗎？
+career|noun|職業；生涯|She started her career as a nurse.|她的職業生涯從護理師開始。
+brother|noun|兄弟|My brother lives in Canada.|我哥哥住在加拿大。
+common|adjective|常見的；共同的|This is a common mistake.|這是常見的錯誤。
+seat|noun|座位|Is this seat taken?|這個位子有人坐嗎？
+modern|adjective|現代的|The kitchen is very modern.|這間廚房很現代化。
+suddenly|adverb|突然|The lights suddenly went out.|燈突然熄了。
+treat|verb|對待；治療；請客|They treat their staff well.|他們對員工很好。
+baby|noun|嬰兒|The baby is crying.|嬰兒在哭。
+stock|noun|庫存；股票|This item is out of stock.|這項商品缺貨。
+dark|adjective|黑暗的；深色的|It gets dark early in winter.|冬天天黑得早。
+race|noun|賽跑；種族|He won the race.|他贏了賽跑。
+listen|verb|聽|Please listen to me.|請聽我說。
+task|noun|任務；工作|This task will take an hour.|這項工作需要一小時。
+relate|verb|有關聯；使相關|These questions relate to your job.|這些問題和你的工作有關。
+husband|noun|丈夫|Her husband is a chef.|她先生是廚師。
+measure|verb|測量|Please measure the table first.|請先量桌子的尺寸。
+myself|pronoun|我自己|I made this cake myself.|這個蛋糕是我自己做的。
+relation|noun|關係|He has no relation to our company.|他和我們公司沒有關係。
+direction|noun|方向|You are going in the wrong direction.|你走錯方向了。
+throughout|preposition|遍及；從頭到尾|The store is busy throughout the year.|這間店整年都很忙。
+physical|adjective|身體的；實體的|He has a physical checkup every year.|他每年做身體檢查。
+scene|noun|場景；現場|The last scene of the film was sad.|電影最後一幕很悲傷。
+check|verb|檢查；確認|Please check your email.|請查看你的電子郵件。
+pound|noun|英鎊；磅|The book costs one pound.|這本書一英鎊。
+program|noun|計畫；節目；程式|We have a training program for new staff.|我們有新進員工的培訓計畫。
+conference|noun|會議；研討會|She is at a conference in Paris.|她在巴黎參加研討會。
+investment|noun|投資|A house is a big investment.|房子是一大筆投資。
+cold|adjective|冷的|It is very cold outside.|外面很冷。
+specific|adjective|特定的；明確的|Please be more specific.|請說得更明確一點。
+popular|adjective|受歡迎的|This cafe is very popular.|這間咖啡店很受歡迎。
+institution|noun|機構|The bank is an old institution.|這家銀行是歷史悠久的機構。
+total|adjective|總共的|What is the total cost?|總費用是多少？
+memory|noun|記憶；記憶力|She has a good memory.|她的記性很好。
+foreign|adjective|外國的|Do you speak any foreign languages?|你會說外語嗎？
+mention|verb|提到|Did he mention the price?|他有提到價格嗎？
+training|noun|訓練|The training lasts two days.|訓練為期兩天。
+green|adjective|綠色的|Press the green button to start.|按綠色按鈕開始。
+committee|noun|委員會|The committee will meet on Tuesday.|委員會星期二開會。
+discover|verb|發現|I love to discover new places.|我喜歡探索新地方。
+teach|verb|教|Can you teach me to cook?|你可以教我做菜嗎？
+daughter|noun|女兒|Their daughter is a student.|他們的女兒是學生。
+income|noun|收入|His income is higher this year.|他今年的收入比較高。
+kid|noun|小孩（口語）|The kid is playing with a ball.|那個小孩在玩球。
+discuss|verb|討論|Let's discuss the plan tomorrow.|我們明天討論這個計畫。
+tend|verb|傾向；往往會|I tend to wake up early.|我通常會早起。
+reflect|verb|反映；反射|The numbers reflect our hard work.|這些數字反映了我們的努力。
+exist|verb|存在|Does this problem still exist?|這個問題還存在嗎？

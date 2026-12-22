@@ -1,614 +1,695 @@
 [
-  {
-    "id": "read_ch3_03",
-    "chapter": 3,
-    "title": "Finance Tax Filing #3",
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The finance team has scheduled a tax filing before April 30. All participants should upload signed forms to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "finance團隊已安排於April 30前進行tax filing。所有參與者應upload signed forms以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The finance team has scheduled a tax filing before April 30.",
-            "structure": "[S: The finance team] [V: has scheduled] [O: a tax filing]"
-          }
-        ]
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a tax filing",
-          "option_phrase": "arranged a tax filing"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged tax filing",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 tax filing。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before April 30",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before April 30。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Upload signed forms",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 upload signed forms。"
-      }
+ {
+  "id": "read_ch3_03",
+  "chapter": 3,
+  "title": "City Bikes: A Growing Success",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 210,
+  "passages": [
+   {
+    "type": "article",
+    "content_en": "Two years after it began, the city's bicycle-sharing program has become more popular than anyone expected. According to a report released on Monday, people made 1.4 million trips last year, almost twice as many as in the first year. The program started with only forty stations near downtown offices. Now there are one hundred and ten, including several near schools and hospitals. \"We thought most users would be tourists,\" said program director Nadia Khan, \"but more than seventy percent are local people going to work.\" The success has also brought challenges. Some stations are empty by eight in the morning, while others are too full to accept returned bikes. To solve this, the city will use small trucks to move bicycles between stations at night. Riders have also asked for better lights on the bikes, and new ones will be added this fall. The price of a yearly pass, $60, will not change until at least next summer.",
+    "content_zh": "市府的共享腳踏車計畫推出兩年後，受歡迎的程度超乎預期。根據星期一公布的報告，去年的騎乘次數達 140 萬次，幾乎是第一年的兩倍。計畫一開始只在市中心辦公區設了四十個站點，現在已有一百一十個，包括學校和醫院附近。「我們原本以為使用者多半是觀光客，」計畫主任 Nadia Khan 說，「但超過七成是通勤的在地人。」成功也帶來挑戰：有些站點早上八點前就沒車，有些則滿到無法還車。為了解決這個問題，市府會在夜間用小貨車在站點之間調度腳踏車。騎士也希望車燈能改善，今年秋天會換上新車燈。年票 60 元的價格至少到明年夏天都不會變。",
+    "grammar_highlights": [
+     {
+      "sentence": "Some stations are empty by eight in the morning, while others are too full to accept returned bikes",
+      "structure": "[S: Some stations] [V: are] [C: empty by eight in the morning] [Contrast: while others are too full to accept returned bikes]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_04",
-    "chapter": 3,
-    "title": "Logistics Inventory Count #4",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "What is the article mainly about?",
+    "options": [
+     "The progress of a city program",
+     "A tourist's trip downtown",
+     "A new bicycle factory",
+     "The cost of repairing roads"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The logistics team has scheduled a inventory count before month-end. All participants should scan pallet labels to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "logistics團隊已安排於month-end前進行inventory count。所有參與者應scan pallet labels以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The logistics team has scheduled a inventory count before month-end.",
-            "structure": "[S: The logistics team] [V: has scheduled] [O: a inventory count]"
-          }
-        ]
-      }
+    "answer_index": 0,
+    "explanation_zh": "全文介紹共享腳踏車計畫兩年來的成長與挑戰。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What surprised Ms. Khan?",
+    "options": [
+     "Tourists bought yearly passes.",
+     "Few people used the bikes.",
+     "The program lost money.",
+     "Most users are local workers."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a inventory count",
-          "option_phrase": "arranged a inventory count"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged inventory count",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 inventory count。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before month-end",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before month-end。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Scan pallet labels",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 scan pallet labels。"
-      }
+    "answer_index": 3,
+    "explanation_zh": "她原以為多半是觀光客，結果七成以上是通勤的在地人。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "How will the city solve the problem of empty stations?",
+    "options": [
+     "By buying more trucks for tourists",
+     "By raising the price",
+     "By moving bikes at night",
+     "By closing some stations"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "use small trucks to move bicycles between stations at night（晚上用小貨車在站點之間調度腳踏車）。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "inference",
+    "question_en": "What is suggested about the yearly pass?",
+    "options": [
+     "It may cost more in the future.",
+     "It was much cheaper last year.",
+     "It is only for students.",
+     "It includes a free light."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "not change until at least next summer，暗示之後可能調整。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_04",
+  "chapter": 3,
+  "title": "Return Policy",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 200,
+  "passages": [
+   {
+    "type": "policy",
+    "content_en": "At Hartley Outdoor, we want you to be happy with everything you buy. If you are not satisfied, you may return most items within sixty days. Products must be unused and have their original tags. With a receipt, you will be paid back in the same way you paid. Without a receipt, we can only offer store credit for the item's current price. Tents and sleeping bags are different. Because they are often used on a trip and then returned, they must be brought back within fourteen days and cannot have been opened. Boots may be tried on inside your home, but boots that have been worn outdoors will not be accepted. If a product breaks during normal use in the first year, we will repair it or replace it at no cost. Online orders can be returned to any store free of charge, or sent back by mail for a fee of $7.",
+    "content_zh": "在 Hartley Outdoor，我們希望您對購買的每件商品都滿意。如果不滿意，大部分商品可在六十天內退貨，商品必須未使用且保留原吊牌。有收據者依原付款方式退款；沒有收據者，只能依目前售價換成商店購物金。帳篷和睡袋的規定不同，因為常有人旅行用過後才退貨，所以必須在十四天內退回，而且不能拆封。靴子可以在家中試穿，但穿到戶外的靴子恕不接受退貨。商品若在一年內正常使用下損壞，我們免費維修或更換。線上訂單可免費退至任何門市，或支付 7 元郵寄退回。",
+    "grammar_highlights": [
+     {
+      "sentence": "Without a receipt, we can only offer store credit for the item's current price",
+      "structure": "[Cond: Without a receipt] [S: we] [V: can only offer] [O: store credit for the item's current price]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_05",
-    "chapter": 3,
-    "title": "Customer Service Workshop #5",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What will a customer without a receipt receive?",
+    "options": [
+     "Cash",
+     "A repaired item",
+     "Store credit",
+     "Nothing"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The customer team has scheduled a service workshop before Tuesday. All participants should complete pre-reading to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "customer團隊已安排於Tuesday前進行service workshop。所有參與者應complete pre-reading以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The customer team has scheduled a service workshop before Tuesday.",
-            "structure": "[S: The customer team] [V: has scheduled] [O: a service workshop]"
-          }
-        ]
-      }
+    "answer_index": 2,
+    "explanation_zh": "Without a receipt, we can only offer store credit（沒有收據只能換商店購物金）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "inference",
+    "question_en": "Why are the rules for tents stricter?",
+    "options": [
+     "They are only sold online.",
+     "They are the most expensive items in the store.",
+     "They break easily.",
+     "Some people use them and then return them."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a service workshop",
-          "option_phrase": "arranged a service workshop"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged service workshop",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 service workshop。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before Tuesday",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before Tuesday。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Complete pre-reading",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 complete pre-reading。"
-      }
+    "answer_index": 3,
+    "explanation_zh": "often used on a trip and then returned（常有人旅行用過後才拿來退）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "Which item could be returned?",
+    "options": [
+     "A jacket without its tags",
+     "Boots worn only inside a house",
+     "A tent that has been opened",
+     "A sleeping bag bought twenty days ago"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "靴子可在家試穿。其他選項都違反規定。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "detail_scan",
+    "question_en": "What is true about online orders?",
+    "options": [
+     "They cannot be returned.",
+     "They must always be sent back by mail.",
+     "They can be returned to a store for free.",
+     "They have a longer return period."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "可免費退至任何門市。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_05",
+  "chapter": 3,
+  "title": "Working from Home: What We Learned",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 220,
+  "passages": [
+   {
+    "type": "report",
+    "content_en": "Last spring, Delgado Insurance allowed 200 employees to work from home three days a week for six months. This report describes the main results. First, most employees were pleased. Eighty-four percent said they felt less stressed, mainly because they no longer had to travel for up to two hours a day. Second, the amount of work completed did not go down. In fact, the claims department finished nine percent more cases than before. However, there were some difficulties. New employees reported that it was hard to learn the job without a coworker sitting nearby. Team leaders also said that short questions, which used to take one minute, now required an online meeting. For these reasons, we recommend that the program continue, with two changes. All members of a team should come to the office on the same day each week, and new employees should work in the office full time for their first three months.",
+    "content_zh": "去年春天，Delgado 保險公司讓 200 位員工每週三天在家工作，為期六個月。本報告說明主要結果。第一，多數員工感到滿意，84% 的人表示壓力減輕，主要是因為不用每天花長達兩小時通勤。第二，完成的工作量並未減少，理賠部門處理的案件甚至比以前多 9%。不過也有一些困難：新員工反映，身邊沒有同事很難學會工作。組長也表示，以前一分鐘就能問完的小問題，現在得開線上會議。因此我們建議繼續這項計畫，但做兩項調整：每個團隊的成員每週應在同一天進辦公室，新員工前三個月應全時在辦公室上班。",
+    "grammar_highlights": [
+     {
+      "sentence": "the amount of work completed did not go down",
+      "structure": "[S: the amount of work completed] [V: did not go down]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_06",
-    "chapter": 3,
-    "title": "Security Badge Renewal #6",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "What is the purpose of the report?",
+    "options": [
+     "To announce a new office",
+     "To introduce new employees",
+     "To explain a new insurance plan to staff",
+     "To describe the results of a trial"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The security team has scheduled a badge renewal before July 1. All participants should visit the front desk to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "security團隊已安排於July 1前進行badge renewal。所有參與者應visit the front desk以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The security team has scheduled a badge renewal before July 1.",
-            "structure": "[S: The security team] [V: has scheduled] [O: a badge renewal]"
-          }
-        ]
-      }
+    "answer_index": 3,
+    "explanation_zh": "說明在家工作試行六個月的結果。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Why did many employees feel less stressed?",
+    "options": [
+     "They had fewer online meetings.",
+     "They spent less time traveling.",
+     "They had less work.",
+     "They were paid more."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a badge renewal",
-          "option_phrase": "arranged a badge renewal"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged badge renewal",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 badge renewal。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before July 1",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before July 1。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Visit the front desk",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 visit the front desk。"
-      }
+    "answer_index": 1,
+    "explanation_zh": "不用每天花長達兩小時通勤。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What problem did new employees have?",
+    "options": [
+     "They found it difficult to learn.",
+     "They lived too far away.",
+     "They finished fewer cases.",
+     "They could not use the computer system."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "hard to learn the job without a coworker sitting nearby（身邊沒有同事，很難學會工作）。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "detail_scan",
+    "question_en": "What does the report recommend for new employees?",
+    "options": [
+     "Taking an online course",
+     "Working from home full time",
+     "Joining a different team each month",
+     "Working only in the office at first"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "前三個月應全時在辦公室上班。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_06",
+  "chapter": 3,
+  "title": "Letter from a Tenant",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 210,
+  "passages": [
+   {
+    "type": "letter",
+    "content_en": "Dear Mr. Grant, I have been renting apartment 5C on Hill Street for almost three years, and I have always enjoyed living here. I am writing because the heating has not worked properly since November 20. I first reported the problem by phone on November 21, and a repair person came two days later. He told me that a part had to be ordered. Since then, I have called your office four times, but no one has been able to tell me when the part will arrive. Meanwhile, I have had to buy two electric heaters, and my power bill has almost doubled. According to section 8 of our agreement, serious repairs must be completed within fourteen days. It has now been over three weeks. I would like the heating to be fixed by December 20, and I ask that you take the cost of the heaters, $140, off my January rent. I have enclosed the receipts. I look forward to your reply. Sincerely, Rosa Jimenez",
+    "content_zh": "Grant 先生您好：我租 Hill Street 的 5C 公寓快三年了，一直住得很開心。寫這封信是因為暖氣從 11 月 20 日起就不正常。我在 11 月 21 日首次打電話反映，兩天後維修人員來看，說需要訂購零件。之後我打了四次電話到您的辦公室，但沒人能告訴我零件何時會到。這段期間我不得不買兩台電暖器，電費也幾乎變成兩倍。根據合約第 8 條，重大維修必須在十四天內完成，現在已經超過三週了。我希望暖氣能在 12 月 20 日前修好，並請您從我一月的房租扣除電暖器的費用 140 元，隨信附上收據。期待您的回覆。Rosa Jimenez 敬上",
+    "grammar_highlights": [
+     {
+      "sentence": "serious repairs must be completed within fourteen days",
+      "structure": "[S: serious repairs] [V: must be completed] [Time: within fourteen days]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_07",
-    "chapter": 3,
-    "title": "Biotech Lab Inspection #7",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "Why did Ms. Jimenez write the letter?",
+    "options": [
+     "She wants to move out.",
+     "Her rent has been raised again.",
+     "A repair has not been finished.",
+     "She lost her agreement."
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The biotech team has scheduled a lab inspection before Thursday. All participants should calibrate sensors to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "biotech團隊已安排於Thursday前進行lab inspection。所有參與者應calibrate sensors以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The biotech team has scheduled a lab inspection before Thursday.",
-            "structure": "[S: The biotech team] [V: has scheduled] [O: a lab inspection]"
-          }
-        ]
-      }
+    "answer_index": 2,
+    "explanation_zh": "暖氣三週多還沒修好。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What did the repair person say?",
+    "options": [
+     "The heater was new.",
+     "He needed a part.",
+     "The bill was wrong.",
+     "He was too busy."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a lab inspection",
-          "option_phrase": "arranged a lab inspection"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged lab inspection",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 lab inspection。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before Thursday",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before Thursday。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Calibrate sensors",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 calibrate sensors。"
-      }
+    "answer_index": 1,
+    "explanation_zh": "a part had to be ordered（需要訂購零件）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What does Ms. Jimenez ask Mr. Grant to do?",
+    "options": [
+     "Change the agreement",
+     "Lower her rent for one month",
+     "Buy two new electric heaters",
+     "Pay her power bill"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "從一月房租扣除 140 元。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "vocab_in_context",
+    "question_en": "The word \"properly\" in the letter is closest in meaning to",
+    "options": [
+     "quietly",
+     "cheaply",
+     "quickly",
+     "correctly"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "has not worked properly 指無法正常運作，與 correctly 最接近。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_07",
+  "chapter": 3,
+  "title": "Company Profile: Lumen Glass",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 210,
+  "passages": [
+   {
+    "type": "article",
+    "content_en": "When Ines and Pedro Carvalho opened a small glass shop in 1998, they had one oven and no employees. Today, Lumen Glass has a staff of 150 and sells its lamps in thirty countries. The change began in 2009, when a hotel owner staying nearby walked into the shop by chance. She loved the hand-made lamps and ordered 300 of them for her new hotel in Lisbon. \"We had never made more than twenty in a month,\" Ines remembers. \"We asked every friend we had to help us pack boxes.\" Photographs of the hotel appeared in design magazines, and orders began to arrive from around the world. In spite of its growth, the company still makes every lamp by hand. Each new worker trains for a full year before making products for customers. Next year, Lumen will open a small museum beside its factory, where visitors will be able to watch the glass makers at work and try making a simple bowl themselves.",
+    "content_zh": "1998 年 Ines 和 Pedro Carvalho 開了一間小玻璃店，當時只有一座窯爐，沒有員工。如今 Lumen Glass 有 150 名員工，燈具銷往三十國。轉變始於 2009 年，一位住在附近的飯店老闆碰巧走進店裡，她很喜歡這些手工燈，為里斯本的新飯店訂了 300 盞。「我們一個月從沒做超過二十盞，」Ines 回憶，「我們請所有朋友來幫忙裝箱。」飯店的照片登上設計雜誌後，世界各地的訂單開始湧入。儘管公司成長，每盞燈仍由手工製作。新員工要受訓整整一年，才能為顧客製作產品。明年 Lumen 將在工廠旁開設小型博物館，遊客可以觀看玻璃師傅工作，並親手試做簡單的碗。",
+    "grammar_highlights": [
+     {
+      "sentence": "Each new worker trains for a full year before making products for customers",
+      "structure": "[S: Each new worker] [V: trains] [Time: for a full year] [Time: before making products for customers]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_08",
-    "chapter": 3,
-    "title": "Healthcare Clinic Rollout #8",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What helped Lumen Glass become successful?",
+    "options": [
+     "A new kind of glass oven",
+     "A large order from a hotel",
+     "A television program",
+     "A loan from a friend"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The healthcare team has scheduled a clinic rollout before November 1. All participants should test booking flow to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "healthcare團隊已安排於November 1前進行clinic rollout。所有參與者應test booking flow以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The healthcare team has scheduled a clinic rollout before November 1.",
-            "structure": "[S: The healthcare team] [V: has scheduled] [O: a clinic rollout]"
-          }
-        ]
-      }
+    "answer_index": 1,
+    "explanation_zh": "2009 年飯店老闆訂了 300 盞燈，之後聲名大噪。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "inference",
+    "question_en": "Why did the Carvalhos ask their friends for help?",
+    "options": [
+     "Their workers had left.",
+     "The hotel was far away.",
+     "They were moving their shop to Lisbon.",
+     "The order was much larger than usual."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a clinic rollout",
-          "option_phrase": "arranged a clinic rollout"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged clinic rollout",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 clinic rollout。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before November 1",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before November 1。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Test booking flow",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 test booking flow。"
-      }
+    "answer_index": 3,
+    "explanation_zh": "從沒一個月做超過二十盞，這次卻要 300 盞。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What is stated about the company's lamps?",
+    "options": [
+     "They are still made by hand.",
+     "They are sold only in hotels.",
+     "They take a year to make.",
+     "They are made in thirty countries."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "the company still makes every lamp by hand（每盞燈仍然由手工製作）。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "detail_scan",
+    "question_en": "What will visitors be able to do next year?",
+    "options": [
+     "Design a lamp",
+     "Take a one-year class",
+     "Buy a hotel room",
+     "Make a glass bowl"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "try making a simple bowl themselves（親手試做簡單的碗）。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_08",
+  "chapter": 3,
+  "title": "Tips for Better Meetings",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 210,
+  "passages": [
+   {
+    "type": "article",
+    "content_en": "Office workers spend an average of twelve hours a week in meetings, and many say that half of that time is wasted. Here are four ways to do better. Before you invite anyone, ask whether a meeting is really necessary. If you only want to share information, an e-mail is usually enough. Next, keep the group small. When more than eight people attend, most of them stop talking. Send a list of topics at least one day before, so that people can prepare. During the meeting, choose one person to watch the clock. That person should not be the leader, who is often too busy to notice the time. Finally, end by reading out loud what each person has agreed to do and by when. \"This takes two minutes,\" says business coach Amir Haddad, \"and it saves hours of confusion later.\" Try these ideas for one month, and ask your team whether they notice a difference.",
+    "content_zh": "上班族每週平均花十二小時開會，許多人說其中一半是浪費。以下四個方法可以改善。邀請別人之前，先問這場會議是否真的必要；如果只是要分享資訊，寄封電子郵件通常就夠了。接著，人數要少，超過八個人時，多數人就不開口了。至少在前一天寄出議題清單，讓大家能準備。會議中指定一個人負責看時間，這個人不該是主持人，因為主持人常常忙到沒注意時間。最後，結束前大聲念出每個人答應做什麼、何時完成。「這只要兩分鐘，」企業教練 Amir Haddad 說，「卻能省下之後好幾小時的混亂。」試一個月，再問問團隊有沒有感受到差別。",
+    "grammar_highlights": [
+     {
+      "sentence": "When more than eight people attend, most of them stop talking",
+      "structure": "[Time: When more than eight people attend] [S: most of them] [V: stop] [O: talking]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_09",
-    "chapter": 3,
-    "title": "Hr Benefits Seminar #9",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "When does the writer suggest sending an e-mail instead?",
+    "options": [
+     "When a meeting is too long",
+     "When people only need information",
+     "When eight or more people are invited",
+     "When the leader is busy"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The HR team has scheduled a benefits seminar before noon. All participants should register online to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "HR團隊已安排於noon前進行benefits seminar。所有參與者應register online以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The HR team has scheduled a benefits seminar before noon.",
-            "structure": "[S: The HR team] [V: has scheduled] [O: a benefits seminar]"
-          }
-        ]
-      }
+    "answer_index": 1,
+    "explanation_zh": "If you only want to share information, an e-mail is usually enough（如果只是要分享資訊，寄信就夠了）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "inference",
+    "question_en": "Why should the leader not watch the clock?",
+    "options": [
+     "The leader usually arrives late for meetings.",
+     "The leader talks too little.",
+     "The leader arrives late.",
+     "The leader has too many other things to do."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a benefits seminar",
-          "option_phrase": "arranged a benefits seminar"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged benefits seminar",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 benefits seminar。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before noon",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before noon。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Register online",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 register online。"
-      }
+    "answer_index": 3,
+    "explanation_zh": "who is often too busy to notice the time（主持人常常忙到沒注意時間）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What should be done at the end of a meeting?",
+    "options": [
+     "Send a list of topics",
+     "Repeat each person's tasks",
+     "Choose the next topic",
+     "Take a two-minute break"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "念出每個人答應做的事和期限。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "vocab_in_context",
+    "question_en": "The word \"confusion\" is closest in meaning to",
+    "options": [
+     "misunderstanding",
+     "disappointment",
+     "traffic",
+     "discussion"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "confusion 指混亂、搞不清楚，與 misunderstanding 最接近。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_09",
+  "chapter": 3,
+  "title": "Notice to Passengers",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 200,
+  "passages": [
+   {
+    "type": "notice",
+    "content_en": "From September 9 to November 30, North Line trains will not stop at Mill Lane Station while we build two new elevators and repair the roof. During this time, free buses will run between Mill Lane and Park Road, the next station, every ten minutes from 5:30 a.m. to midnight. The bus trip takes about twelve minutes, so please allow extra time. Passengers who hold a monthly ticket for Mill Lane may use it at Park Road without paying more. Bicycles cannot be taken on the buses, but there are fifty new bicycle spaces outside Park Road Station. The small shop inside Mill Lane Station will be closed, but the ticket office will stay open on weekdays from 7 a.m. to 1 p.m. When the work is finished, the station will be easier to use for everyone, especially for people with wheelchairs or young children. We thank you for your patience.",
+    "content_zh": "9 月 9 日至 11 月 30 日期間，因興建兩座新電梯並修繕屋頂，北線列車不停靠 Mill Lane 站。這段期間，Mill Lane 與下一站 Park Road 之間有免費接駁公車，早上 5:30 至午夜每十分鐘一班。車程約十二分鐘，請預留時間。持 Mill Lane 月票的旅客可在 Park Road 使用，不需補差額。腳踏車不能帶上公車，但 Park Road 站外新增了五十個腳踏車位。Mill Lane 站內的小商店會關閉，但售票處平日早上 7 點到下午 1 點照常營業。工程完成後，車站將更方便所有人使用，尤其是坐輪椅或帶小孩的旅客。感謝您的耐心。",
+    "grammar_highlights": [
+     {
+      "sentence": "Bicycles cannot be taken on the buses",
+      "structure": "[S: Bicycles] [V: cannot be taken] [Place: on the buses]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_10",
-    "chapter": 3,
-    "title": "Operations System Audit #10",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "What is the notice about?",
+    "options": [
+     "Higher ticket prices",
+     "A lost bicycle",
+     "A new train line",
+     "Work at a train station"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The operations team has scheduled a system audit before Friday. All participants should verify access logs to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "operations團隊已安排於Friday前進行system audit。所有參與者應verify access logs以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The operations team has scheduled a system audit before Friday.",
-            "structure": "[S: The operations team] [V: has scheduled] [O: a system audit]"
-          }
-        ]
-      }
+    "answer_index": 3,
+    "explanation_zh": "車站施工期間的交通安排。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What can passengers with a monthly ticket do?",
+    "options": [
+     "Use it at another station",
+     "Take a taxi for free",
+     "Buy items at the shop",
+     "Get half of their money back"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a system audit",
-          "option_phrase": "arranged a system audit"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged system audit",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 system audit。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before Friday",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before Friday。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Verify access logs",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 verify access logs。"
-      }
+    "answer_index": 0,
+    "explanation_zh": "月票可在 Park Road 使用。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What will stay open at Mill Lane Station?",
+    "options": [
+     "The shop",
+     "The bicycle spaces",
+     "The ticket office",
+     "The elevators"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "the ticket office will stay open on weekdays（售票處平日照常營業）。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "inference",
+    "question_en": "What will probably be improved after the work?",
+    "options": [
+     "The size of the shop",
+     "Access for people with wheelchairs",
+     "The number of buses to Park Road",
+     "The speed of the trains"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "新電梯會讓坐輪椅的旅客更方便。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_10",
+  "chapter": 3,
+  "title": "Interview with a Food Designer",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 220,
+  "passages": [
+   {
+    "type": "interview",
+    "content_en": "Q: Ms. Oda, what does a food designer do? A: People often think I cook, but I actually work on packages. I decide how a food box should look and how it should open. Q: Why is that important? A: Shoppers look at a product for about three seconds. In that time, the package must tell them what it is and why they should want it. Q: What was your hardest project? A: A soup company wanted a cup that older people could open easily. We tested forty different lids with people over seventy. The one they liked best was not the prettiest, but sales went up by a third. Q: How is your job changing? A: Everyone wants less plastic now. Paper is better for the environment, but it is weaker when it gets wet, so we are trying a new material made from sea plants. Q: Do you have any advice for young designers? A: Watch real people in real kitchens. You will learn more there than from any computer.",
+    "content_zh": "問：Oda 女士，食品設計師是做什麼的？答：大家常以為我負責煮菜，其實我設計包裝，決定食品盒的外觀和開啟方式。問：為什麼這很重要？答：消費者看一件商品大約只有三秒，包裝必須在這段時間告訴他們這是什麼、為什麼該買。問：最難的案子是？答：有間湯品公司想要長輩容易打開的杯子，我們找七十歲以上的人測試了四十種蓋子。他們最喜歡的不是最漂亮的，但銷量成長了三分之一。問：你的工作有什麼變化？答：現在大家都想少用塑膠。紙對環境比較好，但溼了就不牢固，所以我們正在試用海洋植物製成的新材料。問：對年輕設計師有什麼建議？答：到真正的廚房觀察真正的人，你在那裡學到的比從電腦學到的多。",
+    "grammar_highlights": [
+     {
+      "sentence": "We tested forty different lids with people over seventy",
+      "structure": "[S: We] [V: tested] [O: forty different lids] [Manner: with people over seventy]"
+     }
     ]
-  },
-  {
-    "id": "read_ch3_11",
-    "chapter": 3,
-    "title": "Marketing Product Launch #11",
-    "domains": [
-      "TOEIC_Core"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What does Ms. Oda design?",
+    "options": [
+     "Kitchen tools",
+     "Recipes",
+     "Food packages",
+     "Kitchens"
     ],
-    "difficulty": 3,
-    "estimated_seconds": 120,
-    "passages": [
-      {
-        "type": "Email",
-        "content_en": "The marketing team has scheduled a product launch before October 15. All participants should review press kits to ensure smooth coordination. Additional guidelines are available on the internal portal.",
-        "content_zh": "marketing團隊已安排於October 15前進行product launch。所有參與者應review press kits以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [
-          {
-            "sentence": "The marketing team has scheduled a product launch before October 15.",
-            "structure": "[S: The marketing team] [V: has scheduled] [O: a product launch]"
-          }
-        ]
-      }
+    "answer_index": 2,
+    "explanation_zh": "她說 I actually work on packages（我其實是設計包裝的）。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What was true about the most popular lid?",
+    "options": [
+     "It was the first one that they tested.",
+     "It was made of paper.",
+     "It cost the most.",
+     "It was not the most attractive one."
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_type": "main_idea",
-        "paraphrase_mapping": {
-          "passage_phrase": "scheduled a product launch",
-          "option_phrase": "arranged a product launch"
-        },
-        "question_en": "What is the main purpose of this message?",
-        "options": [
-          "To announce an arranged product launch",
-          "To cancel an upcoming corporate retreat",
-          "To introduce a new cafeteria menu",
-          "To relocate the downtown warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "文章第一句即說明已安排 product launch。"
-      },
-      {
-        "q_id": "q2",
-        "question_type": "detail_scan",
-        "question_en": "By when should the activity take place?",
-        "options": [
-          "Before October 15",
-          "Next December",
-          "Two years from now",
-          "Every Sunday"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文明確提到 before October 15。"
-      },
-      {
-        "q_id": "q3",
-        "question_type": "inference",
-        "question_en": "What are participants asked to do?",
-        "options": [
-          "Review press kits",
-          "Delete their company email accounts",
-          "Ship equipment back to the factory",
-          "Postpone all customer meetings indefinitely"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "內文要求參與者 review press kits。"
-      }
+    "answer_index": 3,
+    "explanation_zh": "was not the prettiest（不是最漂亮的那個）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What problem with paper does Ms. Oda mention?",
+    "options": [
+     "It is difficult to print on.",
+     "It is too expensive.",
+     "It harms sea plants.",
+     "It becomes weak when wet."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "it is weaker when it gets wet（紙溼了就不牢固）。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "inference",
+    "question_en": "What does Ms. Oda believe young designers should do?",
+    "options": [
+     "Study cooking",
+     "Buy better computers",
+     "Observe how people use things",
+     "Work together with older designers"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "Watch real people in real kitchens（到真正的廚房觀察真正的人）。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch3_11",
+  "chapter": 3,
+  "title": "A Better Way to Train",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 220,
+  "passages": [
+   {
+    "type": "article",
+    "content_en": "When Carlton Hotels opened its tenth location last year, managers noticed a problem. New front desk workers received two full days of classes, yet many of them could not remember simple steps a week later. Guests waited too long, and complaints rose. So the company tried something new. Instead of long classes, workers now get one short video on their phones each morning. Each video is under four minutes and teaches a single skill, such as how to change a room or how to answer an angry guest. At the end, there are three quick questions. If a worker gets one wrong, the same topic appears again a few days later. After four months, the average waiting time at the desk had fallen from nine minutes to five. The program is not perfect. Some workers said they missed learning together with others, so the hotel has added a monthly lunch where staff can share stories and practice difficult situations. Carlton plans to use the same method for its restaurant staff next year.",
+    "content_zh": "Carlton 飯店去年開設第十間分館時，主管們發現一個問題：櫃台新進人員上了整整兩天的課，但許多人一週後連簡單的步驟都記不得。客人等太久，客訴增加。於是公司嘗試新做法：不上長時間的課，改成每天早上在手機收到一支短片。每支不到四分鐘，只教一項技能，例如如何換房或如何應對生氣的客人，最後有三個小問題。答錯的話，同一主題幾天後會再出現。四個月後，櫃台平均等候時間從九分鐘降到五分鐘。這個方案並不完美，有些員工想念和大家一起學習，所以飯店增加了每月一次的午餐聚會，讓同仁分享經驗、練習棘手的狀況。Carlton 打算明年把同樣的方法用在餐廳員工身上。",
+    "grammar_highlights": [
+     {
+      "sentence": "If a worker gets one wrong, the same topic appears again a few days later",
+      "structure": "[Cond: If a worker gets one wrong] [S: the same topic] [V: appears] [Time: again a few days later]"
+     }
     ]
-  }
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What was the problem with the original training?",
+    "options": [
+     "It took several months.",
+     "Workers forgot what they learned.",
+     "It was too expensive.",
+     "Guests complained about the classes."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "許多人一週後連簡單步驟都記不得。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What happens when a worker answers a question incorrectly?",
+    "options": [
+     "The worker must take a class.",
+     "The video becomes longer.",
+     "The topic is shown again later.",
+     "The manager is told."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "the same topic appears again a few days later（同一主題幾天後會再出現）。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "inference",
+    "question_en": "Why did the hotel start a monthly lunch?",
+    "options": [
+     "The videos were too short.",
+     "The restaurant was not busy.",
+     "Workers wanted to learn with others.",
+     "Guests wanted to meet the workers."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "有員工想念一起學習的感覺。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "detail_scan",
+    "question_en": "What does Carlton plan to do next year?",
+    "options": [
+     "Train other employees in the same way",
+     "Hire more workers for the front desk",
+     "Open a tenth hotel",
+     "Stop using videos"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "明年要用在餐廳員工身上。"
+   }
+  ]
+ }
 ]

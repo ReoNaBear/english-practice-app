@@ -71,11 +71,11 @@ describe('review', () => {
     expect(s.reps).toBe(1)
   })
 
-  it('easy: first review interval is round(1 * 1.3) = 1, ease +0.15', () => {
+  it('easy: 第一次就秒懂 = 本來就會,隔 4 天, ease +0.15', () => {
     const s = review(newSrs(), 'easy', NOW)
-    expect(s.interval).toBe(1)
+    expect(s.interval).toBe(4)
     expect(s.ease).toBeCloseTo(2.65)
-    expect(s.due).toBe(NOW + DAY)
+    expect(s.due).toBe(NOW + 4 * DAY)
   })
 
   it('easy: interval is ok-interval multiplied by 1.3', () => {

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { allListening } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
 import { useProgress } from '../store/ProgressContext'
+import { LISTENING_ROUND, isBeginner, loadHeard, orderListening, pickDailyListening, pushHeard } from '../lib/daily'
 import type { ListeningPart, ListeningSet } from '../types'
 
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -15,11 +16,13 @@ const PART_LABEL: Record<ListeningPart, string> = {
 }
 
 export default function ListeningPage({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
-  const { update } = useProgress()
+  const { progress, update } = useProgress()
   const [partFilter, setPartFilter] = useState<'all' | ListeningPart>('all')
   const [examMode, setExamMode] = useState(false)
+  /** Part 1/2 按了「看文字」的題目 */
+  const [textShownFor, setTextShownFor] = useState('')
   const [rate, setRate] = useState<(typeof RATES)[number]>(1)
-  const [queue, setQueue] = useState<ListeningSet[] | null>(() => (daily ? allListening.slice(0, 2) : null))
+  const [queue, setQueue] = useState<ListeningSet[] | null>(() => (daily ? pickDailyListening(allListening, isBeginner(progress), loadHeard()) : null))
   const [setIdx, setSetIdx] = useState(0)
   const [qIdx, setQIdx] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
@@ -46,7 +49,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
 
   const start = () => {
     if (filtered.length === 0) return
-    setQueue(filtered)
+    setQueue(orderListening(filtered, loadHeard()).slice(0, LISTENING_ROUND))
     setSetIdx(0)
     setQIdx(0)
     setPicked(null)
@@ -126,6 +129,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
       setPicked(null)
       return
     }
+    pushHeard(currentSet.id)
     setSetIdx(setIdx + 1)
     setQIdx(0)
     setPicked(null)
@@ -135,6 +139,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
   }
 
   if (queue === null) {
+    const heardIds = new Set(loadHeard())
     return (
       <section className="space-y-6 rounded-xl border border-line bg-surface p-6 md:p-8">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -168,11 +173,15 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
           <span className="text-base text-strong">考場實戰模式（每題限播 1 次、作答前隱藏 Part 1/2 選項文字）</span>
         </label>
 
+        <p className="text-sm text-muted">
+          每輪 {LISTENING_ROUND} 組，沒聽過的先出。這個分類還有 {filtered.filter((s) => !heardIds.has(s.id)).length} 組沒聽過。
+        </p>
+
         {filtered.length === 0 ? (
           <p className="rounded-xl bg-warn-soft p-3 text-sm text-warn">這個分類目前還沒有聽力題目。</p>
         ) : (
           <button type="button" onClick={start} className="min-h-11 w-full rounded-xl bg-accent px-6 text-bg md:w-auto">
-            開始聽力練習（{filtered.length} 組）
+            開始聽力練習（{Math.min(LISTENING_ROUND, filtered.length)} 組）
           </button>
         )}
       </section>
@@ -194,7 +203,7 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
             </button>
           ) : (
             <>
-              <button type="button" onClick={start} className="min-h-11 rounded-xl bg-accent px-5 text-bg">再練一次</button>
+              <button type="button" onClick={start} className="min-h-11 rounded-xl bg-accent px-5 text-bg">再來一輪</button>
               <button type="button" onClick={() => setQueue(null)} className="min-h-11 rounded-xl bg-surface2 px-5 text-strong">
                 換其他 Part
               </button>
@@ -208,7 +217,9 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
   if (!currentSet || !currentQ) return null
   const isMulti = currentSet.part === 3 || currentSet.part === 4
   const multiAllDone = isMulti && currentSet.questions.every((q) => multiPicked[q.q_id] !== undefined)
-  const hideOptionText = examMode && (currentSet.part === 1 || currentSet.part === 2) && picked === null
+  const textKey = `${currentSet.id}:${currentQ.q_id}`
+  // 正式考試的 Part 1/2 看不到選項文字,所以先聽再說;真的聽不懂可以打開
+  const hideOptionText = (currentSet.part === 1 || currentSet.part === 2) && picked === null && (examMode || textShownFor !== textKey)
   const isCorrect = picked === currentQ.answer_index
 
   return (
@@ -382,11 +393,14 @@ export default function ListeningPage({ daily }: { daily?: { nextLabel: string; 
                 className={`min-h-11 rounded-xl border px-4 py-2 text-left text-base text-strong ${cls}`}
               >
                 <span className="mr-2 font-mono text-muted">({LETTERS[i]})</span>
-                <span>{hideOptionText ? '請聽音檔作答' : opt}</span>
+                <span>{hideOptionText ? '先聽音檔再選' : opt}</span>
               </button>
             )
           })}
         </div>
+        {hideOptionText && !examMode && (
+          <button onClick={() => setTextShownFor(textKey)} className="min-h-11 text-base text-accent underline">聽不出來？看文字</button>
+        )}
 
         {picked !== null && (
           <div className="space-y-3 border-t border-line pt-4">

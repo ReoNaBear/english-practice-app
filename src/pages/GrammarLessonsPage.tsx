@@ -7,7 +7,19 @@ import SpeechButton from '../components/SpeechButton'
 
 const LETTERS = ['A', 'B', 'C', 'D']
 
-function LessonView({ lesson, onBack }: { lesson: GrammarLesson; onBack: () => void }) {
+interface DailyProps { nextLabel: string; onDone: () => void }
+
+/** 每日任務用:自動接續下一個還沒完成的單元 */
+export function DailyLesson({ daily }: { daily: DailyProps }) {
+  const { progress } = useProgress()
+  // 進來時就決定單元,過關後不會馬上跳到下一單元
+  const [lesson] = useState(
+    () => GRAMMAR_LESSONS.find((l) => !(progress.grammarLessonsDone ?? []).includes(l.id)) ?? GRAMMAR_LESSONS[0],
+  )
+  return <LessonView lesson={lesson} daily={daily} />
+}
+
+function LessonView({ lesson, onBack, daily }: { lesson: GrammarLesson; onBack?: () => void; daily?: DailyProps }) {
   const { progress, update } = useProgress()
   const [answers, setAnswers] = useState<(number | null)[]>(() => lesson.quiz.map(() => null))
   const [savedDone, setSavedDone] = useState(false)
@@ -38,9 +50,11 @@ function LessonView({ lesson, onBack }: { lesson: GrammarLesson; onBack: () => v
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <button type="button" onClick={onBack} className="min-h-11 rounded-xl border border-line bg-surface px-4 text-sm text-strong">
-          ← 回單元列表
-        </button>
+        {onBack && (
+          <button type="button" onClick={onBack} className="min-h-11 rounded-xl border border-line bg-surface px-4 text-sm text-strong">
+            ← 回單元列表
+          </button>
+        )}
         {(alreadyDone || savedDone) && (
           <span className="rounded-lg bg-good-soft px-3 py-1 text-sm text-strong">✓ 已完成本單元</span>
         )}
@@ -137,6 +151,15 @@ function LessonView({ lesson, onBack }: { lesson: GrammarLesson; onBack: () => v
               </div>
             )}
           </div>
+        )}
+        {allAnswered && daily && (
+          <button
+            type="button"
+            onClick={daily.onDone}
+            className={`min-h-11 w-full rounded-xl px-4 ${passed ? 'bg-accent text-bg' : 'border border-line bg-surface text-strong'}`}
+          >
+            {passed ? daily.nextLabel : '這單元明天再看一次,先往下'}
+          </button>
         )}
       </section>
     </div>

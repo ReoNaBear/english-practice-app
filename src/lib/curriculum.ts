@@ -3,7 +3,17 @@ import { isWeak } from './srs'
 
 export type Rng = () => number
 export type SessionKind = 'new' | 'review' | 'weak' | 'boss'
-export interface SessionItem { vocab: Vocab; kind: SessionKind }
+export interface SessionItem {
+  vocab: Vocab
+  kind: SessionKind
+  /** 本回合忘記過、排到最後再考一次的字 */
+  retry?: boolean
+}
+
+/** 看過的字少於這個數量時,只從最常用的零基礎字開始 */
+export const STARTER_WORDS = 150
+/** 新字只從「還沒學的最常用字」前幾個裡挑 */
+const FRONTIER = 40
 
 /** 依等級回傳字庫分級(0=零基礎, 1=核心, 2=商務, 3=進階, 4=900+衝刺) */
 export function stageOf(level: number): 0 | 1 | 2 | 3 | 4 {
@@ -44,6 +54,10 @@ export interface PickOpts {
   level: number
   lockedDomain: Domain | null
   count: number
+  /** 到期複習最多幾張(預設等於 count) */
+  maxDue?: number
+  /** 就算複習很多,也至少給幾個新字(預設 0) */
+  minNew?: number
   now?: number
   rng?: Rng
 }
@@ -80,7 +94,7 @@ export function pickVocab(all: Vocab[], srs: Record<string, SrsState>, opts: Pic
     .filter(([id, s]) => s.seen > 0 && s.due <= now && byId.has(id))
     .sort((a, b) => a[1].due - b[1].due)
   for (const [id] of due) {
-    if (result.length >= count) break
+    if (result.length >= (opts.maxDue ?? count)) break
     used.add(id)
     result.push(byId.get(id)!)
   }
@@ -90,16 +104,30 @@ export function pickVocab(all: Vocab[], srs: Record<string, SrsState>, opts: Pic
   const maxStage = stageOf(level)
   const weights = domainWeights(phase)
   const pools = new Map<Domain, Vocab[]>()
-  const domainsToUse: Domain[] = lockedDomain ? [lockedDomain] : DOMAINS
+  let domainsToUse: Domain[] = lockedDomain ? [lockedDomain] : DOMAINS
+  const seenCount = Object.values(srs).filter((s) => s.seen > 0).length
+  let starterPool: Vocab[] | null = null
   for (const d of domainsToUse) {
     const candidates = all.filter((v) => !used.has(v.id) && isUnseen(v.id, srs) && v.domains.includes(d))
     const byStage = candidates.filter((v) => v.stage === undefined || v.stage <= maxStage)
     const stagePool = byStage.length > 0 ? byStage : candidates
     const preferred = stagePool.filter((v) => v.phase <= phase)
-    pools.set(d, preferred.length > 0 ? preferred : stagePool)
+    let pool = preferred.length > 0 ? preferred : stagePool
+    // 有分級的字照「分級 → 使用頻率」由易到難學,不要整個分級隨機抽
+    const lowest = Math.min(...pool.map((v) => v.stage ?? Infinity))
+    if (Number.isFinite(lowest)) {
+      const frontier = pool.filter((v) => v.stage === lowest).slice(0, FRONTIER)
+      const starter = !lockedDomain && lowest === 0 && seenCount < STARTER_WORDS
+      pool = starter ? frontier : [...frontier, ...pool.filter((v) => v.stage === undefined)]
+      if (starter) starterPool = pool
+    }
+    pools.set(d, pool)
   }
 
-  while (result.length < count) {
+  if (starterPool) domainsToUse = ['TOEIC_Core']
+
+  const target = Math.max(count, result.length + (opts.minNew ?? 0))
+  while (result.length < target) {
     const available = domainsToUse.filter((d) => (pools.get(d)?.length ?? 0) > 0)
     if (available.length === 0) break
 

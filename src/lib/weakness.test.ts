@@ -113,7 +113,7 @@ describe('buildDrill', () => {
       { kind: 'domain', key: 'Software_Dev', label: '軟體開發', errorRate: 0.5, total: 10 },
       { allVocab, allPart5, progress, count: 2, rng: zeroRng },
     )
-    const ids = r.map((x) => (x.kind === 'p5' ? x.question.id : x.vocab.id)).sort()
+    const ids = r.map((x) => (x.kind === 'vocab' ? x.vocab.id : x.question.id)).sort()
     expect(ids).toEqual(['p5_d', 'vocab_1'])
   })
 

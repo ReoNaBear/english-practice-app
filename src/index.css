@@ -52,7 +52,7 @@
   --color-warn-soft: var(--warn-soft);
   --color-info: var(--info);
   --font-sans: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
-  --font-mono: "JetBrainsMono Nerd Font", "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --font-mono: "JetBrainsMono Nerd Font", "JetBrains Mono", ui-monospace, Consolas, "Noto Sans TC", "Microsoft JhengHei", monospace;
 }
 
 html { background: var(--bg); }
@@ -67,6 +67,8 @@ body {
 }
 button { font: inherit; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cat-pose { position: relative; display: block; height: auto; max-height: 100%; max-width: 100%; overflow: hidden; flex: none; }
+.cat-pose__sheet { position: absolute; inset: 0 auto 0 0; width: 300%; max-width: none; height: 100%; }
 .cat-motion {
   position: relative;
   display: flex;
@@ -90,11 +92,18 @@ button { font: inherit; cursor: pointer; }
   animation: cat-blink 7s infinite;
 }
 .cat-motion__blink--petting { animation: none; opacity: 1; }
+.cat-motion__blink--kitten { clip-path: polygon(30% 30%, 48% 30%, 48% 42%, 30% 42%); }
+.cat-motion__blink--adult { clip-path: polygon(50% 19%, 78% 19%, 78% 26%, 50% 26%); }
 @keyframes cat-blink {
   0%, 44%, 53%, 100% { opacity: 0; }
   47%, 50% { opacity: 1; }
 }
 .cat-motion--petting { animation: none; }
+/* 貓咪：約 6 秒眨一次眼、尾巴慢慢擺動 */
+.cat-eyes { transform-box: fill-box; transform-origin: center; animation: cat-blink-soft 6s ease-in-out infinite; }
+.cat-tail { animation: cat-tail-sway 5s ease-in-out infinite; }
+@keyframes cat-blink-soft { 0%, 93%, 100% { transform: scaleY(1); } 96.5% { transform: scaleY(.1); } }
+@keyframes cat-tail-sway { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(5deg); } }
 .cat-affection {
   position: absolute;
   top: 22%;

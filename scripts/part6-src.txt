@@ -1,0 +1,85 @@
+# = 標題|文體|難度 / E: 英文（\n 換行）/ Z: 中文 / Q: kind|正解|錯|錯|錯|解說（依 [1]~[4] 順序）
+= Welcome to the Team|E-mail|2
+E: Dear Ms. Rivera,\n\nWe are happy to offer you the position of front desk assistant at Lakeside Clinic. Your first day will [1] Monday, June 3. Please arrive at 8:30 a.m. and ask for Mr. Shaw. He will show you around and [2] you to the rest of the team.\n\nPlease bring your ID card and bank details with you. [3]. If you have any questions before then, feel free [4] me at this address.\n\nSincerely,\nNora Bell
+Z: Rivera 女士您好：\n\n很高興邀請您擔任 Lakeside 診所的櫃台助理。您第一天上班是 6 月 3 日星期一。請在早上 8:30 抵達並找 Shaw 先生，他會帶您參觀，並把您介紹給其他同仁。\n\n請攜帶身分證件和銀行帳戶資料。我們需要這些才能完成您的文件。在那之前如果有任何問題，歡迎寄信到這個地址和我聯絡。\n\nNora Bell 敬上
+Q: grammar|be|being|been|is|will 後面接原形動詞，所以選 be
+Q: vocab|introduce|invite|include|inform|introduce A to B 是「把 A 介紹給 B」
+Q: sentence_insertion|We need these to complete your paperwork|The clinic was built ten years ago|Mr. Shaw is on vacation this month|Your application was not successful|前一句請她帶證件和帳戶資料，這句說明為什麼需要，these 指的就是那些資料
+Q: grammar|to contact|contacting|contact|contacted|feel free 後面接 to 加原形動詞
+= Swimming Pool Closed for Cleaning|Notice|2
+E: To all members:\n\nThe swimming pool will be closed from September 10 to September 14 [1] we clean the water system. The gym and the tennis courts will stay open [2] this time.\n\nWe know that many of you swim every day. [3]. Simply show your membership card at the entrance.\n\nWe are sorry for the trouble and thank you for your [4].\n\nGreenway Sports Club
+Z: 各位會員：\n\n游泳池將於 9 月 10 日至 14 日關閉，以便清潔水循環系統。這段期間健身房和網球場照常開放。\n\n我們知道許多會員每天都來游泳。這五天您可以免費使用市立游泳池，只要在入口出示會員卡即可。\n\n造成不便深感抱歉，謝謝您的耐心。\n\nGreenway 運動俱樂部
+Q: grammar|while|during|for|by|後面 we clean… 是完整句子，要用連接詞 while；during 後面接名詞
+Q: grammar|during|while|when|since|後面是名詞 this time，用介系詞 during
+Q: sentence_insertion|For these five days, you can use the city pool for free|The club was opened in 2005|Tennis lessons are held on Fridays|Please do not run near the pool|後面說在入口出示會員卡，前面要先說可以去哪裡使用
+Q: vocab|patience|patients|parents|payment|謝謝對方的「耐心」用 patience；patients 是病人
+= A New Way to Order Lunch|Memo|2
+E: To: All staff\nFrom: Office Services\n\nStarting next Monday, you can order lunch from the cafeteria on your phone. Just open the company app, choose your meal, and pick a time. Your food will be [1] when you arrive.\n\nOrders must be placed [2] 10:30 a.m. After that, you can still buy lunch at the counter. [3].\n\nWe tested the service with fifty employees last month, and most of them said it was [4] than waiting in line. We hope you enjoy it.
+Z: 收件人：全體員工\n寄件人：總務部\n\n下星期一起，可以用手機向員工餐廳訂午餐。只要打開公司應用程式、選擇餐點並挑選時間，您到的時候餐點就準備好了。\n\n訂餐必須在早上 10:30 前完成。之後仍可在櫃台購買午餐。不過，熱門餐點可能會賣完。\n\n上個月我們請五十位同仁試用，大部分的人說比排隊快。希望您喜歡這項服務。
+Q: grammar|ready|readily|readiness|readying|be 動詞後面接形容詞 ready
+Q: grammar|by|until|since|for|「最晚在某個時間前完成」用 by
+Q: sentence_insertion|However, popular dishes may be sold out|The app was designed in another country|Breakfast is not good for your health|Fifty employees work in the cafeteria|前面說還是可以在櫃台買，這句補充提醒，however 表示轉折
+Q: grammar|faster|fast|fastest|more fast|後面有 than，用比較級 faster
+= About Your Order|E-mail|2
+E: Dear Mr. Owens,\n\nThank you for shopping with Baker Books. We are writing about the three books you ordered [1] May 2. Two of them were sent today and should reach you by Friday.\n\nUnfortunately, the third book, Easy Garden Ideas, is out of [2]. We expect more copies in about two weeks. [3]. If you would rather not wait, we can return your money for this item.\n\nPlease let us know [4] you would like to do.\n\nBest wishes,\nBaker Books
+Z: Owens 先生您好：\n\n感謝您在 Baker Books 購物。關於您 5 月 2 日訂購的三本書，其中兩本已在今天寄出，應該會在星期五前送達。\n\n很抱歉，第三本《Easy Garden Ideas》目前缺貨，大約兩週後會進貨。到時我們會立刻寄給您，不另收費用。如果您不想等，我們可以退還這本書的款項。\n\n請告訴我們您希望怎麼處理。\n\nBaker Books 敬上
+Q: grammar|on|in|at|for|日期 May 2 前面用 on
+Q: vocab|stock|store|shelf|order|out of stock 是「缺貨」
+Q: sentence_insertion|We will send it to you then at no extra cost|Our store is near the train station|Gardening is a popular hobby|You ordered four books in total|前面說兩週後會進貨，then 指的就是那時候
+Q: grammar|what|that|which one|where|what you would like to do 是「您想做什麼」，what 當 do 的受詞
+= Bus Route Changes|Notice|3
+E: From April 1, Route 15 buses will no longer stop at Oak Street because of road work. Passengers should [1] use the stop on Pine Street, which is a three-minute walk away.\n\nTo help those who travel at busy times, we are also adding two more buses each morning. [2]. The evening schedule will not change.\n\nNew timetables are [3] at every stop and on our Web site. If you have questions, our staff will be [4] to help you at the central station.
+Z: 4 月 1 日起，因道路施工，15 號公車不再停靠 Oak Street。乘客請改至走路三分鐘的 Pine Street 站搭車。\n\n為了服務尖峰時段的乘客，我們每天早上也會增加兩班車。這兩班車會在七點半和八點發車。晚間班次不變。\n\n各站牌和網站上都有新的時刻表。如有疑問，中央車站的服務人員很樂意協助您。
+Q: vocab|instead|although|however|besides|舊站牌不停了，所以「改用」另一個，用 instead
+Q: sentence_insertion|These will leave at 7:30 and 8:00|Oak Street has many good restaurants|Bus drivers must have a license|The road work was finished in March|these 指前一句增加的兩班車
+Q: vocab|available|valuable|capable|suitable|時刻表「可以取得」用 available
+Q: grammar|happy|happily|happiness|happier than|be 動詞後面接形容詞，be happy to 是「樂意」
+= Local Bakery Wins Prize|Article|3
+E: Sunrise Bakery on Hill Road [1] the Best Small Business prize at the city awards last night. The bakery, which opened only four years ago, was chosen from more than sixty shops.\n\nOwner Lily Tran started the business in her own kitchen. [2]. She now has a staff of twelve and sells over five hundred loaves of bread a day.\n\n"I could not have done this [3] my customers," Ms. Tran said. She plans to use the prize money to open a [4] shop near the university next spring.
+Z: Hill Road 上的 Sunrise Bakery 昨晚在市政府頒獎典禮上贏得最佳小型企業獎。這間麵包店開業才四年，從六十多間店中脫穎而出。\n\n老闆 Lily Tran 是從自家廚房起家的。起初她只賣給朋友和鄰居。如今她有十二名員工，每天賣出超過五百條麵包。\n\n「沒有顧客，我不可能做到。」Tran 女士說。她打算用獎金明年春天在大學附近開第二間店。
+Q: grammar|won|wins|has won|will win|last night 是明確的過去時間，用過去式 won
+Q: sentence_insertion|At first, she sold only to friends and neighbors|The university has a large library|Bread should be kept in a dry place|The awards are held in another city|前面說從自家廚房開始，後面說「現在」有十二名員工，中間說明剛開始的狀況
+Q: grammar|without|unless|except|despite|could not have done this without… 是「沒有…就做不到」
+Q: vocab|second|recent|final|former|她已經有一間店，所以要開的是「第二」間
+= Office Paper Use|Memo|3
+E: To: All departments\nFrom: Daniel Cho\n\nLast year, our office used almost two million sheets of paper. This is not only expensive [1] also bad for the environment.\n\nTo reduce waste, all printers will be set to print on both sides of the page from next week. You can change this setting [2] a customer needs a single-sided copy. [3].\n\nI would also like each department to choose one person to collect ideas for saving paper. Please send me the name of your [4] by Thursday.
+Z: 收件人：各部門\n寄件人：Daniel Cho\n\n去年我們辦公室用了將近兩百萬張紙。這不只花錢，對環境也不好。\n\n為了減少浪費，下週起所有印表機都會設定為雙面列印。如果客戶需要單面文件，您可以更改設定。除此之外，請維持雙面列印。\n\n另外，請各部門選出一個人蒐集節省紙張的點子，並在星期四前告訴我代表的姓名。
+Q: grammar|but|and|or|so|not only A but also B 是「不只 A，還有 B」
+Q: grammar|if|so|but|despite|「如果」客戶需要，用 if，後面接句子
+Q: sentence_insertion|Otherwise, please keep it as it is|The customer was very pleased|Paper was invented a long time ago|The printers were sold last week|前面說特殊情況可以更改，otherwise 表示「除此之外」就維持原設定
+Q: vocab|representative|customer|printer|supplier|每個部門選一個人，就是部門的「代表」
+= Request for a Late Checkout|E-mail|3
+E: Dear Reservations Team,\n\nI will be staying at your hotel from October 7 to October 9. My booking number is 55281. My flight home does not leave [1] 9 p.m. on the last day, so I would like to keep my room until 4 p.m. I am happy to pay an additional [2] if necessary.\n\n[3]. In that case, could I leave my bags at the front desk while I visit the city?\n\nI look forward to [4] from you.\n\nKind regards,\nPeter Lang
+Z: 訂房組您好：\n\n我將於 10 月 7 日至 9 日入住貴飯店，訂房編號 55281。回程班機當天晚上 9 點才起飛，所以我想把房間保留到下午 4 點。如有需要，我願意支付額外費用。\n\n如果飯店客滿，我也能理解這可能沒辦法。那樣的話，我可以在逛市區時把行李寄放在櫃台嗎？\n\n期待您的回覆。\n\nPeter Lang 敬上
+Q: grammar|until|by|since|during|not…until 是「直到…才」
+Q: vocab|fee|free|fare|fine|付額外「費用」用 fee；fare 是車資，fine 是罰款
+Q: sentence_insertion|I understand that this may not be possible if the hotel is full|I enjoyed my stay with you last week|My flight was canceled this morning|The city has three famous museums|後面 in that case 指「那樣的話」，前面要先說可能沒辦法延後退房
+Q: grammar|hearing|hear|heard|be heard|look forward to 的 to 是介系詞，後面接 V-ing
+= Free Health Check|Advertisement|3
+E: When did you last have a health check? If you cannot remember, it is time to visit Riverside Clinic. During November, we are [1] free checks to anyone over forty.\n\nThe check takes only twenty minutes. A nurse will measure your weight and blood pressure and ask a few questions about your daily life. [2]. If anything needs attention, we will arrange an appointment with a doctor.\n\nNo reservation is [3], but mornings are often busy. For a shorter wait, we suggest [4] after 2 p.m.
+Z: 您上次健康檢查是什麼時候？如果想不起來，就該來 Riverside 診所了。十一月期間，我們為四十歲以上的民眾提供免費檢查。\n\n檢查只要二十分鐘。護理師會量體重和血壓，並詢問一些日常生活的問題。您離開前就會拿到結果。如果有需要注意的地方，我們會安排醫師看診。\n\n不需預約，但早上通常比較忙。想少等一點，建議下午 2 點以後來。
+Q: grammar|offering|offered|offer|to offer|are 後面接 V-ing，表示正在提供的服務
+Q: sentence_insertion|You will receive the results before you leave|Nurses study for at least three years|The clinic is closed in November|Please bring a friend over forty|前面說檢查內容，後面說如果有需要注意的地方，中間說明何時拿到結果
+Q: grammar|required|requiring|require|requires|預約是「被」要求的，用過去分詞
+Q: grammar|coming|to come|come|came|suggest 後面接 V-ing
+= Office Move Update|Memo|4
+E: To: All employees\nFrom: Carla Mendes\n\nThe work on our new office at Harbor Tower is nearly complete, and we will move [1] planned on Friday, August 22. You will each receive two boxes on Wednesday. Please label them [2] with your name and new desk number.\n\nThe moving company will handle computers and furniture. [3]. These include medicine, money, and family photos.\n\nThe new building has much better security, so you will need a new ID card. Cards can be picked up in the lobby, [4] staff will be waiting to help you on Monday morning.
+Z: 收件人：全體員工\n寄件人：Carla Mendes\n\nHarbor Tower 新辦公室的工程即將完成，我們會依計畫在 8 月 22 日星期五搬遷。星期三每人會拿到兩個箱子，請清楚標示姓名和新座位號碼。\n\n電腦和家具由搬家公司處理。不過，貴重或私人物品請自行攜帶，例如藥品、現金和家人照片。\n\n新大樓的保全好得多，所以您需要新的識別證。識別證可在大廳領取，星期一早上會有同仁在那裡協助您。
+Q: grammar|as|than|like|so|as planned 是「依照計畫」
+Q: grammar|clearly|clear|clearer|clarity|修飾動詞 label 用副詞 clearly
+Q: sentence_insertion|However, you should carry valuable or personal items yourself|The company was started in 1995|Harbor Tower has forty floors|Your old desk will be sold|後面 these include 藥品、現金、照片，前面要先提到貴重或私人物品
+Q: grammar|where|which|who|when|前面是地點 the lobby，後面是完整句子，用 where
+= Hotel to Reopen in Spring|Article|4
+E: The Grand Pacific Hotel, closed since a fire damaged its upper floors two years ago, will reopen on March 1. The owners have spent $12 million on repairs, [1] a new roof and modern safety equipment.\n\n"We wanted to protect the history of the building," said manager Hugo Stein. [2]. Guests will still find the original wooden stairs and the famous glass ceiling in the lobby.\n\nThe hotel expects to hire about ninety people, and former employees will be given [3]. Bookings opened on Monday, and rooms for the first weekend were sold out [4] hours.
+Z: 兩年前因火災損壞高樓層而關閉的 Grand Pacific 飯店，將於 3 月 1 日重新開幕。業主花了 1,200 萬元整修，包括新屋頂和現代化安全設備。\n\n「我們想保留這棟建築的歷史，」經理 Hugo Stein 說。因此，許多老特色都經過仔細修復。客人仍會看到原本的木造樓梯，以及大廳著名的玻璃天花板。\n\n飯店預計雇用約九十人，前員工將優先錄用。訂房從星期一開始，第一個週末的房間幾小時內就訂滿了。
+Q: grammar|including|included|include|inclusion|including 是「包括」，後面接名詞舉例
+Q: sentence_insertion|For this reason, many old features were carefully repaired|The fire started in the kitchen of another hotel|Mr. Stein will leave the hotel in February|The new roof can be seen from the beach|前面說想保留歷史，後面舉例保留下來的樓梯和天花板
+Q: vocab|priority|property|popularity|possibility|be given priority 是「獲得優先」
+Q: grammar|within|since|until|by|within hours 是「幾小時之內」
+= Thank You and a Small Request|Letter|4
+E: Dear Mr. Abbott,\n\nThank you for speaking at our Young Engineers Day last month. The students enjoyed your talk [1], and several of them have since asked how they can visit your factory.\n\nWould it be possible to arrange a short tour? We would bring no more than fifteen students, and two teachers would be with them at [2] times. [3]. However, we can be flexible if another day suits you better.\n\nYour story about failing three times before [4] your first robot has become a favorite in our school. We would be delighted to learn more from you.\n\nYours sincerely,\nHelen Moss
+Z: Abbott 先生您好：\n\n感謝您上個月在我們的「青年工程師日」演講。學生們非常喜歡您的演講，之後有好幾位問起怎麼參觀您的工廠。\n\n方便安排一次簡短的參觀嗎？我們最多帶十五位學生，全程會有兩位老師陪同。五月的任何一個星期五對我們都很合適。不過如果其他日子對您更方便，我們也可以配合。\n\n您在做出第一台機器人之前失敗三次的故事，已經成為全校的最愛。我們很期待能向您學習更多。\n\nHelen Moss 敬上
+Q: grammar|greatly|great|greater|greatness|修飾動詞 enjoyed 用副詞 greatly
+Q: vocab|all|each|every|whole|at all times 是「隨時、全程」，times 是複數所以不能用 each 或 every
+Q: sentence_insertion|Any Friday in May would be ideal for us|The students were not interested in the talk|Our school has a new swimming pool|The factory was closed last year|後面說 however 其他日子也可以，前面要先提出一個日期
+Q: grammar|building|built|build|to build|before 在這裡是介系詞，後面接 V-ing

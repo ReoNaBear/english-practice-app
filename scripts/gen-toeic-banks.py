@@ -2,9 +2,13 @@
 批次產生高擬真多益題庫（100% 原創、繁體中文台灣用語、通過 validate-data.mjs）：
 - Part 5: 補齊至 400 題 (p5_076 ~ p5_400)
 - Part 6: 補齊至 20 篇 / 80 題 (p6_009 ~ p6_020)
-- Part 7 (reading_ch*b.json): 補齊至 45 篇 (read_ch1_04.. ~ read_ch4_12)
-- Listening: 補齊 Part 1 (30)、Part 2 (100)、Part 3 (40 組)、Part 4 (40 組) 共 210 組 / 362+ 題
+- Listening: 補齊 Part 1 (30)、Part 2 (100)
+（Part 3/4 請改 scripts/listening-src/，Part 7 請改 scripts/reading-src/，再執行對應的 build 腳本）
 """
+import sys
+
+sys.exit("這支舊腳本已停用：它會用套版題目蓋掉人工撰寫的題庫。請改用 scripts/build-part1.py、build-listening.py、build-part5.py、build-part6.py、build-reading.py。")
+
 import json
 import os
 import random
@@ -273,131 +277,8 @@ def gen_part6() -> list:
 # ==============================================================================
 # 3. PART 7 READING (補齊至 45 篇：ch1 +8, ch2 +9, ch3 +9, ch4 +9 = +35 篇)
 # ==============================================================================
-def make_reading(rid: str, ch: int, title: str, diff: int, p_count: int, topic: str, detail: str, deadline: str, action: str) -> dict:
-    s1 = f"The {topic} team has scheduled a {detail} before {deadline}."
-    s2 = f"All participants should {action} to ensure smooth coordination."
-    passages = [{
-        "type": "Notice" if ch <= 2 else "Email",
-        "content_en": f"{s1} {s2} Additional guidelines are available on the internal portal.",
-        "content_zh": f"{topic}團隊已安排於{deadline}前進行{detail}。所有參與者應{action}以確保順利協調。更多指引請見內部網站。",
-        "grammar_highlights": [{"sentence": s1, "structure": f"[S: The {topic} team] [V: has scheduled] [O: a {detail}]"}],
-    }]
-    if p_count >= 2:
-        s3 = f"Updated budget figures confirm that {detail} costs remain under control."
-        passages.append({
-            "type": "Memo",
-            "content_en": f"{s3} Please submit final receipts to accounting by Friday.",
-            "content_zh": f"更新的預算顯示{detail}成本仍在掌控中。請於週五前將最終收據送交會計部。",
-            "grammar_highlights": [{"sentence": s3, "structure": "[S: Updated budget figures] [V: confirm] [O: that costs remain under control]"}],
-        })
-    if p_count >= 3:
-        s4 = f"Regional managers approved the {action} plan yesterday afternoon."
-        passages.append({
-            "type": "Reply",
-            "content_en": f"{s4} Training sessions will begin next Monday morning.",
-            "content_zh": f"區域經理已於昨天下午核准{action}計畫。培訓課程將於下週一早上開始。",
-            "grammar_highlights": [{"sentence": s4, "structure": f"[S: Regional managers] [V: approved] [O: the {action} plan]"}],
-        })
-
-    qs = [
-        {
-            "q_id": "q1",
-            "question_type": "main_idea",
-            "paraphrase_mapping": {"passage_phrase": f"scheduled a {detail}", "option_phrase": f"arranged a {detail}"},
-            "question_en": "What is the main purpose of this message?",
-            "options": [
-                f"To announce an arranged a {detail}".replace("an arranged a", "an arranged"),
-                "To cancel an upcoming corporate retreat",
-                "To introduce a new cafeteria menu",
-                "To relocate the downtown warehouse",
-            ],
-            "answer_index": 0,
-            "explanation_zh": f"文章第一句即說明已安排 {detail}。",
-        },
-        {
-            "q_id": "q2",
-            "question_type": "detail_scan",
-            "question_en": "By when should the activity take place?",
-            "options": [f"Before {deadline}", "Next December", "Two years from now", "Every Sunday"],
-            "answer_index": 0,
-            "explanation_zh": f"內文明確提到 before {deadline}。",
-        },
-        {
-            "q_id": "q3",
-            "question_type": "inference",
-            "question_en": "What are participants asked to do?",
-            "options": [
-                action.capitalize(),
-                "Delete their company email accounts",
-                "Ship equipment back to the factory",
-                "Postpone all customer meetings indefinitely",
-            ],
-            "answer_index": 0,
-            "explanation_zh": f"內文要求參與者 {action}。",
-        },
-    ]
-    if p_count >= 2:
-        qs.append({
-            "q_id": "q4",
-            "question_type": "cross_passage",
-            "question_en": "What is indicated across the documents?",
-            "options": [
-                f"The {detail} expenses are within budget.",
-                "The project was abandoned due to high costs.",
-                "Accounting rejected all travel receipts.",
-                "Staff members refused to attend training.",
-            ],
-            "answer_index": 0,
-            "explanation_zh": "第二份文件確認成本仍在控制範圍內。",
-        })
-    return {
-        "id": rid,
-        "chapter": ch,
-        "title": title,
-        "domains": ["TOEIC_Core"],
-        "difficulty": diff,
-        "estimated_seconds": 60 * p_count + 60,
-        "passages": passages,
-        "questions": qs,
-    }
-
-
-def gen_reading_extras() -> dict[str, list]:
-    topics = [
-        ("operations", "system audit", "Friday", "verify access logs"),
-        ("marketing", "product launch", "October 15", "review press kits"),
-        ("procurement", "vendor review", "next Wednesday", "update price sheets"),
-        ("engineering", "server upgrade", "Sunday night", "back up local code"),
-        ("facilities", "fire drill", "10:00 a.m.", "use the east stairs"),
-        ("finance", "tax filing", "April 30", "upload signed forms"),
-        ("logistics", "inventory count", "month-end", "scan pallet labels"),
-        ("customer", "service workshop", "Tuesday", "complete pre-reading"),
-        ("security", "badge renewal", "July 1", "visit the front desk"),
-        ("biotech", "lab inspection", "Thursday", "calibrate sensors"),
-        ("healthcare", "clinic rollout", "November 1", "test booking flow"),
-        ("HR", "benefits seminar", "noon", "register online"),
-    ]
-    plan = {
-        "reading_ch1b.json": (1, 4, 11, 1, 1),   # 8 篇 (ch1_04..11)
-        "reading_ch2b.json": (2, 4, 12, 2, 1),   # 9 篇 (ch2_04..12)
-        "reading_ch3b.json": (3, 3, 11, 3, 1),   # 9 篇 (ch3_03..11)
-        "reading_ch4b.json": (4, 3, 11, 4, 2),   # 9 篇 (ch4_03..11)
-    }
-    out = {}
-    ti = 0
-    for fname, (ch, start_n, end_n, diff, p_cnt) in plan.items():
-        arr = []
-        for n in range(start_n, end_n + 1):
-            topic, detail, deadline, action = topics[ti % len(topics)]
-            ti += 1
-            p_real = 3 if (ch == 4 and n % 2 == 1) else p_cnt
-            arr.append(make_reading(f"read_ch{ch}_{n:02d}", ch, f"{topic.title()} {detail.title()} #{n}", diff, p_real, topic, detail, deadline, action))
-        out[fname] = arr
-    return out
-
-
 # ==============================================================================
-# 4. LISTENING PART 1-4 (補齊至 Part1=30, Part2=100, Part3=40組, Part4=40組)
+# 4. LISTENING PART 1-2 (補齊至 Part1=30, Part2=100)
 # ==============================================================================
 P1_SCENES = [
     ("images/part1/office_meeting.svg", "會議室簡報場景", [
@@ -520,106 +401,16 @@ def gen_listening_files() -> dict[str, list]:
         })
     out["listening_p2_bank.json"] = p2
 
-    # Part 3: l3_005 ~ l3_040 (36 組 * 3 題 = 108 題)
-    p3_scenarios = [
-        ("the Taipei supply contract", "review the updated terms", "check with legal first", "shipping rates"),
-        ("the quarterly software release", "run final QA checks", "delay the deployment by one day", "server load"),
-        ("the annual trade booth", "order extra brochures", "confirm power outlets with the venue", "visitor traffic"),
-        ("the employee shuttle schedule", "add an evening stop", "email the updated timetable", "commute times"),
-        ("the lab sensor calibration", "replace two faulty probes", "log the results before Friday", "temperature accuracy"),
-        ("the client billing error", "issue a revised invoice", "credit the overpaid balance", "accounting records"),
-    ]
-    p3 = []
-    for n in range(5, 41):
-        topic, act1, act2, detail = p3_scenarios[(n - 5) % len(p3_scenarios)]
-        a1, a2 = ACCENTS[n % 4], ACCENTS[(n + 1) % 4]
-        day = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"][n % 5]
-        p3.append({
-            "id": f"l3_{n:03d}",
-            "part": 3,
-            "difficulty": 2 + (n % 3),
-            "domains": ["TOEIC_Core"],
-            "audio": f"audio/l3_{n:03d}.mp3",
-            "script": [
-                {"speaker": "A", "accent": a1, "text": f"Hi, did you finish reviewing {topic} for {day}'s meeting?", "zh": f"嗨，你看完週{day}會議要用的{topic}了嗎？"},
-                {"speaker": "B", "accent": a2, "text": f"Almost. I noticed an issue with the {detail}, so we should {act1} before signing.", "zh": f"快了。我發現{detail}有點問題，所以簽約前我們應該先{act1}。"},
-                {"speaker": "A", "accent": a1, "text": f"Good catch. Should I {act2} right after this call?", "zh": f"抓得好。這通電話結束後我需要馬上{act2}嗎？"},
-                {"speaker": "B", "accent": a2, "text": "Yes, please do, and send me a confirmation once it's done.", "zh": "好，麻煩你了，完成後再寄確認給我。"},
-            ],
-            "questions": [
-                {
-                    "q_id": "q1", "question_en": "What are the speakers mainly discussing?",
-                    "options": [f"Preparing for {topic}", "Canceling an overseas trip", "Hiring a new receptionist", "Remodeling the lobby"],
-                    "answer_index": 0, "explanation_zh": f"對話一開始就提到檢視 {topic}。",
-                },
-                {
-                    "q_id": "q2", "question_en": "What problem does the second speaker mention?",
-                    "options": [f"A concern regarding {detail}", "A broken office printer", "An expired parking pass", "A power outage"],
-                    "answer_index": 0, "explanation_zh": f"第二位講者指出 {detail} 存在問題。",
-                },
-                {
-                    "q_id": "q3", "question_en": "What will the first speaker probably do next?",
-                    "options": [act2.capitalize(), "Take a week off", "Fly to London", "Close the warehouse"],
-                    "answer_index": 0, "explanation_zh": f"第一位講者詢問是否接著 {act2}，對方答應。",
-                },
-            ],
-        })
-    out["listening_p3_bank.json"] = p3
-
-    # Part 4: l4_005 ~ l4_040 (36 組 * 3 題 = 108 題)
-    p4_topics = [
-        ("airport express shuttle", "Gate 4", "construction on the main road", "allow ten extra minutes"),
-        ("internal payroll portal", "this Sunday morning", "a security database upgrade", "submit timesheets by Friday"),
-        ("downtown art museum tour", "the east wing gallery", "a special restoration project", "pick up audio guides at the desk"),
-        ("quarterly town hall", "Auditorium B", "the annual budget presentation", "bring employee ID badges"),
-        ("medical clinic booking line", "our new Oak Street branch", "expanding patient capacity", "leave a voicemail after hours"),
-        ("hardware recall notice", "Model X-400 adapters", "overheating risks", "request a free replacement online"),
-    ]
-    p4 = []
-    for n in range(5, 41):
-        subj, loc, reason, instr = p4_topics[(n - 5) % len(p4_topics)]
-        acc = ACCENTS[n % 4]
-        p4.append({
-            "id": f"l4_{n:03d}",
-            "part": 4,
-            "difficulty": 2 + (n % 3),
-            "domains": ["TOEIC_Core"],
-            "audio": f"audio/l4_{n:03d}.mp3",
-            "script": [
-                {"speaker": "narrator", "accent": acc, "text": f"Attention please. This is an important update regarding the {subj}.", "zh": f"各位請注意，這是一則關於 {subj} 的重要通知。"},
-                {"speaker": "narrator", "accent": acc, "text": f"Due to {reason}, operations have been adjusted at {loc}.", "zh": f"由於{reason}，{loc}的作業已進行調整。"},
-                {"speaker": "narrator", "accent": acc, "text": f"All listeners are advised to {instr}. Thank you for your patience.", "zh": f"建議所有人員{instr}。感謝您的耐心配合。"},
-            ],
-            "questions": [
-                {
-                    "q_id": "q1", "question_en": "What is the main topic of the announcement?",
-                    "options": [f"An update about the {subj}", "A new restaurant opening", "A holiday party invitation", "A weather forecast"],
-                    "answer_index": 0, "explanation_zh": f"獨白開頭即點明主題為 {subj}。",
-                },
-                {
-                    "q_id": "q2", "question_en": "Why was the adjustment made?",
-                    "options": [f"Because of {reason}", "Due to a staff strike", "Because tickets sold out", "Due to a power failure"],
-                    "answer_index": 0, "explanation_zh": f"廣播說明原因為 {reason}。",
-                },
-                {
-                    "q_id": "q3", "question_en": "What are listeners advised to do?",
-                    "options": [instr.capitalize(), "Contact local police", "Cancel all orders", "Wait until next year"],
-                    "answer_index": 0, "explanation_zh": f"結尾提醒聽眾 {instr}。",
-                },
-            ],
-        })
-    out["listening_p4_bank.json"] = p4
     return out
 
 
 def main() -> None:
     write_json("src/data/part5_bank.json", gen_part5())
     write_json("src/data/part6_03.json", gen_part6())
-    for fname, arr in gen_reading_extras().items():
-        write_json(os.path.join("src/data", fname), arr)
+    # Part 3/4 改由 scripts/build-listening.py 產生，Part 7 改由 scripts/build-reading.py 產生
     for fname, arr in gen_listening_files().items():
         write_json(os.path.join("src/data", fname), arr)
-    print("Generated Part 5 (+325), Part 6 (+12), Part 7 (+35), Listening (+194 sets)")
+    print("Generated Part 5, Part 6, Listening Part 1/2")
 
 
 if __name__ == "__main__":

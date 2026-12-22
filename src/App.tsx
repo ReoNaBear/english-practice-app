@@ -14,6 +14,8 @@ const ShadowingPage = lazy(() => import('./pages/ShadowPage'))
 const DrillPage = lazy(() => import('./pages/DrillPage'))
 const ExamPage = lazy(() => import('./pages/ExamPage'))
 const DailyPage = lazy(() => import('./pages/DailyPage'))
+const MistakesPage = lazy(() => import('./pages/MistakesPage'))
+const WordsPage = lazy(() => import('./pages/WordsPage'))
 const SaveCenter = lazy(() => import('./pages/SaveCenter'))
 const PhonicsPage = lazy(() => import('./pages/PhonicsPage'))
 const GrammarLessonsPage = lazy(() => import('./pages/GrammarLessonsPage'))
@@ -44,7 +46,7 @@ function Shell() {
         {tabs.map((t) => (
           <NavLink key={t.to} to={t.to} end={t.end}
             className={({ isActive }) =>
-              `min-h-14 flex-1 md:flex-none flex items-center justify-center md:justify-start px-1 md:px-3 rounded-xl text-xs sm:text-sm md:text-base ${isActive || (t.to === '/learn' && ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam'].includes(pathname)) ? 'bg-accent-soft font-semibold text-strong' : 'text-fg hover:bg-surface2'}`}>
+              `min-h-14 flex-1 md:flex-none flex items-center justify-center md:justify-start px-1 md:px-3 rounded-xl text-xs sm:text-sm md:text-base ${isActive || (t.to === '/learn' && ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam', '/mistakes', '/words'].includes(pathname)) ? 'bg-accent-soft font-semibold text-strong' : 'text-fg hover:bg-surface2'}`}>
             {t.label}
           </NavLink>
         ))}
@@ -71,6 +73,8 @@ function Shell() {
               <Route path="/grammar" element={<GrammarLessonsPage />} />
               <Route path="/listening" element={<ListeningPage />} />
               <Route path="/part6" element={<Part6Page />} />
+              <Route path="/mistakes" element={<MistakesPage />} />
+              <Route path="/words" element={<WordsPage />} />
               <Route path="/save" element={<SaveCenter progress={progress} onReplace={replace} />} />
             </Routes>
           </Suspense>

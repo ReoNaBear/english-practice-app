@@ -1,0 +1,966 @@
+# 單字|詞性|意思|例句|例句中文
+monarch|noun|君主|The monarch opened the ceremony.|君主為典禮揭幕。
+interviewer|noun|面試官|The interviewer asked about my last job.|面試官問了我上一份工作。
+elicit|verb|引出|The survey should elicit honest answers.|這份問卷應該能引出真實的答案。
+maneuver|verb|操控；移動|It is hard to maneuver a truck here.|在這裡很難操控卡車。
+moist|adjective|溼潤的|The cake is soft and moist.|蛋糕又軟又溼潤。
+hospitality|noun|款待；餐旅業|Thank you for your hospitality.|謝謝您的款待。
+lever|noun|控制桿|Pull the lever to stop the machine.|拉下控制桿停止機器。
+utilize|verb|利用|We should utilize the empty room.|我們應該利用那間空房。
+erode|verb|侵蝕|Waves slowly erode the rock.|海浪慢慢侵蝕岩石。
+absorption|noun|吸收|Vitamin C helps iron absorption.|維生素 C 幫助鐵質吸收。
+sexy|adjective|性感的|She wore a sexy red dress.|她穿了性感的紅洋裝。
+masculine|adjective|男性化的|The scent is quite masculine.|這香味相當陽剛。
+slate|noun|石板|The roof is made of slate.|屋頂是石板做的。
+definitive|adjective|最終的；權威的|There is no definitive answer yet.|目前還沒有定論。
+refine|verb|改進；精煉|We need to refine the design.|我們需要改進設計。
+unidentified|adjective|身分不明的|An unidentified man left the bag.|一名身分不明的男子留下那個袋子。
+compliment|noun|讚美|Thank you for the compliment.|謝謝你的誇獎。
+terrify|verb|使驚恐|Snakes terrify me.|蛇讓我很害怕。
+optimal|adjective|最佳的|Set it to the optimal temperature.|調到最佳溫度。
+southeast|noun|東南方|The town is in the southeast.|那座小鎮在東南方。
+authorise|verb|授權（英式）|Only she can authorise the payment.|只有她能核准付款。
+hemisphere|noun|半球|It is summer in the southern hemisphere.|南半球現在是夏天。
+renewed|adjective|重新的|There is renewed interest in the plan.|這項計畫重新受到關注。
+copyright|noun|著作權|The photo is protected by copyright.|這張照片受著作權保護。
+dubious|adjective|可疑的|The offer sounds dubious.|這個優惠聽起來很可疑。
+altitude|noun|高度|We are flying at a high altitude.|我們正在高空飛行。
+diversion|noun|改道；消遣|There is a diversion because of roadwork.|道路施工，請改道。
+millionaire|noun|百萬富翁|He was a millionaire at thirty.|他三十歲就是百萬富翁。
+bait|noun|誘餌|He put bait on the hook.|他把餌掛在鉤上。
+courtyard|noun|庭院|Our room faces the courtyard.|我們的房間面向庭院。
+sip|noun|一小口|Take a sip of this tea.|喝一口這杯茶。
+ammunition|noun|彈藥|The soldiers ran out of ammunition.|士兵們的彈藥用完了。
+probation|noun|試用期；緩刑|New staff are on probation for three months.|新進員工有三個月試用期。
+pluck|verb|摘；拔|Pluck the leaves gently.|輕輕摘下葉子。
+nutrition|noun|營養|Good nutrition keeps you healthy.|良好的營養讓你保持健康。
+orchard|noun|果園|We picked apples in the orchard.|我們在果園採蘋果。
+grill|verb|燒烤|Let's grill some fish tonight.|今晚來烤點魚吧。
+elected|adjective|當選的|She is an elected official.|她是民選官員。
+ecology|noun|生態|The project may harm local ecology.|這項工程可能傷害當地生態。
+cautiously|adverb|謹慎地|He drove cautiously in the rain.|他在雨中小心開車。
+astronomer|noun|天文學家|The astronomer found a new star.|那位天文學家發現一顆新星。
+systematically|adverb|有系統地|We checked the files systematically.|我們有系統地檢查檔案。
+hiss|verb|發出嘶嘶聲|Cats hiss when they are scared.|貓害怕時會哈氣。
+elusive|adjective|難以捉摸的|Success has been elusive so far.|目前為止成功仍遙不可及。
+stimulation|noun|刺激|Children need mental stimulation.|孩子需要智力上的刺激。
+advent|noun|來臨|The advent of the car changed cities.|汽車的出現改變了城市。
+contradictory|adjective|矛盾的|We got contradictory advice.|我們得到互相矛盾的建議。
+polished|adjective|擦亮的；精練的|She gave a polished presentation.|她的簡報很精練。
+peripheral|adjective|周邊的|Printers are peripheral devices.|印表機是周邊設備。
+nickname|noun|綽號|What's your nickname?|你的綽號是什麼？
+foul|adjective|惡臭的；犯規|There is a foul smell in here.|這裡有股臭味。
+bloom|verb|開花|The roses bloom in May.|玫瑰五月開花。
+turf|noun|草皮|They laid new turf on the field.|他們在球場鋪了新草皮。
+waiting|noun|等待|The waiting room is full.|候診室坐滿了。
+clearance|noun|清倉；許可|The store has a clearance sale.|那家店正在清倉拍賣。
+crumble|verb|碎裂|The old wall began to crumble.|舊牆開始崩落。
+apt|adjective|傾向於；恰當的|He is apt to forget names.|他很容易忘記名字。
+graze|verb|吃草|Sheep graze on the hill.|羊在山坡上吃草。
+chuckle|verb|輕聲笑|His jokes always make me chuckle.|他的笑話總讓我忍不住笑。
+generic|adjective|通用的；無品牌的|The generic drug is cheaper.|學名藥比較便宜。
+litter|noun|垃圾|Please pick up your litter.|請把你的垃圾撿起來。
+quarry|noun|採石場|The stone comes from a local quarry.|石頭來自當地採石場。
+withstand|verb|承受|The tent can withstand strong winds.|這帳篷能承受強風。
+radioactive|adjective|放射性的|Radioactive waste must be stored safely.|放射性廢料必須安全存放。
+thunder|noun|雷聲|I heard thunder last night.|我昨晚聽到雷聲。
+scenery|noun|風景|The scenery along the coast is beautiful.|沿海風景很美。
+contamination|noun|汙染|They tested the water for contamination.|他們檢驗水是否受汙染。
+tuition|noun|學費|Tuition is due in September.|學費九月要繳。
+foliage|noun|樹葉|The fall foliage is lovely.|秋天的樹葉很美。
+apprentice|noun|學徒|He started as an apprentice.|他從學徒做起。
+referral|noun|轉介|You need a referral to see the specialist.|看專科醫生需要轉診單。
+fundamentally|adverb|根本上|The two plans are fundamentally different.|兩個計畫根本不同。
+dominance|noun|優勢|The company lost its market dominance.|這家公司失去市場優勢。
+contender|noun|競爭者|She is a strong contender for the job.|她是這份工作的有力人選。
+responsive|adjective|反應快的|Their support team is very responsive.|他們的客服回應很快。
+folly|noun|愚蠢|It would be folly to sell now.|現在賣掉就太傻了。
+novice|noun|新手|I'm a novice at cooking.|我是煮飯新手。
+evacuate|verb|疏散|Please evacuate the building now.|請立刻離開大樓。
+loaf|noun|一條（麵包）|I bought a loaf of bread.|我買了一條麵包。
+heroin|noun|海洛因|Police seized a bag of heroin.|警方查扣一袋海洛因。
+prophet|noun|先知|The story is about an old prophet.|這個故事講一位老先知。
+biblical|adjective|聖經的|The painting shows a biblical scene.|這幅畫描繪聖經場景。
+muscular|adjective|肌肉發達的|He is tall and muscular.|他又高又壯。
+modem|noun|數據機|Try restarting the modem.|試著重新啟動數據機。
+liquor|noun|烈酒|The shop needs a liquor license.|這家店需要賣酒執照。
+granite|noun|花崗岩|The counter is made of granite.|檯面是花崗岩做的。
+fluctuation|noun|波動|There is some fluctuation in price.|價格有些波動。
+regiment|noun|軍團|His regiment served overseas.|他的軍團曾駐守海外。
+fort|noun|堡壘|The old fort is now a museum.|舊堡壘現在是博物館。
+photocopy|noun|影本|Attach a photocopy of your ID.|請附上證件影本。
+diploma|noun|文憑|She hung her diploma on the wall.|她把文憑掛在牆上。
+dial|verb|撥號|Dial nine for an outside line.|撥外線請按九。
+dispense|verb|分發；配藥|The machine can dispense hot drinks.|這台機器會供應熱飲。
+managerial|adjective|管理的|She has managerial experience.|她有管理經驗。
+occupant|noun|居住者|The previous occupant left a key.|前一位住戶留下一把鑰匙。
+instability|noun|不穩定|Political instability hurts business.|政治不穩會傷害商業。
+par|noun|同等水準|His work is not up to par.|他的表現不到標準。
+worse|adjective|更糟的|The traffic is worse on Fridays.|星期五交通更糟。
+conversely|adverb|相反地|Conversely, some prices fell.|相反地，有些價格下跌了。
+stagger|verb|搖晃地走；錯開|We stagger our lunch breaks.|我們錯開午休時間。
+oneself|pronoun|自己|It is hard to teach oneself to swim.|自學游泳很難。
+bachelor|noun|單身漢；學士|He has a bachelor's degree, and he is still a bachelor.|他有學士學位，目前也還單身。
+blouse|noun|女用襯衫|She bought a white blouse.|她買了一件白襯衫。
+shrimp|noun|蝦子|I'd like the shrimp noodles.|我要蝦仁麵。
+surgical|adjective|外科的|Wear a surgical mask.|請戴醫療口罩。
+restrictive|adjective|限制性的|The new rules are too restrictive.|新規定限制太多。
+superficial|adjective|表面的|The damage is only superficial.|只是表面受損。
+hectare|noun|公頃|The farm covers one hectare.|這座農場占地一公頃。
+dwell|verb|居住；一直想|Don't dwell on past mistakes.|別一直想著過去的錯誤。
+questionable|adjective|可疑的|The quality is questionable.|品質令人懷疑。
+roam|verb|漫步|Visitors can roam the gardens freely.|訪客可以在花園自由漫步。
+wedge|noun|楔形物|Add a wedge of lemon.|加一片檸檬角。
+fake|adjective|假的|He bought a fake watch.|他買到假錶。
+serial|adjective|連續的；序號的|Write down the serial number.|記下序號。
+recreational|adjective|休閒的|The park has recreational facilities.|公園有休閒設施。
+magnet|noun|磁鐵|Stick the note up with a magnet.|用磁鐵把紙條吸上去。
+perceived|adjective|被認為的|The perceived risk is higher than the real one.|感受到的風險高於實際風險。
+jealousy|noun|嫉妒|Jealousy can ruin a friendship.|嫉妒會毀了友誼。
+loser|noun|輸家|There is no loser in this game.|這個遊戲沒有輸家。
+abnormal|adjective|異常的|The test showed nothing abnormal.|檢查沒發現異常。
+fitting|noun|試穿；配件|Where is the fitting room?|試衣間在哪裡？
+tangible|adjective|具體的|We need tangible results.|我們需要具體成果。
+distraction|noun|令人分心的事物|My phone is a constant distraction.|手機一直讓我分心。
+squash|verb|壓扁|Be careful not to squash the bread.|小心別壓扁麵包。
+rotten|adjective|腐爛的|The eggs are rotten.|這些蛋壞掉了。
+composite|adjective|合成的|The board is made of composite wood.|這塊板子是合成木。
+overtake|verb|超越|Do not overtake on this road.|這條路不可超車。
+camel|noun|駱駝|We rode a camel in the desert.|我們在沙漠騎駱駝。
+sophomore|noun|大二生|She is a college sophomore.|她念大二。
+troubled|adjective|陷入困境的|The troubled company found a buyer.|那家陷入困境的公司找到買主。
+pathetic|adjective|可悲的|That was a pathetic excuse.|那藉口真爛。
+subscribe|verb|訂閱|Subscribe to our newsletter today.|今天就訂閱我們的電子報。
+excursion|noun|短途旅行|We went on a one-day excursion.|我們參加了一日遊。
+pardon|verb|原諒|Pardon me, is this seat taken?|不好意思，這位子有人坐嗎？
+stocking|noun|長襪|There is a hole in my stocking.|我的長襪破了一個洞。
+cruelty|noun|殘忍|The law bans cruelty to animals.|法律禁止虐待動物。
+sporting|adjective|運動的|We sell sporting goods.|我們販售運動用品。
+extinction|noun|滅絕|The bird is close to extinction.|這種鳥瀕臨絕種。
+warden|noun|管理員；監獄長|A park warden showed us the way.|公園管理員替我們指路。
+pizza|noun|披薩|Let's order a pizza.|我們點披薩吧。
+dusty|adjective|布滿灰塵的|The shelves are dusty.|架子上都是灰塵。
+feminism|noun|女性主義|The course covers modern feminism.|這門課談現代女性主義。
+atmospheric|adjective|大氣的；有氣氛的|Atmospheric pressure is falling.|大氣壓力正在下降。
+aerial|adjective|空中的|This is an aerial view of the city.|這是城市的空照圖。
+pending|adjective|待處理的|Your order is still pending.|您的訂單仍待處理。
+residual|adjective|殘留的|There may be some residual heat.|可能有些餘熱。
+imprison|verb|監禁|The court decided to imprison him.|法院決定將他關押。
+shuffle|verb|洗牌；拖著腳走|Shuffle the cards first.|先洗牌。
+bourgeois|adjective|中產階級的|The novel laughs at bourgeois life.|這本小說嘲諷中產階級生活。
+bodily|adjective|身體的|The accident caused no bodily harm.|意外沒有造成身體傷害。
+clearing|noun|清理；林間空地|We camped in a clearing.|我們在林間空地露營。
+coarse|adjective|粗糙的|Use coarse salt for the fish.|用粗鹽醃魚。
+shining|adjective|閃耀的|She is a shining example to us all.|她是我們大家的榜樣。
+continuation|noun|延續|This is a continuation of last week's lesson.|這是上週課程的延續。
+accustomed|adjective|習慣的|I'm accustomed to the noise.|我習慣了噪音。
+customary|adjective|慣常的|It is customary to leave a tip.|給小費是慣例。
+cram|verb|塞；臨時抱佛腳|Don't cram the night before the test.|別在考前一晚才臨時抱佛腳。
+recite|verb|背誦|She can recite the whole poem.|她能背出整首詩。
+litigation|noun|訴訟|The company wants to avoid litigation.|公司想避免訴訟。
+pirate|noun|海盜|He dressed up as a pirate.|他打扮成海盜。
+trailer|noun|拖車；預告片|I watched the movie trailer.|我看了電影預告片。
+temporal|adjective|時間的|The study looked at temporal patterns.|這項研究探討時間上的規律。
+wax|noun|蠟|The candles are made from natural wax.|這些蠟燭是天然蠟做的。
+drastic|adjective|劇烈的|We had to take drastic action.|我們不得不採取激烈手段。
+celebrated|adjective|著名的|She is a celebrated novelist.|她是知名小說家。
+pork|noun|豬肉|I don't eat pork.|我不吃豬肉。
+claw|noun|爪子|The cat hurt its claw.|貓的爪子受傷了。
+cloak|noun|斗篷|He wore a long black cloak.|他穿著黑色長斗篷。
+starve|verb|挨餓|I'm starving; let's not starve any longer.|我餓死了，別再餓下去了。
+fairy|noun|仙女|She read a fairy tale to the kids.|她念童話故事給孩子們聽。
+extraordinarily|adverb|非凡地|The meal was extraordinarily good.|這頓飯好吃極了。
+compass|noun|指南針|Bring a map and a compass.|帶地圖和指南針。
+dart|verb|飛奔；飛鏢|Children may dart into the road.|孩子可能會突然衝到馬路上。
+exemplify|verb|是……的典範|These photos exemplify his style.|這些照片是他風格的典型。
+setback|noun|挫折|The delay was only a small setback.|延誤只是小挫折。
+demographic|adjective|人口統計的|We collect demographic data.|我們收集人口統計資料。
+contributor|noun|貢獻者|He is a regular contributor to the magazine.|他是這本雜誌的固定撰稿人。
+boulder|noun|巨石|A boulder blocked the path.|一塊巨石擋住小路。
+statutory|adjective|法定的|You have a statutory right to a refund.|您有法定的退款權利。
+smack|verb|拍打；咂嘴|Don't smack your lips at dinner.|吃飯別咂嘴。
+puppet|noun|木偶|The children made a puppet.|孩子們做了一個木偶。
+flatten|verb|弄平|Flatten the dough with your hands.|用手把麵團壓平。
+canopy|noun|頂篷|We sat under a canopy.|我們坐在頂篷下。
+mustard|noun|芥末醬|Do you want mustard on your hot dog?|熱狗要加芥末醬嗎？
+convoy|noun|車隊|A convoy of trucks passed by.|一列卡車車隊經過。
+exacerbate|verb|使惡化|Stress can exacerbate the problem.|壓力會讓問題惡化。
+soda|noun|汽水|Can I have a soda?|可以給我一罐汽水嗎？
+dental|adjective|牙科的|The job includes dental insurance.|這份工作含牙科保險。
+aide|noun|助理|The mayor's aide answered the phone.|市長的助理接了電話。
+merry|adjective|愉快的|Merry Christmas to you all.|祝大家聖誕快樂。
+catastrophe|noun|大災難|The flood was a catastrophe.|那場水災是大災難。
+dusk|noun|黃昏|The park closes at dusk.|公園黃昏時關門。
+chalk|noun|粉筆|He wrote the menu in chalk.|他用粉筆寫菜單。
+cape|noun|披風；岬|She wore a red cape.|她披著紅色披風。
+farewell|noun|告別|We held a farewell party for her.|我們為她辦了歡送會。
+acceleration|noun|加速|The car has smooth acceleration.|這輛車加速很平順。
+comparatively|adverb|相對地|The test was comparatively easy.|這次考試相對簡單。
+lucrative|adjective|獲利豐厚的|It is a lucrative business.|這是很賺錢的生意。
+uneven|adjective|不平的|The floor is uneven.|地板不平。
+sober|adjective|清醒的|The driver must stay sober.|開車的人必須保持清醒。
+preclude|verb|排除；妨礙|One error does not preclude success.|一個錯誤不代表就會失敗。
+privileged|adjective|享有特權的|I feel privileged to work here.|能在這裡工作我感到很榮幸。
+theological|adjective|神學的|He attended a theological school.|他念過神學院。
+non|adjective|非（字首）|We stayed in a non smoking room.|我們住禁菸房。
+contingency|noun|應變|We have a contingency plan.|我們有應變計畫。
+offshore|adjective|離岸的|They built an offshore wind farm.|他們蓋了離岸風場。
+equate|verb|等同|Don't equate price with quality.|別把價格和品質畫上等號。
+fungus|noun|真菌|A fungus is growing on the tree.|樹上長了真菌。
+query|noun|疑問|If you have a query, call us.|有疑問請來電。
+famine|noun|飢荒|The famine lasted two years.|飢荒持續了兩年。
+frantic|adjective|慌亂的|It was a frantic morning.|那是手忙腳亂的早晨。
+unrest|noun|動盪|There was unrest in the capital.|首都發生動盪。
+fertile|adjective|肥沃的|The valley has fertile soil.|山谷有肥沃的土壤。
+reconstruct|verb|重建|Police tried to reconstruct the events.|警方試著還原事情經過。
+excavation|noun|挖掘|The excavation uncovered old coins.|挖掘出土了古錢幣。
+steeply|adverb|陡峭地|The road climbs steeply.|路很陡地往上。
+gloom|noun|陰暗；憂鬱|The good news lifted the gloom.|好消息一掃陰霾。
+complementary|adjective|互補的|Their skills are complementary.|他們的能力互補。
+selling|noun|銷售|Online selling is growing fast.|網路銷售成長很快。
+sovereign|adjective|有主權的|It is a sovereign nation.|它是主權國家。
+closing|adjective|結束的|The closing date is May 5.|截止日是五月五日。
+coordination|noun|協調|The event needs good coordination.|活動需要良好的協調。
+blaze|noun|火焰；大火|Firefighters put out the blaze.|消防員撲滅了大火。
+inclination|noun|傾向|My first inclination was to say no.|我第一個反應是拒絕。
+incoming|adjective|進來的|She handles all incoming calls.|她負責接聽所有來電。
+fictional|adjective|虛構的|The town in the book is fictional.|書中的小鎮是虛構的。
+handkerchief|noun|手帕|He wiped his face with a handkerchief.|他用手帕擦臉。
+psychiatrist|noun|精神科醫師|She made an appointment with a psychiatrist.|她預約了精神科醫師。
+vigour|noun|活力（英式）|He returned to work with new vigour.|他精神飽滿地回來上班。
+harden|verb|變硬|Let the chocolate harden.|讓巧克力變硬。
+perimeter|noun|周邊|Guards walk the perimeter at night.|警衛晚上巡邏周邊。
+mound|noun|土堆|There is a mound of earth by the road.|路邊有一堆土。
+sturdy|adjective|堅固的|You need sturdy shoes for the hike.|健行需要堅固的鞋子。
+transcript|noun|成績單；文字稿|Please send your college transcript.|請寄大學成績單。
+theorist|noun|理論家|She is a well-known political theorist.|她是知名的政治理論家。
+pickup|noun|取貨；小貨車|Your order is ready for pickup.|您的訂單可以取貨了。
+scholarly|adjective|學術的|He writes scholarly articles.|他寫學術文章。
+impair|verb|損害|Alcohol can impair your judgment.|酒精會影響判斷力。
+spike|noun|驟升；尖釘|There was a spike in sales.|銷量突然飆升。
+postwar|adjective|戰後的|The postwar years were hard.|戰後那幾年很艱難。
+aye|interjection|是；贊成|All in favor, say aye.|贊成的人請說「是」。
+deception|noun|欺騙|The advert was a deception.|那則廣告是騙人的。
+alleviate|verb|減輕|This cream can alleviate the pain.|這款藥膏能減輕疼痛。
+caller|noun|來電者|The caller didn't leave a name.|來電者沒有留下姓名。
+hatch|verb|孵化|The eggs will hatch soon.|蛋很快就會孵化。
+greed|noun|貪婪|Greed ruined the business.|貪婪毀了這門生意。
+deprivation|noun|剝奪；缺乏|Sleep deprivation affects your work.|睡眠不足會影響工作。
+preoccupation|noun|全神貫注|Food is his main preoccupation.|他滿腦子都是吃的。
+alpha|noun|阿爾法；第一個希臘字母|Alpha is the first Greek letter.|Alpha 是第一個希臘字母。
+contraction|noun|收縮|Cold causes contraction of the metal.|寒冷使金屬收縮。
+demolish|verb|拆除|They will demolish the old theater.|他們會拆掉舊戲院。
+dine|verb|用餐|We often dine with clients.|我們常和客戶用餐。
+veil|noun|面紗|The bride wore a long veil.|新娘戴著長面紗。
+erase|verb|擦掉|Please erase the whiteboard.|請擦白板。
+void|adjective|無效的|The ticket is void after June.|這張票六月後失效。
+conjure|verb|變出；使想起|Smells can conjure up memories.|氣味能勾起回憶。
+beetle|noun|甲蟲|A beetle crawled across the page.|一隻甲蟲爬過書頁。
+bitterness|noun|苦味；怨恨|Sugar hides the bitterness of the coffee.|糖蓋過咖啡的苦味。
+avert|verb|避免|Quick action helped avert an accident.|迅速行動避免了意外。
+shepherd|noun|牧羊人|The shepherd counted his sheep.|牧羊人數他的羊。
+volatile|adjective|易變的|The stock market is volatile.|股市起伏很大。
+fishery|noun|漁業；漁場|The fishery employs local people.|漁場雇用當地人。
+organizer|noun|主辦人|The organizer thanked the volunteers.|主辦人感謝志工。
+villager|noun|村民|A villager offered us tea.|一位村民請我們喝茶。
+caregiver|noun|照顧者|She is a caregiver for her father.|她負責照顧父親。
+sustainable|adjective|永續的|We use sustainable materials.|我們使用永續材料。
+swiftly|adverb|迅速地|The staff dealt with it swiftly.|員工迅速處理了這件事。
+deceive|verb|欺騙|Don't let the photos deceive you.|別被照片騙了。
+backdrop|noun|背景|The hills make a lovely backdrop.|山丘是美麗的背景。
+ranger|noun|巡山員|A park ranger led the tour.|公園巡山員帶導覽。
+pharmaceutical|adjective|製藥的|She works for a pharmaceutical company.|她在藥廠工作。
+seam|noun|接縫|The seam of my jacket split.|我外套的接縫裂開了。
+bowling|noun|保齡球|We went bowling after work.|我們下班後去打保齡球。
+mosaic|noun|馬賽克鑲嵌畫|The floor is a beautiful mosaic.|地板是美麗的馬賽克。
+elimination|noun|淘汰；消除|The goal is the elimination of waste.|目標是消除浪費。
+refined|adjective|精緻的；精煉的|He has refined taste.|他品味高雅。
+furnishing|noun|家具擺設|The furnishing of the room was simple.|房間布置很簡單。
+huh|interjection|嗯？|Pretty nice place, huh?|這地方不錯吧，嗯？
+flick|verb|輕彈|Just flick the switch.|按一下開關就好。
+paycheck|noun|薪水支票|I get my paycheck on Friday.|我星期五領薪水。
+qualitative|adjective|質化的|We did qualitative research.|我們做了質化研究。
+comet|noun|彗星|You can see the comet tonight.|今晚看得到彗星。
+steward|noun|服務員；管家|The steward brought us blankets.|服務員拿毯子給我們。
+collide|verb|相撞|The two carts nearly collide every time.|那兩台推車每次都差點相撞。
+vinegar|noun|醋|Add a little vinegar.|加一點醋。
+arrogant|adjective|傲慢的|He sounded arrogant on the phone.|他在電話裡聽起來很傲慢。
+advancement|noun|進步；升遷|The job offers chances for advancement.|這份工作有升遷機會。
+analyze|verb|分析|We analyze customer feedback.|我們分析顧客意見。
+tenure|noun|任期|Sales doubled during his tenure.|他任內業績翻倍。
+ordeal|noun|折磨|The long flight was an ordeal.|長途飛行真是折磨。
+eruption|noun|爆發|The eruption closed the airport.|火山爆發使機場關閉。
+rehearse|verb|排練|We need to rehearse the speech.|我們得排練演講。
+masterpiece|noun|傑作|This painting is his masterpiece.|這幅畫是他的傑作。
+kite|noun|風箏|The boy is flying a kite.|男孩在放風箏。
+ornament|noun|裝飾品|She hung an ornament on the tree.|她在樹上掛了裝飾品。
+flicker|verb|閃爍|The lights flicker in bad weather.|天氣不好時燈會閃。
+tiring|adjective|累人的|It was a tiring day.|那天很累人。
+comprehend|verb|理解|It is hard to comprehend the size.|很難想像它有多大。
+monarchy|noun|君主制|The country is a monarchy.|這個國家是君主制。
+navigation|noun|導航|The car has a navigation system.|這輛車有導航系統。
+freezing|adjective|極冷的|It's freezing outside.|外面冷死了。
+humiliation|noun|羞辱|The loss was a humiliation.|輸球是一種羞辱。
+heater|noun|暖氣機|Please turn on the heater.|請打開暖氣。
+sob|verb|啜泣|I heard someone sob.|我聽到有人啜泣。
+recollection|noun|記憶|I have no recollection of the meeting.|我完全不記得那場會議。
+affinity|noun|喜愛；親近感|She has an affinity for animals.|她天生喜歡動物。
+expectancy|noun|預期|Life expectancy is rising.|平均壽命正在提高。
+scoop|noun|一勺|I'd like one scoop of vanilla.|我要一球香草。
+limestone|noun|石灰岩|The church is built of limestone.|教堂是石灰岩建造的。
+fellowship|noun|獎助金；情誼|She won a research fellowship.|她得到研究獎助金。
+syllable|noun|音節|Stress the first syllable.|重音在第一音節。
+irregular|adjective|不規則的|He works irregular hours.|他上班時間不固定。
+desired|adjective|想要的|Choose your desired color.|選擇您想要的顏色。
+trout|noun|鱒魚|I'll have the grilled trout.|我要烤鱒魚。
+intrinsic|adjective|內在的|The ring has little intrinsic value.|這枚戒指本身沒什麼價值。
+chant|verb|反覆喊叫|The fans began to chant his name.|球迷開始高喊他的名字。
+inquire|verb|詢問|I'm calling to inquire about the job.|我打來詢問那份工作。
+grace|noun|優雅|She moves with grace.|她動作優雅。
+appealing|adjective|吸引人的|The offer is very appealing.|這個優惠很吸引人。
+informed|adjective|了解情況的|Please keep me informed.|請隨時讓我知道狀況。
+automobile|noun|汽車|The automobile industry is changing.|汽車產業正在改變。
+groove|noun|溝槽|The door slides along a groove.|門沿著溝槽滑動。
+blunt|adjective|直率的；鈍的|To be blunt, I don't like it.|直說了，我不喜歡。
+valuation|noun|估價|We asked for a valuation of the house.|我們請人為房子估價。
+pinch|noun|一撮|Add a pinch of salt.|加一小撮鹽。
+scrub|verb|刷洗|Scrub the pan with hot water.|用熱水刷鍋子。
+patriotic|adjective|愛國的|They sang a patriotic song.|他們唱了愛國歌曲。
+quantum|noun|量子|He studies quantum physics.|他研究量子物理。
+mortar|noun|灰泥；研缽|The mortar between the bricks is loose.|磚塊間的灰泥鬆了。
+liar|noun|說謊者|Are you calling me a liar?|你是說我說謊嗎？
+gem|noun|寶石；珍品|This cafe is a hidden gem.|這家咖啡店是隱藏版好店。
+revolt|noun|反抗|The tax caused a revolt.|那項稅引發反抗。
+novelty|noun|新奇的事物|The novelty soon wore off.|新鮮感很快就過了。
+polymer|noun|聚合物|Plastic is a polymer.|塑膠是一種聚合物。
+cheque|noun|支票（英式）|Can I pay by cheque?|我可以用支票付款嗎？
+brace|verb|做好準備|Brace yourself for a busy week.|準備迎接忙碌的一週。
+alphabetical|adjective|按字母順序的|The names are in alphabetical order.|名字依字母順序排列。
+elevation|noun|海拔；高度|The village is at a high elevation.|村子海拔很高。
+unfamiliar|adjective|不熟悉的|I'm unfamiliar with this area.|我對這一區不熟。
+pave|verb|鋪路|They will pave the parking lot.|他們會鋪停車場的路面。
+chore|noun|雜務|Washing dishes is my least favorite chore.|洗碗是我最討厭的家事。
+alas|interjection|唉|Alas, the tickets were sold out.|唉，票賣光了。
+factual|adjective|事實的|The report has a factual error.|報告有事實上的錯誤。
+generosity|noun|慷慨|Thank you for your generosity.|謝謝您的慷慨。
+simplify|verb|簡化|We want to simplify the process.|我們想簡化流程。
+glossy|adjective|有光澤的|The magazine is printed on glossy paper.|雜誌印在亮面紙上。
+ascertain|verb|查明|We are trying to ascertain the cause.|我們正設法查明原因。
+cannon|noun|大砲|There is an old cannon in the park.|公園裡有一門舊大砲。
+conserve|verb|節約|Turn off lights to conserve energy.|關燈以節約能源。
+mock|verb|嘲笑|Don't mock his accent.|別嘲笑他的口音。
+overlap|verb|重疊|Our shifts overlap by an hour.|我們的班次重疊一小時。
+flank|noun|側面|A path runs along the flank of the hill.|一條小路沿著山坡側面延伸。
+nylon|noun|尼龍|The bag is made of nylon.|這個包是尼龍做的。
+repertoire|noun|全部曲目|The band has a large repertoire.|這個樂團曲目很多。
+disruption|noun|中斷；干擾|We apologize for the disruption.|造成干擾，敬請見諒。
+overwhelmingly|adverb|壓倒性地|Staff voted overwhelmingly for the plan.|員工以壓倒性多數支持計畫。
+reed|noun|蘆葦|Birds hide among the reed beds.|鳥躲在蘆葦叢裡。
+pierce|verb|刺穿|The needle will pierce the cloth.|針會穿過布料。
+microscope|noun|顯微鏡|Look at it under a microscope.|用顯微鏡看。
+improving|adjective|改善中的|Her health is improving.|她的健康正在好轉。
+plank|noun|木板|He walked across a wooden plank.|他走過木板。
+aerospace|noun|航太|She is an aerospace engineer.|她是航太工程師。
+implicate|verb|牽連|The e-mails implicate two managers.|那些郵件牽連到兩位經理。
+rein|noun|韁繩；控制|She gave me free rein on the project.|她讓我全權處理這個專案。
+foil|noun|鋁箔|Wrap the food in foil.|用鋁箔把食物包起來。
+niche|noun|利基市場|They found a niche in pet travel.|他們在寵物旅遊找到利基。
+vaguely|adverb|模糊地|I vaguely remember him.|我隱約記得他。
+commuter|noun|通勤者|The commuter train was late.|通勤電車誤點了。
+grievance|noun|不滿；申訴|She filed a grievance with HR.|她向人資提出申訴。
+bruise|noun|瘀青|I have a bruise on my arm.|我手臂上有瘀青。
+autobiography|noun|自傳|He is writing his autobiography.|他正在寫自傳。
+endanger|verb|危及|Do not endanger other drivers.|不要危害其他駕駛。
+safeguard|verb|保護|We safeguard your personal data.|我們保護您的個人資料。
+hockey|noun|曲棍球|They play ice hockey in winter.|他們冬天打冰上曲棍球。
+cabbage|noun|高麗菜|Cut the cabbage into strips.|把高麗菜切絲。
+bureaucratic|adjective|官僚的|The process is too bureaucratic.|這個流程太官僚了。
+lateral|adjective|側面的|It was a lateral move within the company.|那是公司內部的平調。
+indictment|noun|起訴|The indictment was announced today.|今天宣布了起訴。
+benign|adjective|良性的|The tumor is benign.|腫瘤是良性的。
+receptor|noun|受體|The drug blocks a pain receptor.|這種藥會阻斷疼痛受體。
+elevate|verb|抬高|Elevate your foot to reduce swelling.|抬高腳部以消腫。
+idle|adjective|閒置的|The machines are idle on Sundays.|機器星期天閒置。
+periodic|adjective|定期的|We do periodic checks.|我們做定期檢查。
+clown|noun|小丑|The clown made balloon animals.|小丑做了氣球動物。
+credible|adjective|可信的|Is the source credible?|消息來源可信嗎？
+vietnamese|adjective|越南的|We ate at a Vietnamese restaurant.|我們在越南餐廳吃飯。
+novelist|noun|小說家|The novelist signed my book.|小說家在我的書上簽名。
+adolescence|noun|青春期|Adolescence can be a hard time.|青春期可能很難熬。
+comprehension|noun|理解|This test checks reading comprehension.|這個測驗考閱讀理解。
+exhausted|adjective|精疲力盡的|I'm exhausted after the move.|搬完家我累壞了。
+cumulative|adjective|累積的|The effect is cumulative.|效果會累積。
+intercept|verb|攔截|Police tried to intercept the car.|警方試圖攔截那輛車。
+spacious|adjective|寬敞的|The apartment is bright and spacious.|公寓明亮又寬敞。
+feat|noun|壯舉|It was an amazing feat.|那是驚人的壯舉。
+excel|verb|擅長|She excels at sales, and she hopes to excel in management.|她很會做業務，也希望在管理上表現出色。
+fireman|noun|消防員|The fireman climbed the ladder.|消防員爬上梯子。
+reluctance|noun|不情願|He agreed with some reluctance.|他有點不情願地答應了。
+canoe|noun|獨木舟|We rented a canoe on the lake.|我們在湖上租了獨木舟。
+aftermath|noun|後果|They met in the aftermath of the storm.|暴風雨過後他們開了會。
+paradigm|noun|範例；典範|It is a new paradigm for education.|這是教育的新典範。
+fuss|noun|大驚小怪|Don't make a fuss.|別大驚小怪。
+awe|noun|敬畏|We looked at the view in awe.|我們驚嘆地看著美景。
+parasite|noun|寄生蟲|The fish had a parasite.|那條魚有寄生蟲。
+enrich|verb|使豐富|Travel can enrich your life.|旅行能豐富人生。
+triple|verb|變三倍|We hope to triple our sales.|我們希望業績成長為三倍。
+dodge|verb|閃避|He tried to dodge the question.|他想迴避問題。
+blankly|adverb|茫然地|She looked at me blankly.|她茫然地看著我。
+hinder|verb|阻礙|Bad weather may hinder the work.|壞天氣可能妨礙工程。
+pasta|noun|義大利麵|I'll have the seafood pasta.|我要海鮮義大利麵。
+archaeology|noun|考古學|He studies archaeology.|他研究考古學。
+admittedly|adverb|誠然|Admittedly, it was my mistake.|的確，那是我的錯。
+booklet|noun|小冊子|The booklet explains the rules.|這本小冊子說明規則。
+filthy|adjective|骯髒的|The carpet is filthy.|地毯髒得要命。
+indifference|noun|冷漠|His indifference surprised me.|他的冷漠讓我驚訝。
+confide|verb|吐露秘密|You can confide in me.|你可以跟我說心事。
+intricate|adjective|複雜精細的|The box has an intricate design.|這個盒子圖案很精細。
+swamp|noun|沼澤|The road runs past a swamp.|這條路經過沼澤。
+woods|noun|樹林|We walked in the woods.|我們在樹林裡散步。
+revolve|verb|旋轉；圍繞|His days revolve around his kids.|他的生活以孩子為中心。
+wrapping|noun|包裝|She tore off the wrapping paper.|她撕開包裝紙。
+endangered|adjective|瀕臨絕種的|The panda was an endangered animal.|貓熊曾是瀕危動物。
+prevalent|adjective|普遍的|Colds are prevalent in winter.|冬天感冒很普遍。
+proceeds|noun|收益|All proceeds go to charity.|所有收益捐作公益。
+rap|noun|饒舌音樂|He listens to rap.|他聽饒舌音樂。
+friction|noun|摩擦|There is friction between the two teams.|兩個團隊之間有摩擦。
+pear|noun|梨子|This pear is not ripe yet.|這顆梨子還沒熟。
+visibility|noun|能見度|Visibility is poor in the fog.|霧中能見度很差。
+sharpen|verb|削尖；磨利|Please sharpen these pencils.|請削這些鉛筆。
+gardening|noun|園藝|Gardening is my hobby.|園藝是我的嗜好。
+appropriation|noun|撥款；挪用|The appropriation was approved.|撥款獲得批准。
+pamphlet|noun|小冊子|Take a pamphlet from the desk.|請從櫃台拿一本小冊子。
+volcanic|adjective|火山的|The island is volcanic.|這是座火山島。
+dispatch|verb|派遣；發送|We dispatch orders within a day.|我們一天內出貨。
+bypass|verb|繞過|Take this road to bypass the city.|走這條路可以繞過市區。
+disciple|noun|門徒|He was a disciple of the master.|他是那位大師的弟子。
+kidnap|verb|綁架|They planned to kidnap him.|他們計畫綁架他。
+reluctantly|adverb|不情願地|She reluctantly agreed.|她勉強同意了。
+heave|verb|用力舉起|It took two men to heave the box up.|要兩個人才抬得動箱子。
+purity|noun|純淨|They test the purity of the water.|他們檢測水的純度。
+stifle|verb|抑制|He tried to stifle a yawn.|他努力忍住呵欠。
+glamorous|adjective|有魅力的|It is not a glamorous job.|這份工作並不光鮮。
+denote|verb|表示|Red numbers denote a loss.|紅字表示虧損。
+den|noun|獸穴；書房|He works in his den.|他在書房工作。
+vapour|noun|蒸氣（英式）|Water vapour covered the window.|水蒸氣布滿窗戶。
+beginner|noun|初學者|This class is for the total beginner.|這堂課是給完全的初學者。
+doom|noun|厄運|It is not all doom and gloom.|情況沒那麼糟。
+conspicuous|adjective|顯眼的|Put the sign in a conspicuous place.|把告示放在顯眼的地方。
+gland|noun|腺體|The gland produces sweat.|這種腺體會分泌汗水。
+helper|noun|幫手|We need one more helper.|我們還需要一位幫手。
+indifferent|adjective|冷淡的|She seemed indifferent to the news.|她對消息似乎無動於衷。
+startling|adjective|驚人的|It was a startling discovery.|那是驚人的發現。
+glide|verb|滑行|Swans glide across the lake.|天鵝在湖面上滑行。
+imbalance|noun|失衡|There is a trade imbalance.|貿易失衡。
+bully|noun|霸凌者|He stood up to the bully.|他勇敢面對霸凌者。
+reclaim|verb|取回|You can reclaim your bag here.|您可以在這裡取回行李。
+vest|noun|背心|Workers must wear a safety vest.|工人必須穿安全背心。
+stroll|noun|散步|We went for a stroll after dinner.|我們晚餐後去散步。
+contaminate|verb|汙染|Oil may contaminate the water.|油可能會汙染水源。
+daunting|adjective|令人卻步的|The task looks daunting.|這項任務看起來很嚇人。
+liner|noun|襯墊；郵輪|Put a liner in the trash can.|在垃圾桶裡套上垃圾袋。
+bargaining|noun|議價|Bargaining is normal at the market.|在市場殺價很正常。
+batter|noun|麵糊|Pour the batter into the pan.|把麵糊倒進鍋裡。
+wield|verb|行使（權力）|Few people wield that much power.|很少人有那麼大的權力。
+subordinate|noun|下屬|He is polite to every subordinate.|他對每位下屬都很客氣。
+youthful|adjective|年輕的|She has a youthful smile.|她有年輕的笑容。
+ache|verb|疼痛|My feet ache after work.|下班後我腳很痠。
+chaotic|adjective|混亂的|The first day was chaotic.|第一天一片混亂。
+shorten|verb|縮短|Can you shorten these pants?|可以改短這條褲子嗎？
+excellence|noun|卓越|We are known for excellence in service.|我們以卓越服務聞名。
+appendix|noun|附錄；盲腸|See the appendix for details.|詳情請見附錄。
+rugby|noun|橄欖球|He plays rugby on weekends.|他週末打橄欖球。
+revert|verb|恢復|The settings will revert to default.|設定會恢復預設。
+ceramics|noun|陶瓷|She teaches ceramics.|她教陶藝。
+detention|noun|拘留；留校|He was kept in detention.|他被拘留。
+memoir|noun|回憶錄|Her memoir became a bestseller.|她的回憶錄成了暢銷書。
+reap|verb|收穫|You will reap the benefits later.|你以後會嘗到好處。
+outskirts|noun|郊外|The factory is on the outskirts of town.|工廠在鎮郊。
+insurer|noun|保險公司|Call your insurer after an accident.|出事後打給保險公司。
+oriental|adjective|東方的|He collects oriental rugs.|他收藏東方地毯。
+newsletter|noun|電子報|Our newsletter comes out monthly.|我們的電子報每月發行。
+honeymoon|noun|蜜月|They spent their honeymoon in Bali.|他們在峇里島度蜜月。
+developmental|adjective|發展的|The product is at a developmental stage.|產品還在開發階段。
+vector|noun|向量；病媒|The mosquito is a disease vector.|蚊子是病媒。
+cosmic|adjective|宇宙的|They study cosmic rays.|他們研究宇宙射線。
+relic|noun|遺物|The bell is a relic of the past.|這口鐘是過去的遺物。
+razor|noun|刮鬍刀|I forgot my razor.|我忘了帶刮鬍刀。
+peril|noun|危險|The ship was in great peril.|船陷入極大危險。
+regression|noun|退步；迴歸|We used a regression model.|我們使用迴歸模型。
+node|noun|節點|Each node connects to the network.|每個節點都連到網路。
+maple|noun|楓樹|The maple turns red in fall.|楓樹秋天會變紅。
+mentor|noun|導師|She was my mentor at work.|她是我工作上的導師。
+lessen|verb|減少|Rest will lessen the pain.|休息會減輕疼痛。
+amnesty|noun|特赦|The government offered an amnesty.|政府提出特赦。
+plow|verb|犁田；鏟雪|Farmers plow the field in spring.|農夫春天犁田。
+tempting|adjective|誘人的|The offer is tempting.|這個優惠很誘人。
+nominee|noun|被提名人|She is a nominee for the award.|她獲得這個獎的提名。
+cultivation|noun|栽培|The land is used for rice cultivation.|這塊地用來種稻。
+forced|adjective|被迫的|The plane made a forced landing.|飛機迫降了。
+problematic|adjective|有問題的|The schedule is problematic.|這個時程有問題。
+pronounced|adjective|明顯的|He speaks with a pronounced accent.|他說話口音很重。
+addict|noun|上癮者|I'm a coffee addict.|我是咖啡成癮者。
+betting|noun|賭博|Betting on games is illegal here.|在這裡賭球違法。
+fairness|noun|公平|Fairness matters to our customers.|顧客很在意公平。
+waterfall|noun|瀑布|We hiked to a waterfall.|我們健行到瀑布。
+berry|noun|莓果|Don't eat that berry.|別吃那顆莓果。
+anguish|noun|極度痛苦|He cried out in anguish.|他痛苦地大叫。
+accountable|adjective|負責的|Managers are accountable for results.|經理要為成果負責。
+buffet|noun|自助餐|Breakfast is a buffet.|早餐是自助式。
+instalment|noun|分期付款（英式）|The first instalment is due today.|第一期款今天到期。
+madame|noun|女士|Madame, your table is ready.|女士，您的座位好了。
+persistence|noun|堅持|Her persistence paid off.|她的堅持有了回報。
+logo|noun|商標|We are designing a new logo.|我們在設計新商標。
+folder|noun|資料夾|Save it in the shared folder.|存到共用資料夾。
+dismissal|noun|解僱|He appealed his dismissal.|他對解僱提出申訴。
+adjective|noun|形容詞|"Happy" is an adjective.|「Happy」是形容詞。
+principally|adverb|主要地|We work principally with schools.|我們主要和學校合作。
+ragged|adjective|破爛的|He wore a ragged coat.|他穿著破爛的外套。
+baron|noun|男爵；大亨|He was an oil baron.|他是石油大亨。
+orderly|adjective|有秩序的|Please form an orderly line.|請依序排隊。
+glowing|adjective|熱烈讚揚的|The show got glowing reviews.|這場表演佳評如潮。
+unfriendly|adjective|不友善的|The clerk was unfriendly.|那位店員不太友善。
+swirl|verb|旋轉|Swirl the wine in the glass.|輕搖杯中的酒。
+wow|interjection|哇|Wow, that's a great price!|哇，價格真棒！
+noisily|adverb|吵鬧地|The children played noisily.|孩子們吵鬧地玩耍。
+brandy|noun|白蘭地|He ordered a brandy.|他點了一杯白蘭地。
+intimidate|verb|恐嚇|Don't let big words intimidate you.|別被難字嚇到。
+hose|noun|水管|Water the garden with a hose.|用水管澆花園。
+eccentric|adjective|古怪的|My uncle is a little eccentric.|我叔叔有點古怪。
+oyster|noun|牡蠣|I tried a fresh oyster.|我嘗了新鮮牡蠣。
+messy|adjective|凌亂的|My desk is messy.|我的桌子很亂。
+mosque|noun|清真寺|The mosque is open to visitors.|清真寺開放參觀。
+madness|noun|瘋狂|Driving in this storm is madness.|在這種暴風雨中開車真是瘋了。
+charcoal|noun|木炭|We need charcoal for the grill.|烤肉需要木炭。
+prominence|noun|顯赫；重要|She rose to prominence as a chef.|她以主廚身分成名。
+aquarium|noun|水族館|The kids loved the aquarium.|孩子們很喜歡水族館。
+temperament|noun|性情|The dog has a gentle temperament.|這隻狗性情溫和。
+buzz|verb|嗡嗡響|I felt my phone buzz.|我感覺到手機在震動。
+inference|noun|推論|That is just an inference.|那只是推論。
+patronage|noun|惠顧|Thank you for your patronage.|感謝您的惠顧。
+saga|noun|長篇故事|The film is a family saga.|這部電影是家族史詩。
+mentality|noun|心態|The team has a winning mentality.|這支球隊有贏家心態。
+physiological|adjective|生理的|Stress has physiological effects.|壓力有生理上的影響。
+hymn|noun|聖歌|They sang a hymn.|他們唱了一首聖歌。
+petroleum|noun|石油|Petroleum prices went up.|石油價格上漲。
+wavelength|noun|波長|We are on the same wavelength.|我們很合拍。
+aspire|verb|渴望|I aspire to run my own shop.|我渴望開自己的店。
+hood|noun|兜帽；引擎蓋|The jacket has a hood.|這件外套有帽子。
+drawback|noun|缺點|The only drawback is the price.|唯一的缺點是價格。
+homeland|noun|祖國|He returned to his homeland.|他回到祖國。
+cute|adjective|可愛的|What a cute puppy!|好可愛的小狗！
+suffice|verb|足夠|One copy will suffice.|一份就夠了。
+forestry|noun|林業|He works in forestry.|他從事林業。
+prolonged|adjective|長時間的|Avoid prolonged exposure to the sun.|避免長時間曝曬。
+bolster|verb|增強|Good reviews bolster our confidence.|好評增強我們的信心。
+dissatisfaction|noun|不滿|Customers expressed dissatisfaction.|顧客表達不滿。
+abstraction|noun|抽象概念|Time is an abstraction.|時間是抽象概念。
+longing|noun|渴望|She felt a longing for home.|她很想家。
+happening|noun|發生的事|It was a strange happening.|那是件怪事。
+arbitration|noun|仲裁|The dispute went to arbitration.|糾紛進入仲裁。
+junction|noun|交叉路口|Turn left at the next junction.|下個路口左轉。
+flare|verb|突然燃起|Tempers may flare in the heat.|天氣熱時容易動怒。
+mourn|verb|哀悼|The town continues to mourn him.|全鎮仍在哀悼他。
+evaporate|verb|蒸發|Water will evaporate quickly in the sun.|水在太陽下很快蒸發。
+inland|adverb|內陸|We drove inland from the coast.|我們從海岸往內陸開。
+abound|verb|大量存在|Good restaurants abound here.|這裡好餐廳很多。
+recede|verb|退去|The flood began to recede.|洪水開始消退。
+bathe|verb|洗澡|Bathe the dog once a month.|每個月幫狗洗一次澡。
+relieved|adjective|鬆一口氣的|I was relieved to hear the news.|聽到消息我鬆了一口氣。
+succumb|verb|屈服|Don't succumb to pressure.|別向壓力屈服。
+disco|noun|迪斯可|They danced at the disco.|他們在迪斯可跳舞。
+trio|noun|三人組|A jazz trio played at dinner.|晚餐時有爵士三重奏演出。
+enduring|adjective|持久的|The song has enduring appeal.|這首歌歷久不衰。
+impetus|noun|推動力|The award gave impetus to the project.|這個獎推動了專案。
+slippery|adjective|滑的|The floor is slippery.|地板很滑。
+boredom|noun|無聊|I read to fight boredom.|我靠閱讀打發無聊。
+simulation|noun|模擬|We ran a computer simulation.|我們做了電腦模擬。
+shaky|adjective|搖晃的|The table is a bit shaky.|桌子有點搖晃。
+propel|verb|推進|Two engines propel the boat.|兩具引擎推動這艘船。
+statewide|adjective|全州的|It is a statewide program.|這是全州性的計畫。
+vault|noun|金庫|The gold is in the vault.|黃金在金庫裡。
+oval|adjective|橢圓形的|We need an oval table.|我們需要一張橢圓形桌子。
+twelfth|adjective|第十二的|My office is on the twelfth floor.|我的辦公室在十二樓。
+legitimacy|noun|正當性|They questioned the legitimacy of the vote.|他們質疑投票的正當性。
+cavity|noun|蛀牙洞；空腔|The dentist found a cavity.|牙醫發現一顆蛀牙。
+sculptor|noun|雕刻家|The sculptor works in stone.|那位雕刻家用石材創作。
+adore|verb|非常喜愛|The children adore their teacher.|孩子們非常喜歡老師。
+infer|verb|推論|What can you infer from the letter?|從這封信你能推論出什麼？
+addiction|noun|上癮|He overcame his addiction.|他克服了成癮問題。
+literal|adjective|字面的|That is the literal meaning.|那是字面上的意思。
+reiterate|verb|重申|Let me reiterate the main point.|讓我重申重點。
+vapor|noun|蒸氣|Steam is water vapor.|水汽就是水蒸氣。
+intuition|noun|直覺|My intuition was right.|我的直覺是對的。
+memorandum|noun|備忘錄|She sent a memorandum to all staff.|她寄備忘錄給全體員工。
+spawn|verb|催生；產卵|Success may spawn imitators.|成功可能引來模仿者。
+clasp|noun|扣環|The clasp on my necklace broke.|我項鍊的扣環壞了。
+grouping|noun|分組|The grouping is based on age.|依年齡分組。
+constructive|adjective|有建設性的|Thank you for the constructive feedback.|謝謝有建設性的意見。
+insane|adjective|瘋狂的|The prices here are insane.|這裡的價格太瘋狂了。
+con|noun|缺點；騙局|List every pro and con.|列出所有優缺點。
+renaissance|noun|復興；文藝復興|The city is enjoying a renaissance.|這座城市正在復興。
+heighten|verb|提高|Music can heighten the mood.|音樂能烘托氣氛。
+invaluable|adjective|極寶貴的|Your help was invaluable.|你的幫忙非常寶貴。
+armored|adjective|裝甲的|The money came in an armored truck.|錢是用運鈔車送來的。
+locality|noun|地區|There are few shops in this locality.|這一帶商店很少。
+plainly|adverb|清楚地|He plainly doesn't agree.|他顯然不同意。
+staple|noun|主食；訂書針|Rice is a staple food here.|米飯是這裡的主食。
+hub|noun|樞紐|The airport is a major hub.|這座機場是主要樞紐。
+terminology|noun|術語|Legal terminology is difficult.|法律術語很難。
+enclosure|noun|圍欄；附件|The tiger is in its enclosure.|老虎在圍欄裡。
+bloc|noun|集團|The trade bloc has ten members.|這個貿易集團有十個成員。
+lust|noun|強烈慾望|He has a lust for power.|他渴望權力。
+discern|verb|辨別|It is hard to discern the truth.|很難分辨真相。
+mattress|noun|床墊|This mattress is too soft.|這張床墊太軟了。
+insulation|noun|隔熱|Good insulation keeps the house warm.|良好隔熱讓房子保暖。
+radius|noun|半徑|We deliver within a five-mile radius.|我們在五英里範圍內配送。
+bankrupt|adjective|破產的|The airline went bankrupt.|那家航空公司破產了。
+animated|adjective|動畫的；熱烈的|We watched an animated film.|我們看了動畫片。
+kettle|noun|水壺|The kettle is boiling.|水壺的水滾了。
+lottery|noun|樂透|She won the lottery.|她中了樂透。
+sensory|adjective|感官的|The exhibit is a sensory experience.|這個展覽是感官體驗。
+donkey|noun|驢子|The donkey carried our bags.|驢子馱著我們的行李。
+rig|noun|鑽油設備|He works on an oil rig.|他在鑽油平台工作。
+foe|noun|敵人|Is he a friend or a foe?|他是敵是友？
+bust|verb|弄壞；破產|Don't bust the lock.|別弄壞鎖。
+linebacker|noun|線衛（美式足球）|The linebacker made a great play.|線衛打出精彩一球。
+sinister|adjective|邪惡的；不祥的|The house looks sinister at night.|那棟房子晚上看起來很陰森。
+overview|noun|概觀|Here is a brief overview.|以下是簡單的概述。
+compression|noun|壓縮|Compression makes the file smaller.|壓縮讓檔案變小。
+demon|noun|惡魔|The hero fights a demon.|主角和惡魔戰鬥。
+scripture|noun|經文|He read a passage of scripture.|他讀了一段經文。
+militia|noun|民兵|The militia guarded the bridge.|民兵守衛那座橋。
+upscale|adjective|高檔的|It is an upscale neighborhood.|那是高級社區。
+understandable|adjective|可以理解的|Your concern is understandable.|你的擔心可以理解。
+paste|verb|貼上|Copy and paste the link.|複製貼上連結。
+negligence|noun|疏忽|The accident was caused by negligence.|事故是疏忽造成的。
+landowner|noun|地主|The landowner sold the field.|地主賣掉了那塊田。
+bush|noun|灌木叢|The cat is hiding in the bush.|貓躲在灌木叢裡。
+earnest|adjective|認真的|She is an earnest student.|她是認真的學生。
+simultaneous|adjective|同時的|We provide simultaneous interpretation.|我們提供同步口譯。
+ion|noun|離子|The battery is a lithium ion type.|這是鋰離子電池。
+spiral|noun|螺旋|The stairs form a spiral.|樓梯呈螺旋狀。
+siren|noun|警笛|I heard a siren outside.|我聽到外面有警笛聲。
+deposition|noun|證詞；沉積|The witness gave a deposition.|證人作了書面證詞。
+larva|noun|幼蟲|The larva becomes a butterfly.|幼蟲會變成蝴蝶。
+floating|adjective|漂浮的|We visited a floating market.|我們參觀了水上市場。
+whichever|pronoun|無論哪個|Take whichever you like.|喜歡哪個就拿哪個。
+respiratory|adjective|呼吸的|He has a respiratory infection.|他呼吸道感染。
+insulin|noun|胰島素|She takes insulin every day.|她每天打胰島素。
+turtle|noun|烏龜|The turtle moved slowly.|烏龜慢慢移動。
+tricky|adjective|棘手的|That's a tricky question.|這問題很棘手。
+savor|verb|品味|Savor every bite.|細細品嘗每一口。
+blossom|noun|花|The cherry blossom is out.|櫻花開了。
+distributor|noun|經銷商|Contact your local distributor.|請聯絡當地經銷商。
+commemorate|verb|紀念|The stamps commemorate the event.|這套郵票紀念這件事。
+sibling|noun|兄弟姊妹|I have one sibling.|我有一個兄弟姊妹。
+exhaustion|noun|精疲力竭|He fainted from exhaustion.|他累到昏倒。
+tailor|noun|裁縫師|The tailor shortened my sleeves.|裁縫師改短了我的袖子。
+waitress|noun|女服務生|The waitress took our order.|女服務生幫我們點餐。
+relentless|adjective|持續不斷的|The heat was relentless.|熱浪沒有停過。
+anymore|adverb|再也|I don't live there anymore.|我不住那裡了。
+glamour|noun|魅力|She loves the glamour of show business.|她喜歡演藝圈的光鮮。
+yarn|noun|毛線|I bought some blue yarn.|我買了一些藍色毛線。
+unwanted|adjective|不想要的|Donate your unwanted books.|把不要的書捐出來。
+obstruction|noun|阻礙物|Remove any obstruction from the door.|移開門口的障礙物。
+souvenir|noun|紀念品|I bought a souvenir for my mother.|我買了紀念品給媽媽。
+utilise|verb|利用（英式）|We should utilise this space.|我們應該利用這個空間。
+converge|verb|匯集|Two rivers converge here.|兩條河在這裡匯流。
+discontent|noun|不滿|There is discontent among the staff.|員工有所不滿。
+stolen|adjective|被偷的|The police found the stolen car.|警方找到失竊的車。
+periodically|adverb|定期地|Change your password periodically.|定期更換密碼。
+wartime|noun|戰時|Food was scarce in wartime.|戰時食物匱乏。
+shortcoming|noun|缺點|Its only shortcoming is battery life.|它唯一的缺點是續航力。
+vacancy|noun|職缺；空房|There is a vacancy in our sales team.|我們業務部有職缺。
+convene|verb|召集|We will convene a meeting tomorrow.|我們明天會召開會議。
+adorn|verb|裝飾|Flowers adorn the entrance.|花朵裝飾著入口。
+tuna|noun|鮪魚|I'd like a tuna sandwich.|我要鮪魚三明治。
+misunderstand|verb|誤解|Please don't misunderstand me.|請別誤會我。
+disregard|verb|不理會|Please disregard my last e-mail.|請忽略我上一封信。
+wetland|noun|溼地|The wetland is home to many birds.|這片溼地是許多鳥的家。
+frail|adjective|虛弱的|He looks old and frail.|他看起來又老又虛弱。
+contour|noun|輪廓|The chair follows the contour of your back.|這椅子貼合你的背部曲線。
+outgoing|adjective|外向的；即將離任的|She is friendly and outgoing.|她友善又外向。
+alienate|verb|使疏遠|High prices may alienate customers.|高價可能會讓顧客流失。
+attainment|noun|成就；達到|We celebrate the attainment of our goal.|我們慶祝達成目標。
+volcano|noun|火山|The volcano is still active.|這座火山還在活動。
+compulsory|adjective|強制的|Helmets are compulsory.|必須戴安全帽。
+endorsement|noun|背書；代言|He signed an endorsement deal.|他簽了代言合約。
+dismay|noun|沮喪|To my dismay, it was sold out.|讓我失望的是賣完了。
+expressive|adjective|富表情的|She has expressive eyes.|她的眼睛很會說話。
+yep|interjection|對啊|Yep, I'm ready.|對啊，我準備好了。
+martial|adjective|軍事的；武術的|He teaches martial arts.|他教武術。
+depot|noun|倉庫；車站|The buses return to the depot.|公車回到調度站。
+proportional|adjective|成比例的|The fee is proportional to the size.|費用依大小而定。
+peninsula|noun|半島|The hotel is on a peninsula.|飯店位於半島上。
+modeling|noun|模特兒工作；建模|She started modeling at eighteen.|她十八歲開始當模特兒。
+necklace|noun|項鍊|She lost her necklace.|她弄丟了項鍊。
+catalyst|noun|催化劑|The event was a catalyst for change.|這事件促成了改變。
+chestnut|noun|栗子|I bought a roasted chestnut cake.|我買了烤栗子蛋糕。
+stun|verb|使大吃一驚|The news will stun everyone.|這消息會震驚所有人。
+nostalgia|noun|懷舊|The old songs fill me with nostalgia.|老歌讓我滿懷鄉愁。
+coupon|noun|優惠券|Can I use this coupon?|我可以用這張優惠券嗎？
+stalk|noun|莖|Cut off the stalk.|把莖切掉。
+antiquity|noun|古代；古物|The vase dates from antiquity.|這花瓶可追溯到古代。
+twilight|noun|暮光|We walked home at twilight.|我們在暮色中走回家。
+orient|verb|使適應|This tour will orient new staff.|這趟導覽會讓新人熟悉環境。
+anomaly|noun|異常|We found an anomaly in the data.|我們在資料中發現異常。
+crying|adjective|迫切的|There is a crying need for nurses.|迫切需要護理師。
+treasurer|noun|財務主管|The treasurer keeps the accounts.|財務長負責記帳。
+saying|noun|諺語|It is an old saying.|那是一句老話。
+pervasive|adjective|普遍的|Phones are pervasive in modern life.|手機在現代生活無所不在。
+universally|adverb|普遍地|The idea was universally accepted.|這個想法被普遍接受。
+squat|verb|蹲|Squat down to lift the box.|蹲下來搬箱子。
+dye|verb|染色|I want to dye my hair brown.|我想把頭髮染成棕色。
+pedal|noun|踏板|Press the brake pedal.|踩煞車踏板。
+degradation|noun|惡化|The report studies soil degradation.|報告研究土壤劣化。
+silicon|noun|矽|Chips are made of silicon.|晶片是矽做的。
+arrogance|noun|傲慢|His arrogance annoyed the team.|他的傲慢惹惱了團隊。
+barbecue|noun|烤肉|We are having a barbecue on Saturday.|我們星期六要烤肉。
+viking|noun|維京人|The museum has a Viking ship.|博物館有一艘維京船。
+creek|noun|小溪|The kids played by the creek.|孩子們在小溪邊玩。
+gloomy|adjective|陰沉的|The weather is gloomy.|天氣陰沉沉的。
+walnut|noun|核桃|I love walnut bread.|我愛核桃麵包。
+needless|adjective|不必要的|Needless to say, we were tired.|不用說，我們都累了。
+sitting|noun|一次坐著的時間|I read the book in one sitting.|我一口氣讀完那本書。
+jug|noun|水壺|Could we have a jug of water?|可以給我們一壺水嗎？
+flap|noun|蓋口；封口|Seal the flap of the envelope.|把信封封口黏好。
+clamp|noun|夾具|Hold it in place with a clamp.|用夾具固定住。
+authoritative|adjective|權威的|It is an authoritative guide.|這是權威指南。
+coordinator|noun|協調者|She is our event coordinator.|她是我們的活動統籌。
+alignment|noun|對齊；一致|Check the alignment of the text.|檢查文字是否對齊。
+geometry|noun|幾何學|Geometry was my favorite subject.|幾何是我最喜歡的科目。
+prosper|verb|繁榮|Small businesses prosper here.|小企業在這裡生意興隆。
+nominal|adjective|象徵性的；名義上的|There is a nominal fee.|只收象徵性費用。
+sentimental|adjective|感傷的|The ring has sentimental value.|這枚戒指有紀念價值。
+settler|noun|移居者|Each settler received some land.|每位移居者都分到土地。
+casually|adverb|隨意地|You can dress casually.|你可以穿得休閒一點。
+multitude|noun|眾多|There is a multitude of choices.|有許許多多的選擇。
+sensibility|noun|感受力|He has the sensibility of an artist.|他有藝術家的感受力。
+affected|adjective|受影響的|Call us if you are affected.|若您受影響請來電。
+reported|adjective|據報的|The reported cost is too high.|據報的費用太高了。
+domination|noun|支配|The film is about world domination.|這部電影講統治世界。
+menace|noun|威脅|Mosquitoes are a menace here.|蚊子在這裡是一大禍害。
+fortress|noun|要塞|The fortress stands on a hill.|要塞矗立在山丘上。
+smiling|adjective|微笑的|I like to see smiling faces.|我喜歡看到笑臉。
+bout|noun|一陣；一回合|He had a bout of flu.|他得了一場流感。
+deterrent|noun|嚇阻物|The alarm is a good deterrent.|警報器有很好的嚇阻作用。
+proprietor|noun|業主|The proprietor greeted each guest.|老闆和每位客人打招呼。
+alternate|verb|輪流|We alternate between two offices.|我們在兩個辦公室輪流上班。
+chronicle|noun|編年史|The book is a chronicle of the war.|這本書是戰爭編年史。
+rugged|adjective|崎嶇的；耐用的|The coast is wild and rugged.|海岸荒涼崎嶇。
+symmetry|noun|對稱|I like the symmetry of the building.|我喜歡這棟建築的對稱。
+crane|noun|起重機；鶴|The crane lifted the steel beam.|起重機吊起鋼梁。
+breadth|noun|寬度；廣度|Her breadth of knowledge is amazing.|她知識廣博得驚人。
+locomotive|noun|火車頭|The old locomotive runs on steam.|這台老火車頭用蒸汽驅動。
+fertilizer|noun|肥料|Add fertilizer to the soil.|在土裡加肥料。
+lettuce|noun|萵苣|I'd like extra lettuce.|我要多加生菜。
+hum|verb|哼唱|She likes to hum while she works.|她喜歡邊工作邊哼歌。
+shipping|noun|運送|Shipping is free over $50.|滿五十美元免運費。
+briefing|noun|簡報|The safety briefing is at nine.|安全簡報在九點。
+taiwan|noun|台灣|I'm from Taiwan.|我來自台灣。
+graceful|adjective|優雅的|The dancer is graceful.|那位舞者很優雅。
+transcend|verb|超越|Music can transcend language.|音樂能超越語言。
+envy|verb|羨慕|I envy your energy.|我羨慕你的活力。
+despise|verb|鄙視|I despise dishonesty.|我鄙視不誠實。
+cuisine|noun|料理|The hotel serves local cuisine.|飯店供應當地料理。
+butcher|noun|肉販|I bought the meat from a butcher.|我在肉鋪買肉。
+preacher|noun|傳教士|The preacher spoke for an hour.|傳教士講了一小時。
+vintage|adjective|復古的|She sells vintage clothes.|她賣復古服飾。
+boiler|noun|鍋爐|The boiler needs repair.|鍋爐需要修理。
+growl|verb|低吼|I heard the dog growl.|我聽到狗低吼。
+ruthless|adjective|無情的|He is a ruthless businessman.|他是無情的商人。
+disciplinary|adjective|紀律的|The company took disciplinary action.|公司採取了懲處。
+replicate|verb|複製|We tried to replicate the results.|我們試著重現結果。
+provisional|adjective|暫時的|This is a provisional schedule.|這是暫定時程。
+martyr|noun|烈士|He was remembered as a martyr.|他被追念為烈士。
+locker|noun|置物櫃|Leave your things in the locker.|把東西放在置物櫃。
+digest|verb|消化|Give me time to digest the news.|給我時間消化這個消息。
+painted|adjective|塗漆的|We sat on a painted bench.|我們坐在上了漆的長椅上。
+anatomy|noun|解剖學|Medical students study anatomy.|醫學生要學解剖學。
+utterance|noun|話語|She wrote down his every utterance.|她記下他說的每句話。
+embargo|noun|禁運|The trade embargo ended last year.|貿易禁運去年結束。
+exquisite|adjective|精美的|The jewelry is exquisite.|這些珠寶很精美。
+handwriting|noun|筆跡|I can't read your handwriting.|我看不懂你的字。
+uncommon|adjective|不常見的|Snow is uncommon here.|這裡很少下雪。
+mar|verb|破壞|Don't let rain mar the event.|別讓雨毀了活動。
+hybrid|noun|混合動力車；混合體|My car is a hybrid.|我的車是油電混合車。
+mingle|verb|交際；混合|Guests can mingle before dinner.|晚餐前賓客可以互相交流。
+sewer|noun|下水道|The sewer is blocked.|下水道堵住了。
+affluent|adjective|富裕的|It is an affluent suburb.|那是富裕的郊區。
+salon|noun|沙龍；美髮院|She works at a hair salon.|她在美髮院工作。
+vicinity|noun|附近|There are no banks in the vicinity.|附近沒有銀行。
+carving|noun|雕刻品|He bought a wood carving.|他買了木雕。
+vitality|noun|活力|The market is full of vitality.|市場充滿活力。
+flutter|verb|飄動|Flags flutter in the wind.|旗子在風中飄揚。
+overt|adjective|公開的|There was no overt criticism.|沒有公開的批評。
+provocative|adjective|挑釁的|The headline is provocative.|這標題很挑釁。
+stubborn|adjective|固執的|My father is stubborn.|我爸很固執。
+plateau|noun|高原；停滯期|Sales have reached a plateau.|銷量進入停滯期。
+lining|noun|內襯|The coat has a silk lining.|這件大衣有絲質內襯。
+multimedia|adjective|多媒體的|We made a multimedia presentation.|我們做了多媒體簡報。
+steroids|noun|類固醇|The player denied using steroids.|那位球員否認使用類固醇。
+airborne|adjective|空氣傳播的；升空的|The virus is airborne.|這種病毒會經空氣傳播。
+markedly|adverb|明顯地|Service has improved markedly.|服務明顯改善。
+slaughter|noun|屠宰|The law covers the slaughter of animals.|這項法律規範屠宰動物。
+halve|verb|減半|We hope to halve our waste.|我們希望把垃圾減半。
+lash|verb|綁緊；抽打|Lash the boxes to the truck.|把箱子綁在卡車上。
+persuasive|adjective|有說服力的|She made a persuasive case.|她的論點很有說服力。
+uranium|noun|鈾|Uranium is used for nuclear power.|鈾用於核能發電。
+commonplace|adjective|司空見慣的|Online meetings are commonplace now.|線上會議現在很常見。
+mislead|verb|誤導|Ads should not mislead people.|廣告不該誤導人。
+squirrel|noun|松鼠|A squirrel ran up the tree.|松鼠跑上樹。
+legion|noun|軍團；大批|She has a legion of fans.|她有大批粉絲。
+sleepy|adjective|想睡的|I'm sleepy after lunch.|午餐後我很想睡。
+persuasion|noun|說服|It took some persuasion.|費了一番唇舌才說服。
+emanate|verb|散發|Good smells emanate from the kitchen.|廚房飄出香味。
+environmentalist|noun|環保人士|She is a well-known environmentalist.|她是知名環保人士。
+urine|noun|尿液|The doctor asked for a urine sample.|醫生要求提供尿液檢體。
+reckless|adjective|魯莽的|He was fined for reckless driving.|他因危險駕駛被罰。
+diver|noun|潛水員|The diver found an old ship.|潛水員發現一艘古船。
+fingertip|noun|指尖|I burned my fingertip.|我燙到指尖。
+baker|noun|麵包師|The baker starts at four.|麵包師傅四點開工。
+ratify|verb|批准|Both countries must ratify the treaty.|兩國都必須批准條約。
+acting|noun|演技；代理的|She is the acting manager.|她是代理經理。
+jog|verb|慢跑|I jog every morning.|我每天早上慢跑。
+paid|adjective|有薪的|We get ten days of paid leave.|我們有十天有薪假。
+dilute|verb|稀釋|Dilute the juice with water.|用水稀釋果汁。
+leaflet|noun|傳單|She handed me a leaflet.|她遞給我一張傳單。
+apprehension|noun|憂慮|I felt some apprehension about the move.|我對搬家有些不安。
+astronomy|noun|天文學|He teaches astronomy.|他教天文學。
+comb|noun|梳子|Do you have a comb?|你有梳子嗎？
+heroine|noun|女主角；女英雄|The heroine of the film is a nurse.|這部電影的女主角是護理師。
+imperative|adjective|必要的|It is imperative to act now.|現在就必須行動。
+trot|verb|小跑步|The horses trot around the field.|馬在場上小跑。
+chosen|adjective|被選中的|The chosen design is on the wall.|獲選的設計在牆上。
+lesbian|noun|女同性戀者|The lead character is a lesbian.|主角是女同性戀者。
+pony|noun|小馬|She rode a pony at the farm.|她在農場騎小馬。
+raised|adjective|升高的|He spoke in a raised voice.|他提高音量說話。
+timely|adjective|及時的|Thank you for your timely help.|謝謝你及時的幫忙。
+fume|noun|煙霧|Car fumes are bad; one breath of fume made me cough.|汽車廢氣很糟，吸一口就讓我咳嗽。
+ledge|noun|壁架|A cat sat on the window ledge.|一隻貓坐在窗台上。
+coil|noun|線圈|The heater has a metal coil.|暖氣機有金屬線圈。
+spear|noun|矛|The hunter carried a spear.|獵人拿著長矛。
+perpetual|adjective|永久的；不斷的|The town has perpetual sunshine.|這座城鎮終年陽光普照。
+defer|verb|延後|You can defer payment until June.|您可以延到六月再付款。
+blush|verb|臉紅|Praise makes her blush.|讚美會讓她臉紅。
+crumb|noun|碎屑|There is a crumb on your shirt.|你襯衫上有麵包屑。
+ashore|adverb|上岸|We went ashore for lunch.|我們上岸吃午餐。
+smoker|noun|吸菸者|He is a heavy smoker.|他菸癮很大。
+outweigh|verb|勝過|The benefits outweigh the costs.|好處大於成本。
+align|verb|對齊；使一致|Align the text to the left.|文字靠左對齊。
+bungalow|noun|平房|They live in a small bungalow.|他們住在小平房。
+hound|noun|獵犬|The hound followed the scent.|獵犬循著氣味追蹤。
+huddle|verb|擠在一起|We had to huddle under one umbrella.|我們只好擠在一把傘下。
+peg|noun|掛鉤；木樁|Hang your coat on the peg.|把外套掛在掛鉤上。
+sponge|noun|海綿|Wash it with a soft sponge.|用軟海綿清洗。
+dazzling|adjective|耀眼的|It was a dazzling show.|那是場耀眼的表演。
+sow|verb|播種|Sow the seeds in March.|三月播種。
+excerpt|noun|摘錄|Read this excerpt from the report.|請讀這段報告摘錄。
+runway|noun|跑道|The plane is on the runway.|飛機在跑道上。
+abrupt|adjective|突然的|The meeting came to an abrupt end.|會議突然結束。
+enormously|adverb|極大地|The show was enormously popular.|這場表演大受歡迎。
+victor|noun|勝利者|The victor raised the cup.|勝利者舉起獎盃。
+poetic|adjective|詩意的|His writing is poetic.|他的文字很有詩意。
+brink|noun|邊緣|The firm is on the brink of failure.|公司瀕臨倒閉。
+orphan|noun|孤兒|He grew up as an orphan.|他從小是孤兒。
+rubble|noun|瓦礫|Workers cleared the rubble.|工人清理了瓦礫。
+enhanced|adjective|增強的|The phone has an enhanced camera.|這支手機相機升級了。
+fiercely|adverb|激烈地|They compete fiercely.|他們激烈競爭。
+forefront|noun|最前線|We are at the forefront of design.|我們走在設計的最前端。
+grumble|verb|抱怨|People grumble about the prices.|人們抱怨價格。
+stew|noun|燉菜|The beef stew is delicious.|燉牛肉很美味。
+tanker|noun|油輪|An oil tanker entered the port.|一艘油輪進港了。
+cutter|noun|切割器|Use a paper cutter.|請用裁紙機。
+hygiene|noun|衛生|Food hygiene is important.|食品衛生很重要。
+asthma|noun|氣喘|My son has asthma.|我兒子有氣喘。
+toddler|noun|學步兒|The toddler took a nap.|那個學步兒睡了午覺。
+beforehand|adverb|事先|Let me know beforehand.|請事先告訴我。
+terrifying|adjective|可怕的|It was a terrifying ride.|那趟車程很嚇人。
+reverend|noun|牧師|The reverend led the service.|牧師主持禮拜。
+inaccurate|adjective|不準確的|The map is inaccurate.|這張地圖不準確。
+necessitate|verb|使成為必要|The repairs necessitate closing the pool.|維修必須關閉泳池。
+ounce|noun|盎司|Add one ounce of butter.|加一盎司奶油。
+overthrow|verb|推翻|They tried to overthrow the king.|他們試圖推翻國王。
+outward|adjective|向外的|She showed no outward sign of worry.|她外表看不出擔心。
+insignificant|adjective|不重要的|The cost is insignificant.|這費用微不足道。
+gigantic|adjective|巨大的|They built a gigantic tower.|他們蓋了一座巨塔。
+arthritis|noun|關節炎|My grandmother has arthritis.|我奶奶有關節炎。
+perpetuate|verb|使持續|These ads perpetuate old ideas.|這些廣告讓舊觀念延續下去。
+prudent|adjective|謹慎的|It is prudent to save money.|存錢是明智的。
+crater|noun|火山口；坑洞|We walked around the crater.|我們繞著火山口走。
+interestingly|adverb|有趣的是|Interestingly, sales rose in the rain.|有趣的是，下雨天銷量上升。
+governmental|adjective|政府的|It is a governmental agency.|那是政府機構。
+geographic|adjective|地理的|The map shows geographic regions.|地圖顯示地理區域。
+lava|noun|熔岩|Lava flowed down the hill.|熔岩流下山坡。
+maze|noun|迷宮|The hospital is like a maze.|醫院像迷宮一樣。
+sophistication|noun|精緻；老練|The restaurant has an air of sophistication.|這家餐廳很有格調。
+poultry|noun|家禽|They sell poultry and eggs.|他們賣家禽和蛋。
+inefficient|adjective|無效率的|The old system is inefficient.|舊系統沒有效率。
+speedy|adjective|迅速的|Thank you for your speedy reply.|謝謝你迅速回覆。
+vent|noun|通風口|Don't cover the air vent.|不要蓋住通風口。
+numerical|adjective|數字的|Put the pages in numerical order.|把頁面依數字順序排好。
+heated|adjective|加熱的；激烈的|The hotel has a heated pool.|飯店有溫水游泳池。
+shopper|noun|購物者|Each shopper gets a free bag.|每位購物者可獲贈袋子。
+rinse|verb|沖洗|Rinse the rice twice.|把米洗兩次。
+untouched|adjective|未動過的|He left his food untouched.|他的食物一口都沒動。
+sever|verb|切斷|They decided to sever ties.|他們決定斷絕關係。
+dismantle|verb|拆解|Workers will dismantle the stage.|工人會拆掉舞台。
+socket|noun|插座|Is there a socket near the bed?|床邊有插座嗎？
+golfer|noun|高爾夫球選手|She is a professional golfer.|她是職業高爾夫選手。
+irresponsible|adjective|不負責任的|It was irresponsible to leave early.|提早離開很不負責。
+preferable|adjective|更好的|Morning flights are preferable.|早上的班機比較好。
+hamper|verb|妨礙|Snow may hamper travel.|下雪可能妨礙交通。
+exterior|noun|外部|The exterior of the house is white.|房子外觀是白色的。
+scarlet|adjective|鮮紅色的|She wore a scarlet scarf.|她圍著鮮紅色圍巾。
+ecstasy|noun|狂喜|The fans were in ecstasy.|球迷欣喜若狂。
+refrain|verb|克制|Please refrain from smoking.|請勿吸菸。
+greedy|adjective|貪心的|Don't be greedy.|別貪心。
+indispensable|adjective|不可或缺的|My phone is indispensable.|我的手機不可或缺。
+jewellery|noun|珠寶（英式）|She keeps her jewellery in a box.|她把珠寶放在盒子裡。
+raft|noun|木筏|They crossed the river on a raft.|他們搭木筏過河。
+akin|adjective|類似的|The taste is akin to lemon.|味道和檸檬類似。
+beware|verb|當心|Beware of the dog.|小心惡犬。
+imposing|adjective|宏偉的|City hall is an imposing building.|市政廳是宏偉的建築。
+versatile|adjective|多功能的|It is a versatile tool.|這是多功能的工具。
+learned|adjective|博學的|He is a learned man.|他是博學的人。
+capsule|noun|膠囊|Take one capsule after meals.|飯後服用一粒膠囊。
+stature|noun|地位；身高|She is a writer of great stature.|她是地位崇高的作家。
+fourteenth|adjective|第十四的|Our party is on the fourteenth.|我們的派對在十四號。
+mint|noun|薄荷|I'd like some mint tea.|我想喝薄荷茶。
+exposed|adjective|暴露的|There are exposed wires here.|這裡有裸露的電線。
+typewriter|noun|打字機|He still uses an old typewriter.|他還在用舊打字機。
+defense|noun|防禦|The team has a strong defense.|這支球隊防守很強。
+pressing|adjective|緊迫的|We have more pressing issues.|我們有更緊迫的問題。
+beaten|adjective|打過的；敗的|Add one beaten egg.|加入一顆打散的蛋。
+secrecy|noun|保密|The project was done in secrecy.|這個專案秘密進行。
+rectangular|adjective|長方形的|We need a rectangular table.|我們需要一張長方形桌子。
+realisation|noun|領悟（英式）|The realisation made her smile.|這個領悟讓她笑了。
+facet|noun|方面|Every facet of the job is interesting.|這份工作的每個面向都有趣。
+skeptic|noun|懷疑者|I was a skeptic at first.|我一開始抱持懷疑。
+subside|verb|消退|The pain will subside soon.|疼痛很快會消退。
+unanimous|adjective|全體一致的|The vote was unanimous.|投票一致通過。
+curtail|verb|縮減|We must curtail our spending.|我們必須縮減支出。
+rationale|noun|理由|Explain the rationale for the change.|請說明變更的理由。
+oppression|noun|壓迫|They fought against oppression.|他們對抗壓迫。
+hardy|adjective|耐寒的；強壯的|This is a hardy plant.|這種植物很耐寒。
+moss|noun|苔蘚|The rocks are covered with moss.|岩石上長滿苔蘚。
+declining|adjective|下降的|They discussed declining sales.|他們討論下滑的銷量。
+wed|verb|結婚|They will wed in the spring.|他們春天結婚。
+moth|noun|蛾|A moth flew around the lamp.|一隻蛾繞著燈飛。
+swap|verb|交換|Can we swap seats?|我們可以換位子嗎？
+mythology|noun|神話|I enjoy Greek mythology.|我喜歡希臘神話。
+dove|noun|鴿子|The dove is a sign of peace.|鴿子是和平的象徵。
+intellect|noun|智力|She has a sharp intellect.|她頭腦敏銳。
+brigade|noun|旅；隊|The fire brigade came quickly.|消防隊很快就來了。
+internationally|adverb|國際上|The brand is internationally known.|這個品牌國際知名。
+delightful|adjective|令人愉快的|We had a delightful evening.|我們度過愉快的夜晚。
+upheaval|noun|劇變|The merger caused great upheaval.|合併帶來巨大變動。
+explorer|noun|探險家|The explorer drew this map.|探險家畫了這張地圖。
+carpenter|noun|木匠|The carpenter built the shelves.|木匠做了這些架子。
+continual|adjective|不斷的|There were continual delays.|延誤不斷。
+emulate|verb|仿效|Many firms try to emulate their success.|許多公司想仿效他們的成功。
+electorate|noun|全體選民|The electorate wants change.|選民想要改變。
+maritime|adjective|海事的|We visited the maritime museum.|我們參觀了海事博物館。
+bleeding|noun|出血|Press here to stop the bleeding.|按住這裡止血。
+destine|verb|注定|Hard work may destine you for success.|努力可能注定你會成功。

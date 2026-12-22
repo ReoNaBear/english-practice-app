@@ -1,3 +1,5 @@
+import type { MockQuestion } from './exam'
+import { getLab, logAnswer, setDaySeconds } from './lab'
 import type { Domain, UserProgress } from '../types'
 import { todayStr } from './storage'
 import { computeEstScore } from './score'
@@ -124,7 +126,7 @@ export function recordAnswer(p: UserProgress, input: AnswerInput, now: Date = ne
   const today = todayStr(now)
   const heatmap = { ...p.heatmap, [today]: (p.heatmap[today] ?? 0) + 1 }
 
-  const withStats: UserProgress = { ...p, domainStats, typeStats, wrongItems, heatmap }
+  const withStats = logAnswer({ ...p, domainStats, typeStats, wrongItems, heatmap }, input.itemId, input.correct, now)
   const { progress } = addXp(withStats, answerXp(input))
   return touchStreak(progress, now)
 }
@@ -198,4 +200,33 @@ export function checkBadges(p: UserProgress): UserProgress {
   const badges = [...p.badges]
   for (const b of earned) if (!badges.includes(b)) badges.push(b)
   return { ...p, badges }
+}
+
+// ---------- 特訓與模考共用的記錄 ----------
+
+type AnyQuestion = Pick<MockQuestion, 'id' | 'domains' | 'typeKey' | 'part'>
+
+/** 記錄一題,並更新 Part 5 / 聽力的累計統計 */
+export function recordQuestion(p: UserProgress, q: AnyQuestion, correct: boolean, combo = 0, now: Date = new Date()): UserProgress {
+  const r = recordAnswer(p, { correct, domains: q.domains, combo, itemId: q.id, typeKey: q.typeKey }, now)
+  const add = (s: { answered: number; correct: number } | undefined) => ({
+    answered: (s?.answered ?? 0) + 1, correct: (s?.correct ?? 0) + (correct ? 1 : 0),
+  })
+  if (q.part === 5) return { ...r, part5Stats: add(p.part5Stats) }
+  if (q.part <= 4) return { ...r, listeningStats: add(p.listeningStats) }
+  return r
+}
+
+/** 考完一次把每題都記進弱點、錯題與實驗紀錄;沒作答的題目不算 */
+export function recordExamAnswers(
+  p: UserProgress, questions: AnyQuestion[], answers: (number | null)[], isRight: (i: number) => boolean, spentSec: number, now: Date = new Date(),
+): UserProgress {
+  const before = getLab(p).days[todayStr(now)]?.sec ?? 0
+  let next = p
+  questions.forEach((q, i) => {
+    if (answers[i] === null || answers[i] === undefined) return
+    next = recordQuestion(next, q, isRight(i), 0, now)
+  })
+  if (next === p) return p
+  return checkBadges(setDaySeconds(next, before + spentSec, now))
 }

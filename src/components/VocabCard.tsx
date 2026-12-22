@@ -15,7 +15,7 @@ const KIND_CLASS: Record<SessionKind, string> = {
 const TABS: { id: VocabTab; label: string }[] = [
   { id: 'toeic', label: '多益例句' },
   { id: 'workplace', label: '職場專業' },
-  { id: 'local', label: '美英道地口語' },
+  { id: 'local', label: '美英口語' },
 ]
 
 // 柔和淡入(≤300ms),不使用 3D 翻轉或閃爍
@@ -33,6 +33,7 @@ interface Props {
 export default function VocabCard({ item, revealed, tab, onFlip, onTab }: Props) {
   const v = item.vocab
   const c = v.contexts
+  const tabs = TABS.filter((t) => t.id === 'toeic' || (t.id === 'workplace' ? c?.workplace_pro : c?.local_usage))
 
   return (
     <article
@@ -48,7 +49,7 @@ export default function VocabCard({ item, revealed, tab, onFlip, onTab }: Props)
               <span className="font-mono text-2xl text-strong break-all">{v.word}</span>
               <SpeechButton text={v.word} />
               <span className="font-mono text-muted">{v.phonetic}</span>
-              <span className="text-sm text-muted">{v.part_of_speech}</span>
+              {c && <span className="text-sm text-muted">{v.part_of_speech}</span>}
             </div>
             {v.etymology && <p className="text-sm text-muted">{v.etymology}</p>}
           </div>
@@ -70,8 +71,8 @@ export default function VocabCard({ item, revealed, tab, onFlip, onTab }: Props)
             </div>
           )}
 
-          <div role="tablist" className="grid grid-cols-3 gap-2">
-            {TABS.map((t) => (
+          {tabs.length > 1 && <div role="tablist" className="grid grid-cols-3 gap-2">
+            {tabs.map((t) => (
               <button
                 key={t.id}
                 role="tab"
@@ -82,12 +83,12 @@ export default function VocabCard({ item, revealed, tab, onFlip, onTab }: Props)
                 {t.label}
               </button>
             ))}
-          </div>
+          </div>}
 
-          <div role="tabpanel" className="space-y-4 rounded-xl bg-surface2 p-4 text-base">
+          {c && <div role="tabpanel" className="space-y-4 rounded-xl bg-surface2 p-4 text-base">
             {tab === 'toeic' && <Sentence en={c.toeic_business.en} zh={c.toeic_business.zh} />}
-            {tab === 'workplace' && <Sentence en={c.workplace_pro.en} zh={c.workplace_pro.zh} />}
-            {tab === 'local' && (
+            {tab === 'workplace' && c.workplace_pro && <Sentence en={c.workplace_pro.en} zh={c.workplace_pro.zh} />}
+            {tab === 'local' && c.local_usage && (
               <>
                 <div>
                   <div className="text-sm text-muted">美式(US)</div>
@@ -106,7 +107,7 @@ export default function VocabCard({ item, revealed, tab, onFlip, onTab }: Props)
                 <div className="rounded-xl bg-good-soft p-3 text-sm text-strong">{c.local_usage.slang_note_zh}</div>
               </>
             )}
-          </div>
+          </div>}
         </div>
       ) : (
         <div key="front" style={FADE_STYLE} className="flex min-h-64 flex-col items-center justify-center gap-5 text-center">
@@ -117,7 +118,7 @@ export default function VocabCard({ item, revealed, tab, onFlip, onTab }: Props)
             {v.domains.map((d) => (
               <span key={d} className="rounded-xl bg-surface2 px-3 py-1 text-fg">{DOMAIN_LABEL[d]}</span>
             ))}
-            <span className="rounded-xl bg-surface2 px-3 py-1 text-fg">{v.part_of_speech}</span>
+            {c && <span className="rounded-xl bg-surface2 px-3 py-1 text-fg">{v.part_of_speech}</span>}
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2">
             <div className="break-all font-mono text-4xl text-strong">{v.word}</div>

@@ -1,0 +1,72 @@
+= read_ch2_04|Parking Cards for New Staff|2|120
+P: e-mail
+E: Dear new team members, Welcome to Norton Foods! If you plan to drive to work, you will need a parking card. Please complete the online form by Thursday, and include the number on your car. Cards can be picked up from the security office on Friday between 9 a.m. and 4 p.m. Because we have only sixty spaces, we encourage people who live close to each other to share a car. Drivers who bring at least two coworkers may park next to the main entrance. If you come by train instead, ask me about our travel discount. Sincerely, Paula Reyes, Human Resources
+Z: 各位新同事您好：歡迎加入 Norton Foods！如果您打算開車上班，需要辦理停車卡。請在星期四前填妥線上表格，並附上車牌號碼。星期五早上 9 點到下午 4 點可到警衛室領取。由於我們只有六十個車位，鼓勵住得近的同事共乘。載至少兩位同事的駕駛可以停在正門旁。如果您搭火車上班，請向我詢問交通優惠。人力資源部 Paula Reyes 敬上
+H: Because we have only sixty spaces, we encourage people who live close to each other to share a car => [Cause: Because we have only sixty spaces] [S: we] [V: encourage] [O: people who live close to each other] [C: to share a car]
+Q: main_idea|What is the e-mail mainly about?|Getting permission to park|Buying a company car|Applying for a job|Meeting a security guard|整封信在說明如何申請停車卡。
+Q: detail_scan|What should be included in the form?|A car's number|A home address|A train ticket|A photograph|include the number on your car（要附上車牌號碼）。
+Q: inference|What is suggested about Norton Foods?|Its parking space is limited.|It is far from a train station.|It sells cars.|It is closed on Fridays.|只有六十個車位，所以鼓勵共乘，代表停車空間有限。
+= read_ch2_05|Cooking Class Schedule|2|120
+P: schedule
+E: Greenhill Community Center - Evening Cooking Classes. Monday: Easy Soups, 6:30-8:00 p.m., Chef Paul. Tuesday: Italian Pasta, 6:00-8:30 p.m., Chef Maria. Thursday: Healthy Desserts, 7:00-8:30 p.m., Chef Paul. All classes cost $25, except Italian Pasta, which costs $35 because fresh cheese and seafood are used. The price includes all the food, and students may take home what they make. Classes are limited to twelve people, so early sign-up is recommended. If you cancel at least three days before the class, you will get all of your money back.
+Z: Greenhill 社區中心晚間烹飪課。星期一：簡易湯品，6:30-8:00，Paul 主廚。星期二：義大利麵，6:00-8:30，Maria 主廚。星期四：健康甜點，7:00-8:30，Paul 主廚。所有課程 25 元，義大利麵課因使用新鮮起司和海鮮，費用為 35 元。費用包含所有食材，學員可將成品帶回家。每班限十二人，建議提早報名。上課至少三天前取消，可全額退費。
+H: Classes are limited to twelve people, so early sign-up is recommended => [S: Classes] [V: are limited] [C: to twelve people] [Result: so early sign-up is recommended]
+Q: detail_scan|Which class is the longest?|Italian Pasta|Easy Soups|Healthy Desserts|They are all the same length.|義大利麵課兩個半小時，其他都是一個半小時。
+Q: detail_scan|Why does one class cost more?|It uses expensive ingredients.|It is taught by a famous chef.|It has fewer students.|It is held on the weekend.|因為使用新鮮起司和海鮮。
+Q: detail_scan|What can students do after class?|Take their food home|Borrow kitchen tools|Get a free lesson|Eat at a restaurant|students may take home what they make（學員可以把做好的成品帶回家）。
+= read_ch2_06|A Change to Your Appointment|2|120
+P: letter
+E: Dear Ms. Howard, I am writing about your eye test on Tuesday, March 12, at 10:00 a.m. Unfortunately, Dr. Singh has to attend a conference that week and will not be at the clinic. We can offer you a new time with her on Monday, March 18, at 2:00 p.m. If you would prefer to keep your original date, Dr. Cole is able to see you instead. Please call us by March 8 to let us know your choice. On the day of your test, please bring your current glasses, and do not drive, because the eye drops may affect your sight for a few hours. We apologize for any trouble. Yours sincerely, Tom Fisher, Clearview Eye Clinic
+Z: Howard 女士您好：關於您 3 月 12 日星期二早上 10 點的視力檢查，很抱歉，Singh 醫師那週要參加研討會，不在診所。我們可以為您改約 3 月 18 日星期一下午 2 點，由她看診。如果您想維持原本的日期，可以改由 Cole 醫師看診。請在 3 月 8 日前來電告知您的選擇。檢查當天請攜帶目前配戴的眼鏡，並且不要開車，因為眼藥水可能影響視力數小時。造成不便，敬請見諒。Clearview 眼科 Tom Fisher 敬上
+H: Dr. Singh has to attend a conference that week => [S: Dr. Singh] [V: has to attend] [O: a conference] [Time: that week]
+Q: main_idea|Why was the letter written?|A doctor will be away.|A clinic is moving.|A test result is ready.|A bill was not paid.|Singh 醫師要參加研討會，所以得改約。
+Q: detail_scan|What can Ms. Howard do if she wants to keep her original date?|See a different doctor|Come in the afternoon|Attend a conference|Pay an extra fee|Dr. Cole is able to see you instead（可以改由 Cole 醫師看診）。
+Q: detail_scan|Why should Ms. Howard not drive on the day of the test?|She may not see clearly.|There is no parking.|The test takes all day.|She will be tired.|眼藥水可能會影響視力。
+= read_ch2_07|Office Kitchen Rules|2|120
+P: notice
+E: Our new kitchen on the third floor is now open to everyone. To keep it clean and pleasant, please follow these simple rules. Wash your own cups and plates, and do not leave them in the sink. Write your name and the date on any food you put in the refrigerator. Every Friday at 4 p.m., the cleaning staff will throw away food that has no name on it. The coffee machine is free to use, but if you take the last cup, please make more for the next person. Finally, the microwave is not working at the moment. A new one has been ordered and will be here next week.
+Z: 三樓的新廚房現在開放給大家使用。為了保持乾淨舒適，請遵守以下簡單規則：自己的杯盤自己洗，不要留在水槽。放進冰箱的食物請寫上姓名和日期。每週五下午 4 點，清潔人員會丟掉沒寫名字的食物。咖啡機可免費使用，但如果您倒了最後一杯，請為下一位再煮一壺。最後，微波爐目前故障，已經訂了新的，下週會到。
+H: the cleaning staff will throw away food that has no name on it => [S: the cleaning staff] [V: will throw away] [O: food that has no name on it]
+Q: detail_scan|What will happen to food without a name?|It will be thrown away.|It will be given to the staff.|It will be moved to the sink.|It will be sold.|will throw away food that has no name on it（沒寫名字的食物會被丟掉）。
+Q: detail_scan|What should a person do after taking the last cup of coffee?|Make some more|Turn off the machine|Pay for it|Call the cleaning staff|please make more for the next person（請為下一位再煮一些）。
+Q: detail_scan|What is mentioned about the microwave?|It will be replaced.|It is on the fourth floor.|It is only for the staff.|It was cleaned on Friday.|A new one has been ordered，表示會換新的。
+= read_ch2_08|Review of the Seaview Inn|2|120
+P: review
+E: My husband and I spent three nights at the Seaview Inn last month. Our room was small, but it was very clean, and the view of the ocean was amazing. The breakfast was the best part of our stay. The owner, Mrs. Bell, bakes fresh bread every morning, and she remembered how we liked our eggs. The only problem was the noise. Our room was above the kitchen, so we woke up at six each day. When we mentioned this, Mrs. Bell offered to move us, but the inn was full. We will certainly go back, but next time I will ask for a room on the top floor. - Janet P.
+Z: 上個月我和先生在 Seaview Inn 住了三晚。房間不大，但非常乾淨，海景美極了。早餐是這趟住宿最棒的部分，老闆 Bell 太太每天早上烤新鮮麵包，還記得我們喜歡怎麼煮的蛋。唯一的問題是噪音，我們的房間在廚房上方，所以每天六點就醒了。我們反映後，Bell 太太想幫我們換房，但旅館客滿了。我們一定會再去，不過下次我會要求頂樓的房間。— Janet P.
+H: The breakfast was the best part of our stay => [S: The breakfast] [V: was] [C: the best part of our stay]
+Q: detail_scan|What did Janet like most about the inn?|The food|The size of the room|The price|The quiet nights|The breakfast was the best part of our stay（早餐是這趟住宿最棒的部分）。
+Q: inference|Why did Janet and her husband not change rooms?|There were no empty rooms.|They were leaving the next day.|It cost too much.|They liked the kitchen.|the inn was full，旅館客滿。
+Q: inference|What does Janet plan to do?|Stay at the inn again|Bake her own bread|Write to Mrs. Bell|Find another hotel|We will certainly go back，她打算再次入住。
+= read_ch2_09|Summer Job at the Aquarium|2|130
+P: job advertisement
+E: Blue Bay Aquarium is looking for ten friendly people to join our team from June 15 to August 31. You will welcome visitors, answer questions, and help with our daily feeding shows. No experience is needed because we provide a week of paid training. However, you must be at least eighteen years old and able to work on weekends. People who speak a second language will be paid an extra dollar per hour. All workers receive free entry for their families. To apply, send your resume and a short letter to jobs@bluebay.example by May 10. Interviews will be held at the aquarium on May 18 and 19.
+Z: Blue Bay 水族館徵求十位親切的夥伴，工作期間為 6 月 15 日至 8 月 31 日。工作內容包括迎接遊客、回答問題，以及協助每天的餵食秀。不需經驗，我們提供一週有薪訓練。但必須年滿十八歲，且能在週末上班。會第二種語言者時薪多一元。所有員工的家人皆可免費入場。應徵者請在 5 月 10 日前將履歷和短信寄到 jobs@bluebay.example。面試將於 5 月 18、19 日在水族館舉行。
+H: No experience is needed because we provide a week of paid training => [S: No experience] [V: is needed] [Cause: because we provide a week of paid training]
+Q: detail_scan|What is required for the job?|Working on weekends|Speaking two languages|Having experience|Living near the aquarium|able to work on weekends 是必要條件，第二語言只是加薪條件。
+Q: detail_scan|What benefit do all workers receive?|Free tickets for family members|Free meals|Extra pay for working on Sundays|A place to stay|free entry for their families（家人可以免費入場）。
+Q: detail_scan|By when must people apply?|May 10|May 18|June 15|August 31|by May 10。5 月 18 日是面試。
+= read_ch2_10|Problem with an Invoice|2|130
+P: e-mail
+E: Dear Accounts Team, We received invoice number 3381 for the office chairs you delivered on April 2. Thank you for the quick service. However, there seems to be a mistake. We ordered fifteen chairs, but the invoice is for eighteen. I have checked our order form and the delivery note, and both of them say fifteen. I have attached copies of these documents. Could you please send us a new invoice with the correct total? We usually pay within ten days, but we will wait until we receive the new one. Thank you for your help. Kind regards, Samuel Osei, Bright Path Tours
+Z: 會計團隊您好：我們收到了 4 月 2 日送來的辦公椅請款單，編號 3381，感謝你們迅速的服務。不過好像有錯誤：我們訂了十五張椅子，請款單上卻是十八張。我核對過訂購單和送貨單，兩份都寫十五張，附上文件副本。可以請您寄一張金額正確的新請款單嗎？我們通常十天內付款，但這次會等收到新的再付。謝謝您的協助。Bright Path Tours，Samuel Osei 敬上
+H: both of them say fifteen => [S: both of them] [V: say] [O: fifteen]
+Q: main_idea|What is the purpose of the e-mail?|To ask for a corrected bill|To order more chairs|To return some furniture|To complain about slow service|請對方寄一張金額正確的新請款單。
+Q: detail_scan|How many chairs did the company order?|Fifteen|Ten|Eighteen|Two|We ordered fifteen chairs（我們訂了十五張椅子）。
+Q: detail_scan|What did Mr. Osei send with the e-mail?|Copies of documents|A payment|Photos of chairs|A new order|I have attached copies of these documents（我附上了這些文件的副本）。
+= read_ch2_11|Walking Tours of the Old Town|2|130
+P: advertisement
+E: See the Old Town with a guide who grew up here! Our two-hour walking tours leave from the clock tower every day at 10 a.m. and 3 p.m. You will visit the covered market, a 300-year-old bridge, and a small chocolate factory, where you can taste three kinds of chocolate. Tickets are $18 for adults and $9 for children under twelve. Buy your tickets online and save ten percent. The streets are made of stone, so please wear comfortable shoes. Tours go ahead in light rain, but if the weather is very bad, we will call you and offer another date.
+Z: 跟著在這裡長大的導遊逛老城區！兩小時的步行導覽每天早上 10 點和下午 3 點從鐘塔出發。您會參觀室內市場、一座三百年歷史的橋，以及一間小型巧克力工廠，可以試吃三種巧克力。成人票 18 元，十二歲以下兒童 9 元，線上購票打九折。街道是石頭鋪成的，請穿舒適的鞋子。小雨照常出團，若天氣非常惡劣，我們會打電話通知並安排其他日期。
+H: Our two-hour walking tours leave from the clock tower every day => [S: Our two-hour walking tours] [V: leave] [Place: from the clock tower] [Time: every day]
+Q: detail_scan|What can people do on the tour?|Try some chocolate|Climb a clock tower|Cook a meal|Buy shoes|在巧克力工廠可以試吃三種巧克力。
+Q: detail_scan|How can customers pay less?|By buying tickets on the Internet|By joining the afternoon tour|By coming with a large group of people|By paying in cash|Buy your tickets online and save ten percent（線上購票打九折）。
+Q: detail_scan|What will the company do in very bad weather?|Offer a different day|Return half of the money|Use a bus|Give out umbrellas|we will call you and offer another date（會打電話通知並安排其他日期）。
+= read_ch2_12|Computer System Update|2|130
+P: memo
+E: To: All employees. From: IT Department. Subject: New e-mail system. On the weekend of October 5, we will move to a new e-mail system. You will not be able to send or receive messages from 6 p.m. on Friday until 8 a.m. on Monday. Your old messages will be moved for you, but your address list will not. Please save a copy of it before Friday. Instructions are on the company website under "Help." On Monday morning, members of our team will visit every floor to answer questions. If you need to contact customers during the weekend, please use your office phone.
+Z: 收件人：全體員工。寄件人：資訊部。主旨：新電子郵件系統。10 月 5 日那個週末，我們將更換電子郵件系統。從星期五下午 6 點到星期一早上 8 點無法收發信件。舊郵件會自動轉移，但通訊錄不會，請在星期五前自行備份，操作說明在公司網站的「說明」頁。星期一早上，我們的同仁會到各樓層回答問題。如果週末需要聯絡客戶，請使用公務電話。
+H: Your old messages will be moved for you => [S: Your old messages] [V: will be moved] [Adv: for you]
+Q: detail_scan|What must employees do before Friday?|Save their address lists|Delete old messages|Visit the IT department|Call their customers|通訊錄不會自動轉移，要先備份。
+Q: detail_scan|What will happen on Monday morning?|IT staff will help employees.|The old system will return.|The website will be closed.|New phones will arrive.|members of our team will visit every floor to answer questions（資訊部同仁會到各樓層回答問題）。
+Q: vocab_in_context|The word "contact" in the memo is closest in meaning to|reach|touch|visit|pay|contact customers 指聯絡客戶，和 reach（聯絡上）最接近。

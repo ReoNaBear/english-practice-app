@@ -1,5 +1,5 @@
+import { examFromRecord, logExam } from './lab'
 import type { ExamRecord, UserProgress } from '../types'
-import { allVocab } from './data'
 import { isWeak } from './srs'
 
 // 預估多益分數:看「實力」而不是刷題量。
@@ -9,6 +9,14 @@ import { isWeak } from './srs'
 export const SCORE_FLOOR = 0
 export const SCORE_SPAN = 990
 export const DEFAULT_CAP = 450
+/** 多益高分大約需要的單字量;單字能力 = 穩定記住的字 / 這個數字 */
+export const VOCAB_TARGET = 6000
+/** 樣本要夠多才算數:文法、聽力各 200 題,閱讀 30 篇 */
+export const FULL_SAMPLE = 200
+export const FULL_READINGS = 30
+/** 快速段考沒考聽力和長文、半回題數較少,所以能解鎖的上限較低 */
+export const QUICK_MAX_CAP = 600
+export const HALF_MAX_CAP = 800
 export const EXAM_PASS_ACC = 0.6
 /** 段考過了之後,上限 = 段考分數 + 這個空間 */
 export const CAP_HEADROOM = 60
@@ -20,7 +28,7 @@ const round5 = (n: number) => Math.round(n / 5) * 5
 const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(min, n))
 
 export interface AbilityParts {
-  vocab: number // 0~1:穩定記住的單字 / 題庫單字數
+  vocab: number // 0~1:穩定記住的單字 / VOCAB_TARGET
   grammar: number // 0~1:文法正確率(樣本不足會打折)
   reading: number // 0~1:閱讀正確率(關卡不足會打折)
   listening: number // 0~1:聽力正確率(樣本不足會打折)
@@ -33,21 +41,21 @@ export function stableWordCount(p: Pick<UserProgress, 'srs'>): number {
 
 export function abilityParts(
   p: Pick<UserProgress, 'srs' | 'part5Stats' | 'readingDone' | 'listeningStats'>,
-  vocabTotal: number = allVocab.length,
+  vocabTotal: number = VOCAB_TARGET,
 ): AbilityParts {
   const vocab = vocabTotal > 0 ? Math.min(1, stableWordCount(p) / vocabTotal) : 0
 
   const { answered, correct } = p.part5Stats
-  const grammar = answered > 0 ? (correct / answered) * Math.min(1, answered / 50) : 0
+  const grammar = answered > 0 ? (correct / answered) * Math.min(1, answered / FULL_SAMPLE) : 0
 
   const done = Object.values(p.readingDone)
   const best = done.reduce((s, d) => s + d.best, 0)
   const total = done.reduce((s, d) => s + d.total, 0)
-  const reading = total > 0 ? (best / total) * Math.min(1, done.length / 5) : 0
+  const reading = total > 0 ? (best / total) * Math.min(1, done.length / FULL_READINGS) : 0
 
   const lAns = p.listeningStats?.answered ?? 0
   const lCor = p.listeningStats?.correct ?? 0
-  const listening = lAns > 0 ? (lCor / lAns) * Math.min(1, lAns / 50) : 0
+  const listening = lAns > 0 ? (lCor / lAns) * Math.min(1, lAns / FULL_SAMPLE) : 0
 
   return { vocab, grammar, reading, listening }
 }
@@ -105,6 +113,7 @@ export function applyExam(
   total: number,
   today: string,
   sections?: { listeningScore?: number; readingScore?: number },
+  maxCap = 990,
 ): UserProgress {
   const acc = total > 0 ? correct / total : 0
   const passed = acc >= EXAM_PASS_ACC
@@ -117,12 +126,12 @@ export function applyExam(
     acc: Math.round(acc * 1000) / 1000,
     score,
     passed,
-    cap: passed ? Math.min(990, score + CAP_HEADROOM) : scoreCap(p),
+    cap: passed ? Math.max(scoreCap(p), Math.min(maxCap, score + CAP_HEADROOM)) : scoreCap(p),
     count: (p.exam?.count ?? 0) + 1,
     ...(sections?.listeningScore !== undefined ? { listeningScore: sections.listeningScore } : {}),
     ...(sections?.readingScore !== undefined ? { readingScore: sections.readingScore } : {}),
   }
-  const next = { ...p, exam: record }
+  const next = logExam({ ...p, exam: record }, examFromRecord(record))
   return { ...next, estScore: computeEstScore(next) }
 }
 

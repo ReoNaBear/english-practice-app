@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AFFIX_RULES, CONSONANTS, MINIMAL_PAIRS, VOWELS, type PhonicsItem } from '../data/phonics'
+import { useProgress } from '../store/ProgressContext'
+import { touchStreak } from '../lib/gamify'
 import { useSpeech } from '../lib/useSpeech'
 import SpeechButton from '../components/SpeechButton'
 
@@ -120,8 +122,16 @@ function EarQuiz() {
   )
 }
 
-export default function PhonicsPage() {
-  const [tab, setTab] = useState<Tab>('vowels')
+const DAILY_TABS: Tab[] = ['vowels', 'consonants', 'affixes', 'quiz']
+
+export default function PhonicsPage({ daily }: { daily?: { nextLabel: string; onDone: () => void } } = {}) {
+  const { progress, update } = useProgress()
+  const [lessonIdx] = useState(() => Math.min(DAILY_TABS.length - 1, progress.phonicsDone ?? 0))
+  const [tab, setTab] = useState<Tab>(daily ? DAILY_TABS[lessonIdx] : 'vowels')
+  const finishDaily = () => {
+    update((p) => ({ ...touchStreak(p), phonicsDone: Math.max(p.phonicsDone ?? 0, lessonIdx + 1) }))
+    daily?.onDone()
+  }
   const tabs: { id: Tab; label: string }[] = [
     { id: 'vowels', label: '母音辨析' },
     { id: 'consonants', label: '易混淆子音' },
@@ -134,14 +144,15 @@ export default function PhonicsPage() {
       <header className="space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h1 className="text-2xl text-strong">發音與音標入門</h1>
-          <Link to="/" className="text-sm text-muted underline">回總覽</Link>
+          {!daily && <Link to="/" className="text-sm text-muted underline">回總覽</Link>}
         </div>
+        {daily && <p className="text-base text-strong">第 {lessonIdx + 1} / {DAILY_TABS.length} 課。每個字按喇叭聽一次，再跟著念兩次。</p>}
         <p className="text-base text-fg">
           完全從零開始沒關係！先把多益最常聽錯的母音、子音與字首字尾拆解摸熟，之後背單字與聽力才不會事倍功半。
         </p>
       </header>
 
-      <div className="flex flex-wrap gap-2">
+      {!daily && <div className="flex flex-wrap gap-2">
         {tabs.map((t) => (
           <button
             key={t.id}
@@ -154,7 +165,7 @@ export default function PhonicsPage() {
             {t.label}
           </button>
         ))}
-      </div>
+      </div>}
 
       {tab === 'vowels' && <PhonicsGroup items={VOWELS} />}
       {tab === 'consonants' && <PhonicsGroup items={CONSONANTS} />}
@@ -183,6 +194,12 @@ export default function PhonicsPage() {
         </div>
       )}
       {tab === 'quiz' && <EarQuiz />}
+
+      {daily && (
+        <button type="button" onClick={finishDaily} className="min-h-11 w-full rounded-xl bg-accent px-4 text-bg">
+          {daily.nextLabel}
+        </button>
+      )}
     </div>
   )
 }

@@ -18,7 +18,9 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: {
               cacheName: 'devtoeic-audio',
-              expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 90 },
+              // 播放器會用分段方式要求音檔,沒開這個的話離線播不出來
+              rangeRequests: true,
+              expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 365 },
             },
           },
           {
@@ -26,8 +28,13 @@ export default defineConfig({
             handler: 'StaleWhileRevalidate',
             options: {
               cacheName: 'devtoeic-data',
-              expiration: { maxEntries: 100, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              expiration: { maxEntries: 100, maxAgeSeconds: 60 * 60 * 24 * 365 },
             },
+          },
+          {
+            urlPattern: /\/images\/part1\/.*\.svg$/i,
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'devtoeic-images', expiration: { maxEntries: 100 } },
           },
         ],
       },

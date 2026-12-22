@@ -18,10 +18,11 @@ export interface Vocab {
   toeic_secondary_meaning?: string
   /** 選填:多益高頻換句話說 */
   paraphrases?: string[]
-  contexts: {
+  /** 選填:沒有經過人工確認的擴充單字不附例句(也不顯示詞性) */
+  contexts?: {
     toeic_business: { en: string; zh: string }
-    workplace_pro: { en: string; zh: string }
-    local_usage: { us_local: string; uk_local: string; slang_note_zh: string }
+    workplace_pro?: { en: string; zh: string }
+    local_usage?: { us_local: string; uk_local: string; slang_note_zh: string }
   }
 }
 
@@ -154,6 +155,40 @@ export interface CompanionState {
   pets: number
 }
 
+export type LabSkill = 'listening' | 'grammar' | 'part6' | 'reading'
+
+/** 一天的學習紀錄;[答對, 總數] */
+export interface LabDay {
+  q: Partial<Record<LabSkill, [number, number]>>
+  /** 單字記得率,依間隔天數分 4 組 */
+  ret: [number, number][]
+  sec: number
+  /** 最後一次作答時間(epoch ms),用來估算學習時間 */
+  last: number
+  est: number
+  words: number
+}
+
+export interface LabExam {
+  date: string
+  score: number
+  source: 'app' | 'official'
+  listening?: number
+  reading?: number
+}
+
+/** 長期學習實驗的紀錄 */
+export interface LabState {
+  days: Record<string, LabDay>
+  exams: LabExam[]
+  /** 日期 -> 筆記(這週試了什麼方法) */
+  notes: Record<string, string>
+  target: number
+  examDate?: string
+  /** 上次下載備份檔的日期 */
+  backupAt?: string
+}
+
 export interface UserProgress {
   version: number
   xp: number
@@ -171,6 +206,10 @@ export interface UserProgress {
   part6Done?: Record<string, { best: number; total: number }>
   /** 選填:已完成之基礎文法單元 ID */
   grammarLessonsDone?: string[]
+  /** 選填:每日任務中已完成的發音課數(0~4) */
+  phonicsDone?: number
+  /** 選填:使用者表示已有基礎,每日任務直接進多益題 */
+  skipBasics?: boolean
   heatmap: Record<string, number> // YYYY-MM-DD -> 當日完成題數
   domainStats: Record<Domain, { right: number; total: number }>
   badges: string[]
@@ -184,4 +223,6 @@ export interface UserProgress {
   exam?: ExamRecord
   /** 選填:小貓咪養成夥伴狀態 */
   companion?: CompanionState
+  /** 選填:長期學習實驗紀錄 */
+  lab?: LabState
 }

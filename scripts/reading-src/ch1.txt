@@ -1,0 +1,65 @@
+# = id|標題|難度|秒數  / P: 文體 / E: 英文 / Z: 中文 / H: 原句 => 結構 / Q: 題型|題目|正解|錯|錯|錯|解析
+= read_ch1_04|Lunch on Friday|1|75
+P: chat
+E: Hi Anna! Some of us are having lunch at the new Thai restaurant on Friday. It is across from the post office. We are meeting in the lobby at 12:15. Would you like to come? I need to book a table today, so please tell me before five. - Mark
+Z: 嗨 Anna！我們幾個人星期五要去新開的泰國餐廳吃午餐，就在郵局對面。我們 12 點 15 分在大廳集合。你要一起來嗎？我今天要訂位，所以請在五點前告訴我。— Mark
+H: We are meeting in the lobby at 12:15 => [S: We] [V: are meeting] [Place: in the lobby] [Time: at 12:15]
+Q: main_idea|Why did Mark write to Anna?|To invite her to lunch|To ask for directions|To change a meeting|To order some food|Would you like to come? 是邀請她一起吃午餐。
+Q: detail_scan|Where will the group meet?|In the lobby|At the post office|At the restaurant|In Mark's office|文中說 We are meeting in the lobby。郵局只是餐廳的位置。
+Q: detail_scan|What should Anna do before five o'clock?|Give Mark an answer|Book a table|Go to the post office|Pay for lunch|please tell me before five，五點前要回覆 Mark。
+= read_ch1_05|Elevator Notice|1|75
+P: notice
+E: NOTICE: The elevator in Building B will not be working on Monday, May 6, from 8:00 a.m. to 1:00 p.m. Workers will be checking it for safety. Please use the stairs next to the east door. If you need help carrying heavy items, call the front desk at extension 10.
+Z: 公告：B 棟電梯將於 5 月 6 日星期一早上 8 點至下午 1 點停止使用，工作人員會進行安全檢查。請使用東側門旁的樓梯。如果搬重物需要協助，請撥分機 10 聯絡櫃台。
+H: Workers will be checking it for safety => [S: Workers] [V: will be checking] [O: it] [Purpose: for safety]
+Q: detail_scan|Why will the elevator be stopped?|It will be checked.|It will be painted.|It is too old to use.|It is too small.|Workers will be checking it for safety，要做安全檢查。
+Q: detail_scan|When can people use the elevator again?|On Monday afternoon|On Monday at 8:00 a.m.|On Sunday night|On Tuesday morning|停用到下午 1 點，所以星期一下午就能用。
+Q: detail_scan|What should people do if they have heavy items?|Call the front desk|Wait for the elevator|Use the east door only|Come back in May|call the front desk at extension 10（請撥分機 10 找櫃台）。
+= read_ch1_06|A Lost Jacket|1|75
+P: e-mail
+E: Hello, I stayed in room 412 at your hotel last night. When I got home, I could not find my blue jacket. I think I left it behind the bathroom door. Could you please look for it? If you find it, I can pick it up on Saturday because I will be in the city again. Thank you, Emi Tanaka
+Z: 您好，我昨晚住在貴飯店 412 號房。回到家後，我找不到我的藍色外套，我想是忘在浴室門後面了。可以麻煩您找找看嗎？如果找到了，我星期六會再到市區，可以過去拿。謝謝，Emi Tanaka
+H: When I got home, I could not find my blue jacket => [Time: When I got home] [S: I] [V: could not find] [O: my blue jacket]
+Q: main_idea|What is the purpose of the e-mail?|To ask about a lost item|To reserve a room|To complain about a bathroom|To buy a jacket|她請飯店幫忙找遺失的外套。
+Q: detail_scan|Where does Emi think the jacket is?|Behind a door|In her car|At the front desk|On the bed|I left it behind the bathroom door（我把它忘在浴室門後面）。
+Q: detail_scan|What will Emi do on Saturday?|Visit the city|Buy a new jacket|Call the hotel|Clean her room|I will be in the city again，星期六她會再到市區。
+= read_ch1_07|Weekend Market|1|75
+P: advertisement
+E: Come to the Riverside Market! Every Sunday from 7 a.m. to noon, local farmers sell fresh fruit, vegetables, eggs, and flowers. Bring your own bag and get a free apple. There is live music at ten o'clock. Parking is free behind the school. If it rains, the market moves inside the school gym.
+Z: 歡迎來河畔市集！每週日早上 7 點到中午，在地農夫販售新鮮水果、蔬菜、雞蛋和鮮花。自備購物袋就送一顆蘋果。10 點有現場音樂表演。學校後方可免費停車。如果下雨，市集會移到學校體育館內。
+H: local farmers sell fresh fruit, vegetables, eggs, and flowers => [S: local farmers] [V: sell] [O: fresh fruit, vegetables, eggs, and flowers]
+Q: detail_scan|How can visitors get a free apple?|By bringing a bag|By coming at ten o'clock|By buying flowers|By parking at the school|Bring your own bag and get a free apple（自備購物袋就送一顆蘋果）。
+Q: detail_scan|What happens if it rains?|The market moves to another place.|The market is canceled that day.|The market opens later.|Parking is not free.|下雨時會移到學校體育館內。
+Q: detail_scan|What is NOT sold at the market?|Bread|Eggs|Flowers|Vegetables|文中列出水果、蔬菜、雞蛋和鮮花，沒有麵包。
+= read_ch1_08|Changing Shifts|1|75
+P: text message
+E: Kate: Hi Joe, are you working tomorrow evening? Joe: No, I'm off. Why? Kate: My son has a school concert at six. Could you take my shift? It's from four to nine. Joe: Sure, no problem. Can you work for me next Tuesday morning? Kate: Of course. Thank you so much! I'll tell the manager now.
+Z: Kate：嗨 Joe，你明天晚上要上班嗎？Joe：沒有，我休假，怎麼了？Kate：我兒子六點有學校音樂會。你可以幫我代班嗎？四點到九點。Joe：好啊，沒問題。你下星期二早上可以幫我上班嗎？Kate：當然。太謝謝你了！我現在就跟經理說。
+H: My son has a school concert at six => [S: My son] [V: has] [O: a school concert] [Time: at six]
+Q: detail_scan|What does Kate ask Joe to do?|Work in her place|Go to a concert|Call her son|Meet the manager|Could you take my shift? 就是請他代班。
+Q: detail_scan|What will Kate do next Tuesday?|Work for Joe|Go to a school|Take a day off|Meet her son|Joe 請她下星期二早上幫忙上班，她答應了。
+Q: vocab_in_context|What does Joe mean when he says "I'm off"?|He is not working.|He is leaving now.|He is sick.|He is angry.|被問到明天是否上班，回答 I'm off 表示休假。
+= read_ch1_09|Library Card|1|80
+P: information
+E: How to get a library card: First, fill out the form at the front desk. Next, show a photo ID and something with your address on it, such as a phone bill. Your card will be ready in five minutes. You can borrow up to eight books for three weeks. The first card is free, but a new one costs three dollars if you lose it.
+Z: 如何辦理借書證：首先，在櫃台填寫表格。接著出示附照片的證件，以及印有您地址的文件，例如電話帳單。五分鐘就能拿到借書證。您最多可借八本書，為期三週。第一張借書證免費，遺失補辦則需三元。
+H: You can borrow up to eight books for three weeks => [S: You] [V: can borrow] [O: up to eight books] [Time: for three weeks]
+Q: detail_scan|Why might a person bring a phone bill?|To show an address|To pay for a card|To call the library|To borrow a phone|需要印有地址的文件，phone bill 是舉例。
+Q: detail_scan|How long can people keep the books?|Three weeks|Five minutes|Eight days|Three months|borrow up to eight books for three weeks（最多借八本，可借三週）。
+Q: detail_scan|Who has to pay three dollars?|A person who lost a card|A person who wants a first card|A person who returns books late|A person who has no ID|遺失後補辦才要付三元。
+= read_ch1_10|Thank You for Your Order|1|80
+P: e-mail
+E: Dear Mr. Lopez, Thank you for your order. Your desk lamp was sent this morning and should arrive on Wednesday. The coffee cups are not in stock now, so we will send them next Monday. You do not need to pay for the second delivery. You can check your order on our website at any time. Best wishes, Home Plus
+Z: Lopez 先生您好：感謝您的訂購。您的檯燈今天早上已寄出，預計星期三送達。咖啡杯目前缺貨，我們會在下星期一寄出，第二次的運費不用另外支付。您隨時可以在我們的網站查詢訂單。Home Plus 敬上
+H: Your desk lamp was sent this morning => [S: Your desk lamp] [V: was sent] [Time: this morning]
+Q: detail_scan|When will the lamp probably arrive?|On Wednesday|This morning|Next Monday|In two weeks|should arrive on Wednesday（應該星期三會到）。
+Q: detail_scan|Why will the cups be sent later?|They are not available now.|They were broken.|They have not been paid for.|The address is wrong.|not in stock 就是目前缺貨。
+Q: detail_scan|What does the store say about the second delivery?|It is free.|It will come first.|It costs more.|It must be signed for.|You do not need to pay for the second delivery（第二次運費不用付）。
+= read_ch1_11|New Office Hours|1|80
+P: memo
+E: To: All staff. From: Helen Ward. Starting June 1, our office will open at 8:30 instead of 9:00. We will close at 5:30, not 6:00. Many customers have asked us to open earlier. If the new hours are a problem for you, please come and talk to me this week. Lunch time will stay the same.
+Z: 收件人：全體員工。寄件人：Helen Ward。從 6 月 1 日起，辦公室將從 9 點改為 8 點半開門，並從 6 點改為 5 點半關門。許多顧客希望我們提早開門。如果新的時間對你有困難，請在這週來找我談。午餐時間不變。
+H: Many customers have asked us to open earlier => [S: Many customers] [V: have asked] [O: us] [C: to open earlier]
+Q: detail_scan|What time will the office close in June?|At 5:30|At 6:00|At 8:30|At 9:00|We will close at 5:30, not 6:00（改成 5 點半關門，不是 6 點）。
+Q: detail_scan|Why are the hours changing?|Customers asked for it.|The manager is leaving.|Lunch is too short.|The staff asked for it.|Many customers have asked us to open earlier（許多顧客希望提早開門）。
+Q: detail_scan|What will NOT change?|The time for lunch|The opening time|The closing time|The date|Lunch time will stay the same（午餐時間不變）。

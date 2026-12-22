@@ -1,6 +1,8 @@
+import { useSearchParams } from 'react-router-dom'
 import { useEffect, useRef, useState, type TouchEvent } from 'react'
+import { getLab, logRecall, newWordFactor } from '../lib/lab'
 import { useProgress } from '../store/ProgressContext'
-import { allVocab, getLoadedVocab, loadVocabStage, type VocabStage } from '../lib/data'
+import { allVocab, getLoadedVocab, loadVocabFor, type VocabStage } from '../lib/data'
 import { buildSession, stageOf, type SessionItem } from '../lib/curriculum'
 import { newSrs, review, type Grade } from '../lib/srs'
 import {
@@ -13,6 +15,9 @@ import { DOMAIN_LABEL } from '../components/VocabLabels'
 
 const ROUND_SIZE = 20
 export const DAILY_VOCAB_SIZE = 24
+/** 每日任務:到期複習最多 50 張,而且每天至少學 8 個新字 */
+const DAILY_MAX_DUE = 50
+const DAILY_MIN_NEW = 8
 const SWIPE_MIN = 60
 
 interface Feedback { correct: boolean; boss: boolean; text: string }
@@ -55,31 +60,47 @@ const STAGE_OPTIONS: { value: '' | `${VocabStage}`; label: string }[] = [
   { value: '4', label: 'Stage 4 · 900+ 衝刺 12,000 字' },
 ]
 
+/** 忘記的字排到本回合最後再考一次(每個字最多一次) */
+function requeue(items: SessionItem[], item: SessionItem, correct: boolean): SessionItem[] {
+  return correct || item.retry ? items : [...items, { vocab: item.vocab, kind: 'weak', retry: true }]
+}
+
 export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
   const { progress, update } = useProgress()
+  const [params] = useSearchParams()
   const [mode, setMode] = useState<PracticeMode>('flashcard')
   const [stagePick, setStagePick] = useState<'' | `${VocabStage}`>('')
   const [vocabPool, setVocabPool] = useState(() => getLoadedVocab())
   const [round, setRound] = useState<Round | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
+  // 字庫載入完才能出題,不然新手會拿到內建的進階單字
+  const [poolReady, setPoolReady] = useState(false)
+  const [pending, setPending] = useState<null | 'normal' | 'survival'>(daily ? 'normal' : params.get('quick') ? 'survival' : null)
   const touchStart = useRef<{ x: number; y: number } | null>(null)
 
   // 依目前等級動態載入對應分級的擴充字庫（0~stageOf(level)），支援 12,000+ 字不拖慢首頁
   useEffect(() => {
     let cancelled = false
+    setPoolReady(false)
     const maxStage = stagePick === '' ? stageOf(progress.level) : (Number(stagePick) as VocabStage)
-    const stages = ([0, 1, 2, 3, 4] as VocabStage[]).filter((s) => s <= maxStage)
-    void Promise.all(stages.map((s) => loadVocabStage(s))).then(() => {
-      if (!cancelled) setVocabPool(getLoadedVocab())
+    // 離線或下載失敗時,用已經有的單字繼續
+    void loadVocabFor(maxStage, Object.keys(progress.srs)).then((pool) => {
+      if (cancelled) return
+      setVocabPool(pool)
+      setPoolReady(true)
     })
     return () => { cancelled = true }
+    // 只在等級或分級改變時重新載入,不必每答一題就檢查
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [progress.level, stagePick])
 
-  // 每日任務:一進來就開始
+  // 每日任務或已按下開始:等字庫載入完就出題
   useEffect(() => {
-    if (daily) startRound(false)
+    if (!poolReady || pending === null) return
+    setPending(null)
+    startRound(pending === 'survival')
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [poolReady, pending])
 
   // 每次進度更新後即時計算;有未顯示的里程碑就蓋上回顧卡片
   const milestone = milestoneDue(progress)
@@ -89,10 +110,15 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
       ? vocabPool
       : vocabPool.filter((v) => v.stage === Number(stagePick))
     const pool = filteredPool.length > 0 ? filteredPool : vocabPool
+    // 依最近的單字記得率調整每日新字量
+    const pace = daily ? newWordFactor(getLab(progress)) : 1
     const session = buildSession(pool, progress.srs, {
       level: progress.level,
       lockedDomain: progress.settings.lockedDomain,
-      count: daily ? DAILY_VOCAB_SIZE : ROUND_SIZE,
+      count: daily ? Math.round(DAILY_VOCAB_SIZE * pace) : ROUND_SIZE,
+      ...(daily ? { maxDue: DAILY_MAX_DUE, minNew: Math.round(DAILY_MIN_NEW * pace) } : {}),
+      // 新手先不出高難度的 Boss 題(手動鎖定領域的人除外)
+      bossEnabled: progress.level > 3 || progress.settings.lockedDomain !== null,
     })
     const items = survival ? survivalSet(session) : session
     if (items.length === 0) {
@@ -122,12 +148,14 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
     update((p) => {
       const cur = p.srs[v.id] ?? newSrs()
       const withSrs = { ...p, srs: { ...p.srs, [v.id]: review(cur, g) } }
-      return checkBadges(recordAnswer(withSrs, { correct, domains: v.domains, boss, combo: nextCombo, itemId: v.id }))
+      return checkBadges(recordAnswer(logRecall(withSrs, cur, correct), { correct, domains: v.domains, boss, combo: nextCombo, itemId: v.id }))
     })
 
-    const last = round.idx + 1 >= round.items.length
+    const items = requeue(round.items, item, correct)
+    const last = round.idx + 1 >= items.length
     setRound({
       ...round,
+      items,
       combo: nextCombo,
       answered: round.answered + 1,
       correct: round.correct + (correct ? 1 : 0),
@@ -200,7 +228,9 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
         </div>
       )}
 
-      {round === null && (
+      {round === null && pending !== null && <p className="p-6 text-muted">單字準備中…</p>}
+
+      {round === null && pending === null && (
         <section className="space-y-6 rounded-xl border border-line bg-surface p-6 md:p-8">
           <div>
             <h1 className="text-2xl text-strong">單字翻卡</h1>
@@ -208,8 +238,8 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
           </div>
 
           <div className="grid gap-3 md:grid-cols-2">
-            <button onClick={() => startRound(false)} className="min-h-12 rounded-xl bg-accent px-4 text-bg">開始學習</button>
-            <button onClick={() => startRound(true)} className="min-h-12 rounded-xl bg-surface2 px-4 text-strong">今天好累（5 分鐘極簡模式）</button>
+            <button onClick={() => setPending('normal')} className="min-h-12 rounded-xl bg-accent px-4 text-bg">開始學習</button>
+            <button onClick={() => setPending('survival')} className="min-h-12 rounded-xl bg-surface2 px-4 text-strong">今天好累（5 分鐘極簡模式）</button>
           </div>
           <p className="text-sm text-muted">{MODE_OPTIONS.find((option) => option.id === mode)?.label}・{STAGE_OPTIONS.find((option) => option.value === stagePick)?.label}・{lockValue ? DOMAIN_LABEL[lockValue as Domain] : '全部領域'}</p>
           {notice && <p className="rounded-xl bg-warn-soft p-3 text-sm text-warn">{notice}</p>}
@@ -332,6 +362,7 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
             </>
           ) : (
             <VocabRecallQuiz
+              key={round.idx}
               item={round.items[round.idx]}
               pool={vocabPool.length > 0 ? vocabPool : allVocab}
               mode={
@@ -349,11 +380,13 @@ export default function VocabPage({ daily }: { daily?: DailyProps } = {}) {
                 update((p) => {
                   const cur = p.srs[v.id] ?? newSrs()
                   const withSrs = { ...p, srs: { ...p.srs, [v.id]: review(cur, g) } }
-                  return checkBadges(recordAnswer(withSrs, { correct: ok, domains: v.domains, boss, combo: nextCombo, itemId: v.id }))
+                  return checkBadges(recordAnswer(logRecall(withSrs, cur, ok), { correct: ok, domains: v.domains, boss, combo: nextCombo, itemId: v.id }))
                 })
-                const last = round.idx + 1 >= round.items.length
+                const items = requeue(round.items, item, ok)
+                const last = round.idx + 1 >= items.length
                 setRound({
                   ...round,
+                  items,
                   combo: nextCombo,
                   answered: round.answered + 1,
                   correct: round.correct + (ok ? 1 : 0),

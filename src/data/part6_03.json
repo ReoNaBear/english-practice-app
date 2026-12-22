@@ -1,782 +1,782 @@
 [
-  {
-    "id": "p6_009",
-    "title": "Warehouse Automation Upgrade",
-    "doc_type": "Memo",
-    "domains": [
-      "TOEIC_Core"
+ {
+  "id": "p6_009",
+  "title": "Welcome to the Team",
+  "doc_type": "E-mail",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2,
+  "content_en": "Dear Ms. Rivera,\n\nWe are happy to offer you the position of front desk assistant at Lakeside Clinic. Your first day will [1] Monday, June 3. Please arrive at 8:30 a.m. and ask for Mr. Shaw. He will show you around and [2] you to the rest of the team.\n\nPlease bring your ID card and bank details with you. [3] If you have any questions before then, feel free [4] me at this address.\n\nSincerely,\nNora Bell",
+  "content_zh": "Rivera 女士您好：\n\n很高興邀請您擔任 Lakeside 診所的櫃台助理。您第一天上班是 6 月 3 日星期一。請在早上 8:30 抵達並找 Shaw 先生，他會帶您參觀，並把您介紹給其他同仁。\n\n請攜帶身分證件和銀行帳戶資料。我們需要這些才能完成您的文件。在那之前如果有任何問題，歡迎寄信到這個地址和我聯絡。\n\nNora Bell 敬上",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "is",
+     "been",
+     "be",
+     "being"
     ],
-    "difficulty": 2,
-    "content_en": "Subject: Warehouse Automation Upgrade\n\nDear Team,\n\nWe are pleased to share an important update regarding our automated conveyor rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated sorting speed checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Warehouse Automation Upgrade\n\n各位同仁：\n\n我們很高興分享關於 automated conveyor 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 sorting speed 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the sorting speed process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 sorting speed 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_010",
-    "title": "Employee Wellness Stipend",
-    "doc_type": "Notice",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 2,
+    "explanation_zh": "will 後面接原形動詞，所以選 be。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "vocab",
+    "options": [
+     "inform",
+     "invite",
+     "introduce",
+     "include"
     ],
-    "difficulty": 3,
-    "content_en": "Subject: Employee Wellness Stipend\n\nDear Team,\n\nWe are pleased to share an important update regarding our fitness membership rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated reimbursement checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Employee Wellness Stipend\n\n各位同仁：\n\n我們很高興分享關於 fitness membership 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 reimbursement 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the reimbursement process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 reimbursement 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_011",
-    "title": "Client Onboarding Portal",
-    "doc_type": "Email",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 2,
+    "explanation_zh": "introduce A to B 是「把 A 介紹給 B」。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "Mr. Shaw is on vacation this month.",
+     "Your application was not successful.",
+     "The clinic was built ten years ago.",
+     "We need these to complete your paperwork."
     ],
-    "difficulty": 4,
-    "content_en": "Subject: Client Onboarding Portal\n\nDear Team,\n\nWe are pleased to share an important update regarding our dashboard setup rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated user guide checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Client Onboarding Portal\n\n各位同仁：\n\n我們很高興分享關於 dashboard setup 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 user guide 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the user guide process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 user guide 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_012",
-    "title": "Annual Shareholders Meeting",
-    "doc_type": "Notice",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 3,
+    "explanation_zh": "前一句請她帶證件和帳戶資料，這句說明為什麼需要，these 指的就是那些資料。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "contacted",
+     "contacting",
+     "to contact",
+     "contact"
     ],
-    "difficulty": 2,
-    "content_en": "Subject: Annual Shareholders Meeting\n\nDear Team,\n\nWe are pleased to share an important update regarding our proxy ballot rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated auditor report checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Annual Shareholders Meeting\n\n各位同仁：\n\n我們很高興分享關於 proxy ballot 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 auditor report 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the auditor report process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 auditor report 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_013",
-    "title": "Eco-Friendly Packaging Initiative",
-    "doc_type": "Article",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 2,
+    "explanation_zh": "feel free 後面接 to 加原形動詞。"
+   }
+  ]
+ },
+ {
+  "id": "p6_010",
+  "title": "Swimming Pool Closed for Cleaning",
+  "doc_type": "Notice",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2,
+  "content_en": "To all members:\n\nThe swimming pool will be closed from September 10 to September 14 [1] we clean the water system. The gym and the tennis courts will stay open [2] this time.\n\nWe know that many of you swim every day. [3] Simply show your membership card at the entrance.\n\nWe are sorry for the trouble and thank you for your [4].\n\nGreenway Sports Club",
+  "content_zh": "各位會員：\n\n游泳池將於 9 月 10 日至 14 日關閉，以便清潔水循環系統。這段期間健身房和網球場照常開放。\n\n我們知道許多會員每天都來游泳。這五天您可以免費使用市立游泳池，只要在入口出示會員卡即可。\n\n造成不便深感抱歉，謝謝您的耐心。\n\nGreenway 運動俱樂部",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "during",
+     "while",
+     "by",
+     "for"
     ],
-    "difficulty": 3,
-    "content_en": "Subject: Eco-Friendly Packaging Initiative\n\nDear Team,\n\nWe are pleased to share an important update regarding our recycled cardboard rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated shipping weight checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Eco-Friendly Packaging Initiative\n\n各位同仁：\n\n我們很高興分享關於 recycled cardboard 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 shipping weight 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the shipping weight process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 shipping weight 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_014",
-    "title": "Cybersecurity Phishing Drill",
-    "doc_type": "Memo",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 1,
+    "explanation_zh": "後面 we clean… 是完整句子，要用連接詞 while；during 後面接名詞。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "grammar",
+    "options": [
+     "since",
+     "while",
+     "during",
+     "when"
     ],
-    "difficulty": 4,
-    "content_en": "Subject: Cybersecurity Phishing Drill\n\nDear Team,\n\nWe are pleased to share an important update regarding our suspicious link rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated IT helpdesk checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Cybersecurity Phishing Drill\n\n各位同仁：\n\n我們很高興分享關於 suspicious link 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 IT helpdesk 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the IT helpdesk process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 IT helpdesk 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_015",
-    "title": "Laboratory Equipment Calibration",
-    "doc_type": "Notice",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 2,
+    "explanation_zh": "後面是名詞 this time，用介系詞 during。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "Tennis lessons are held on Fridays.",
+     "The club was opened in 2005.",
+     "Please do not run near the pool.",
+     "For these five days, you can use the city pool for free."
     ],
-    "difficulty": 2,
-    "content_en": "Subject: Laboratory Equipment Calibration\n\nDear Team,\n\nWe are pleased to share an important update regarding our precision sensor rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated compliance log checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Laboratory Equipment Calibration\n\n各位同仁：\n\n我們很高興分享關於 precision sensor 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 compliance log 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the compliance log process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 compliance log 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_016",
-    "title": "Regional Sales Conference",
-    "doc_type": "Email",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 3,
+    "explanation_zh": "後面說在入口出示會員卡，前面要先說可以去哪裡使用。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "payment",
+     "patience",
+     "parents",
+     "patients"
     ],
-    "difficulty": 3,
-    "content_en": "Subject: Regional Sales Conference\n\nDear Team,\n\nWe are pleased to share an important update regarding our hotel shuttle rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated keynote session checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Regional Sales Conference\n\n各位同仁：\n\n我們很高興分享關於 hotel shuttle 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 keynote session 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the keynote session process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 keynote session 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_017",
-    "title": "Factory Ventilation Maintenance",
-    "doc_type": "Notice",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 1,
+    "explanation_zh": "謝謝對方的「耐心」用 patience；patients 是病人。"
+   }
+  ]
+ },
+ {
+  "id": "p6_011",
+  "title": "A New Way to Order Lunch",
+  "doc_type": "Memo",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2,
+  "content_en": "To: All staff\nFrom: Office Services\n\nStarting next Monday, you can order lunch from the cafeteria on your phone. Just open the company app, choose your meal, and pick a time. Your food will be [1] when you arrive.\n\nOrders must be placed [2] 10:30 a.m. After that, you can still buy lunch at the counter. [3]\n\nWe tested the service with fifty employees last month, and most of them said it was [4] than waiting in line. We hope you enjoy it.",
+  "content_zh": "收件人：全體員工\n寄件人：總務部\n\n下星期一起，可以用手機向員工餐廳訂午餐。只要打開公司應用程式、選擇餐點並挑選時間，您到的時候餐點就準備好了。\n\n訂餐必須在早上 10:30 前完成。之後仍可在櫃台購買午餐。不過，熱門餐點可能會賣完。\n\n上個月我們請五十位同仁試用，大部分的人說比排隊快。希望您喜歡這項服務。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "readily",
+     "readiness",
+     "ready",
+     "readying"
     ],
-    "difficulty": 4,
-    "content_en": "Subject: Factory Ventilation Maintenance\n\nDear Team,\n\nWe are pleased to share an important update regarding our air filtration rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated assembly floor checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Factory Ventilation Maintenance\n\n各位同仁：\n\n我們很高興分享關於 air filtration 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 assembly floor 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the assembly floor process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 assembly floor 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_018",
-    "title": "Pharmacy Prescription App",
-    "doc_type": "Article",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 2,
+    "explanation_zh": "be 動詞後面接形容詞 ready。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "grammar",
+    "options": [
+     "since",
+     "by",
+     "for",
+     "until"
     ],
-    "difficulty": 2,
-    "content_en": "Subject: Pharmacy Prescription App\n\nDear Team,\n\nWe are pleased to share an important update regarding our refill reminder rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated clinic pickup checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Pharmacy Prescription App\n\n各位同仁：\n\n我們很高興分享關於 refill reminder 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 clinic pickup 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the clinic pickup process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 clinic pickup 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_019",
-    "title": "Vendor Payment Schedule Change",
-    "doc_type": "Email",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 1,
+    "explanation_zh": "「最晚在某個時間前完成」用 by。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "However, popular dishes may be sold out.",
+     "Breakfast is not good for your health.",
+     "Fifty employees work in the cafeteria.",
+     "The app was designed in another country."
     ],
-    "difficulty": 3,
-    "content_en": "Subject: Vendor Payment Schedule Change\n\nDear Team,\n\nWe are pleased to share an important update regarding our direct deposit rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated invoice number checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Vendor Payment Schedule Change\n\n各位同仁：\n\n我們很高興分享關於 direct deposit 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 invoice number 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the invoice number process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 invoice number 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  },
-  {
-    "id": "p6_020",
-    "title": "Summer Internship Program",
-    "doc_type": "Article",
-    "domains": [
-      "TOEIC_Core"
+    "answer_index": 0,
+    "explanation_zh": "前面說還是可以在櫃台買，這句補充提醒，however 表示轉折。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "fastest",
+     "more fast",
+     "faster",
+     "fast"
     ],
-    "difficulty": 4,
-    "content_en": "Subject: Summer Internship Program\n\nDear Team,\n\nWe are pleased to share an important update regarding our mentorship track rollout. All departments are [1] to complete the transition before the end of next month.\n\n[2]. Reviewing the updated final project checklist early will help prevent unnecessary delays.\n\nIf any staff member encounters technical difficulties, please contact the support desk [3] delay. Your continued [4] ensures a smooth launch for everyone.",
-    "content_zh": "主旨：Summer Internship Program\n\n各位同仁：\n\n我們很高興分享關於 mentorship track 推展的重要更新。所有部門[1]必須於下月底前完成轉換。\n\n[2]。提早檢視更新後的 final project 檢核表將有助於避免不必要的延誤。\n\n若同仁遇到任何技術困難，請[3]立即聯絡支援團隊。您持續的[4]配合將確保全面順利上線。",
-    "questions": [
-      {
-        "q_id": "q1",
-        "blank_num": 1,
-        "kind": "vocab",
-        "options": [
-          "required",
-          "hesitant",
-          "optional",
-          "crowded"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "be required to V（被要求必須…）符合全體部門須於期限前完成轉換的語境。"
-      },
-      {
-        "q_id": "q2",
-        "blank_num": 2,
-        "kind": "sentence_insertion",
-        "options": [
-          "Detailed instructions regarding the final project process have been posted on the intranet.",
-          "The cafeteria will serve a special holiday lunch next Friday.",
-          "Parking permits for visitors are issued at the main security gate.",
-          "Previous interns have already returned their office badges."
-        ],
-        "answer_index": 0,
-        "explanation_zh": "後句緊接著提到檢視更新後的 final project 檢核表，因此前句說明「已公布於內部網路」最連貫。"
-      },
-      {
-        "q_id": "q3",
-        "blank_num": 3,
-        "kind": "grammar",
-        "options": [
-          "without",
-          "despite",
-          "unless",
-          "although"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "without delay 為多益高頻片語，表示「毫不拖延地、立即」。"
-      },
-      {
-        "q_id": "q4",
-        "blank_num": 4,
-        "kind": "grammar",
-        "options": [
-          "cooperate",
-          "cooperative",
-          "cooperation",
-          "cooperatively"
-        ],
-        "answer_index": 2,
-        "explanation_zh": "形容詞 continued 後面需要名詞 cooperation（配合）作主詞。"
-      }
-    ]
-  }
+    "answer_index": 2,
+    "explanation_zh": "後面有 than，用比較級 faster。"
+   }
+  ]
+ },
+ {
+  "id": "p6_012",
+  "title": "About Your Order",
+  "doc_type": "E-mail",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2,
+  "content_en": "Dear Mr. Owens,\n\nThank you for shopping with Baker Books. We are writing about the three books you ordered [1] May 2. Two of them were sent today and should reach you by Friday.\n\nUnfortunately, the third book, Easy Garden Ideas, is out of [2]. We expect more copies in about two weeks. [3] If you would rather not wait, we can return your money for this item.\n\nPlease let us know [4] you would like to do.\n\nBest wishes,\nBaker Books",
+  "content_zh": "Owens 先生您好：\n\n感謝您在 Baker Books 購物。關於您 5 月 2 日訂購的三本書，其中兩本已在今天寄出，應該會在星期五前送達。\n\n很抱歉，第三本《Easy Garden Ideas》目前缺貨，大約兩週後會進貨。到時我們會立刻寄給您，不另收費用。如果您不想等，我們可以退還這本書的款項。\n\n請告訴我們您希望怎麼處理。\n\nBaker Books 敬上",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "in",
+     "at",
+     "for",
+     "on"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "日期 May 2 前面用 on。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "vocab",
+    "options": [
+     "stock",
+     "order",
+     "store",
+     "shelf"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "out of stock 是「缺貨」。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "Gardening is a popular hobby.",
+     "Our store is near the train station.",
+     "We will send it to you then at no extra cost.",
+     "You ordered four books in total."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "前面說兩週後會進貨，then 指的就是那時候。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "that",
+     "what",
+     "which one",
+     "where"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "what you would like to do 是「您想做什麼」，what 當 do 的受詞。"
+   }
+  ]
+ },
+ {
+  "id": "p6_013",
+  "title": "Bus Route Changes",
+  "doc_type": "Notice",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "From April 1, Route 15 buses will no longer stop at Oak Street because of road work. Passengers should [1] use the stop on Pine Street, which is a three-minute walk away.\n\nTo help those who travel at busy times, we are also adding two more buses each morning. [2] The evening schedule will not change.\n\nNew timetables are [3] at every stop and on our Web site. If you have questions, our staff will be [4] to help you at the central station.",
+  "content_zh": "4 月 1 日起，因道路施工，15 號公車不再停靠 Oak Street。乘客請改至走路三分鐘的 Pine Street 站搭車。\n\n為了服務尖峰時段的乘客，我們每天早上也會增加兩班車。這兩班車會在七點半和八點發車。晚間班次不變。\n\n各站牌和網站上都有新的時刻表。如有疑問，中央車站的服務人員很樂意協助您。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "vocab",
+    "options": [
+     "although",
+     "besides",
+     "however",
+     "instead"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "舊站牌不停了，所以「改用」另一個，用 instead。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "These will leave at 7:30 and 8:00.",
+     "Bus drivers must have a license.",
+     "The road work was finished in March.",
+     "Oak Street has many good restaurants."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "these 指前一句增加的兩班車。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "vocab",
+    "options": [
+     "suitable",
+     "valuable",
+     "available",
+     "capable"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "時刻表「可以取得」用 available。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "happiness",
+     "happy",
+     "happily",
+     "happier than"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "be 動詞後面接形容詞，be happy to 是「樂意」。"
+   }
+  ]
+ },
+ {
+  "id": "p6_014",
+  "title": "Local Bakery Wins Prize",
+  "doc_type": "Article",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "Sunrise Bakery on Hill Road [1] the Best Small Business prize at the city awards last night. The bakery, which opened only four years ago, was chosen from more than sixty shops.\n\nOwner Lily Tran started the business in her own kitchen. [2] She now has a staff of twelve and sells over five hundred loaves of bread a day.\n\n\"I could not have done this [3] my customers,\" Ms. Tran said. She plans to use the prize money to open a [4] shop near the university next spring.",
+  "content_zh": "Hill Road 上的 Sunrise Bakery 昨晚在市政府頒獎典禮上贏得最佳小型企業獎。這間麵包店開業才四年，從六十多間店中脫穎而出。\n\n老闆 Lily Tran 是從自家廚房起家的。起初她只賣給朋友和鄰居。如今她有十二名員工，每天賣出超過五百條麵包。\n\n「沒有顧客，我不可能做到。」Tran 女士說。她打算用獎金明年春天在大學附近開第二間店。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "has won",
+     "will win",
+     "won",
+     "wins"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "last night 是明確的過去時間，用過去式 won。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "The awards are held in another city.",
+     "At first, she sold only to friends and neighbors.",
+     "Bread should be kept in a dry place.",
+     "The university has a large library."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "前面說從自家廚房開始，後面說「現在」有十二名員工，中間說明剛開始的狀況。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "grammar",
+    "options": [
+     "without",
+     "unless",
+     "except",
+     "despite"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "could not have done this without… 是「沒有…就做不到」。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "second",
+     "final",
+     "recent",
+     "former"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她已經有一間店，所以要開的是「第二」間。"
+   }
+  ]
+ },
+ {
+  "id": "p6_015",
+  "title": "Office Paper Use",
+  "doc_type": "Memo",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "To: All departments\nFrom: Daniel Cho\n\nLast year, our office used almost two million sheets of paper. This is not only expensive [1] also bad for the environment.\n\nTo reduce waste, all printers will be set to print on both sides of the page from next week. You can change this setting [2] a customer needs a single-sided copy. [3]\n\nI would also like each department to choose one person to collect ideas for saving paper. Please send me the name of your [4] by Thursday.",
+  "content_zh": "收件人：各部門\n寄件人：Daniel Cho\n\n去年我們辦公室用了將近兩百萬張紙。這不只花錢，對環境也不好。\n\n為了減少浪費，下週起所有印表機都會設定為雙面列印。如果客戶需要單面文件，您可以更改設定。除此之外，請維持雙面列印。\n\n另外，請各部門選出一個人蒐集節省紙張的點子，並在星期四前告訴我代表的姓名。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "but",
+     "so",
+     "or",
+     "and"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "not only A but also B 是「不只 A，還有 B」。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "grammar",
+    "options": [
+     "but",
+     "if",
+     "so",
+     "despite"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "「如果」客戶需要，用 if，後面接句子。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "The customer was very pleased.",
+     "Paper was invented a long time ago.",
+     "The printers were sold last week.",
+     "Otherwise, please keep it as it is."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "前面說特殊情況可以更改，otherwise 表示「除此之外」就維持原設定。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "printer",
+     "representative",
+     "customer",
+     "supplier"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "每個部門選一個人，就是部門的「代表」。"
+   }
+  ]
+ },
+ {
+  "id": "p6_016",
+  "title": "Request for a Late Checkout",
+  "doc_type": "E-mail",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "Dear Reservations Team,\n\nI will be staying at your hotel from October 7 to October 9. My booking number is 55281. My flight home does not leave [1] 9 p.m. on the last day, so I would like to keep my room until 4 p.m. I am happy to pay an additional [2] if necessary.\n\n[3] In that case, could I leave my bags at the front desk while I visit the city?\n\nI look forward to [4] from you.\n\nKind regards,\nPeter Lang",
+  "content_zh": "訂房組您好：\n\n我將於 10 月 7 日至 9 日入住貴飯店，訂房編號 55281。回程班機當天晚上 9 點才起飛，所以我想把房間保留到下午 4 點。如有需要，我願意支付額外費用。\n\n如果飯店客滿，我也能理解這可能沒辦法。那樣的話，我可以在逛市區時把行李寄放在櫃台嗎？\n\n期待您的回覆。\n\nPeter Lang 敬上",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "by",
+     "during",
+     "since",
+     "until"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "not…until 是「直到…才」。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "vocab",
+    "options": [
+     "fee",
+     "free",
+     "fare",
+     "fine"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "付額外「費用」用 fee；fare 是車資，fine 是罰款。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "I enjoyed my stay with you last week.",
+     "I understand that this may not be possible if the hotel is full.",
+     "The city has three famous museums.",
+     "My flight was canceled this morning."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "後面 in that case 指「那樣的話」，前面要先說可能沒辦法延後退房。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "hear",
+     "be heard",
+     "hearing",
+     "heard"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "look forward to 的 to 是介系詞，後面接 V-ing。"
+   }
+  ]
+ },
+ {
+  "id": "p6_017",
+  "title": "Free Health Check",
+  "doc_type": "Advertisement",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "When did you last have a health check? If you cannot remember, it is time to visit Riverside Clinic. During November, we are [1] free checks to anyone over forty.\n\nThe check takes only twenty minutes. A nurse will measure your weight and blood pressure and ask a few questions about your daily life. [2] If anything needs attention, we will arrange an appointment with a doctor.\n\nNo reservation is [3], but mornings are often busy. For a shorter wait, we suggest [4] after 2 p.m.",
+  "content_zh": "您上次健康檢查是什麼時候？如果想不起來，就該來 Riverside 診所了。十一月期間，我們為四十歲以上的民眾提供免費檢查。\n\n檢查只要二十分鐘。護理師會量體重和血壓，並詢問一些日常生活的問題。您離開前就會拿到結果。如果有需要注意的地方，我們會安排醫師看診。\n\n不需預約，但早上通常比較忙。想少等一點，建議下午 2 點以後來。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "offered",
+     "to offer",
+     "offering",
+     "offer"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "are 後面接 V-ing，表示正在提供的服務。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "You will receive the results before you leave.",
+     "The clinic is closed in November.",
+     "Nurses study for at least three years.",
+     "Please bring a friend over forty."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "前面說檢查內容，後面說如果有需要注意的地方，中間說明何時拿到結果。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "grammar",
+    "options": [
+     "requires",
+     "required",
+     "requiring",
+     "require"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "預約是「被」要求的，用過去分詞。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "to come",
+     "coming",
+     "came",
+     "come"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "suggest 後面接 V-ing。"
+   }
+  ]
+ },
+ {
+  "id": "p6_018",
+  "title": "Office Move Update",
+  "doc_type": "Memo",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "content_en": "To: All employees\nFrom: Carla Mendes\n\nThe work on our new office at Harbor Tower is nearly complete, and we will move [1] planned on Friday, August 22. You will each receive two boxes on Wednesday. Please label them [2] with your name and new desk number.\n\nThe moving company will handle computers and furniture. [3] These include medicine, money, and family photos.\n\nThe new building has much better security, so you will need a new ID card. Cards can be picked up in the lobby, [4] staff will be waiting to help you on Monday morning.",
+  "content_zh": "收件人：全體員工\n寄件人：Carla Mendes\n\nHarbor Tower 新辦公室的工程即將完成，我們會依計畫在 8 月 22 日星期五搬遷。星期三每人會拿到兩個箱子，請清楚標示姓名和新座位號碼。\n\n電腦和家具由搬家公司處理。不過，貴重或私人物品請自行攜帶，例如藥品、現金和家人照片。\n\n新大樓的保全好得多，所以您需要新的識別證。識別證可在大廳領取，星期一早上會有同仁在那裡協助您。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "so",
+     "as",
+     "like",
+     "than"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "as planned 是「依照計畫」。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "grammar",
+    "options": [
+     "clearer",
+     "clear",
+     "clearly",
+     "clarity"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "修飾動詞 label 用副詞 clearly。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "The company was started in 1995.",
+     "Your old desk will be sold.",
+     "However, you should carry valuable or personal items yourself.",
+     "Harbor Tower has forty floors."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "後面 these include 藥品、現金、照片，前面要先提到貴重或私人物品。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "which",
+     "where",
+     "who",
+     "when"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "前面是地點 the lobby，後面是完整句子，用 where。"
+   }
+  ]
+ },
+ {
+  "id": "p6_019",
+  "title": "Hotel to Reopen in Spring",
+  "doc_type": "Article",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "content_en": "The Grand Pacific Hotel, closed since a fire damaged its upper floors two years ago, will reopen on March 1. The owners have spent $12 million on repairs, [1] a new roof and modern safety equipment.\n\n\"We wanted to protect the history of the building,\" said manager Hugo Stein. [2] Guests will still find the original wooden stairs and the famous glass ceiling in the lobby.\n\nThe hotel expects to hire about ninety people, and former employees will be given [3]. Bookings opened on Monday, and rooms for the first weekend were sold out [4] hours.",
+  "content_zh": "兩年前因火災損壞高樓層而關閉的 Grand Pacific 飯店，將於 3 月 1 日重新開幕。業主花了 1,200 萬元整修，包括新屋頂和現代化安全設備。\n\n「我們想保留這棟建築的歷史，」經理 Hugo Stein 說。因此，許多老特色都經過仔細修復。客人仍會看到原本的木造樓梯，以及大廳著名的玻璃天花板。\n\n飯店預計雇用約九十人，前員工將優先錄用。訂房從星期一開始，第一個週末的房間幾小時內就訂滿了。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "including",
+     "included",
+     "inclusion",
+     "include"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "including 是「包括」，後面接名詞舉例。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "For this reason, many old features were carefully repaired.",
+     "Mr. Stein will leave the hotel in February.",
+     "The new roof can be seen from the beach.",
+     "The fire started in the kitchen of another hotel."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "前面說想保留歷史，後面舉例保留下來的樓梯和天花板。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "vocab",
+    "options": [
+     "priority",
+     "property",
+     "possibility",
+     "popularity"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "be given priority 是「獲得優先」。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "within",
+     "by",
+     "until",
+     "since"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "within hours 是「幾小時之內」。"
+   }
+  ]
+ },
+ {
+  "id": "p6_020",
+  "title": "Thank You and a Small Request",
+  "doc_type": "Letter",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "content_en": "Dear Mr. Abbott,\n\nThank you for speaking at our Young Engineers Day last month. The students enjoyed your talk [1], and several of them have since asked how they can visit your factory.\n\nWould it be possible to arrange a short tour? We would bring no more than fifteen students, and two teachers would be with them at [2] times. [3] However, we can be flexible if another day suits you better.\n\nYour story about failing three times before [4] your first robot has become a favorite in our school. We would be delighted to learn more from you.\n\nYours sincerely,\nHelen Moss",
+  "content_zh": "Abbott 先生您好：\n\n感謝您上個月在我們的「青年工程師日」演講。學生們非常喜歡您的演講，之後有好幾位問起怎麼參觀您的工廠。\n\n方便安排一次簡短的參觀嗎？我們最多帶十五位學生，全程會有兩位老師陪同。五月的任何一個星期五對我們都很合適。不過如果其他日子對您更方便，我們也可以配合。\n\n您在做出第一台機器人之前失敗三次的故事，已經成為全校的最愛。我們很期待能向您學習更多。\n\nHelen Moss 敬上",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "greater",
+     "greatly",
+     "greatness",
+     "great"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "修飾動詞 enjoyed 用副詞 greatly。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "vocab",
+    "options": [
+     "all",
+     "each",
+     "whole",
+     "every"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "at all times 是「隨時、全程」，times 是複數所以不能用 each 或 every。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "sentence_insertion",
+    "options": [
+     "Any Friday in May would be ideal for us.",
+     "The students were not interested in the talk.",
+     "The factory was closed last year.",
+     "Our school has a new swimming pool."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "後面說 however 其他日子也可以，前面要先提出一個日期。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "grammar",
+    "options": [
+     "built",
+     "to build",
+     "build",
+     "building"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "before 在這裡是介系詞，後面接 V-ing。"
+   }
+  ]
+ }
 ]

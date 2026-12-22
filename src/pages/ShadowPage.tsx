@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useProgress } from '../store/ProgressContext'
-import { allVocab } from '../lib/data'
+import RecordButton from '../components/RecordButton'
+import { getLoadedVocab, loadVocabFor } from '../lib/data'
+import { stageOf } from '../lib/curriculum'
 import { useSpeech } from '../lib/useSpeech'
 import { todayStr } from '../lib/storage'
 import type { SrsState, Vocab } from '../types'
@@ -32,28 +34,40 @@ function lastStudiedMs(s: SrsState): number {
 function buildSegs(words: Vocab[]): Seg[] {
   return words.flatMap((v, wi) => [
     { wi, part: '單字' as const, text: v.word },
-    { wi, part: '多益例句' as const, text: v.contexts.toeic_business.en },
-    { wi, part: '職場例句' as const, text: v.contexts.workplace_pro.en },
+    ...(v.contexts ? [{ wi, part: '多益例句' as const, text: v.contexts.toeic_business.en }] : []),
+    ...(v.contexts?.workplace_pro ? [{ wi, part: '職場例句' as const, text: v.contexts.workplace_pro.en }] : []),
   ])
 }
 
 export default function ShadowingPage() {
   const { progress } = useProgress()
   const { supported, speak, stop } = useSpeech()
+  const [pool, setPool] = useState(() => getLoadedVocab())
+  // 擴充字庫是分片載入的,要先載入才找得到學過的字
+  useEffect(() => {
+    let cancelled = false
+    void loadVocabFor(stageOf(progress.level), Object.keys(progress.srs)).then((p) => {
+      if (!cancelled) setPool(p)
+    })
+    return () => { cancelled = true }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [progress.level])
   const [scope, setScope] = useState<Scope>('today')
   const [pauseMs, setPauseMs] = useState<1000 | 3000>(3000)
   const [playing, setPlaying] = useState(false)
   const [pos, setPos] = useState(0)
+  /** 按過播放;在第一個字暫停時畫面也要留著 */
+  const [begun, setBegun] = useState(false)
 
   // 已學過的單字(reps>=1 或 seen>=1),依最近作答時間新到舊排序
   const sorted = useMemo(() => {
-    const byId = new Map(allVocab.map((v) => [v.id, v]))
+    const byId = new Map(pool.map((v) => [v.id, v]))
     return Object.entries(progress.srs)
       .filter(([, s]) => s.reps >= 1 || s.seen >= 1)
       .filter(([id]) => byId.has(id))
       .map(([id, s]) => ({ vocab: byId.get(id)!, at: lastStudiedMs(s) }))
       .sort((a, b) => b.at - a.at)
-  }, [progress.srs])
+  }, [progress.srs, pool])
 
   const today = todayStr()
   const todayCount = useMemo(
@@ -98,12 +112,13 @@ export default function ShadowingPage() {
   const cur = segs[Math.min(pos, segs.length - 1)]
   const curWord = cur ? words[cur.wi] : undefined
   const finished = segs.length > 0 && pos >= segs.length
-  const started = pos > 0 || playing
+  const started = begun
 
   function changeScope(s: Scope) {
     if (playing) return
     setScope(s)
     setPos(0)
+    setBegun(false)
   }
 
   function togglePlay() {
@@ -112,11 +127,13 @@ export default function ShadowingPage() {
       return
     }
     if (finished) setPos(0)
+    setBegun(true)
     setPlaying(true)
   }
 
   function stopAll() {
     setPlaying(false)
+    setBegun(false)
     setPos(0)
     stop()
   }
@@ -154,7 +171,7 @@ export default function ShadowingPage() {
     <div className="space-y-6">
       <header className="space-y-1">
         <h1 className="text-xl text-strong">下班跟讀模式</h1>
-        <p className="text-sm text-muted">連播已學單字與例句,適合閉眼盲聽或跑步時跟讀。中文釋義不會朗讀。</p>
+        <p className="text-sm text-muted">連播已學單字與例句,適合閉眼盲聽或跑步時跟讀。中文釋義不會朗讀。按暫停可以錄下自己念的，和原音比一比。</p>
         <div className="flex flex-wrap gap-2 pt-2">
           {([3000, 1000] as const).map((ms) => (
             <button
@@ -200,12 +217,12 @@ export default function ShadowingPage() {
           {scope === 'today' && todayCount === 0 && '。今天還沒學過單字,可以切到「全部已學」。'}
         </p>
 
-        <div className="flex flex-wrap gap-2">
+        <div className="grid grid-cols-3 gap-2">
           <button
             type="button"
             onClick={togglePlay}
             disabled={!supported || segs.length === 0}
-            className="min-h-11 flex-1 rounded-xl border border-accent bg-accent-soft px-4 text-strong hover:opacity-90 disabled:opacity-50"
+            className="col-span-3 min-h-11 rounded-xl border border-accent bg-accent-soft px-4 text-strong hover:opacity-90 disabled:opacity-50"
           >
             {playLabel}
           </button>
@@ -264,6 +281,7 @@ export default function ShadowingPage() {
             {curWord && cur.part === '單字' && (
               <p className="text-lg text-muted">{curWord.meaning_zh}</p>
             )}
+            {!playing && <RecordButton key={pos} text={cur.text} />}
           </>
         )}
       </section>

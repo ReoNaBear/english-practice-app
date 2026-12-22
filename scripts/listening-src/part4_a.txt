@@ -1,0 +1,146 @@
+# 格式: = id|口音|難度|性別(F/M)  / S: 英文|中文 / T: 圖表 / Q: 題目|正解|錯|錯|錯|解析
+= l4_005|US|2|F
+S: Attention, shoppers. Our store will be closing in fifteen minutes.|各位顧客請注意，本店將在十五分鐘後打烊。
+S: Please bring your items to the checkout counters at the front of the store.|請將商品拿到店門口的結帳櫃台。
+S: If you are buying ten items or fewer, you can use the express lane.|購買十件以下的顧客可以使用快速結帳櫃台。
+S: And don't forget, our summer sale begins tomorrow, with up to forty percent off all garden furniture. We open at eight. Thank you for shopping with us.|別忘了，明天起夏季特賣，所有庭園家具最低六折。我們八點開門，謝謝您的光臨。
+Q: What is the purpose of the announcement?|To say that a store will close soon|To introduce a new manager|To report a lost item|To explain a change in the return policy|一開始就說 closing in fifteen minutes。
+Q: Who can use the express lane?|People buying ten items or fewer|People buying furniture|Store members|People who are paying in cash|ten items or fewer 可以走快速結帳。
+Q: What will happen tomorrow?|A sale will start.|The store will be closed.|A garden will open.|New counters will be built.|summer sale begins tomorrow。
+= l4_006|GB|2|M
+S: Hello, this is Martin from Riverside Dental calling for Ms. Alice Wong.|您好，我是 Riverside 牙醫診所的 Martin，要找 Alice Wong 女士。
+S: I'm calling to remind you of your cleaning appointment this Thursday at two thirty.|提醒您這星期四兩點半有洗牙預約。
+S: Our clinic has moved, so please come to our new office at 88 King Street, next to the library.|我們診所搬家了，請到新地址 King Street 88 號，在圖書館旁邊。
+S: If you need to change the time, please call us by Wednesday noon at 555-0142. We look forward to seeing you.|如果需要改時間，請在星期三中午前來電 555-0142。期待您的光臨。
+Q: Why is the speaker calling?|To remind a patient of an appointment|To ask for payment of a dental bill|To offer a job|To cancel a visit|I'm calling to remind you of your cleaning appointment。
+Q: What has recently changed?|The clinic's location|The clinic's phone number|The doctor's name|The price of a cleaning|Our clinic has moved。
+Q: What should the listener do to change the time?|Call before Wednesday noon|Visit the library|Send an e-mail|Come early on Thursday afternoon|call us by Wednesday noon。
+= l4_007|AU|3|F
+S: Good morning, everyone, and welcome to your first day at Brightline Electronics.|大家早安，歡迎來到 Brightline 電子公司上班的第一天。
+S: My name is Karen Doyle, and I'm in charge of training.|我是 Karen Doyle，負責教育訓練。
+S: This morning, we'll take a tour of the building and get your ID cards. After lunch, you'll meet your team leaders.|今天早上我們會參觀大樓並領取識別證，午餐後大家會和自己的組長見面。
+S: Before we start, please check the folder on your desk. If your name is spelled wrong on any form, let me know now, so we can fix it before we print your cards.|開始之前，請先看桌上的資料夾。如果表格上的名字拼錯了，請現在告訴我，這樣印識別證之前才能更正。
+Q: Who is the speaker addressing?|New employees|Customers|Job applicants|Factory inspectors|welcome to your first day，聽眾是新進員工。
+Q: What will the listeners do after lunch?|Meet their team leaders|Tour the building|Collect their ID cards|Go home|After lunch, you'll meet your team leaders。
+Q: What are the listeners asked to check?|The spelling of their names|The price of a folder|The number on their desk|The time of the tour|確認表格上的名字有沒有拼錯。
+= l4_008|CA|3|M
+S: You're listening to Metro Radio, and here's your morning traffic report.|您正在收聽 Metro 廣播，以下是早上的路況報導。
+S: Drivers on Highway 9 should expect delays of up to thirty minutes this morning, because a truck has broken down near the airport exit.|行駛九號公路的駕駛，今天早上可能會延誤三十分鐘，因為有貨車在機場出口附近拋錨。
+S: Police say the road should be clear by ten. If you're going to the airport, take Harbor Road instead.|警方表示十點前道路應該會恢復暢通。要去機場的話，請改走 Harbor Road。
+S: Coming up next, a look at the weekend weather, right after these messages.|接下來是週末天氣，廣告後馬上回來。
+Q: What has caused the delay?|A vehicle problem|Heavy snow|Road construction|A sports event|a truck has broken down。
+Q: What does the speaker suggest?|Using a different road|Staying at home|Taking a train to the airport|Leaving after noon|take Harbor Road instead。
+Q: What will listeners hear next?|Some advertisements|A weather report|An interview|A song|right after these messages，messages 指廣告，天氣在廣告之後。
+= l4_009|US|3|M
+S: Hi, Diane. This is Steve Miller from Miller Construction.|嗨 Diane，我是 Miller 營造的 Steve Miller。
+S: I'm at your house now, and the kitchen floor is finished. It looks great.|我現在在你家，廚房地板完成了，看起來很棒。
+S: However, the paint you chose for the walls is out of stock. The store says it will take ten days to get more.|不過你選的牆面油漆缺貨，店家說要十天才會進貨。
+S: They have a very similar color that we could use tomorrow. I've left a sample on your table. Please have a look tonight and text me your decision.|他們有一個很接近的顏色，明天就能用。我在你桌上放了樣品，請今晚看一下，再傳簡訊告訴我你的決定。
+Q: What does the speaker say about the floor?|It has been completed.|It must be replaced.|It is the wrong color.|It cost more than planned.|the kitchen floor is finished。
+Q: What is the problem?|Some paint is not available.|A worker is sick.|The house is locked.|A kitchen table was damaged.|the paint is out of stock。
+Q: What is the listener asked to do?|Look at a color sample|Visit a paint store|Wait ten days|Pay an invoice|樣品在桌上，請她今晚看一下。
+= l4_010|GB|3|F
+S: Welcome aboard the Scenic River Cruise. I'm Fiona, your guide for this afternoon.|歡迎搭乘風景河遊船，我是今天下午的導覽員 Fiona。
+S: Our trip will take about ninety minutes, and we'll pass under six of the city's famous bridges.|行程大約九十分鐘，會經過六座本市有名的橋。
+S: On your left, you can see the old fish market, which is now a popular art center.|各位左邊是舊魚市場，現在是很受歡迎的藝術中心。
+S: Drinks and snacks are sold downstairs. For your safety, please stay in your seats when we go under a bridge, because some of them are very low.|樓下有販售飲料和點心。為了安全，經過橋下時請留在座位上，因為有些橋很低。
+Q: Where is the announcement being made?|On a boat|On a bus|In a museum|At a market|River Cruise 是遊船行程。
+Q: What is the old fish market used for now?|Art|Sports|Shopping for food|Parking|now a popular art center。
+Q: Why should listeners stay seated at certain times?|Some bridges are low.|The water is rough.|The seats are numbered.|Food is being served.|because some of them are very low。
+= l4_011|AU|4|M
+S: Thank you all for coming to this month's sales meeting. I have good news and a challenge.|謝謝大家參加這個月的業務會議，我有一個好消息和一個挑戰。
+S: The good news is that online sales rose by eighteen percent, mostly thanks to the new mobile site.|好消息是線上銷售成長了百分之十八，主要歸功於新的手機版網站。
+S: The challenge is that more customers are returning clothes, and the main reason is size.|挑戰是退貨的顧客變多，主要原因是尺寸。
+S: So starting next week, we'll add a size guide with real measurements to every product page. I'd like each of you to test it today and give me your comments before you leave.|所以從下週開始，每個商品頁都會加上附實際尺寸的對照表。請各位今天先試用，下班前告訴我意見。
+Q: What helped to increase sales?|A mobile Web site|A new store|Lower prices|A television advertisement|mostly thanks to the new mobile site。
+Q: Why are customers returning items?|The size is wrong.|The color is different.|Delivery is slow.|The quality is poor.|the main reason is size。
+Q: What are the listeners asked to do today?|Try a new feature|Call some customers|Measure some clothes|Write a sales plan|請大家先試用尺寸對照表。
+= l4_012|CA|2|F
+S: Hello, passengers. This is an announcement for Flight 482 to Denver.|各位旅客您好，以下是飛往丹佛 482 班機的廣播。
+S: Because of a late arriving aircraft, our new departure time is four fifteen.|由於來機晚到，新的起飛時間是四點十五分。
+S: Our gate has also changed. Please go to Gate 22, not Gate 17.|登機門也更改了，請前往 22 號登機門，不是 17 號。
+S: We are offering each passenger a ten-dollar food voucher. Please show your boarding pass at the service desk to receive one. We're sorry for the inconvenience.|我們提供每位旅客十元餐券，請在服務台出示登機證領取。造成不便，敬請見諒。
+Q: Why is the flight delayed?|The plane arrived late.|The weather is bad.|A crew member is sick.|The gate is closed.|Because of a late arriving aircraft。
+Q: Where should passengers go?|To Gate 22|To Gate 17|To Denver by bus|To the parking lot|Please go to Gate 22。
+Q: What do passengers need to show to get a voucher?|A boarding pass|A passport|A receipt|A credit card|show your boarding pass at the service desk。
+= l4_013|US|4|F
+S: Good evening. Tonight, it's my pleasure to present the Community Service Award.|大家晚安，今晚很榮幸頒發社區服務獎。
+S: This year's winner, Robert Chang, started a free computer class for older people five years ago in his own garage.|今年的得主 Robert Chang，五年前在自家車庫為長輩開了免費電腦課。
+S: Today, his program has twelve locations and more than two hundred volunteers.|如今他的課程有十二個據點，超過兩百位志工。
+S: Next month, his book about the experience will be published, and all of the profits will go to the program. Please join me in welcoming Robert to the stage.|下個月他會出版一本書談這段經歷，所有收益都會捐給這個計畫。讓我們歡迎 Robert 上台。
+Q: What is the purpose of the talk?|To introduce an award winner|To advertise a computer|To welcome new volunteers|To open a school|頒獎並介紹得主 Robert Chang。
+Q: What did Robert Chang do five years ago?|He began teaching a class.|He wrote a book on computers.|He bought a garage.|He won a prize.|started a free computer class。
+Q: What will happen next month?|A book will come out.|A new location will close.|A concert will be held.|Volunteers will be paid.|his book will be published。
+= l4_014|GB|3|M
+S: Good morning, team. As you know, the office will be painted next week.|大家早安，如各位所知，辦公室下週要油漆。
+T: Painting Schedule|Day,Area|Monday,Reception|Tuesday,Sales|Wednesday,Accounting|Thursday,Design
+S: Each department will work from home on the day its area is painted.|每個部門在自己區域油漆的那天在家工作。
+S: Please put your personal things in a box the evening before, and cover your computer.|請在前一天傍晚把個人物品裝箱，並把電腦蓋好。
+S: There is one change to the schedule. Accounting has an important client visit on Wednesday, so they will switch days with Design.|時程有一個變動：會計部星期三有重要客戶來訪，所以和設計部對調。
+Q: What are the listeners asked to do?|Pack their personal items|Choose a new paint color|Buy some boxes|Visit a client|put your personal things in a box。
+Q: Look at the schedule. When will the accounting area be painted?|On Thursday|On Monday|On Tuesday|On Wednesday|會計部和設計部對調，改到星期四。
+Q: Why was the schedule changed?|A client is coming.|The paint is late.|A worker is unavailable.|A computer is broken.|important client visit on Wednesday。
+= l4_015|AU|3|F
+S: Are you tired of spending your weekends cleaning? Let Sparkle Home do it for you.|厭倦把週末花在打掃上嗎？交給 Sparkle Home 吧。
+S: Our trained cleaners bring everything they need, and we only use products that are safe for children and pets.|我們受過訓練的清潔人員會自備所有用品，而且只用對小孩和寵物安全的產品。
+S: Booking is easy. Just open our app, choose a time, and tell us the size of your home.|預約很簡單，只要打開應用程式、選時間，告訴我們家裡的大小。
+S: Book before the end of May, and your second visit will be half price.|五月底前預約，第二次服務半價。
+Q: What is being advertised?|A cleaning service|A mobile phone|A pet shop|A children's program|Sparkle Home 是居家清潔服務。
+Q: What does the speaker say about the products?|They are safe for pets.|They are sold online.|They smell like flowers.|They must be bought separately.|safe for children and pets。
+Q: How can customers get a discount?|By booking before June|By calling at night|By writing a review|By bringing a friend|五月底前預約，也就是六月以前。
+= l4_016|CA|4|M
+S: Hello, this is Greg Sanders, the building manager, with a message for all tenants.|大家好，我是大樓管理員 Greg Sanders，有事要通知所有住戶。
+S: On Sunday, the water will be turned off from six in the morning until noon while we replace some old pipes.|星期天早上六點到中午會停水，我們要更換老舊水管。
+S: I suggest that you fill a few bottles on Saturday night.|建議各位星期六晚上先裝幾瓶水。
+S: The elevator will work as usual, but workers will be using the parking area behind the building, so please leave your cars on the street that day. Signs will be put up tomorrow.|電梯照常使用，但工人會用到大樓後方的停車場，當天請把車停在路邊。明天會貼出告示。
+Q: What will happen on Sunday?|The water service will stop for several hours.|The elevator will be repaired.|The parking area will be closed for good.|The street will be closed.|早上六點到中午停水。
+Q: What does the speaker suggest listeners do on Saturday?|Store some water|Move out|Check the pipes|Put up signs|fill a few bottles 就是先存水。
+Q: What are listeners asked not to use on Sunday?|A parking area|The elevator|The front door|The street|停車場工人要用，請把車停路邊。
+= l4_017|US|3|M
+S: Hi, this message is for Paul Turner. This is Jenny's assistant, Mark, at Westfield Publishing.|嗨，這是給 Paul Turner 的留言。我是 Westfield 出版社 Jenny 的助理 Mark。
+S: Jenny read the first three chapters of your travel guide and really enjoyed them.|Jenny 讀了您旅遊書的前三章，非常喜歡。
+S: She'd like to meet you to talk about the photographs, because she thinks the book needs more of them.|她想和您見面談談照片，她覺得這本書需要更多照片。
+S: She'll be out of the office until the ninth, so could you call me back with a time that suits you after that? My number is on her e-mail.|她九號以前都不在辦公室，所以可以請您回電，告訴我九號之後哪個時間方便嗎？我的電話在她的信裡。
+Q: Who most likely is Paul Turner?|A writer|A photographer's assistant|A tour guide|A printer|他寫了旅遊書的前三章，是作者。
+Q: What does Jenny want to discuss?|Adding pictures to a book|Changing a title|Planning a trip|Paying for a hotel room|the book needs more of them，them 指照片。
+Q: What does the speaker say about Jenny?|She is away at the moment.|She lost a phone number.|She did not like a chapter.|She is leaving the company.|out of the office until the ninth。
+= l4_018|GB|4|F
+S: Now for business news. The coffee chain Northern Bean said today that it will buy its rival, Cup and Co., for sixty million dollars.|接下來是商業新聞。連鎖咖啡店 Northern Bean 今天表示，將以六千萬美元收購對手 Cup and Co.。
+S: The deal will make Northern Bean the second largest coffee company in the country.|這筆交易會讓 Northern Bean 成為全國第二大咖啡公司。
+S: Chief executive Laura Finn said that no stores will be closed, and that all workers will keep their jobs.|執行長 Laura Finn 表示不會關閉任何門市，所有員工都能保住工作。
+S: Customers will see the first changes in the fall, when both chains begin to use the same rewards card.|顧客會在秋天看到第一項改變，兩家連鎖店將開始共用同一張集點卡。
+Q: What is the news report about?|One company buying another|The opening of a factory|A rise in coffee prices|A new chief executive|Northern Bean 收購 Cup and Co.。
+Q: What does Laura Finn promise?|Workers will not lose their jobs.|Prices will go down.|New stores will open in every city.|Coffee will be free.|all workers will keep their jobs。
+Q: What will happen in the fall?|A shared rewards card will be introduced.|Some stores will close.|A deal will be signed.|A new drink will be sold in both chains.|both chains begin to use the same rewards card。
+= l4_019|AU|2|M
+S: Hello and welcome to the Hillside Zoo. We're happy to have you here today.|大家好，歡迎來到 Hillside 動物園，很高興各位今天的光臨。
+S: The penguins will be fed at eleven, and it's a great time to take pictures.|十一點餵企鵝，是拍照的好時機。
+S: Please don't give food to any of the animals, because it can make them sick.|請不要餵食任何動物，這會讓牠們生病。
+S: Because of the hot weather, the bird show has been moved indoors to the Blue Hall. It starts at two, and seats fill up quickly, so please come early.|因為天氣炎熱，鳥類表演改到室內的藍廳，兩點開始。座位很快就會坐滿，請提早到。
+Q: What will happen at eleven o'clock?|Some animals will be fed.|A show will begin.|The zoo will close its gates.|A tour will leave.|The penguins will be fed at eleven。
+Q: What are visitors told not to do?|Feed the animals|Take pictures|Enter the Blue Hall|Bring children|don't give food to any of the animals。
+Q: Why was the bird show moved?|The weather is hot.|The birds are sick.|The hall is larger.|The seats were broken.|Because of the hot weather。
+= l4_020|CA|3|F
+S: Before we finish today's workshop, let me tell you about next week.|今天的工作坊結束前，跟大家說一下下週的安排。
+S: We'll be learning how to speak to difficult customers on the phone.|我們會學習如何在電話中應對難溝通的顧客。
+S: To prepare, please think of a real problem you've had with a customer, and write a few sentences about it.|請先想一個你真的遇過的顧客問題，寫幾句話描述。
+S: We'll use your stories for practice. Also, this room will be used for an exam next week, so we'll meet in Room 305 instead.|我們會用大家的故事來練習。另外，這間教室下週要當考場，所以改到 305 教室上課。
+Q: What will be the topic of the next workshop?|Dealing with customers|Writing stories|Preparing for an exam|Repairing phones|speak to difficult customers on the phone。
+Q: What should the listeners prepare?|A description of a problem|A list of phone numbers|A phone number|A payment|寫下曾遇過的顧客問題。
+Q: What will be different next week?|The room|The teacher|The starting time|The price|改到 Room 305 上課。
+= l4_021|US|4|M
+S: Good afternoon. I'm Dr. Alan Brooks, and I'd like to share the results of our sleep study.|午安，我是 Alan Brooks 博士，想和大家分享我們的睡眠研究結果。
+S: We followed four hundred office workers for one year. Half of them stopped using their phones one hour before bed.|我們追蹤四百位上班族一年，其中一半的人睡前一小時不使用手機。
+S: The result surprised us. That group did not sleep longer, but they made far fewer mistakes at work.|結果讓我們很驚訝：這組人並沒有睡得比較久，但工作上的失誤少很多。
+S: We believe the quality of their sleep improved. Next year, we plan to repeat the study with hospital nurses, who often work at night.|我們認為他們的睡眠品質變好了。明年我們計畫以常值夜班的醫院護理師再做一次研究。
+Q: What is the talk mainly about?|The results of some research|A new telephone|A hospital opening|A job opportunity for nurses|share the results of our sleep study。
+Q: What was surprising about one group?|They made fewer mistakes at work.|They slept much longer.|They used their phones more often.|They left their jobs.|沒睡比較久，但工作失誤少很多。
+Q: Who will take part in the next study?|Nurses|Office workers|Teachers|Drivers|repeat the study with hospital nurses。
+= l4_022|GB|3|M
+S: Thank you for calling Harmon Bank. Our offices are closed for the national holiday and will reopen on Tuesday at nine.|感謝您來電 Harmon 銀行，國定假日本行休息，星期二九點恢復營業。
+S: If your card has been lost or stolen, please press one now to speak to someone. This service is open twenty-four hours a day.|如果您的卡片遺失或被竊，請按一與專人通話，此服務二十四小時開放。
+S: To hear your account balance, press two.|查詢帳戶餘額請按二。
+S: For all other questions, please visit our Web site, where you can also find a list of cash machines near you.|其他問題請上我們的網站，也可以查詢您附近的提款機。
+Q: Why is the bank closed?|It is a holiday.|It is moving.|It is being painted.|It is after midnight.|closed for the national holiday。
+Q: Why should a caller press one?|To report a missing card|To check a balance|To open an account|To find a cash machine|卡片遺失或被竊請按一。
+Q: What can callers find on the Web site?|The locations of cash machines|A job application|Holiday photos|The phone number of the manager|a list of cash machines near you。

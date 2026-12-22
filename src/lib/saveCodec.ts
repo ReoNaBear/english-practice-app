@@ -13,6 +13,12 @@ const isStrArr = (v: unknown): v is string[] => Array.isArray(v) && v.every(isSt
 const isNumArr = (v: unknown): v is number[] => Array.isArray(v) && v.every(isNum)
 const isSrs = (v: unknown): boolean =>
   isObj(v) && ['ease', 'interval', 'reps', 'due', 'lapses', 'seen'].every((k) => isNum(v[k]))
+const isPair = (v: unknown): boolean => isNumArr(v) && v.length === 2
+const isLabDay = (v: unknown): boolean =>
+  isObj(v) &&
+  ['sec', 'last', 'est', 'words'].every((k) => isNum(v[k])) &&
+  isObj(v.q) && Object.values(v.q).every(isPair) &&
+  Array.isArray(v.ret) && v.ret.length === 4 && v.ret.every(isPair)
 const isCounter = (v: unknown): boolean => isObj(v) && isNum(v.best) && isNum(v.total)
 
 /** 各欄位的型別檢查;缺漏欄位由 defaultProgress() 補齊,型別錯誤則拒絕匯入 */
@@ -29,6 +35,8 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
   listeningStats: (v) => isObj(v) && isNum(v.answered) && isNum(v.correct),
   part6Done: (v) => isObj(v) && Object.values(v).every(isCounter),
   grammarLessonsDone: isStrArr,
+  phonicsDone: isNum,
+  skipBasics: (v) => typeof v === 'boolean',
   heatmap: (v) => isObj(v) && Object.values(v).every(isNum),
   domainStats: (v) => isObj(v) && Object.values(v).every((x) => isObj(x) && isNum(x.right) && isNum(x.total)),
   badges: isStrArr,
@@ -56,6 +64,15 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
     isStrArr(v.unlocked) &&
     isStrArr(v.equipped) &&
     isNum(v.pets),
+  lab: (v) =>
+    isObj(v) &&
+    isNum(v.target) &&
+    (v.examDate === undefined || isStr(v.examDate)) &&
+    (v.backupAt === undefined || isStr(v.backupAt)) &&
+    isObj(v.notes) && Object.values(v.notes).every(isStr) &&
+    Array.isArray(v.exams) &&
+    v.exams.every((e) => isObj(e) && isStr(e.date) && isNum(e.score) && (e.source === 'app' || e.source === 'official')) &&
+    isObj(v.days) && Object.values(v.days).every(isLabDay),
 }
 
 /** 匯出為格式化 JSON 字串 */
@@ -74,7 +91,7 @@ export function fileName(): string {
  * 舊格式(純壓縮 JSON)仍可匯入。
  */
 export function encodeShareCode(p: UserProgress): string {
-  const { srs, wrongItems, listeningStats, part6Done, grammarLessonsDone, companion, ...rest } = p
+  const { srs, wrongItems, listeningStats, part6Done, grammarLessonsDone, companion, lab, ...rest } = p
   const extra: Record<string, unknown> = {}
   if (listeningStats && (listeningStats.answered > 0 || listeningStats.correct > 0)) extra.listeningStats = listeningStats
   if (part6Done && Object.keys(part6Done).length > 0) extra.part6Done = part6Done
@@ -88,6 +105,11 @@ export function encodeShareCode(p: UserProgress): string {
       companion.pets > 0)
   ) {
     extra.companion = companion
+  }
+  if (lab) {
+    // 每日紀錄很佔空間,存檔碼只帶最近 30 個學習日;完整紀錄請用備份檔
+    const keys = Object.keys(lab.days).sort().slice(-CODE_LAB_DAYS)
+    extra.lab = { ...lab, days: Object.fromEntries(keys.map((k) => [k, lab.days[k]])) }
   }
   const wrongPacked: [number, number][] = []
   const wrongOther: Record<string, number> = {}
@@ -109,6 +131,8 @@ export function encodeShareCode(p: UserProgress): string {
   return `~${compressToEncodedURIComponent(json)}~${bytesToB64(packSrs(packed, wrongPacked))}`
 }
 
+/** 存檔碼最多帶幾天的實驗紀錄 */
+export const CODE_LAB_DAYS = 30
 const ID_RE = /^vocab_(\d+)$/
 const HOUR = 3_600_000
 

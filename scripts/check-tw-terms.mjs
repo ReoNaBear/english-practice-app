@@ -60,6 +60,9 @@ const REPLACEMENTS = [
   ['質量', '品質'],
 ]
 
+// 含有上面字眼、但在台灣是正確說法的詞（數據機＝modem）
+const ALLOWED = ['數據機']
+
 const fix = process.argv.includes('--fix')
 
 function scanDir(dir, allowFix) {
@@ -72,6 +75,8 @@ function scanDir(dir, allowFix) {
     }
     if (!/\.(ts|tsx|json)$/.test(entry.name)) continue
     let text = fs.readFileSync(full, 'utf8')
+    // 先把允許的詞換成佔位符號，檢查或修正完再換回來
+    ALLOWED.forEach((w, i) => { text = text.split(w).join(`\u0000${i}\u0000`) })
     let changed = false
     for (const [bad, good] of REPLACEMENTS) {
       if (text.includes(bad)) {
@@ -84,6 +89,7 @@ function scanDir(dir, allowFix) {
         }
       }
     }
+    ALLOWED.forEach((w, i) => { text = text.split(`\u0000${i}\u0000`).join(w) })
     if (changed) fs.writeFileSync(full, text, 'utf8')
   }
   return hits

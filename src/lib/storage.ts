@@ -52,3 +52,20 @@ export async function loadProgress(): Promise<UserProgress> {
 export async function saveProgress(p: UserProgress): Promise<void> {
   await db.kv.put({ key: 'progress', value: p })
 }
+
+/** 考到一半的模擬考,存在本機,下次可以接著考 */
+export async function loadMock<T>(): Promise<T | null> {
+  try {
+    return ((await db.kv.get('mock'))?.value as T | undefined) ?? null
+  } catch {
+    return null
+  }
+}
+export async function saveMock(value: unknown): Promise<void> {
+  try {
+    if (value === null) await db.kv.delete('mock')
+    else await db.kv.put({ key: 'mock', value })
+  } catch {
+    /* 無法儲存時仍可繼續考,只是離開後不能接續 */
+  }
+}

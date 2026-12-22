@@ -1,3 +1,4 @@
+import type { MockQuestion } from './exam'
 import { DOMAINS, type Domain, type Part5Question, type UserProgress, type Vocab } from '../types'
 
 // 弱點分析與特訓出題(純函式,不依賴 React)
@@ -13,6 +14,15 @@ const DOMAIN_LABEL: Record<Domain, string> = {
   BioTech: '生物科技',
   Healthcare: '醫療保健',
 }
+
+/** 程式內部題型代號的中文名稱;Part 5 的考點本來就是中文,直接顯示 */
+const TYPE_LABEL: Record<string, string> = {
+  listening_p1: '聽力 Part 1 照片描述', listening_p2: '聽力 Part 2 應答問題', listening_p3: '聽力 Part 3 簡短對話', listening_p4: '聽力 Part 4 簡短獨白',
+  part6_grammar: 'Part 6 文法', part6_vocab: 'Part 6 單字', part6_sentence_insertion: 'Part 6 句子插入',
+  detail_scan: '閱讀細節題', sentence_insertion: '閱讀插入句子題', cross_passage: '閱讀多篇對照題', main_idea: '閱讀主旨題',
+  inference: '閱讀推論題', vocab_in_context: '閱讀詞彙題',
+}
+export const typeLabel = (key: string): string => TYPE_LABEL[key] ?? key
 
 export interface WeakItem {
   kind: 'domain' | 'type'
@@ -42,18 +52,20 @@ export function topWeaknesses(progress: UserProgress, n = 3): WeakItem[] {
 
   for (const [key, s] of Object.entries(progress.typeStats)) {
     if (s.total < MIN_SAMPLE) continue
-    items.push({ kind: 'type', key, label: key, errorRate: 1 - s.right / s.total, total: s.total })
+    items.push({ kind: 'type', key, label: typeLabel(key), errorRate: 1 - s.right / s.total, total: s.total })
   }
 
   items.sort((a, b) => b.errorRate - a.errorRate || b.total - a.total)
   return items.slice(0, Math.max(0, n))
 }
 
-export type DrillItem = { kind: 'p5'; question: Part5Question } | { kind: 'vocab'; vocab: Vocab }
+export type DrillItem = { kind: 'p5'; question: Part5Question } | { kind: 'q'; question: MockQuestion } | { kind: 'vocab'; vocab: Vocab }
 
 export interface DrillOpts {
   allVocab: Vocab[]
   allPart5: Part5Question[]
+  /** 選填:聽力、Part 6、閱讀題,讓這些題型的弱點也能特訓 */
+  allQuestions?: MockQuestion[]
   progress: UserProgress
   count?: number
   rng?: () => number
@@ -90,6 +102,10 @@ export function buildDrill(weak: WeakItem, opts: DrillOpts): DrillItem[] {
 
   if (weak.kind === 'type') {
     const pool = allPart5.filter((q) => q.tested === weak.key)
+    if (pool.length === 0) {
+      const others = (opts.allQuestions ?? []).filter((q) => q.typeKey === weak.key)
+      return topByScore(others, (q) => wrong(q.id), count, rng).map((question) => ({ kind: 'q' as const, question }))
+    }
     const picked = topByScore(pool, (q) => wrong(q.id), count, rng)
     return shuffle(picked, rng).map((question) => ({ kind: 'p5' as const, question }))
   }
@@ -111,4 +127,41 @@ export function buildDrill(weak: WeakItem, opts: DrillOpts): DrillItem[] {
 
   const picked = topByScore(cands, (c) => c.score, count, rng).map((c) => c.item)
   return shuffle(picked, rng)
+}
+
+// ---------- 錯題本 ----------
+
+export type MistakeGroup = 'listening' | 'grammar' | 'part6' | 'reading' | 'vocab'
+export const MISTAKE_LABEL: Record<MistakeGroup, string> = {
+  listening: '聽力', grammar: '文法 Part 5', part6: '短文填空 Part 6', reading: '閱讀 Part 7', vocab: '單字',
+}
+export const MISTAKE_GROUPS = Object.keys(MISTAKE_LABEL) as MistakeGroup[]
+
+export function mistakeGroup(id: string): MistakeGroup | null {
+  if (id.startsWith('vocab_')) return 'vocab'
+  if (/^l[1-4]_/.test(id)) return 'listening'
+  if (id.startsWith('p5_')) return 'grammar'
+  if (id.startsWith('p6_')) return 'part6'
+  if (id.startsWith('read_')) return 'reading'
+  return null
+}
+
+export interface Mistake { id: string; group: MistakeGroup; count: number; item: DrillItem }
+
+/** 目前還沒補起來的錯題,錯越多次排越前面;題庫裡已經沒有的題目不列 */
+export function listMistakes(
+  progress: Pick<UserProgress, 'wrongItems'>, vocab: Vocab[], part5: Part5Question[], questions: MockQuestion[],
+): Mistake[] {
+  const items = new Map<string, DrillItem>([
+    ...vocab.map((v): [string, DrillItem] => [v.id, { kind: 'vocab', vocab: v }]),
+    ...questions.map((q): [string, DrillItem] => [q.id, { kind: 'q', question: q }]),
+    ...part5.map((q): [string, DrillItem] => [q.id, { kind: 'p5', question: q }]),
+  ])
+  return Object.entries(progress.wrongItems)
+    .flatMap(([id, count]) => {
+      const group = mistakeGroup(id)
+      const item = items.get(id)
+      return group && item && count > 0 ? [{ id, group, count, item }] : []
+    })
+    .sort((a, b) => b.count - a.count)
 }

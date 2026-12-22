@@ -1,2630 +1,3112 @@
 [
-  {
-    "id": "l3_005",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
+ {
+  "id": "l3_005",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_005_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hi, I bought this coffee maker here last week, but it stopped working yesterday.",
+    "zh": "嗨，我上週在這裡買了這台咖啡機，但它昨天就壞了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry to hear that. Do you have your receipt with you?",
+    "zh": "很抱歉。您有帶收據嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, here it is. I'd like to get my money back, if possible.",
+    "zh": "有，在這裡。可以的話我想退費。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "No problem, since it's been less than thirty days. Did you bring the original box?",
+    "zh": "沒問題，因為還沒超過三十天。您有帶原本的盒子嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "It's in my car. I'll go and get it right now.",
+    "zh": "在我車上，我現在就去拿。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the woman's problem?",
+    "options": [
+     "She was charged the wrong price.",
+     "A machine she bought is broken.",
+     "She lost her receipt.",
+     "Her car will not start."
     ],
-    "audio": "audio/l3_005.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the Taipei supply contract for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the Taipei supply contract了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the shipping rates, so we should review the updated terms before signing.",
-        "zh": "快了。我發現shipping rates有點問題，所以簽約前我們應該先review the updated terms。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I check with legal first right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上check with legal first嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
+    "answer_index": 1,
+    "explanation_zh": "女士說咖啡機 stopped working yesterday，也就是買的機器壞了。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the woman ask for?",
+    "options": [
+     "A repair service",
+     "A discount",
+     "A refund",
+     "A new box"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the Taipei supply contract",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the Taipei supply contract。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding shipping rates",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 shipping rates 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Check with legal first",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 check with legal first，對方答應。"
-      }
+    "answer_index": 2,
+    "explanation_zh": "get my money back 就是 refund（退費）。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman do next?",
+    "options": [
+     "Call the manufacturer",
+     "Look for her receipt",
+     "Go to her car",
+     "Choose another model"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "盒子在車上，她說 I'll go and get it right now。"
+   }
+  ]
+ },
+ {
+  "id": "l3_006",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_006_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Good morning. I have an appointment with Dr. Harris at ten o'clock.",
+    "zh": "早安，我和 Harris 醫師約十點。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Let me see. I'm afraid the doctor is running about thirty minutes behind today.",
+    "zh": "我看一下。醫師今天的看診大約晚了三十分鐘。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Oh, I have to be back at my office by eleven for a meeting.",
+    "zh": "喔，我十一點前要回辦公室開會。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Well, Dr. Lin is free right now. Would you like to see her instead?",
+    "zh": "這樣的話，林醫師現在有空，您要改看她的診嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "That would be great, thank you.",
+    "zh": "太好了，謝謝。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "All right. Please fill out this form while I tell her you're here.",
+    "zh": "好的，請填這張表格，我去跟她說您到了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where does the conversation most likely take place?",
+    "options": [
+     "At a medical clinic",
+     "At a law office",
+     "At a train station",
+     "At a hotel"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "提到 appointment with Dr. Harris，場景是診所。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why is the man concerned?",
+    "options": [
+     "He forgot his appointment.",
+     "He cannot find a form.",
+     "He has a meeting at eleven.",
+     "He has never met Dr. Lin."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：他說 I have to be back at my office by eleven for a meeting。這段的意思是「喔，我十一點前要回辦公室開會」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman ask the man to do?",
+    "options": [
+     "Return in thirty minutes",
+     "Speak more quietly",
+     "Call his office",
+     "Complete some paperwork"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "fill out this form 換句話說就是 complete some paperwork。"
+   }
+  ]
+ },
+ {
+  "id": "l3_007",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_007_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Daniel, have you finished the slides for the investor presentation?",
+    "zh": "Daniel，給投資人的簡報做完了嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Almost. I'm just waiting for the third-quarter sales figures from accounting.",
+    "zh": "快了，我只差會計部的第三季銷售數字。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "The presentation is tomorrow at nine. When did you ask for them?",
+    "zh": "簡報是明天九點，你什麼時候跟他們要的？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "On Monday. I sent a reminder this morning, but nobody has replied.",
+    "zh": "星期一。今天早上又提醒了一次，但沒人回。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "They moved to the fifth floor last week. Why don't you just go up and talk to Maria?",
+    "zh": "他們上週搬到五樓了，你要不要直接上去找 Maria？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Good idea. I'll do that before lunch.",
+    "zh": "好主意，我午餐前就去。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the man waiting for?",
+    "options": [
+     "A new office key",
+     "An investor's reply",
+     "A meeting room",
+     "Some sales data"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "third-quarter sales figures 就是銷售資料。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "When will the presentation take place?",
+    "options": [
+     "On Monday",
+     "This afternoon",
+     "Next week",
+     "Tomorrow morning"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：女士說 tomorrow at nine。這段的意思是「簡報是明天九點，你什麼時候跟他們要的？」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman suggest?",
+    "options": [
+     "Visiting a colleague in person",
+     "Delaying the presentation",
+     "Using the sales figures from last year",
+     "Sending another e-mail"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "go up and talk to Maria 是建議他親自去找同事。"
+   }
+  ]
+ },
+ {
+  "id": "l3_008",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_008_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Welcome to Bella Vista. Do you have a reservation?",
+    "zh": "歡迎光臨 Bella Vista，請問有訂位嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Yes, it's under Foster, for four people at seven.",
+    "zh": "有，姓 Foster，四位，七點。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I have it here. Your table by the window is ready, but I only see three of you.",
+    "zh": "有找到。靠窗的位子準備好了，不過我只看到三位。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Our friend is stuck in traffic. She should be here in about fifteen minutes.",
+    "zh": "我們的朋友塞在路上，大概十五分鐘後到。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "That's fine. Would you like to sit down and order some drinks while you wait?",
+    "zh": "沒關係，要不要先入座，點些飲料等她？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Sure. And could we have the dessert menu too? It's her birthday.",
+    "zh": "好啊，也可以給我們甜點菜單嗎？今天是她生日。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely is the man?",
+    "options": [
+     "A taxi driver",
+     "A restaurant employee",
+     "A baker",
+     "A travel agency manager"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他問訂位並帶位，是餐廳員工。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why is one person late?",
+    "options": [
+     "There is heavy traffic.",
+     "She went to the wrong place.",
+     "Her train was canceled.",
+     "She is buying a gift."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "stuck in traffic 就是塞車。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman request?",
+    "options": [
+     "A larger table",
+     "A birthday card",
+     "The bill",
+     "A dessert menu"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：她說 could we have the dessert menu too。這段的意思是「好啊，也可以給我們甜點菜單嗎？今天是她生日」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_009",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_009_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hi, this is Rachel from the third floor. The printer near my desk keeps showing an error message.",
+    "zh": "嗨，我是三樓的 Rachel，我座位旁的印表機一直顯示錯誤訊息。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Is it the one that says to replace the drum?",
+    "zh": "是要你更換感光滾筒的那個訊息嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, exactly. I already tried turning it off and on again.",
+    "zh": "對，就是那個。我已經試過重新開機了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "We've ordered the part, but it won't arrive until Thursday. You can use the one on the second floor for now.",
+    "zh": "我們已經訂了零件，但星期四才會到。你可以先用二樓那台。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "But I need to print fifty color copies for a client meeting this afternoon.",
+    "zh": "可是我下午的客戶會議要印五十份彩色的。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "In that case, e-mail me the file. I'll print them on our department's machine.",
+    "zh": "那樣的話，把檔案寄給我，我用我們部門的機器幫你印。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the woman calling?",
+    "options": [
+     "To report a problem with some equipment",
+     "To order office supplies",
+     "To cancel a meeting with some clients",
+     "To ask for a new desk"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她打來說印表機一直出現錯誤訊息。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What will happen on Thursday?",
+    "options": [
+     "A client will visit.",
+     "A part will be delivered.",
+     "A new printer will be tested.",
+     "The second floor will close."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "男士說訂的零件 won't arrive until Thursday。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man offer to do?",
+    "options": [
+     "Repair the printer today",
+     "Move the meeting",
+     "Carry some boxes",
+     "Print some documents"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：他說 I'll print them on our department's machine。這段的意思是「那樣的話，把檔案寄給我，我用我們部門的機器幫你印」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_010",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_010_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Excuse me, is this the right platform for the express train to Brighton?",
+    "zh": "不好意思，往 Brighton 的特快車是在這個月台嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "It normally is, but the express has been canceled because of a signal problem.",
+    "zh": "平常是，但特快車因為號誌故障取消了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Oh no. I'm giving a talk at a conference there at two o'clock.",
+    "zh": "糟糕，我兩點要在那邊的研討會演講。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "There's a local train from platform six in ten minutes. It stops more often, but you'd arrive at about one thirty.",
+    "zh": "六號月台十分鐘後有一班普通車，停的站比較多，但大概一點半會到。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "That should work. Do I need a new ticket?",
+    "zh": "那應該可以。我需要重新買票嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "No, your express ticket is valid. You can also claim part of the fare back online.",
+    "zh": "不用，特快車的票可以用。您也可以上網申請退部分車資。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What has caused a problem?",
+    "options": [
+     "Bad weather",
+     "A ticket machine error",
+     "A signal failure",
+     "A driver shortage"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：女士說 because of a signal problem。這段的意思是「平常是，但特快車因為號誌故障取消了」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why is the man going to Brighton?",
+    "options": [
+     "To attend a job interview",
+     "To speak at an event",
+     "To visit his family",
+     "To repair a train"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "giving a talk at a conference 就是在活動上演講。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman say the man can do online?",
+    "options": [
+     "Print a new ticket",
+     "Check the conference schedule",
+     "Request a partial refund",
+     "Reserve a seat"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "claim part of the fare back 就是申請部分退費。"
+   }
+  ]
+ },
+ {
+  "id": "l3_011",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_011_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Tom, the caterer just called. They can't provide lunch for our training day on the twelfth.",
+    "zh": "Tom，外燴業者剛剛打來，說他們十二號沒辦法供應培訓日的午餐。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Really? We confirmed that a month ago. Did they say why?",
+    "zh": "真的嗎？我們一個月前就確認了。他們有說原因嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Their kitchen flooded over the weekend. They'll return our deposit, of course.",
+    "zh": "他們的廚房週末淹水了，訂金當然會退給我們。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Well, that new sandwich shop on Oak Street does group orders. Everyone liked their food at the May meeting.",
+    "zh": "Oak Street 新開的那間三明治店可以接團體訂單，五月開會時大家都很喜歡。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "That's right. How many people are coming?",
+    "zh": "沒錯。有多少人會來？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Forty-two at the moment. I'll check the sign-up sheet once more, and then you can call them.",
+    "zh": "目前四十二位。我再確認一次報名表，然後你再打給他們。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers mainly discussing?",
+    "options": [
+     "Hiring a new trainer",
+     "Opening a sandwich shop",
+     "Finding food for an event",
+     "Repairing a kitchen"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "外燴取消，兩人在討論培訓日的午餐要改訂哪裡。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why did the caterer cancel?",
+    "options": [
+     "It is short of staff.",
+     "It lost the order.",
+     "Its kitchen was damaged by water.",
+     "It never received the deposit payment."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "Their kitchen flooded 就是廚房淹水。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man do next?",
+    "options": [
+     "Visit Oak Street",
+     "Change the date of the training day",
+     "Pay a deposit",
+     "Confirm the number of participants"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他說會再看一次 sign-up sheet，確認人數。"
+   }
+  ]
+ },
+ {
+  "id": "l3_012",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_012_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Priya, do you have a minute? I'd like to talk about the budget for the Wilson project.",
+    "zh": "Priya，有空嗎？我想談談 Wilson 專案的預算。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Of course. Are we spending too much?",
+    "zh": "當然，我們花太多了嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Actually, no. We're about eight percent under budget because we used our own designers.",
+    "zh": "其實沒有。因為用自己的設計師，我們比預算少花了百分之八左右。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "That's great news. Could we use the extra money to test the product with more users?",
+    "zh": "太好了。多出來的錢可以用來找更多使用者測試產品嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "That's just what I was thinking. But the client has to approve any changes to the plan.",
+    "zh": "我也正這麼想，不過計畫有任何變動都要客戶同意。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "I'm meeting them on Wednesday. I'll write a short proposal and bring it with me.",
+    "zh": "我星期三會和他們見面，我來寫一份簡短的提案帶過去。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the man say about the project?",
+    "options": [
+     "It was canceled by the client.",
+     "It has cost less than expected.",
+     "It needs more designers.",
+     "It is behind schedule."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "under budget 表示花費比預期少。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "How would the woman like to use the money?",
+    "options": [
+     "To buy new computers",
+     "To do more product testing",
+     "To pay the team a bonus",
+     "To hire outside designers"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "test the product with more users 就是做更多測試。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman prepare?",
+    "options": [
+     "A product sample",
+     "A contract",
+     "An invoice",
+     "A proposal"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：她說 I'll write a short proposal。這段的意思是「我星期三會和他們見面，我來寫一份簡短的提案帶過去」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_013",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_013_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hi, I'm calling about the apartment on Maple Street. Is it still available?",
+    "zh": "嗨，我想詢問 Maple Street 的公寓，還有在出租嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Yes, it is. It has two bedrooms, and it's a five-minute walk from the subway.",
+    "zh": "有的，兩房，走路五分鐘就到捷運站。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "That sounds perfect. Does the rent include parking?",
+    "zh": "聽起來很完美。租金有含停車位嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "No, parking is an extra sixty dollars a month. But water and Internet are included.",
+    "zh": "沒有，停車位每月另加六十元，但水費和網路都包含在內。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I see. Could I come and see it this weekend?",
+    "zh": "了解。我這個週末可以去看嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I'm showing it on Saturday at eleven. Just bring some photo ID with you.",
+    "zh": "我星期六十一點會帶看，帶著有照片的證件來就可以了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the woman want to do?",
+    "options": [
+     "Move her office",
+     "Sell her car",
+     "Find a parking garage",
+     "Rent an apartment"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "她打電話詢問公寓是否還在出租。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What costs extra?",
+    "options": [
+     "Internet service",
+     "Water",
+     "Parking",
+     "Furniture"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：男士說 parking is an extra sixty dollars a month。這段的意思是「沒有，停車位每月另加六十元，但水費和網路都包含在內」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man tell the woman to bring?",
+    "options": [
+     "Identification",
+     "A signed contract",
+     "A map",
+     "A deposit"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "photo ID（附照片的證件）就是 identification。"
+   }
+  ]
+ },
+ {
+  "id": "l3_014",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_014_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Hello, I'd like to send this package to Singapore. It has to get there by Friday.",
+    "zh": "你好，我想寄這個包裹到新加坡，星期五前一定要到。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Standard delivery takes seven days, so you'll need our express service. Let me weigh it.",
+    "zh": "標準配送要七天，所以您需要快遞服務。我秤一下重量。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "How heavy is it?",
+    "zh": "多重呢？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "It's just over three kilos. Is there anything breakable inside?",
+    "zh": "三公斤多一點。裡面有易碎品嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Yes, there are some glass samples. I wrapped them carefully.",
+    "zh": "有，是一些玻璃樣品，我包得很仔細。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "I'd recommend our insurance, then. It's free for express packages, but you have to sign this form.",
+    "zh": "那我建議加保，快遞包裹免費，但您要在這張表格上簽名。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why does the man need express service?",
+    "options": [
+     "He is moving to Singapore.",
+     "Standard delivery is not available.",
+     "He has a Friday deadline.",
+     "His package is very large."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "包裹星期五前一定要到，而標準配送要七天。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the chart. How much will the man pay?",
+    "options": [
+     "$95",
+     "$38",
+     "$60",
+     "$25"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "包裹三公斤多，屬於 Up to 5 kg，價格是 $60。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman recommend?",
+    "options": [
+     "Using a bigger box",
+     "Getting insurance",
+     "Coming back on Friday",
+     "Removing the glass items"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：她說 I'd recommend our insurance。這段的意思是「那我建議加保，快遞包裹免費，但您要在這張表格上簽名」。"
+   }
+  ],
+  "chart": {
+   "title": "Express Rates",
+   "headers": [
+    "Weight",
+    "Price"
+   ],
+   "rows": [
+    [
+     "Up to 1 kg",
+     "$25"
+    ],
+    [
+     "Up to 2 kg",
+     "$38"
+    ],
+    [
+     "Up to 5 kg",
+     "$60"
+    ],
+    [
+     "Up to 10 kg",
+     "$95"
     ]
-  },
-  {
-    "id": "l3_006",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_006.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the quarterly software release for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the quarterly software release了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the server load, so we should run final QA checks before signing.",
-        "zh": "快了。我發現server load有點問題，所以簽約前我們應該先run final QA checks。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I delay the deployment by one day right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上delay the deployment by one day嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the quarterly software release",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the quarterly software release。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding server load",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 server load 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Delay the deployment by one day",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 delay the deployment by one day，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_007",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_007.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the annual trade booth for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the annual trade booth了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the visitor traffic, so we should order extra brochures before signing.",
-        "zh": "快了。我發現visitor traffic有點問題，所以簽約前我們應該先order extra brochures。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I confirm power outlets with the venue right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上confirm power outlets with the venue嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the annual trade booth",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the annual trade booth。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding visitor traffic",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 visitor traffic 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Confirm power outlets with the venue",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 confirm power outlets with the venue，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_008",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_008.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the employee shuttle schedule for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the employee shuttle schedule了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the commute times, so we should add an evening stop before signing.",
-        "zh": "快了。我發現commute times有點問題，所以簽約前我們應該先add an evening stop。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I email the updated timetable right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上email the updated timetable嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the employee shuttle schedule",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the employee shuttle schedule。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding commute times",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 commute times 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Email the updated timetable",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 email the updated timetable，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_009",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_009.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the lab sensor calibration for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the lab sensor calibration了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the temperature accuracy, so we should replace two faulty probes before signing.",
-        "zh": "快了。我發現temperature accuracy有點問題，所以簽約前我們應該先replace two faulty probes。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I log the results before Friday right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上log the results before Friday嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the lab sensor calibration",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the lab sensor calibration。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding temperature accuracy",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 temperature accuracy 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Log the results before friday",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 log the results before Friday，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_010",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_010.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the client billing error for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the client billing error了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the accounting records, so we should issue a revised invoice before signing.",
-        "zh": "快了。我發現accounting records有點問題，所以簽約前我們應該先issue a revised invoice。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I credit the overpaid balance right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上credit the overpaid balance嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the client billing error",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the client billing error。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding accounting records",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 accounting records 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Credit the overpaid balance",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 credit the overpaid balance，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_011",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_011.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the Taipei supply contract for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the Taipei supply contract了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the shipping rates, so we should review the updated terms before signing.",
-        "zh": "快了。我發現shipping rates有點問題，所以簽約前我們應該先review the updated terms。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I check with legal first right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上check with legal first嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the Taipei supply contract",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the Taipei supply contract。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding shipping rates",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 shipping rates 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Check with legal first",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 check with legal first，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_012",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_012.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the quarterly software release for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the quarterly software release了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the server load, so we should run final QA checks before signing.",
-        "zh": "快了。我發現server load有點問題，所以簽約前我們應該先run final QA checks。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I delay the deployment by one day right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上delay the deployment by one day嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the quarterly software release",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the quarterly software release。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding server load",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 server load 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Delay the deployment by one day",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 delay the deployment by one day，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_013",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_013.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the annual trade booth for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the annual trade booth了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the visitor traffic, so we should order extra brochures before signing.",
-        "zh": "快了。我發現visitor traffic有點問題，所以簽約前我們應該先order extra brochures。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I confirm power outlets with the venue right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上confirm power outlets with the venue嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the annual trade booth",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the annual trade booth。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding visitor traffic",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 visitor traffic 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Confirm power outlets with the venue",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 confirm power outlets with the venue，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_014",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_014.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the employee shuttle schedule for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the employee shuttle schedule了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the commute times, so we should add an evening stop before signing.",
-        "zh": "快了。我發現commute times有點問題，所以簽約前我們應該先add an evening stop。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I email the updated timetable right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上email the updated timetable嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the employee shuttle schedule",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the employee shuttle schedule。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding commute times",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 commute times 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Email the updated timetable",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 email the updated timetable，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_015",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_015.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the lab sensor calibration for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the lab sensor calibration了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the temperature accuracy, so we should replace two faulty probes before signing.",
-        "zh": "快了。我發現temperature accuracy有點問題，所以簽約前我們應該先replace two faulty probes。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I log the results before Friday right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上log the results before Friday嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the lab sensor calibration",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the lab sensor calibration。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding temperature accuracy",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 temperature accuracy 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Log the results before friday",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 log the results before Friday，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_016",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_016.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the client billing error for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the client billing error了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the accounting records, so we should issue a revised invoice before signing.",
-        "zh": "快了。我發現accounting records有點問題，所以簽約前我們應該先issue a revised invoice。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I credit the overpaid balance right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上credit the overpaid balance嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the client billing error",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the client billing error。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding accounting records",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 accounting records 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Credit the overpaid balance",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 credit the overpaid balance，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_017",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_017.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the Taipei supply contract for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the Taipei supply contract了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the shipping rates, so we should review the updated terms before signing.",
-        "zh": "快了。我發現shipping rates有點問題，所以簽約前我們應該先review the updated terms。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I check with legal first right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上check with legal first嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the Taipei supply contract",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the Taipei supply contract。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding shipping rates",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 shipping rates 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Check with legal first",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 check with legal first，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_018",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_018.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the quarterly software release for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the quarterly software release了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the server load, so we should run final QA checks before signing.",
-        "zh": "快了。我發現server load有點問題，所以簽約前我們應該先run final QA checks。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I delay the deployment by one day right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上delay the deployment by one day嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the quarterly software release",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the quarterly software release。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding server load",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 server load 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Delay the deployment by one day",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 delay the deployment by one day，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_019",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_019.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the annual trade booth for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the annual trade booth了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the visitor traffic, so we should order extra brochures before signing.",
-        "zh": "快了。我發現visitor traffic有點問題，所以簽約前我們應該先order extra brochures。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I confirm power outlets with the venue right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上confirm power outlets with the venue嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the annual trade booth",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the annual trade booth。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding visitor traffic",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 visitor traffic 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Confirm power outlets with the venue",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 confirm power outlets with the venue，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_020",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_020.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the employee shuttle schedule for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the employee shuttle schedule了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the commute times, so we should add an evening stop before signing.",
-        "zh": "快了。我發現commute times有點問題，所以簽約前我們應該先add an evening stop。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I email the updated timetable right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上email the updated timetable嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the employee shuttle schedule",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the employee shuttle schedule。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding commute times",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 commute times 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Email the updated timetable",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 email the updated timetable，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_021",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_021.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the lab sensor calibration for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the lab sensor calibration了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the temperature accuracy, so we should replace two faulty probes before signing.",
-        "zh": "快了。我發現temperature accuracy有點問題，所以簽約前我們應該先replace two faulty probes。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I log the results before Friday right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上log the results before Friday嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the lab sensor calibration",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the lab sensor calibration。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding temperature accuracy",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 temperature accuracy 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Log the results before friday",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 log the results before Friday，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_022",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_022.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the client billing error for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the client billing error了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the accounting records, so we should issue a revised invoice before signing.",
-        "zh": "快了。我發現accounting records有點問題，所以簽約前我們應該先issue a revised invoice。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I credit the overpaid balance right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上credit the overpaid balance嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the client billing error",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the client billing error。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding accounting records",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 accounting records 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Credit the overpaid balance",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 credit the overpaid balance，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_023",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_023.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the Taipei supply contract for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the Taipei supply contract了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the shipping rates, so we should review the updated terms before signing.",
-        "zh": "快了。我發現shipping rates有點問題，所以簽約前我們應該先review the updated terms。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I check with legal first right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上check with legal first嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the Taipei supply contract",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the Taipei supply contract。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding shipping rates",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 shipping rates 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Check with legal first",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 check with legal first，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_024",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_024.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the quarterly software release for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the quarterly software release了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the server load, so we should run final QA checks before signing.",
-        "zh": "快了。我發現server load有點問題，所以簽約前我們應該先run final QA checks。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I delay the deployment by one day right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上delay the deployment by one day嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the quarterly software release",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the quarterly software release。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding server load",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 server load 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Delay the deployment by one day",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 delay the deployment by one day，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_025",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_025.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the annual trade booth for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the annual trade booth了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the visitor traffic, so we should order extra brochures before signing.",
-        "zh": "快了。我發現visitor traffic有點問題，所以簽約前我們應該先order extra brochures。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I confirm power outlets with the venue right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上confirm power outlets with the venue嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the annual trade booth",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the annual trade booth。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding visitor traffic",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 visitor traffic 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Confirm power outlets with the venue",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 confirm power outlets with the venue，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_026",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_026.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the employee shuttle schedule for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the employee shuttle schedule了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the commute times, so we should add an evening stop before signing.",
-        "zh": "快了。我發現commute times有點問題，所以簽約前我們應該先add an evening stop。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I email the updated timetable right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上email the updated timetable嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the employee shuttle schedule",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the employee shuttle schedule。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding commute times",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 commute times 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Email the updated timetable",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 email the updated timetable，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_027",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_027.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the lab sensor calibration for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the lab sensor calibration了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the temperature accuracy, so we should replace two faulty probes before signing.",
-        "zh": "快了。我發現temperature accuracy有點問題，所以簽約前我們應該先replace two faulty probes。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I log the results before Friday right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上log the results before Friday嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the lab sensor calibration",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the lab sensor calibration。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding temperature accuracy",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 temperature accuracy 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Log the results before friday",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 log the results before Friday，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_028",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_028.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the client billing error for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the client billing error了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the accounting records, so we should issue a revised invoice before signing.",
-        "zh": "快了。我發現accounting records有點問題，所以簽約前我們應該先issue a revised invoice。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I credit the overpaid balance right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上credit the overpaid balance嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the client billing error",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the client billing error。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding accounting records",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 accounting records 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Credit the overpaid balance",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 credit the overpaid balance，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_029",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_029.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the Taipei supply contract for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the Taipei supply contract了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the shipping rates, so we should review the updated terms before signing.",
-        "zh": "快了。我發現shipping rates有點問題，所以簽約前我們應該先review the updated terms。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I check with legal first right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上check with legal first嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the Taipei supply contract",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the Taipei supply contract。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding shipping rates",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 shipping rates 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Check with legal first",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 check with legal first，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_030",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_030.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the quarterly software release for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the quarterly software release了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the server load, so we should run final QA checks before signing.",
-        "zh": "快了。我發現server load有點問題，所以簽約前我們應該先run final QA checks。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I delay the deployment by one day right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上delay the deployment by one day嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the quarterly software release",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the quarterly software release。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding server load",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 server load 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Delay the deployment by one day",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 delay the deployment by one day，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_031",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_031.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the annual trade booth for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the annual trade booth了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the visitor traffic, so we should order extra brochures before signing.",
-        "zh": "快了。我發現visitor traffic有點問題，所以簽約前我們應該先order extra brochures。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I confirm power outlets with the venue right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上confirm power outlets with the venue嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the annual trade booth",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the annual trade booth。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding visitor traffic",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 visitor traffic 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Confirm power outlets with the venue",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 confirm power outlets with the venue，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_032",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_032.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the employee shuttle schedule for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the employee shuttle schedule了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the commute times, so we should add an evening stop before signing.",
-        "zh": "快了。我發現commute times有點問題，所以簽約前我們應該先add an evening stop。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I email the updated timetable right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上email the updated timetable嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the employee shuttle schedule",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the employee shuttle schedule。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding commute times",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 commute times 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Email the updated timetable",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 email the updated timetable，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_033",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_033.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the lab sensor calibration for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the lab sensor calibration了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the temperature accuracy, so we should replace two faulty probes before signing.",
-        "zh": "快了。我發現temperature accuracy有點問題，所以簽約前我們應該先replace two faulty probes。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I log the results before Friday right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上log the results before Friday嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the lab sensor calibration",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the lab sensor calibration。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding temperature accuracy",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 temperature accuracy 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Log the results before friday",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 log the results before Friday，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_034",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_034.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the client billing error for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the client billing error了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the accounting records, so we should issue a revised invoice before signing.",
-        "zh": "快了。我發現accounting records有點問題，所以簽約前我們應該先issue a revised invoice。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I credit the overpaid balance right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上credit the overpaid balance嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the client billing error",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the client billing error。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding accounting records",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 accounting records 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Credit the overpaid balance",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 credit the overpaid balance，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_035",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_035.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the Taipei supply contract for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the Taipei supply contract了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the shipping rates, so we should review the updated terms before signing.",
-        "zh": "快了。我發現shipping rates有點問題，所以簽約前我們應該先review the updated terms。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I check with legal first right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上check with legal first嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the Taipei supply contract",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the Taipei supply contract。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding shipping rates",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 shipping rates 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Check with legal first",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 check with legal first，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_036",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_036.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the quarterly software release for Tuesday's meeting?",
-        "zh": "嗨，你看完週Tuesday會議要用的the quarterly software release了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the server load, so we should run final QA checks before signing.",
-        "zh": "快了。我發現server load有點問題，所以簽約前我們應該先run final QA checks。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I delay the deployment by one day right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上delay the deployment by one day嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the quarterly software release",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the quarterly software release。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding server load",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 server load 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Delay the deployment by one day",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 delay the deployment by one day，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_037",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_037.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Hi, did you finish reviewing the annual trade booth for Wednesday's meeting?",
-        "zh": "嗨，你看完週Wednesday會議要用的the annual trade booth了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Almost. I noticed an issue with the visitor traffic, so we should order extra brochures before signing.",
-        "zh": "快了。我發現visitor traffic有點問題，所以簽約前我們應該先order extra brochures。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-GB",
-        "text": "Good catch. Should I confirm power outlets with the venue right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上confirm power outlets with the venue嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-AU",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the annual trade booth",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the annual trade booth。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding visitor traffic",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 visitor traffic 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Confirm power outlets with the venue",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 confirm power outlets with the venue，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_038",
-    "part": 3,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_038.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Hi, did you finish reviewing the employee shuttle schedule for Thursday's meeting?",
-        "zh": "嗨，你看完週Thursday會議要用的the employee shuttle schedule了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Almost. I noticed an issue with the commute times, so we should add an evening stop before signing.",
-        "zh": "快了。我發現commute times有點問題，所以簽約前我們應該先add an evening stop。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-AU",
-        "text": "Good catch. Should I email the updated timetable right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上email the updated timetable嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-CA",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the employee shuttle schedule",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the employee shuttle schedule。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding commute times",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 commute times 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Email the updated timetable",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 email the updated timetable，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_039",
-    "part": 3,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_039.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Hi, did you finish reviewing the lab sensor calibration for Friday's meeting?",
-        "zh": "嗨，你看完週Friday會議要用的the lab sensor calibration了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Almost. I noticed an issue with the temperature accuracy, so we should replace two faulty probes before signing.",
-        "zh": "快了。我發現temperature accuracy有點問題，所以簽約前我們應該先replace two faulty probes。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-CA",
-        "text": "Good catch. Should I log the results before Friday right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上log the results before Friday嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-US",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the lab sensor calibration",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the lab sensor calibration。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding temperature accuracy",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 temperature accuracy 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Log the results before friday",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 log the results before Friday，對方答應。"
-      }
-    ]
-  },
-  {
-    "id": "l3_040",
-    "part": 3,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l3_040.mp3",
-    "script": [
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Hi, did you finish reviewing the client billing error for Monday's meeting?",
-        "zh": "嗨，你看完週Monday會議要用的the client billing error了嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Almost. I noticed an issue with the accounting records, so we should issue a revised invoice before signing.",
-        "zh": "快了。我發現accounting records有點問題，所以簽約前我們應該先issue a revised invoice。"
-      },
-      {
-        "speaker": "A",
-        "accent": "en-US",
-        "text": "Good catch. Should I credit the overpaid balance right after this call?",
-        "zh": "抓得好。這通電話結束後我需要馬上credit the overpaid balance嗎？"
-      },
-      {
-        "speaker": "B",
-        "accent": "en-GB",
-        "text": "Yes, please do, and send me a confirmation once it's done.",
-        "zh": "好，麻煩你了，完成後再寄確認給我。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What are the speakers mainly discussing?",
-        "options": [
-          "Preparing for the client billing error",
-          "Canceling an overseas trip",
-          "Hiring a new receptionist",
-          "Remodeling the lobby"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "對話一開始就提到檢視 the client billing error。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "What problem does the second speaker mention?",
-        "options": [
-          "A concern regarding accounting records",
-          "A broken office printer",
-          "An expired parking pass",
-          "A power outage"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第二位講者指出 accounting records 存在問題。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What will the first speaker probably do next?",
-        "options": [
-          "Credit the overpaid balance",
-          "Take a week off",
-          "Fly to London",
-          "Close the warehouse"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "第一位講者詢問是否接著 credit the overpaid balance，對方答應。"
-      }
-    ]
+   ]
   }
+ },
+ {
+  "id": "l3_015",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_015_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Did you see the applications for the marketing assistant position? We got over a hundred.",
+    "zh": "你看到行銷助理的應徵資料了嗎？我們收到超過一百份。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I know. I've read about half of them. One person really stands out, Kenji Mori.",
+    "zh": "我知道，我看了一半左右。有一位特別突出，叫 Kenji Mori。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "What do you like about him?",
+    "zh": "你欣賞他哪一點？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "He speaks three languages, and he ran social media for a hotel chain.",
+    "zh": "他會三種語言，還負責過連鎖飯店的社群媒體。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "That would be useful, since we're opening a store in Osaka next year. Let's invite him for an interview.",
+    "zh": "很有幫助，我們明年要在大阪開店。邀他來面試吧。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I'll contact him today. Are you free on Thursday afternoon?",
+    "zh": "我今天就聯絡他。你星期四下午有空嗎？"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers discussing?",
+    "options": [
+     "A language course",
+     "Job applicants",
+     "An advertising campaign",
+     "A hotel reservation"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "兩人在談 applications 和要面試誰。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What will the company do next year?",
+    "options": [
+     "Launch a new language app",
+     "Move its main office",
+     "Close a hotel",
+     "Open a store in another city"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：女士說 we're opening a store in Osaka next year。這段的意思是「很有幫助，我們明年要在大阪開店。邀他來面試吧」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man say he will do today?",
+    "options": [
+     "Post a job advertisement",
+     "Fly to Osaka",
+     "Contact a candidate",
+     "Read fifty more applications"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：I'll contact him today，him 指應徵者 Kenji。這段的意思是「我今天就聯絡他。你星期四下午有空嗎？」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_016",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_016_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "The inspector found two problems at the warehouse this morning.",
+    "zh": "檢查員今天早上在倉庫發現兩個問題。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Oh? I thought we were ready. What did she find?",
+    "zh": "喔？我以為我們準備好了，她發現了什麼？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Some boxes were blocking an emergency exit, and one fire extinguisher was out of date.",
+    "zh": "有些箱子擋住緊急出口，還有一支滅火器過期了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "We can move the boxes right away. How long do we have to fix everything?",
+    "zh": "箱子馬上就能移走。我們有多久的時間可以改善？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "She's coming back in ten days. The boxes are done already, but our supplier says new extinguishers take two weeks.",
+    "zh": "她十天後會再來。箱子已經處理了，但供應商說新的滅火器要兩週。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "That's too long. Let me call the company we used at the downtown office. They had some in stock.",
+    "zh": "太久了，我打給市區辦公室合作過的那間公司，他們有現貨。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What happened this morning?",
+    "options": [
+     "A fire broke out.",
+     "A shipment arrived late.",
+     "A building was inspected.",
+     "A new exit was built."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "檢查員到倉庫檢查，發現兩個問題。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the man worried about?",
+    "options": [
+     "The downtown office is closed.",
+     "The inspector refused to return.",
+     "A supplier cannot deliver in time.",
+     "The boxes are too heavy to move."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "檢查員十天後回來，但供應商要兩週才能送到。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman most likely do next?",
+    "options": [
+     "Call a different supplier",
+     "Move some boxes",
+     "Meet the inspector",
+     "Go to the downtown office"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她說要打給另一間有現貨的公司。"
+   }
+  ]
+ },
+ {
+  "id": "l3_017",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_017_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hi, I'd like to join the gym. What kind of memberships do you have?",
+    "zh": "嗨，我想加入健身房，你們有哪些會員方案？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "We have a monthly plan and a yearly plan. The yearly one saves you about twenty percent.",
+    "zh": "有月繳和年繳兩種，年繳大約可以省兩成。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I might move in six months, so monthly is better for me. Are the classes included?",
+    "zh": "我半年後可能會搬家，月繳比較適合。有包含課程嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "All of them except swimming lessons. Would you like to look around first?",
+    "zh": "除了游泳課以外都有。您要先參觀一下嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, please. I'd love to see the pool.",
+    "zh": "好，我很想看看泳池。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Follow me. Just write your name in the visitors' book first.",
+    "zh": "請跟我來，先在訪客簿上寫下您的名字就可以了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why does the woman prefer the monthly plan?",
+    "options": [
+     "She may move soon.",
+     "She travels every week.",
+     "It is cheaper overall.",
+     "It includes swimming lessons."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：她說 I might move in six months。這段的意思是「我半年後可能會搬家，月繳比較適合。有包含課程嗎？」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is NOT included in the membership?",
+    "options": [
+     "Group classes",
+     "Swimming lessons",
+     "A tour",
+     "Use of the pool"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：男士說 All of them except swimming lessons。這段的意思是「除了游泳課以外都有。您要先參觀一下嗎？」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman do next?",
+    "options": [
+     "Write her name in a book",
+     "Pay a yearly fee",
+     "Call a friend",
+     "Take a swimming lesson"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "參觀前要先在 visitors' book 上寫名字。"
+   }
+  ]
+ },
+ {
+  "id": "l3_018",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_018_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Emma, I just looked at the comments on our new app. Many people say it's hard to log in.",
+    "zh": "Emma，我剛看了新應用程式的評論，很多人說很難登入。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I noticed that too. The security code sometimes takes five minutes to arrive.",
+    "zh": "我也注意到了，驗證碼有時候要五分鐘才會到。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Can we fix it before the holiday sale starts on Monday?",
+    "zh": "我們能在星期一假期特賣開始前修好嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "The engineers think so. They're changing to a faster message service tonight.",
+    "zh": "工程師覺得可以，他們今晚會換成比較快的簡訊服務。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Good. We should also put a notice in the app, so customers know we're working on it.",
+    "zh": "很好，我們也該在應用程式裡放個公告，讓顧客知道我們正在處理。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I'll write one now and send it to you to check.",
+    "zh": "我現在就寫，寫好寄給你看。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the problem with the app?",
+    "options": [
+     "It does not work on new phones.",
+     "It has too many notices.",
+     "Logging in takes too long.",
+     "It shows the wrong prices."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "驗證碼要等五分鐘，所以登入很慢。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What will happen on Monday?",
+    "options": [
+     "A service will be canceled.",
+     "The engineers will take a holiday.",
+     "A new app will be released.",
+     "A sale will begin."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：男士說 the holiday sale starts on Monday。這段的意思是「我們能在星期一假期特賣開始前修好嗎？」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman do next?",
+    "options": [
+     "Read more comments",
+     "Write a message for customers",
+     "Call the engineers",
+     "Test the new security code again"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她說 I'll write one now，指給顧客看的公告。"
+   }
+  ]
+ },
+ {
+  "id": "l3_019",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_019_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, I'm looking for a gift for my manager. She's retiring next month.",
+    "zh": "不好意思，我想找禮物送給我的經理，她下個月退休。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "How nice. Do you have anything in mind?",
+    "zh": "真貼心，您有想法了嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "She likes writing letters, so maybe a good pen. We've collected about eighty dollars.",
+    "zh": "她喜歡寫信，也許送一枝好筆。我們大概湊了八十元。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "This one is seventy-five, and we can put her name on it at no extra charge.",
+    "zh": "這枝七十五元，還可以免費刻上她的名字。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "That's perfect. How long does that take?",
+    "zh": "太完美了，要多久？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Usually three days, but we're busy this week. It'll be ready on Friday.",
+    "zh": "通常三天，但這週比較忙，星期五會好。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the woman buying a gift?",
+    "options": [
+     "It is her friend's birthday.",
+     "She wants to thank a customer.",
+     "Her coworker is getting married.",
+     "Her manager is leaving the company."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "retiring next month 表示經理要退休離開公司。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man offer to do for free?",
+    "options": [
+     "Wrap the box",
+     "Add a name to the pen",
+     "Deliver the gift on Friday",
+     "Change the color"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：put her name on it at no extra charge。這段的意思是「這枝七十五元，還可以免費刻上她的名字」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "When can the woman pick up the item?",
+    "options": [
+     "Next month",
+     "On Friday",
+     "In three weeks",
+     "Today"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：男士說 It'll be ready on Friday。這段的意思是「通常三天，但這週比較忙，星期五會好」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_020",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_020_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Marcus, how did the meeting with the Korean supplier go?",
+    "zh": "Marcus，和韓國供應商的會議如何？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Pretty well. They agreed to lower the price by five percent if we order twice a year instead of four times.",
+    "zh": "還不錯。如果我們把一年四次訂貨改成兩次，他們願意降價百分之五。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "That means larger orders, though. Do we have room to store all that?",
+    "zh": "但那表示每次訂單會變大，我們有地方放嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Not at the moment. But the building next door has storage space for rent.",
+    "zh": "目前沒有，不過隔壁大樓有倉儲空間出租。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "We'd have to make sure the rent isn't more than what we save.",
+    "zh": "我們得確認租金不會比省下來的錢還多。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Right. I'll get the rental price and compare the numbers before we sign anything.",
+    "zh": "沒錯，簽約之前我會先問租金，再比較數字。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What did the supplier agree to do?",
+    "options": [
+     "Store products for free",
+     "Deliver more often",
+     "Offer a lower price",
+     "Open an office next door"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：lower the price by five percent。這段的意思是「還不錯。如果我們把一年四次訂貨改成兩次，他們願意降價百分之五」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the woman concerned about?",
+    "options": [
+     "The length of a contract",
+     "A late delivery",
+     "A lack of storage space",
+     "The quality of the products"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：她問 Do we have room to store all that。這段的意思是「但那表示每次訂單會變大，我們有地方放嗎？」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man do before signing?",
+    "options": [
+     "Order samples",
+     "Hire more staff",
+     "Compare some costs",
+     "Visit Korea"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他說 compare the numbers，也就是比較費用。"
+   }
+  ]
+ },
+ {
+  "id": "l3_021",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_021_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Hi, I'd like to change my flight to Vancouver. I'm booked for Tuesday morning.",
+    "zh": "嗨，我想改去溫哥華的班機，我訂的是星期二早上。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Certainly. When would you like to travel?",
+    "zh": "沒問題，您想改什麼時候？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "On Wednesday. I have a meeting until noon, but I need to be there by dinner time.",
+    "zh": "星期三。我中午以前要開會，但晚餐時間前要到。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "We have one flight that fits. There's a change fee of forty dollars.",
+    "zh": "有一班符合。改票手續費是四十元。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "That's fine. Can I still have a window seat?",
+    "zh": "沒關係。我還是可以坐靠窗嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, there are a few left. I'll send your new ticket by e-mail.",
+    "zh": "可以，還剩幾個位子。我會用電子郵件寄新機票給您。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the man want to do?",
+    "options": [
+     "Upgrade to a better seat",
+     "Book a hotel",
+     "Cancel a trip",
+     "Change his travel date"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他想把星期二的班機改成星期三。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the schedule. Which flight will the man probably take?",
+    "options": [
+     "CA 210",
+     "CA 218",
+     "CA 226",
+     "CA 234"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "中午前要開會、晚餐前要到，只有下午 3:30 的班機符合。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman send the man?",
+    "options": [
+     "A receipt for dinner",
+     "A ticket",
+     "A seat map",
+     "A meeting schedule"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：I'll send your new ticket by e-mail。這段的意思是「可以，還剩幾個位子。我會用電子郵件寄新機票給您」。"
+   }
+  ],
+  "chart": {
+   "title": "Flights to Vancouver (Wednesday)",
+   "headers": [
+    "Flight",
+    "Departs"
+   ],
+   "rows": [
+    [
+     "CA 210",
+     "7:15 a.m."
+    ],
+    [
+     "CA 218",
+     "11:40 a.m."
+    ],
+    [
+     "CA 226",
+     "3:30 p.m."
+    ],
+    [
+     "CA 234",
+     "8:50 p.m."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l3_022",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_022_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Ben, the museum wants us to finish painting the lobby by the end of the month.",
+    "zh": "Ben，博物館希望我們月底前把大廳油漆完。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "That's two weeks earlier than we planned. What happened?",
+    "zh": "比原本計畫早兩週，怎麼了？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "They're holding a special exhibition, and they expect a lot of visitors.",
+    "zh": "他們要辦特展，預計會有很多訪客。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "We could do it if we worked in the evenings, after the museum closes.",
+    "zh": "如果利用晚上閉館後施工，應該做得到。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "They said that's fine, and they'll cover the overtime pay.",
+    "zh": "他們說可以，加班費也由他們負擔。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Then I'll ask the crew who can work late, and make a new schedule tonight.",
+    "zh": "那我問問工班誰可以加班，今晚重排班表。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely are the speakers?",
+    "options": [
+     "Artists",
+     "Museum guides",
+     "Painters",
+     "Security guards"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他們在討論 painting the lobby，是油漆工程人員。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why has the deadline changed?",
+    "options": [
+     "Some workers are on vacation.",
+     "The weather will be bad.",
+     "An exhibition will be held.",
+     "The paint arrived early."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "因為 holding a special exhibition，所以要提早完工。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man do tonight?",
+    "options": [
+     "Paint the lobby",
+     "Pay his crew",
+     "Visit an exhibition",
+     "Make a new schedule"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：他說 make a new schedule tonight。這段的意思是「那我問問工班誰可以加班，今晚重排班表」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_023",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_023_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Oliver, I'm trying to book the large meeting room for Thursday, but the system says it's taken all day.",
+    "zh": "Oliver，我想訂星期四的大會議室，但系統說整天都被訂走了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "That's my team. We're interviewing summer interns.",
+    "zh": "是我們團隊，我們要面試暑期實習生。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Do you need such a big room? I have twenty clients coming for a product demonstration.",
+    "zh": "你們需要這麼大的房間嗎？我有二十位客戶要來看產品示範。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Not really. We only see one person at a time. We could use the small room on the fourth floor.",
+    "zh": "其實不用，我們一次只面試一位，可以用四樓的小會議室。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "That would really help me. Thank you so much.",
+    "zh": "真的幫了大忙，非常謝謝你。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Happy to help. I'll change the booking now, and then you can reserve it.",
+    "zh": "別客氣，我現在就改預約，然後你就能訂了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the woman's problem?",
+    "options": [
+     "She has too few interns.",
+     "A client canceled a visit.",
+     "The booking system is broken.",
+     "A room is not available."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "大會議室整天被訂走了。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What will the man's team do on Thursday?",
+    "options": [
+     "Interview candidates",
+     "Demonstrate a product",
+     "Move to the fourth floor permanently",
+     "Visit a client"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：他說 We're interviewing summer interns。這段的意思是「是我們團隊，我們要面試暑期實習生」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man agree to do?",
+    "options": [
+     "Change the date of his event",
+     "Help with a demonstration",
+     "Invite more people",
+     "Use a smaller room"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他同意改用四樓的小會議室。"
+   }
+  ]
+ },
+ {
+  "id": "l3_024",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_024_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Good afternoon, Green Leaf Landscaping.",
+    "zh": "午安，Green Leaf 園藝公司。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hi, your team worked on our office garden yesterday, and it looks lovely. But I think someone left a tool here.",
+    "zh": "嗨，你們的人昨天來整理我們辦公室的花園，很漂亮。不過好像有人把工具忘在這裡了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Oh, is it a yellow electric trimmer? Carlos has been looking for it all morning.",
+    "zh": "喔，是黃色的電動修剪機嗎？Carlos 找了一整個早上。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, that's the one. I've put it at the front desk so it's safe.",
+    "zh": "對，就是那個。我放在櫃台保管了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Thank you so much. He'll be working near you this afternoon, so he can stop by around four.",
+    "zh": "非常感謝，他今天下午會在你們附近工作，四點左右可以過去拿。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "That's fine, but the building closes at five today, so he shouldn't be late.",
+    "zh": "可以，不過大樓今天五點關門，請他別太晚。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the woman calling?",
+    "options": [
+     "To say that an item was left behind",
+     "To make an appointment",
+     "To complain about the quality of work",
+     "To order garden tools"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她打來說有工具忘在他們那裡。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Where is the trimmer now?",
+    "options": [
+     "In a truck",
+     "At a reception desk",
+     "In the garden",
+     "At the man's office"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "front desk 就是 reception desk（櫃台）。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman say about the building?",
+    "options": [
+     "It is near a hardware store.",
+     "It is difficult to find.",
+     "It will close at five.",
+     "It has a new garden."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：她說 the building closes at five today。這段的意思是「可以，不過大樓今天五點關門，請他別太晚」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_025",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_025_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I've been looking at our store's sales, and the evening numbers are dropping.",
+    "zh": "我在看門市的銷售數字，晚上的業績一直下降。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I'm not surprised. The office tower across the street is empty now, so fewer people walk by after six.",
+    "zh": "我不意外，對面的辦公大樓現在空了，六點以後路過的人變少。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Should we close earlier? We could save on staff costs.",
+    "zh": "我們要不要提早打烊？可以省人事成本。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Maybe, but mornings are getting busier. People from the new apartments come in before work.",
+    "zh": "也許可以，不過早上越來越忙，新公寓的住戶上班前會過來。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "So what if we opened at seven and closed at eight?",
+    "zh": "那如果改成七點開門、八點打烊呢？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I like that. Let's try it for a month and see what happens to the numbers.",
+    "zh": "我喜歡，先試一個月，看看數字怎麼變化。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What problem are the speakers discussing?",
+    "options": [
+     "A lack of trained staff",
+     "Higher rent",
+     "Lower sales in the evening",
+     "Complaints from neighbors"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：女士說 the evening numbers are dropping。這段的意思是「我在看門市的銷售數字，晚上的業績一直下降」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "According to the man, why are mornings busier?",
+    "options": [
+     "Prices are lower.",
+     "An office tower opened.",
+     "New residents live nearby.",
+     "A competitor closed."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "新公寓的住戶上班前會來店裡。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What do the speakers decide to do?",
+    "options": [
+     "Lower prices in the evening",
+     "Hire morning staff",
+     "Try different business hours",
+     "Move the store"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他們決定試行七點開、八點關的新營業時間。"
+   }
+  ]
+ },
+ {
+  "id": "l3_026",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_026_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Hi, I'm here to pick up a suit. The name is Jordan Blake.",
+    "zh": "嗨，我來拿西裝，名字是 Jordan Blake。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Let me check. I have the jacket here, but the pants aren't ready yet.",
+    "zh": "我看一下。外套在這裡，但褲子還沒好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "But the ticket says Wednesday, and I need the suit for a wedding tomorrow.",
+    "zh": "可是單子上寫星期三，而且我明天參加婚禮要穿。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "I'm so sorry. One of our machines broke down. I can have them ready by six this evening.",
+    "zh": "非常抱歉，我們有一台機器壞了。今天傍晚六點前可以好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I'm working until seven. Is there any way you could deliver them?",
+    "zh": "我上班到七點，有辦法幫我送過來嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Of course. Just write down your address, and we won't charge you for the cleaning.",
+    "zh": "當然，請寫下您的地址，這次的清洗費也不跟您收。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where are the speakers?",
+    "options": [
+     "At a wedding",
+     "At a post office",
+     "At a clothing factory",
+     "At a dry cleaner's"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "來拿送洗的西裝，提到 cleaning，是洗衣店。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why does the man need the suit?",
+    "options": [
+     "To go to an interview",
+     "To attend a wedding",
+     "To give a speech",
+     "To take a photograph"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：I need the suit for a wedding tomorrow。這段的意思是「可是單子上寫星期三，而且我明天參加婚禮要穿」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman offer to do?",
+    "options": [
+     "Deliver the pants for free",
+     "Lend him a suit for the day",
+     "Call his office",
+     "Fix a machine"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "男士問能否外送，她答應了，而且連清洗費都不收。"
+   }
+  ]
+ },
+ {
+  "id": "l3_027",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_027_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Peter, the train to the airport leaves at two, right?",
+    "zh": "Peter，去機場的火車是兩點開，對嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Yes, but I was thinking we should take the one at one o'clock. The weather report says there may be snow.",
+    "zh": "對，不過我在想要不要搭一點的，氣象預報說可能會下雪。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Then we'd miss the end of the workshop. The last speaker is the one I came to hear.",
+    "zh": "那就會錯過工作坊的尾聲，我就是來聽最後一位講者的。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "They're recording all of the sessions. You could watch it online next week.",
+    "zh": "所有場次都有錄影，你下週可以在網路上看。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Oh, I didn't know that. In that case, let's go early. I don't want to miss our flight.",
+    "zh": "喔，我不知道。那我們提早走吧，我不想錯過班機。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Great. I'll meet you in the hotel lobby at twelve thirty.",
+    "zh": "好，十二點半飯店大廳見。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why does the man want to leave early?",
+    "options": [
+     "The weather may be bad.",
+     "The hotel is far away.",
+     "The workshop is boring.",
+     "He has another meeting."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "there may be snow，他擔心天氣影響行程。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man say about the workshop?",
+    "options": [
+     "It will be held again next week.",
+     "It has been canceled.",
+     "It is being recorded.",
+     "It is full."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：They're recording all of the sessions。這段的意思是「所有場次都有錄影，你下週可以在網路上看」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Where will the speakers meet?",
+    "options": [
+     "In a conference room",
+     "In a hotel lobby",
+     "At the airport",
+     "On the train"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：他說 I'll meet you in the hotel lobby。這段的意思是「好，十二點半飯店大廳見」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_028",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_028_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Sofia, are you going to the company picnic on Saturday?",
+    "zh": "Sofia，你星期六會去公司野餐嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I'd like to, but I don't have a car, and Lakeside Park is so far from the station.",
+    "zh": "我很想，但我沒車，Lakeside 公園又離車站很遠。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Didn't you see the e-mail? There's a free bus from the office at nine.",
+    "zh": "你沒看到信嗎？九點有免費接駁車從公司出發。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I must have missed it. Do I have to sign up?",
+    "zh": "我一定是漏看了。需要報名嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Yes, by five today. Just reply to Nina in human resources.",
+    "zh": "要，今天五點前。回信給人資的 Nina 就好。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I'll do it now. And I'll bring some of my homemade cookies.",
+    "zh": "我現在就回，我還會帶自己做的餅乾。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the woman's concern about the picnic?",
+    "options": [
+     "It is hard to get there.",
+     "She has to work on Saturday.",
+     "It costs too much.",
+     "She does not like the food."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她沒車，公園又離車站遠。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What did the e-mail explain?",
+    "options": [
+     "The date has changed.",
+     "The park is closed.",
+     "Food is not allowed.",
+     "A bus will be provided."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：信裡提到有 free bus。這段的意思是「你沒看到信嗎？九點有免費接駁車從公司出發」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What must the woman do by five o'clock?",
+    "options": [
+     "Go to the station",
+     "Contact a coworker",
+     "Bake some cookies",
+     "Buy a ticket"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "要在五點前回信給人資的 Nina。"
+   }
+  ]
+ },
+ {
+  "id": "l3_029",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_029_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Thanks for coming to see our kitchen, Mr. Reed. As you can see, it's quite old.",
+    "zh": "Reed 先生，謝謝您來看我們的廚房。如您所見，它很舊了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "It has a lot of potential, though. What would you like to change?",
+    "zh": "不過很有潛力。您想改哪些地方？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Mostly the cabinets. And we'd love a bigger window over the sink.",
+    "zh": "主要是櫥櫃，另外我們很想在水槽上方有個大一點的窗戶。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "The cabinets are easy. For the window, you'll need permission from the city, and that takes about a month.",
+    "zh": "櫥櫃很簡單。窗戶的話需要市政府許可，大概要一個月。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I didn't know that. Could you start with the cabinets while we wait?",
+    "zh": "我不知道這件事。等待期間可以先做櫥櫃嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Sure. I'll measure everything today and send you a price by Monday.",
+    "zh": "可以，我今天會量好所有尺寸，星期一前給您報價。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers mainly discussing?",
+    "options": [
+     "Remodeling a kitchen",
+     "Opening a restaurant",
+     "Buying a new house",
+     "Cleaning some windows"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他們在討論廚房要改哪些地方。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man say about the window?",
+    "options": [
+     "It will arrive on Monday.",
+     "It cannot be made any larger.",
+     "It requires official approval.",
+     "It is too expensive."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "need permission from the city 就是需要官方核准。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man do by Monday?",
+    "options": [
+     "Choose a color",
+     "Install the cabinets",
+     "Contact the city office",
+     "Provide a price estimate"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "send you a price by Monday 就是報價。"
+   }
+  ]
+ },
+ {
+  "id": "l3_030",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_030_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Did you hear that Linda is transferring to the Toronto branch?",
+    "zh": "你有聽說 Linda 要調去多倫多分公司嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, she told me yesterday. We'll have to find a new team leader quickly.",
+    "zh": "有，她昨天跟我說的，我們得趕快找新的組長。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Have you thought about Aaron? He's only been here two years, but he knows the clients well.",
+    "zh": "你有考慮過 Aaron 嗎？他才來兩年，但跟客戶很熟。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I have, but he's never managed people. He would need some training first.",
+    "zh": "有，但他沒帶過人，要先受訓。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "The head office runs a leadership course every month. The next one starts on the third.",
+    "zh": "總公司每個月都有領導課程，下一期三號開始。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Good. Let me talk to Aaron this afternoon and see if he's interested.",
+    "zh": "很好，我今天下午和 Aaron 談談，看他有沒有興趣。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is a new team leader needed?",
+    "options": [
+     "The team has grown.",
+     "A client asked for a different manager.",
+     "A manager is retiring.",
+     "An employee is moving to another office."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "Linda 要調到多倫多分公司。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the woman's concern about Aaron?",
+    "options": [
+     "He wants to leave the company.",
+     "He does not know the clients.",
+     "He lives too far away.",
+     "He has no management experience."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：he's never managed people。這段的意思是「有，但他沒帶過人，要先受訓」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman do this afternoon?",
+    "options": [
+     "Speak with Aaron",
+     "Start a course",
+     "Interview clients",
+     "Call the Toronto branch"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：Let me talk to Aaron this afternoon。這段的意思是「很好，我今天下午和 Aaron 談談，看他有沒有興趣」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_031",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_031_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Hello, I ordered two bookshelves from your website, but only one came today.",
+    "zh": "你好，我在你們網站訂了兩個書櫃，但今天只來了一個。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "I'm sorry about that. Can I have your order number, please?",
+    "zh": "很抱歉，請問您的訂單編號是？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "It's four, seven, zero, two, nine.",
+    "zh": "四七零二九。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Thank you. I see the second one is still at our warehouse. It was put on a different truck by mistake.",
+    "zh": "謝謝。第二個還在我們倉庫，被誤放到另一台貨車了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Can you bring it tomorrow? I'm home until noon.",
+    "zh": "明天可以送來嗎？我中午前都在家。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Yes, we'll be there between nine and eleven. I'll also send you a coupon for your next order.",
+    "zh": "可以，我們九點到十一點之間會到。我也會寄一張下次購物的優惠券給您。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the woman calling about?",
+    "options": [
+     "A missing item",
+     "A high price",
+     "A wrong address",
+     "A damaged product"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "訂兩個只來一個，少了一件。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What caused the problem?",
+    "options": [
+     "A website error",
+     "A loading mistake",
+     "A late payment",
+     "Bad traffic"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：put on a different truck by mistake，是裝車出錯。這段的意思是「謝謝。第二個還在我們倉庫，被誤放到另一台貨車了」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman receive?",
+    "options": [
+     "A phone call at noon",
+     "A new catalog",
+     "A free bookshelf",
+     "A coupon"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：I'll also send you a coupon。這段的意思是「可以，我們九點到十一點之間會到。我也會寄一張下次購物的優惠券給您」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_032",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_032_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Grace, the magazine wants to print an interview with our chef next month.",
+    "zh": "Grace，那本雜誌下個月想刊登我們主廚的專訪。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "That's wonderful. It's just what we need before the new menu comes out.",
+    "zh": "太棒了，新菜單推出前我們正需要這個。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "The thing is, they want to come this Friday, and that's our busiest night.",
+    "zh": "問題是他們想星期五來，那是我們最忙的晚上。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "What about Friday morning? The chef arrives at nine to check the deliveries.",
+    "zh": "那星期五早上呢？主廚九點會到，檢查進貨。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "That might work. They also need photos of some dishes.",
+    "zh": "也許可以。他們還需要幾道菜的照片。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I'll ask him to prepare three of the new ones. Can you confirm the time with the reporter?",
+    "zh": "我請他準備三道新菜。你可以跟記者確認時間嗎？"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where do the speakers most likely work?",
+    "options": [
+     "At a magazine",
+     "At a restaurant",
+     "At a photo studio",
+     "At a delivery company"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "提到 our chef 和 new menu，是餐廳。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the problem with Friday night?",
+    "options": [
+     "The menu will not be ready.",
+     "The reporter is not free.",
+     "The business will be busy.",
+     "The chef will be away."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：that's our busiest night。這段的意思是「問題是他們想星期五來，那是我們最忙的晚上」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman ask the man to do?",
+    "options": [
+     "Check a delivery",
+     "Take some photos",
+     "Contact a reporter",
+     "Prepare three dishes"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：confirm the time with the reporter。這段的意思是「我請他準備三道新菜。你可以跟記者確認時間嗎？」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_033",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_033_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I'm calling about the electric bicycle you advertised. What's the battery like?",
+    "zh": "我想詢問你刊登的電動腳踏車，電池狀況如何？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "It's almost new. I replaced it in March. You can ride about sixty kilometers on one charge.",
+    "zh": "幾乎是新的，我三月才換過。充一次電可以騎六十公里左右。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "That's more than enough for my trip to work. Why are you selling it?",
+    "zh": "我通勤綽綽有餘。你為什麼要賣？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I'm moving to an apartment on the fifth floor with no elevator, and it's too heavy to carry.",
+    "zh": "我要搬到沒電梯的五樓公寓，它太重了搬不動。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I understand. Would you take four hundred for it?",
+    "zh": "了解。四百元可以嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Let's say four fifty, and I'll include the helmet and lock.",
+    "zh": "四百五吧，我附安全帽和鎖。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the man say about the battery?",
+    "options": [
+     "It only lasts one hour.",
+     "It is difficult to charge.",
+     "It was recently replaced.",
+     "It must be bought separately."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：I replaced it in March。這段的意思是「幾乎是新的，我三月才換過。充一次電可以騎六十公里左右」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why is the man selling the bicycle?",
+    "options": [
+     "It is too slow.",
+     "He bought a car.",
+     "He cannot keep it at his new home.",
+     "He works from home most days now."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "新家在沒電梯的五樓，太重搬不上去。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man offer to add?",
+    "options": [
+     "A new battery",
+     "Some accessories",
+     "A repair manual",
+     "Free delivery"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "helmet and lock 就是配件。"
+   }
+  ]
+ },
+ {
+  "id": "l3_034",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_034_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "The new software was supposed to save us time, but my team is still using the old spreadsheets.",
+    "zh": "新軟體本來是要幫我們省時間，但我的團隊還在用舊的試算表。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I hear that a lot. Did they go to the training session?",
+    "zh": "很多人都這麼說。他們有參加教育訓練嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Only two of them could. It was on the same day as our trade show.",
+    "zh": "只有兩個人能去，那天剛好是我們的商展。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Ah, that explains it. I can come to your office and run a short session just for your team.",
+    "zh": "啊，難怪。我可以到你們辦公室，專門為你們團隊上一堂短課。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Would you? That would be much better than reading the manual.",
+    "zh": "真的嗎？那比看手冊好多了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I'm free next Tuesday. Ask everyone to send me their questions beforehand, so I can prepare.",
+    "zh": "我下星期二有空，請大家先把問題寄給我，我好準備。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the man's concern?",
+    "options": [
+     "The software is too expensive.",
+     "His computers are too old for the program.",
+     "The trade show was canceled.",
+     "His team is not using a new program."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "團隊還在用舊的試算表。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why did most of the team miss the training?",
+    "options": [
+     "They did not receive an invitation.",
+     "They were on vacation.",
+     "They were at another event.",
+     "They thought it was too long."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "訓練和 trade show 同一天。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman want before Tuesday?",
+    "options": [
+     "A new computer",
+     "A payment",
+     "A copy of the manual",
+     "A list of questions"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：send me their questions beforehand。這段的意思是「我下星期二有空，請大家先把問題寄給我，我好準備」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_035",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_035_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Hi Leo, I'm at the garden center. They don't have the white roses we wanted for the hotel entrance.",
+    "zh": "嗨 Leo，我在園藝中心，他們沒有我們想放在飯店門口的白玫瑰。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "That's a shame. What else do they have in white?",
+    "zh": "真可惜，還有什麼白色的花？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "There are some lilies, but they cost twice as much.",
+    "zh": "有百合，但價格是兩倍。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Hmm, we can't go over budget. Are there roses in other colors?",
+    "zh": "嗯，我們不能超出預算。玫瑰有其他顏色嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "They have yellow ones, and they look really fresh.",
+    "zh": "有黃色的，看起來很新鮮。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Yellow would match the new sign. Let's get those, and ask if they can deliver before the guests arrive at three.",
+    "zh": "黃色跟新招牌很搭，就買那個吧，再問問能不能在客人三點到之前送來。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the purpose of the call?",
+    "options": [
+     "To discuss a change of flowers",
+     "To invite some guests",
+     "To book a room at the hotel",
+     "To order a new sign"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "想買的白玫瑰沒貨，要討論改買什麼。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why do the speakers decide against the lilies?",
+    "options": [
+     "They are the wrong size.",
+     "They are not fresh.",
+     "They are too expensive.",
+     "They are yellow."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：cost twice as much，會超出預算。這段的意思是「有百合，但價格是兩倍」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man want the woman to ask about?",
+    "options": [
+     "A color",
+     "A return policy",
+     "A delivery time",
+     "A discount"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：ask if they can deliver before three。這段的意思是「黃色跟新招牌很搭，就買那個吧，再問問能不能在客人三點到之前送來」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_036",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_036_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I've finished reading your report on the customer survey. It's very clear.",
+    "zh": "我看完你那份顧客問卷的報告了，寫得很清楚。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Thanks. Was there anything you'd like me to change?",
+    "zh": "謝謝，有需要修改的地方嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Just one thing. You say most customers are happy with delivery, but you don't mention the older customers.",
+    "zh": "只有一點。你說大部分顧客對配送滿意，但沒提到年長的顧客。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "You're right. Only half of the people over sixty said they were satisfied.",
+    "zh": "你說得對，六十歲以上的只有一半表示滿意。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "That's important, because they're our fastest-growing group. Do we know why?",
+    "zh": "這很重要，因為他們是我們成長最快的客群。知道原因嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Many of them said the tracking page is confusing. I'll add a section about that.",
+    "zh": "很多人說查詢進度的頁面很難懂，我會加一段說明。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers discussing?",
+    "options": [
+     "A job opening",
+     "A new store",
+     "A delivery schedule",
+     "A report"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他們在討論問卷調查的報告。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man say about older customers?",
+    "options": [
+     "They did not want to answer the survey.",
+     "They rarely shop online.",
+     "Their number is increasing quickly.",
+     "They prefer to pay in cash."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：our fastest-growing group。這段的意思是「這很重要，因為他們是我們成長最快的客群。知道原因嗎？」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman add to the document?",
+    "options": [
+     "The names of all the customers",
+     "A delivery map",
+     "A list of prices",
+     "Information about a Web page"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "她要加一段關於查詢頁面難懂的說明。"
+   }
+  ]
+ },
+ {
+  "id": "l3_037",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_037_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Excuse me, does this bus go to City Hall?",
+    "zh": "不好意思，這班公車有到市政府嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "It does, but not today. The road is closed for the marathon.",
+    "zh": "平常有，但今天沒有，因為馬拉松封路。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Oh, I forgot about that. What's the best way to get there?",
+    "zh": "喔，我忘了。怎麼去最方便？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Take the subway to Central Station. From there it's only a ten-minute walk.",
+    "zh": "搭捷運到中央車站，從那裡走路十分鐘就到。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Is there a subway station near here?",
+    "zh": "這附近有捷運站嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Yes, right behind that bookstore. You can use the same travel card.",
+    "zh": "有，就在那間書店後面，用同一張交通卡就可以。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the bus not going to City Hall?",
+    "options": [
+     "City Hall is closed.",
+     "There was an accident.",
+     "There is a sports event.",
+     "The bus broke down."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：the marathon 是運動賽事。這段的意思是「平常有，但今天沒有，因為馬拉松封路」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "How does the man suggest the woman travel?",
+    "options": [
+     "By bicycle",
+     "By taxi",
+     "By subway",
+     "By bus"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：Take the subway to Central Station。這段的意思是「搭捷運到中央車站，從那裡走路十分鐘就到」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What is behind the bookstore?",
+    "options": [
+     "A subway station",
+     "A ticket office",
+     "A bus stop",
+     "City Hall"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "女士問附近的捷運站，男士說就在書店後面。"
+   }
+  ]
+ },
+ {
+  "id": "l3_038",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_038_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Hannah, the client loved your logo design, but they have a question about the color.",
+    "zh": "Hannah，客戶很喜歡你的標誌設計，但對顏色有疑問。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Is the blue too dark? I had a feeling they might say that.",
+    "zh": "是藍色太深嗎？我就覺得他們可能會這麼說。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "It's not that. It's very close to the blue their biggest competitor uses.",
+    "zh": "不是，是和他們最大競爭對手用的藍色太像了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Oh, I should have checked. I could try a dark green. It would suit an outdoor clothing brand.",
+    "zh": "喔，我應該先查的。我可以試試深綠色，很適合戶外服飾品牌。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I like that. Could you prepare two or three versions by tomorrow noon?",
+    "zh": "我喜歡。明天中午前可以準備兩三個版本嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Tomorrow is tight, because I'm finishing the hotel brochure. Could it be Thursday?",
+    "zh": "明天很趕，我正在收尾飯店的手冊，可以星期四嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Thursday's fine. I'll let them know.",
+    "zh": "星期四可以，我跟他們說一聲。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the problem with the design?",
+    "options": [
+     "It would cost too much money to print.",
+     "It was finished late.",
+     "It is too large.",
+     "Its color is similar to a competitor's."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：very close to the blue their biggest competitor uses。這段的意思是「不是，是和他們最大競爭對手用的藍色太像了」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What kind of business is the client?",
+    "options": [
+     "A hotel",
+     "A printing shop",
+     "A clothing company",
+     "A travel agency"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "女士說深綠色適合 outdoor clothing brand。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why does the woman ask for more time?",
+    "options": [
+     "She needs new software.",
+     "She is going on vacation.",
+     "She is waiting for the client's reply.",
+     "She is working on another project."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：I'm finishing the hotel brochure。這段的意思是「明天很趕，我正在收尾飯店的手冊，可以星期四嗎？」。"
+   }
+  ]
+ },
+ {
+  "id": "l3_039",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_039_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Good morning, I'm here for the factory tour at ten.",
+    "zh": "早安，我來參加十點的工廠導覽。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Welcome. Before we go in, you'll need to put on these safety glasses.",
+    "zh": "歡迎。進去之前，請先戴上護目鏡。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Sure. Is it all right if I take pictures?",
+    "zh": "好的，可以拍照嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Only in the packing area. Photos aren't allowed near the production line.",
+    "zh": "只有包裝區可以，生產線附近不能拍照。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "I understand. How long does the tour take?",
+    "zh": "了解，導覽要多久？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "About an hour. At the end, you can try some of our chocolate for free.",
+    "zh": "大約一小時，最後可以免費試吃我們的巧克力。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the man ask the woman to wear?",
+    "options": [
+     "Gloves",
+     "Safety glasses",
+     "A name tag",
+     "A hard helmet"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：put on these safety glasses。這段的意思是「歡迎。進去之前，請先戴上護目鏡」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Where can visitors take photographs?",
+    "options": [
+     "In the storage room",
+     "In the packing area",
+     "On the production line",
+     "At the front gate"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：Only in the packing area。這段的意思是「只有包裝區可以，生產線附近不能拍照」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen at the end of the tour?",
+    "options": [
+     "A video will be shown.",
+     "Visitors will taste a product.",
+     "Visitors will meet the owner.",
+     "Gifts will be sold at a discount."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "最後可以免費試吃巧克力。"
+   }
+  ]
+ },
+ {
+  "id": "l3_040",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_040_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I just got the invoice from the cleaning company. It's higher than usual.",
+    "zh": "我剛收到清潔公司的請款單，比平常高。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Let me see. Oh, they've charged us for five visits, but they only came four times in June.",
+    "zh": "我看看。喔，他們收了五次的錢，但六月只來了四次。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Are you sure? Maybe they came while we were at the sales conference.",
+    "zh": "你確定嗎？也許我們去業務會議時他們有來。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "No, the building was locked that week. I have the entry records here.",
+    "zh": "沒有，那週大樓鎖著，我這裡有進出紀錄。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Then I'll call them and ask for a corrected invoice.",
+    "zh": "那我打電話請他們開一張更正過的請款單。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Good. Don't pay anything until the new one arrives.",
+    "zh": "好，新的寄到之前先別付款。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is wrong with the invoice?",
+    "options": [
+     "It is missing a date.",
+     "It includes a visit that did not happen.",
+     "It was already paid.",
+     "It was sent to the wrong company address."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "只來四次卻收了五次的錢。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "How does the man know about the mistake?",
+    "options": [
+     "He met the cleaners.",
+     "He called the company.",
+     "He checked some records.",
+     "He was at the building that week."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：他說 I have the entry records here。這段的意思是「沒有，那週大樓鎖著，我這裡有進出紀錄」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman do next?",
+    "options": [
+     "Make a phone call",
+     "Lock the building",
+     "Pay a bill",
+     "Go to a conference"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：I'll call them。這段的意思是「那我打電話請他們開一張更正過的請款單」。"
+   }
+  ]
+ }
 ]

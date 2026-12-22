@@ -17,8 +17,8 @@ import imageio_ffmpeg
 
 VOICES = {
     "en-US": {"A": "en-US-JennyNeural", "B": "en-US-GuyNeural", "C": "en-US-AriaNeural", "narrator": "en-US-AndrewNeural"},
-    "en-GB": {"A": "en-GB-SoniaNeural", "B": "en-GB-RyanNeural", "C": "en-GB-LibbyNeural", "narrator": "en-GB-ThomasNeural"},
-    "en-AU": {"A": "en-AU-NatashaNeural", "B": "en-AU-WilliamNeural", "C": "en-AU-NatashaNeural", "narrator": "en-AU-WilliamNeural"},
+    "en-GB": {"A": "en-GB-HollieNeural", "B": "en-GB-OliverNeural", "C": "en-GB-HollieNeural", "narrator": "en-GB-OliverNeural"},
+    "en-AU": {"A": "en-AU-NatashaNeural", "B": "en-AU-WilliamMultilingualNeural", "C": "en-AU-NatashaNeural", "narrator": "en-AU-WilliamMultilingualNeural"},
     "en-CA": {"A": "en-CA-ClaraNeural", "B": "en-CA-LiamNeural", "C": "en-CA-ClaraNeural", "narrator": "en-CA-LiamNeural"},
 }
 
@@ -36,13 +36,12 @@ async def synth_item(item: dict, out_path: str, rate: str, ffmpeg: str) -> None:
         parts = []
         for idx, line in enumerate(item["script"]):
             voice = VOICES[line["accent"]][line["speaker"]]
-            fallback = VOICES["en-US"][line["speaker"]]
             part = os.path.join(tmp, f"line_{idx:03d}.mp3")
             last_err = None
-            for attempt in range(3):
-                v = voice if attempt < 2 else fallback
+            # 失敗就報錯，不改用美式語音，免得口音和畫面標示不符
+            for attempt in range(4):
                 try:
-                    await edge_tts.Communicate(line["text"], v, rate=rate).save(part)
+                    await edge_tts.Communicate(line["text"], voice, rate=rate).save(part)
                     last_err = None
                     break
                 except Exception as e:
@@ -90,17 +89,25 @@ async def main() -> None:
 
     sem = asyncio.Semaphore(4)
     done = 0
+    failed: list[str] = []
 
     async def worker(item: dict, out_path: str) -> None:
         nonlocal done
         async with sem:
-            await synth_item(item, out_path, args.rate, ffmpeg)
+            try:
+                await synth_item(item, out_path, args.rate, ffmpeg)
+            except Exception as e:
+                failed.append(item["id"])
+                print(f"失敗 {item['id']}: {e!r}")
+                return
             done += 1
             if done % 10 == 0 or done == len(todo):
                 print(f"progress: {done}/{len(todo)} ({out_path})")
 
     await asyncio.gather(*(worker(it, op) for it, op in todo))
     print(f"完成：新生成 {done} 檔、略過已存在 {skipped} 檔（語速 {args.rate}）")
+    if failed:
+        raise SystemExit(f"有 {len(failed)} 檔失敗，請重跑一次：{failed}")
 
 
 if __name__ == "__main__":

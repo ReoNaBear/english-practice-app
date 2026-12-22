@@ -12,6 +12,8 @@ interface Ctx {
 }
 const C = createContext<Ctx | null>(null)
 
+let persistAsked = false
+
 export function ProgressProvider({ children }: { children: ReactNode }) {
   const [progress, setProgress] = useState<UserProgress>(defaultProgress())
   const [ready, setReady] = useState(false)
@@ -37,6 +39,11 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     touchedRef.current()
     ref.current = p
     setProgress(p)
+    // 請瀏覽器不要在空間不足時自動清掉長期紀錄
+    if (!persistAsked) {
+      persistAsked = true
+      void navigator.storage?.persist?.().catch(() => false)
+    }
     void saveProgress(p)
   }, [])
   const update = useCallback((fn: (p: UserProgress) => UserProgress) => replace(fn(ref.current)), [replace])

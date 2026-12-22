@@ -1,0 +1,182 @@
+# 格式: = id|女聲口音|男聲口音|難度  / A,B: 英文|中文 / T: 圖表 / Q: 題目|正解|錯|錯|錯|解析
+= l3_005|US|GB|2
+A: Hi, I bought this coffee maker here last week, but it stopped working yesterday.|嗨，我上週在這裡買了這台咖啡機，但它昨天就壞了。
+B: I'm sorry to hear that. Do you have your receipt with you?|很抱歉。您有帶收據嗎？
+A: Yes, here it is. I'd like to get my money back, if possible.|有，在這裡。可以的話我想退費。
+B: No problem, since it's been less than thirty days. Did you bring the original box?|沒問題，因為還沒超過三十天。您有帶原本的盒子嗎？
+A: It's in my car. I'll go and get it right now.|在我車上，我現在就去拿。
+Q: What is the woman's problem?|A machine she bought is broken.|She lost her receipt.|She was charged the wrong price.|Her car will not start.|女士說咖啡機 stopped working yesterday，也就是買的機器壞了。
+Q: What does the woman ask for?|A refund|A new box|A discount|A repair service|get my money back 就是 refund（退費）。
+Q: What will the woman do next?|Go to her car|Call the manufacturer|Look for her receipt|Choose another model|盒子在車上，她說 I'll go and get it right now。
+= l3_006|AU|US|2
+B: Good morning. I have an appointment with Dr. Harris at ten o'clock.|早安，我和 Harris 醫師約十點。
+A: Let me see. I'm afraid the doctor is running about thirty minutes behind today.|我看一下。醫師今天的看診大約晚了三十分鐘。
+B: Oh, I have to be back at my office by eleven for a meeting.|喔，我十一點前要回辦公室開會。
+A: Well, Dr. Lin is free right now. Would you like to see her instead?|這樣的話，林醫師現在有空，您要改看她的診嗎？
+B: That would be great, thank you.|太好了，謝謝。
+A: All right. Please fill out this form while I tell her you're here.|好的，請填這張表格，我去跟她說您到了。
+Q: Where does the conversation most likely take place?|At a medical clinic|At a law office|At a train station|At a hotel|提到 appointment with Dr. Harris，場景是診所。
+Q: Why is the man concerned?|He has a meeting at eleven.|He forgot his appointment.|He cannot find a form.|He has never met Dr. Lin.|他說 I have to be back at my office by eleven for a meeting。
+Q: What does the woman ask the man to do?|Complete some paperwork|Return in thirty minutes|Call his office|Speak more quietly|fill out this form 換句話說就是 complete some paperwork。
+= l3_007|CA|AU|3
+A: Daniel, have you finished the slides for the investor presentation?|Daniel，給投資人的簡報做完了嗎？
+B: Almost. I'm just waiting for the third-quarter sales figures from accounting.|快了，我只差會計部的第三季銷售數字。
+A: The presentation is tomorrow at nine. When did you ask for them?|簡報是明天九點，你什麼時候跟他們要的？
+B: On Monday. I sent a reminder this morning, but nobody has replied.|星期一。今天早上又提醒了一次，但沒人回。
+A: They moved to the fifth floor last week. Why don't you just go up and talk to Maria?|他們上週搬到五樓了，你要不要直接上去找 Maria？
+B: Good idea. I'll do that before lunch.|好主意，我午餐前就去。
+Q: What is the man waiting for?|Some sales data|An investor's reply|A new office key|A meeting room|third-quarter sales figures 就是銷售資料。
+Q: When will the presentation take place?|Tomorrow morning|This afternoon|On Monday|Next week|女士說 tomorrow at nine。
+Q: What does the woman suggest?|Visiting a colleague in person|Sending another e-mail|Delaying the presentation|Using the sales figures from last year|go up and talk to Maria 是建議他親自去找同事。
+= l3_008|GB|CA|2
+B: Welcome to Bella Vista. Do you have a reservation?|歡迎光臨 Bella Vista，請問有訂位嗎？
+A: Yes, it's under Foster, for four people at seven.|有，姓 Foster，四位，七點。
+B: I have it here. Your table by the window is ready, but I only see three of you.|有找到。靠窗的位子準備好了，不過我只看到三位。
+A: Our friend is stuck in traffic. She should be here in about fifteen minutes.|我們的朋友塞在路上，大概十五分鐘後到。
+B: That's fine. Would you like to sit down and order some drinks while you wait?|沒關係，要不要先入座，點些飲料等她？
+A: Sure. And could we have the dessert menu too? It's her birthday.|好啊，也可以給我們甜點菜單嗎？今天是她生日。
+Q: Who most likely is the man?|A restaurant employee|A taxi driver|A baker|A travel agency manager|他問訂位並帶位，是餐廳員工。
+Q: Why is one person late?|There is heavy traffic.|She went to the wrong place.|She is buying a gift.|Her train was canceled.|stuck in traffic 就是塞車。
+Q: What does the woman request?|A dessert menu|A larger table|A birthday card|The bill|她說 could we have the dessert menu too。
+= l3_009|US|AU|3
+A: Hi, this is Rachel from the third floor. The printer near my desk keeps showing an error message.|嗨，我是三樓的 Rachel，我座位旁的印表機一直顯示錯誤訊息。
+B: Is it the one that says to replace the drum?|是要你更換感光滾筒的那個訊息嗎？
+A: Yes, exactly. I already tried turning it off and on again.|對，就是那個。我已經試過重新開機了。
+B: We've ordered the part, but it won't arrive until Thursday. You can use the one on the second floor for now.|我們已經訂了零件，但星期四才會到。你可以先用二樓那台。
+A: But I need to print fifty color copies for a client meeting this afternoon.|可是我下午的客戶會議要印五十份彩色的。
+B: In that case, e-mail me the file. I'll print them on our department's machine.|那樣的話，把檔案寄給我，我用我們部門的機器幫你印。
+Q: Why is the woman calling?|To report a problem with some equipment|To order office supplies|To cancel a meeting with some clients|To ask for a new desk|她打來說印表機一直出現錯誤訊息。
+Q: What will happen on Thursday?|A part will be delivered.|A client will visit.|The second floor will close.|A new printer will be tested.|男士說訂的零件 won't arrive until Thursday。
+Q: What does the man offer to do?|Print some documents|Repair the printer today|Move the meeting|Carry some boxes|他說 I'll print them on our department's machine。
+= l3_010|CA|GB|3
+B: Excuse me, is this the right platform for the express train to Brighton?|不好意思，往 Brighton 的特快車是在這個月台嗎？
+A: It normally is, but the express has been canceled because of a signal problem.|平常是，但特快車因為號誌故障取消了。
+B: Oh no. I'm giving a talk at a conference there at two o'clock.|糟糕，我兩點要在那邊的研討會演講。
+A: There's a local train from platform six in ten minutes. It stops more often, but you'd arrive at about one thirty.|六號月台十分鐘後有一班普通車，停的站比較多，但大概一點半會到。
+B: That should work. Do I need a new ticket?|那應該可以。我需要重新買票嗎？
+A: No, your express ticket is valid. You can also claim part of the fare back online.|不用，特快車的票可以用。您也可以上網申請退部分車資。
+Q: What has caused a problem?|A signal failure|Bad weather|A ticket machine error|A driver shortage|女士說 because of a signal problem。
+Q: Why is the man going to Brighton?|To speak at an event|To visit his family|To attend a job interview|To repair a train|giving a talk at a conference 就是在活動上演講。
+Q: What does the woman say the man can do online?|Request a partial refund|Reserve a seat|Print a new ticket|Check the conference schedule|claim part of the fare back 就是申請部分退費。
+= l3_011|AU|CA|3
+A: Tom, the caterer just called. They can't provide lunch for our training day on the twelfth.|Tom，外燴業者剛剛打來，說他們十二號沒辦法供應培訓日的午餐。
+B: Really? We confirmed that a month ago. Did they say why?|真的嗎？我們一個月前就確認了。他們有說原因嗎？
+A: Their kitchen flooded over the weekend. They'll return our deposit, of course.|他們的廚房週末淹水了，訂金當然會退給我們。
+B: Well, that new sandwich shop on Oak Street does group orders. Everyone liked their food at the May meeting.|Oak Street 新開的那間三明治店可以接團體訂單，五月開會時大家都很喜歡。
+A: That's right. How many people are coming?|沒錯。有多少人會來？
+B: Forty-two at the moment. I'll check the sign-up sheet once more, and then you can call them.|目前四十二位。我再確認一次報名表，然後你再打給他們。
+Q: What are the speakers mainly discussing?|Finding food for an event|Repairing a kitchen|Hiring a new trainer|Opening a sandwich shop|外燴取消，兩人在討論培訓日的午餐要改訂哪裡。
+Q: Why did the caterer cancel?|Its kitchen was damaged by water.|It lost the order.|It never received the deposit payment.|It is short of staff.|Their kitchen flooded 就是廚房淹水。
+Q: What will the man do next?|Confirm the number of participants|Pay a deposit|Visit Oak Street|Change the date of the training day|他說會再看一次 sign-up sheet，確認人數。
+= l3_012|GB|US|4
+B: Priya, do you have a minute? I'd like to talk about the budget for the Wilson project.|Priya，有空嗎？我想談談 Wilson 專案的預算。
+A: Of course. Are we spending too much?|當然，我們花太多了嗎？
+B: Actually, no. We're about eight percent under budget because we used our own designers.|其實沒有。因為用自己的設計師，我們比預算少花了百分之八左右。
+A: That's great news. Could we use the extra money to test the product with more users?|太好了。多出來的錢可以用來找更多使用者測試產品嗎？
+B: That's just what I was thinking. But the client has to approve any changes to the plan.|我也正這麼想，不過計畫有任何變動都要客戶同意。
+A: I'm meeting them on Wednesday. I'll write a short proposal and bring it with me.|我星期三會和他們見面，我來寫一份簡短的提案帶過去。
+Q: What does the man say about the project?|It has cost less than expected.|It is behind schedule.|It needs more designers.|It was canceled by the client.|under budget 表示花費比預期少。
+Q: How would the woman like to use the money?|To do more product testing|To hire outside designers|To buy new computers|To pay the team a bonus|test the product with more users 就是做更多測試。
+Q: What will the woman prepare?|A proposal|A contract|An invoice|A product sample|她說 I'll write a short proposal。
+= l3_013|US|CA|2
+A: Hi, I'm calling about the apartment on Maple Street. Is it still available?|嗨，我想詢問 Maple Street 的公寓，還有在出租嗎？
+B: Yes, it is. It has two bedrooms, and it's a five-minute walk from the subway.|有的，兩房，走路五分鐘就到捷運站。
+A: That sounds perfect. Does the rent include parking?|聽起來很完美。租金有含停車位嗎？
+B: No, parking is an extra sixty dollars a month. But water and Internet are included.|沒有，停車位每月另加六十元，但水費和網路都包含在內。
+A: I see. Could I come and see it this weekend?|了解。我這個週末可以去看嗎？
+B: I'm showing it on Saturday at eleven. Just bring some photo ID with you.|我星期六十一點會帶看，帶著有照片的證件來就可以了。
+Q: What does the woman want to do?|Rent an apartment|Sell her car|Find a parking garage|Move her office|她打電話詢問公寓是否還在出租。
+Q: What costs extra?|Parking|Water|Internet service|Furniture|男士說 parking is an extra sixty dollars a month。
+Q: What does the man tell the woman to bring?|Identification|A deposit|A signed contract|A map|photo ID（附照片的證件）就是 identification。
+= l3_014|GB|AU|3
+B: Hello, I'd like to send this package to Singapore. It has to get there by Friday.|你好，我想寄這個包裹到新加坡，星期五前一定要到。
+A: Standard delivery takes seven days, so you'll need our express service. Let me weigh it.|標準配送要七天，所以您需要快遞服務。我秤一下重量。
+T: Express Rates|Weight,Price|Up to 1 kg,$25|Up to 2 kg,$38|Up to 5 kg,$60|Up to 10 kg,$95
+B: How heavy is it?|多重呢？
+A: It's just over three kilos. Is there anything breakable inside?|三公斤多一點。裡面有易碎品嗎？
+B: Yes, there are some glass samples. I wrapped them carefully.|有，是一些玻璃樣品，我包得很仔細。
+A: I'd recommend our insurance, then. It's free for express packages, but you have to sign this form.|那我建議加保，快遞包裹免費，但您要在這張表格上簽名。
+Q: Why does the man need express service?|He has a Friday deadline.|His package is very large.|He is moving to Singapore.|Standard delivery is not available.|包裹星期五前一定要到，而標準配送要七天。
+Q: Look at the chart. How much will the man pay?|$60|$25|$38|$95|包裹三公斤多，屬於 Up to 5 kg，價格是 $60。
+Q: What does the woman recommend?|Getting insurance|Using a bigger box|Removing the glass items|Coming back on Friday|她說 I'd recommend our insurance。
+= l3_015|CA|US|3
+A: Did you see the applications for the marketing assistant position? We got over a hundred.|你看到行銷助理的應徵資料了嗎？我們收到超過一百份。
+B: I know. I've read about half of them. One person really stands out, Kenji Mori.|我知道，我看了一半左右。有一位特別突出，叫 Kenji Mori。
+A: What do you like about him?|你欣賞他哪一點？
+B: He speaks three languages, and he ran social media for a hotel chain.|他會三種語言，還負責過連鎖飯店的社群媒體。
+A: That would be useful, since we're opening a store in Osaka next year. Let's invite him for an interview.|很有幫助，我們明年要在大阪開店。邀他來面試吧。
+B: I'll contact him today. Are you free on Thursday afternoon?|我今天就聯絡他。你星期四下午有空嗎？
+Q: What are the speakers discussing?|Job applicants|A language course|A hotel reservation|An advertising campaign|兩人在談 applications 和要面試誰。
+Q: What will the company do next year?|Open a store in another city|Close a hotel|Launch a new language app|Move its main office|女士說 we're opening a store in Osaka next year。
+Q: What does the man say he will do today?|Contact a candidate|Read fifty more applications|Fly to Osaka|Post a job advertisement|I'll contact him today，him 指應徵者 Kenji。
+= l3_016|AU|GB|4
+B: The inspector found two problems at the warehouse this morning.|檢查員今天早上在倉庫發現兩個問題。
+A: Oh? I thought we were ready. What did she find?|喔？我以為我們準備好了，她發現了什麼？
+B: Some boxes were blocking an emergency exit, and one fire extinguisher was out of date.|有些箱子擋住緊急出口，還有一支滅火器過期了。
+A: We can move the boxes right away. How long do we have to fix everything?|箱子馬上就能移走。我們有多久的時間可以改善？
+B: She's coming back in ten days. The boxes are done already, but our supplier says new extinguishers take two weeks.|她十天後會再來。箱子已經處理了，但供應商說新的滅火器要兩週。
+A: That's too long. Let me call the company we used at the downtown office. They had some in stock.|太久了，我打給市區辦公室合作過的那間公司，他們有現貨。
+Q: What happened this morning?|A building was inspected.|A fire broke out.|A shipment arrived late.|A new exit was built.|檢查員到倉庫檢查，發現兩個問題。
+Q: What is the man worried about?|A supplier cannot deliver in time.|The boxes are too heavy to move.|The inspector refused to return.|The downtown office is closed.|檢查員十天後回來，但供應商要兩週才能送到。
+Q: What will the woman most likely do next?|Call a different supplier|Move some boxes|Meet the inspector|Go to the downtown office|她說要打給另一間有現貨的公司。
+= l3_017|US|GB|2
+A: Hi, I'd like to join the gym. What kind of memberships do you have?|嗨，我想加入健身房，你們有哪些會員方案？
+B: We have a monthly plan and a yearly plan. The yearly one saves you about twenty percent.|有月繳和年繳兩種，年繳大約可以省兩成。
+A: I might move in six months, so monthly is better for me. Are the classes included?|我半年後可能會搬家，月繳比較適合。有包含課程嗎？
+B: All of them except swimming lessons. Would you like to look around first?|除了游泳課以外都有。您要先參觀一下嗎？
+A: Yes, please. I'd love to see the pool.|好，我很想看看泳池。
+B: Follow me. Just write your name in the visitors' book first.|請跟我來，先在訪客簿上寫下您的名字就可以了。
+Q: Why does the woman prefer the monthly plan?|She may move soon.|It includes swimming lessons.|It is cheaper overall.|She travels every week.|她說 I might move in six months。
+Q: What is NOT included in the membership?|Swimming lessons|Group classes|Use of the pool|A tour|男士說 All of them except swimming lessons。
+Q: What will the woman do next?|Write her name in a book|Pay a yearly fee|Take a swimming lesson|Call a friend|參觀前要先在 visitors' book 上寫名字。
+= l3_018|CA|AU|3
+B: Emma, I just looked at the comments on our new app. Many people say it's hard to log in.|Emma，我剛看了新應用程式的評論，很多人說很難登入。
+A: I noticed that too. The security code sometimes takes five minutes to arrive.|我也注意到了，驗證碼有時候要五分鐘才會到。
+B: Can we fix it before the holiday sale starts on Monday?|我們能在星期一假期特賣開始前修好嗎？
+A: The engineers think so. They're changing to a faster message service tonight.|工程師覺得可以，他們今晚會換成比較快的簡訊服務。
+B: Good. We should also put a notice in the app, so customers know we're working on it.|很好，我們也該在應用程式裡放個公告，讓顧客知道我們正在處理。
+A: I'll write one now and send it to you to check.|我現在就寫，寫好寄給你看。
+Q: What is the problem with the app?|Logging in takes too long.|It shows the wrong prices.|It does not work on new phones.|It has too many notices.|驗證碼要等五分鐘，所以登入很慢。
+Q: What will happen on Monday?|A sale will begin.|A new app will be released.|The engineers will take a holiday.|A service will be canceled.|男士說 the holiday sale starts on Monday。
+Q: What will the woman do next?|Write a message for customers|Test the new security code again|Call the engineers|Read more comments|她說 I'll write one now，指給顧客看的公告。
+= l3_019|GB|CA|3
+A: Excuse me, I'm looking for a gift for my manager. She's retiring next month.|不好意思，我想找禮物送給我的經理，她下個月退休。
+B: How nice. Do you have anything in mind?|真貼心，您有想法了嗎？
+A: She likes writing letters, so maybe a good pen. We've collected about eighty dollars.|她喜歡寫信，也許送一枝好筆。我們大概湊了八十元。
+B: This one is seventy-five, and we can put her name on it at no extra charge.|這枝七十五元，還可以免費刻上她的名字。
+A: That's perfect. How long does that take?|太完美了，要多久？
+B: Usually three days, but we're busy this week. It'll be ready on Friday.|通常三天，但這週比較忙，星期五會好。
+Q: Why is the woman buying a gift?|Her manager is leaving the company.|Her coworker is getting married.|It is her friend's birthday.|She wants to thank a customer.|retiring next month 表示經理要退休離開公司。
+Q: What does the man offer to do for free?|Add a name to the pen|Deliver the gift on Friday|Wrap the box|Change the color|put her name on it at no extra charge。
+Q: When can the woman pick up the item?|On Friday|Today|In three weeks|Next month|男士說 It'll be ready on Friday。
+= l3_020|AU|US|4
+A: Marcus, how did the meeting with the Korean supplier go?|Marcus，和韓國供應商的會議如何？
+B: Pretty well. They agreed to lower the price by five percent if we order twice a year instead of four times.|還不錯。如果我們把一年四次訂貨改成兩次，他們願意降價百分之五。
+A: That means larger orders, though. Do we have room to store all that?|但那表示每次訂單會變大，我們有地方放嗎？
+B: Not at the moment. But the building next door has storage space for rent.|目前沒有，不過隔壁大樓有倉儲空間出租。
+A: We'd have to make sure the rent isn't more than what we save.|我們得確認租金不會比省下來的錢還多。
+B: Right. I'll get the rental price and compare the numbers before we sign anything.|沒錯，簽約之前我會先問租金，再比較數字。
+Q: What did the supplier agree to do?|Offer a lower price|Deliver more often|Open an office next door|Store products for free|lower the price by five percent。
+Q: What is the woman concerned about?|A lack of storage space|The quality of the products|A late delivery|The length of a contract|她問 Do we have room to store all that。
+Q: What will the man do before signing?|Compare some costs|Visit Korea|Order samples|Hire more staff|他說 compare the numbers，也就是比較費用。
+= l3_021|US|CA|2
+B: Hi, I'd like to change my flight to Vancouver. I'm booked for Tuesday morning.|嗨，我想改去溫哥華的班機，我訂的是星期二早上。
+A: Certainly. When would you like to travel?|沒問題，您想改什麼時候？
+T: Flights to Vancouver (Wednesday)|Flight,Departs|CA 210,7:15 a.m.|CA 218,11:40 a.m.|CA 226,3:30 p.m.|CA 234,8:50 p.m.
+B: On Wednesday. I have a meeting until noon, but I need to be there by dinner time.|星期三。我中午以前要開會，但晚餐時間前要到。
+A: We have one flight that fits. There's a change fee of forty dollars.|有一班符合。改票手續費是四十元。
+B: That's fine. Can I still have a window seat?|沒關係。我還是可以坐靠窗嗎？
+A: Yes, there are a few left. I'll send your new ticket by e-mail.|可以，還剩幾個位子。我會用電子郵件寄新機票給您。
+Q: What does the man want to do?|Change his travel date|Cancel a trip|Upgrade to a better seat|Book a hotel|他想把星期二的班機改成星期三。
+Q: Look at the schedule. Which flight will the man probably take?|CA 226|CA 210|CA 218|CA 234|中午前要開會、晚餐前要到，只有下午 3:30 的班機符合。
+Q: What will the woman send the man?|A ticket|A receipt for dinner|A seat map|A meeting schedule|I'll send your new ticket by e-mail。
+= l3_022|GB|AU|3
+A: Ben, the museum wants us to finish painting the lobby by the end of the month.|Ben，博物館希望我們月底前把大廳油漆完。
+B: That's two weeks earlier than we planned. What happened?|比原本計畫早兩週，怎麼了？
+A: They're holding a special exhibition, and they expect a lot of visitors.|他們要辦特展，預計會有很多訪客。
+B: We could do it if we worked in the evenings, after the museum closes.|如果利用晚上閉館後施工，應該做得到。
+A: They said that's fine, and they'll cover the overtime pay.|他們說可以，加班費也由他們負擔。
+B: Then I'll ask the crew who can work late, and make a new schedule tonight.|那我問問工班誰可以加班，今晚重排班表。
+Q: Who most likely are the speakers?|Painters|Museum guides|Artists|Security guards|他們在討論 painting the lobby，是油漆工程人員。
+Q: Why has the deadline changed?|An exhibition will be held.|The weather will be bad.|The paint arrived early.|Some workers are on vacation.|因為 holding a special exhibition，所以要提早完工。
+Q: What will the man do tonight?|Make a new schedule|Paint the lobby|Visit an exhibition|Pay his crew|他說 make a new schedule tonight。

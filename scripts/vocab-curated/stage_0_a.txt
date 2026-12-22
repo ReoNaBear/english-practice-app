@@ -1,0 +1,201 @@
+# 單字|詞性|意思|例句|例句中文   (例句必須逐字包含該單字)
+the|article|這個；那個（指特定的人事物）|Please close the door.|請把門關上。
+be|verb|是；在；成為（am / is / are 的原形）|I want to be a nurse.|我想當護理師。
+and|conjunction|和；而且|I have a cat and a dog.|我有一隻貓和一隻狗。
+of|preposition|…的；屬於…|This is a photo of my family.|這是我家人的照片。
+in|preposition|在…裡面；在（某段時間）|My keys are in the bag.|我的鑰匙在包包裡。
+to|preposition|到；往；給|I walk to work every day.|我每天走路去上班。
+have|verb|有；吃、喝|We have two meetings today.|我們今天有兩場會議。
+it|pronoun|它；這件事|I like this bag, but it is too small.|我喜歡這個包包，但它太小了。
+for|preposition|為了；給；持續（一段時間）|This gift is for you.|這個禮物是給你的。
+he|pronoun|他（當主詞）|My brother is a teacher, and he loves his job.|我哥哥是老師，他很愛他的工作。
+that|determiner|那個；那|Who is that man?|那位男士是誰？
+on|preposition|在…上面；在（某一天）|The report is on your desk.|報告在你的桌上。
+you|pronoun|你；你們|Can I help you?|需要我幫你嗎？
+with|preposition|和…一起；帶有|I had lunch with my boss.|我和主管一起吃午餐。
+do|verb|做；（用在問句和否定句的助動詞）|I do my homework after dinner.|我吃完晚餐後寫功課。
+they|pronoun|他們；它們（當主詞）|They live near the station.|他們住在車站附近。
+say|verb|說|Please say your name again.|請再說一次你的名字。
+not|adverb|不；沒有|I am not busy now.|我現在不忙。
+this|determiner|這個；這|This coffee is very hot.|這杯咖啡很燙。
+at|preposition|在（某個地點或時刻）|The meeting starts at nine.|會議九點開始。
+but|conjunction|但是|The room is small but clean.|房間很小但很乾淨。
+by|preposition|在…之前；搭乘；被、由|Please finish it by Friday.|請在星期五前完成。
+his|determiner|他的|His office is on the second floor.|他的辦公室在二樓。
+we|pronoun|我們（當主詞）|We work in the same office.|我們在同一間辦公室工作。
+she|pronoun|她（當主詞）|She speaks three languages.|她會說三種語言。
+as|preposition|作為；當作|She works as a designer.|她的工作是設計師。
+from|preposition|從；來自|I got an email from Amy.|我收到 Amy 寄來的電子郵件。
+or|conjunction|或者；還是|Would you like tea or coffee?|你想喝茶還是咖啡？
+go|verb|去；走|I go to the gym on Mondays.|我星期一會去健身房。
+get|verb|得到；拿到；變得|Did you get my message?|你有收到我的訊息嗎？
+all|determiner|所有的；全部|All the shops are closed today.|今天所有商店都沒開。
+make|verb|製作；做出|I make breakfast every morning.|我每天早上做早餐。
+their|determiner|他們的|Their house has a big garden.|他們的房子有個大花園。
+what|pronoun|什麼|What is your phone number?|你的電話號碼是什麼？
+would|auxiliary|會；願意（will 的委婉說法）|Would you open the window, please?|可以請你打開窗戶嗎？
+one|number|一；一個|I have one question.|我有一個問題。
+will|auxiliary|將要；會|I will call you tomorrow.|我明天會打電話給你。
+if|conjunction|如果|Call me if you need help.|如果需要幫忙，打電話給我。
+time|noun|時間；次數|What time is it?|現在幾點？
+can|auxiliary|能夠；可以|I can speak a little English.|我會說一點英文。
+who|pronoun|誰|Who is your manager?|你的經理是誰？
+her|pronoun|她（當受詞）；她的|I gave her the tickets.|我把票給她了。
+which|determiner|哪一個|Which bus goes to the airport?|哪一班公車到機場？
+there|adverb|那裡；（there is/are）有|There is a bank near here.|這附近有一間銀行。
+know|verb|知道；認識|I know the answer.|我知道答案。
+so|conjunction|所以|It was raining, so I took a taxi.|當時在下雨，所以我搭了計程車。
+my|determiner|我的|My phone is new.|我的手機是新的。
+come|verb|來|Please come to my office.|請來我的辦公室。
+about|preposition|關於；大約|This book is about history.|這本書是關於歷史的。
+year|noun|年；歲|I started this job last year.|我去年開始做這份工作。
+when|adverb|什麼時候；當…的時候|When does the train leave?|火車什麼時候開？
+some|determiner|一些|I need some water.|我需要一些水。
+see|verb|看見；見面；明白|I can see the sea from my room.|我從房間可以看到海。
+think|verb|想；認為|I think this plan is good.|我認為這個計畫不錯。
+into|preposition|進入…裡面|She walked into the room.|她走進房間。
+could|auxiliary|能夠（can 的過去式）；可以（較客氣）|Could you send me the file?|可以請你把檔案寄給我嗎？
+out|adverb|在外面；出去|Let's go out for dinner.|我們出去吃晚餐吧。
+take|verb|拿；搭乘；花費（時間）|I take the bus to work.|我搭公車上班。
+your|determiner|你的；你們的|Is this your umbrella?|這是你的雨傘嗎？
+give|verb|給|Please give me a pen.|請給我一枝筆。
+him|pronoun|他（當受詞）|I met him at a party.|我在派對上認識他。
+its|determiner|它的|The company changed its name.|那間公司改了名字。
+then|adverb|然後；那時候|Wash your hands, and then eat.|先洗手，然後再吃。
+way|noun|方法；路|This is the best way to learn.|這是最好的學習方法。
+people|noun|人們|Many people work from home now.|現在很多人在家工作。
+now|adverb|現在|I am at home now.|我現在在家。
+other|determiner|其他的；另外的|Do you have any other questions?|你還有其他問題嗎？
+up|adverb|向上；起來|Please stand up.|請站起來。
+good|adjective|好的|This is a good restaurant.|這是一間好餐廳。
+day|noun|一天；白天|It is a beautiful day.|今天天氣真好。
+more|determiner|更多的|We need more chairs.|我們需要更多椅子。
+no|determiner|沒有；不|I have no time today.|我今天沒有時間。
+may|auxiliary|可以；可能|May I come in?|我可以進來嗎？
+like|verb|喜歡|I like Japanese food.|我喜歡日本料理。
+than|conjunction|比|She is taller than me.|她比我高。
+also|adverb|也|He also speaks French.|他也會說法文。
+first|adjective|第一的；最初的|Today is my first day at work.|今天是我上班的第一天。
+how|adverb|如何；多麼|How do you spell your name?|你的名字怎麼拼？
+look|verb|看；看起來|You look tired today.|你今天看起來很累。
+new|adjective|新的|We have a new computer.|我們有一台新電腦。
+back|adverb|回來；向後|I will be back at three.|我三點會回來。
+only|adverb|只；僅僅|I only have ten dollars.|我只有十塊錢。
+our|determiner|我們的|Our store opens at ten.|我們的店十點開門。
+want|verb|想要|I want a cup of tea.|我想要一杯茶。
+use|verb|使用|You can use my computer.|你可以用我的電腦。
+child|noun|小孩（複數是 children）|The child is sleeping.|那個小孩在睡覺。
+man|noun|男人（複數是 men）|The man is reading a newspaper.|那位男士正在看報紙。
+very|adverb|非常|The food is very good.|食物非常好吃。
+any|determiner|任何的；一些（用在問句和否定句）|I don't have any money.|我沒有任何錢。
+find|verb|找到；發現|I can't find my glasses.|我找不到我的眼鏡。
+because|conjunction|因為|I stayed home because I was sick.|我待在家，因為我生病了。
+still|adverb|仍然；還|He is still in the office.|他還在辦公室。
+an|article|一個（用在母音開頭的字前面）|I eat an apple every day.|我每天吃一顆蘋果。
+many|determiner|許多的（可數）|She has many friends.|她有很多朋友。
+just|adverb|剛剛；只是|I just finished my lunch.|我剛吃完午餐。
+thing|noun|東西；事情|I have one more thing to do.|我還有一件事要做。
+should|auxiliary|應該|You should see a doctor.|你應該去看醫生。
+become|verb|變成；成為|He wants to become a pilot.|他想成為飛行員。
+tell|verb|告訴|Please tell me the truth.|請告訴我實話。
+well|adverb|很好地|She sings very well.|她歌唱得很好。
+here|adverb|這裡|Please sign your name here.|請在這裡簽名。
+put|verb|放|Put the box on the table.|把箱子放在桌上。
+feel|verb|感覺；覺得|I feel much better today.|我今天覺得好多了。
+world|noun|世界|She travels around the world.|她到世界各地旅行。
+after|preposition|在…之後|Let's talk after lunch.|我們午餐後再談。
+through|preposition|穿過；透過|The train goes through a long tunnel.|火車穿過一條長長的隧道。
+leave|verb|離開；留下|I leave the office at six.|我六點離開辦公室。
+call|verb|打電話；稱呼|I will call the hotel now.|我現在打電話給飯店。
+school|noun|學校|The children walk to school.|孩子們走路上學。
+over|preposition|在…上方；超過|Over fifty people came to the event.|超過五十人來參加活動。
+between|preposition|在（兩者）之間|The bank is between the cafe and the library.|銀行在咖啡店和圖書館之間。
+most|determiner|大多數的；最多的|Most people like music.|大多數人喜歡音樂。
+woman|noun|女人（複數是 women）|The woman is talking on the phone.|那位女士正在講電話。
+life|noun|生活；生命|I love my life in this city.|我很喜歡在這座城市的生活。
+work|verb|工作；運作|I work at a bank.|我在銀行工作。
+group|noun|群；小組|Please join our group.|請加入我們的小組。
+too|adverb|太；也|This shirt is too big.|這件襯衫太大了。
+down|adverb|向下|Please sit down.|請坐下。
+even|adverb|甚至；連|He works even on Sundays.|他連星期天都工作。
+part|noun|部分；零件|This is the best part of the movie.|這是電影最棒的部分。
+government|noun|政府|The government built a new road.|政府蓋了一條新的路。
+keep|verb|保持；保留|Please keep the receipt.|請保留收據。
+system|noun|系統；制度|The new system is easy to use.|新系統很容易使用。
+need|verb|需要|I need a new phone.|我需要一支新手機。
+state|noun|州；狀態|She lives in the state of New York.|她住在紐約州。
+own|adjective|自己的|He has his own car.|他有自己的車。
+against|preposition|反對；靠著|The ladder is against the wall.|梯子靠在牆上。
+hand|noun|手|Raise your hand if you have a question.|有問題的話請舉手。
+ask|verb|問；請求|Can I ask a question?|我可以問個問題嗎？
+company|noun|公司|She works for a big company.|她在一間大公司工作。
+country|noun|國家；鄉下|Japan is a beautiful country.|日本是個美麗的國家。
+family|noun|家人；家庭|My family lives in Tainan.|我的家人住在台南。
+old|adjective|老的；舊的|This building is very old.|這棟建築很舊了。
+try|verb|嘗試|Try this cake. It's delicious.|試試這個蛋糕，很好吃。
+great|adjective|很棒的；巨大的|You did a great job.|你做得很棒。
+such|determiner|這樣的；如此的|I have never seen such a big fish.|我從來沒看過這麼大的魚。
+high|adjective|高的|The price is too high.|價格太高了。
+another|determiner|另一個；再一個|Can I have another cup of coffee?|可以再給我一杯咖啡嗎？
+never|adverb|從不|I never drink coffee at night.|我晚上從不喝咖啡。
+same|adjective|相同的|We take the same bus.|我們搭同一班公車。
+seem|verb|似乎；看起來|You seem happy today.|你今天看起來很開心。
+where|adverb|哪裡|Where is the restroom?|洗手間在哪裡？
+area|noun|地區；區域|There are many shops in this area.|這一區有很多商店。
+something|pronoun|某件事；某樣東西|I want to eat something sweet.|我想吃點甜的東西。
+point|noun|重點；點|That is a good point.|你說得很有道理。
+much|determiner|許多的（不可數）|We don't have much time.|我們沒有太多時間。
+two|number|二；兩個|I bought two tickets.|我買了兩張票。
+hold|verb|握著；舉行|Please hold my bag.|請幫我拿一下包包。
+mean|verb|意思是|What does this word mean?|這個字是什麼意思？
+really|adverb|真的；非常|I really like this song.|我真的很喜歡這首歌。
+house|noun|房子|They bought a new house.|他們買了新房子。
+show|verb|給…看；展示|Please show me your ticket.|請給我看你的票。
+problem|noun|問題；麻煩|We have a problem with the printer.|我們的印表機有問題。
+while|conjunction|當…的時候|I listen to music while I cook.|我煮飯的時候會聽音樂。
+why|adverb|為什麼|Why are you late?|你為什麼遲到？
+bring|verb|帶來|Please bring your ID card.|請帶你的身分證。
+different|adjective|不同的|We have different ideas.|我們的想法不同。
+must|auxiliary|必須|You must wear a helmet.|你必須戴安全帽。
+service|noun|服務|The service at this hotel is great.|這間飯店的服務很棒。
+again|adverb|再一次|Please try again later.|請稍後再試一次。
+night|noun|夜晚|I read a book at night.|我晚上會看書。
+however|adverb|然而；不過|I like the coat. However, it is too expensive.|我喜歡這件外套，不過它太貴了。
+number|noun|數字；號碼|What is your room number?|你的房間號碼是幾號？
+provide|verb|提供|We provide free breakfast.|我們提供免費早餐。
+fact|noun|事實|The fact is that we need more time.|事實是我們需要更多時間。
+these|determiner|這些|These shoes are comfortable.|這雙鞋很舒服。
+turn|verb|轉；轉彎|Turn left at the corner.|在轉角左轉。
+last|adjective|上一個的；最後的|I saw her last week.|我上星期有見到她。
+begin|verb|開始|The class will begin soon.|課程很快就要開始了。
+might|auxiliary|可能；也許|It might rain this afternoon.|今天下午可能會下雨。
+month|noun|月；月份|I pay the rent every month.|我每個月付房租。
+each|determiner|每一個|Each student has a computer.|每位學生都有一台電腦。
+head|noun|頭；主管|My head hurts.|我頭痛。
+week|noun|星期；一週|I have three meetings this week.|我這星期有三場會議。
+business|noun|生意；商業|He is in London on business.|他在倫敦出差。
+eye|noun|眼睛|Close one eye and look here.|閉上一隻眼睛，看這裡。
+side|noun|邊；側面|The shop is on the other side of the street.|商店在馬路的另一邊。
+water|noun|水|Can I have a glass of water?|可以給我一杯水嗎？
+national|adjective|國家的；全國的|Tomorrow is a national holiday.|明天是國定假日。
+help|verb|幫助|Can you help me with this?|你可以幫我處理這個嗎？
+small|adjective|小的|We live in a small town.|我們住在一個小鎮。
+case|noun|情況；案件；箱子|In that case, let's meet tomorrow.|那樣的話，我們明天見吧。
+end|noun|結束；盡頭|I get paid at the end of the month.|我月底領薪水。
+money|noun|錢|I want to save money for a trip.|我想存錢去旅行。
+room|noun|房間；空間|The meeting room is upstairs.|會議室在樓上。
+few|determiner|很少的；（a few）幾個|I will be there in a few minutes.|我幾分鐘後到。
+start|verb|開始|We start work at nine.|我們九點開始上班。
+off|adverb|關掉；離開；休假|Please turn off the lights.|請關燈。
+book|noun|書；（當動詞）預訂|I am reading a good book.|我正在看一本好書。
+live|verb|住；生活|I live in Taipei.|我住在台北。
+every|determiner|每一個；每|I study English every day.|我每天學英文。
+under|preposition|在…下面；少於|The cat is under the chair.|貓在椅子下面。
+let|verb|讓|Let me check the schedule.|讓我查一下時間表。
+important|adjective|重要的|This is an important email.|這是一封重要的電子郵件。
+during|preposition|在…期間|Please turn off your phone during the movie.|看電影時請關手機。
+always|adverb|總是|She always arrives early.|她總是提早到。
+place|noun|地方|This is a nice place to rest.|這是休息的好地方。
+happen|verb|發生|Accidents can happen anywhere.|意外在哪裡都可能發生。
+power|noun|電力；力量|The power went out last night.|昨晚停電了。
+large|adjective|大的|I'd like a large coffee, please.|我想要一杯大杯咖啡，謝謝。

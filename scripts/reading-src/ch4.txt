@@ -1,0 +1,146 @@
+= read_ch4_03|Conference Registration, Schedule, and E-mail|4|360
+P: web page
+E: Asia Retail Conference, May 14-15, Harbor Center. Registration fees: one day, $180; two days, $300. Members of the Retail Association receive a 20 percent discount. Register before April 15 and lunch on both days is included. After that date, lunch tickets can be bought for $25 per day. For group bookings of five or more people, please contact Lena Cho at lena@arc.example.
+Z: 亞洲零售研討會，5 月 14-15 日，Harbor Center。報名費：一天 180 元，兩天 300 元。零售協會會員享八折。4 月 15 日前報名，兩天午餐皆包含在內；之後可另購午餐券，每天 25 元。五人以上團體報名，請聯絡 Lena Cho：lena@arc.example。
+H: Members of the Retail Association receive a 20 percent discount => [S: Members of the Retail Association] [V: receive] [O: a 20 percent discount]
+P: schedule
+E: Tuesday, May 14. 9:30 Opening Talk: The Store of Tomorrow (Hall A). 11:00 Small Shops, Big Ideas (Room 3). 1:30 Using Customer Data Safely (Room 5). 3:30 Panel: Hiring and Keeping Good Staff (Hall A). Wednesday, May 15. 10:00 Delivery in Under an Hour (Room 3). 1:30 Store Design Workshop (Room 5, limited to 30 people). 4:00 Closing Party (Garden Terrace).
+Z: 5 月 14 日星期二：9:30 開幕演講「明日商店」（A 廳）；11:00「小店大創意」（3 號室）；1:30「安全使用顧客資料」（5 號室）；3:30 座談「招募並留住好員工」（A 廳）。5 月 15 日星期三：10:00「一小時內送達」（3 號室）；1:30 門市設計工作坊（5 號室，限 30 人）；4:00 閉幕派對（花園露台）。
+H: Store Design Workshop (Room 5, limited to 30 people) => [S: Store Design Workshop] [V: (is) limited] [C: to 30 people]
+P: e-mail
+E: To: Lena Cho. From: Marcus Webb. Date: April 22. Dear Ms. Cho, I registered for both days yesterday as an association member. Something has now come up at work, and I can only attend on Wednesday. Could you change my registration to one day and return the difference? I would also like to take part in the design workshop, if there is still space. Finally, I need a lunch ticket for that day. Thank you, Marcus Webb
+Z: 收件人：Lena Cho。寄件人：Marcus Webb。日期：4 月 22 日。Cho 女士您好：我昨天以協會會員身分報名了兩天。現在工作上臨時有事，我只能參加星期三。可以幫我改成一天並退還差額嗎？如果還有名額，我也想參加設計工作坊。最後，我需要一張當天的午餐券。謝謝，Marcus Webb
+H: I can only attend on Wednesday => [S: I] [V: can only attend] [Time: on Wednesday]
+Q: main_idea|Why did Mr. Webb write to Ms. Cho?|To change his registration|To cancel a speech|To join the association|To ask for a group discount|他想把兩天的報名改成一天。
+Q: cross_passage|Why does Mr. Webb have to buy a lunch ticket?|He registered after April 15.|He is not an association member.|He is coming for one day.|He is in a group.|網頁說 4 月 15 日前報名才含午餐，他的信是 4 月 22 日，說昨天才報名。
+Q: cross_passage|What time does the event Mr. Webb wants to join begin?|1:30|9:30|10:00|4:00|他想參加星期三的 Store Design Workshop，時間是 1:30。
+Q: cross_passage|How much is the one-day fee for Mr. Webb?|$144|$180|$240|$300|一天 180 元，會員八折，180 × 0.8 = 144。
+Q: detail_scan|What is mentioned about the workshop?|The number of people is limited.|It will be held in Hall A.|It costs extra.|It takes place on the first day.|limited to 30 people（限 30 人）。
+= read_ch4_04|A Broken Oven: Complaint and Reply|4|300
+P: e-mail
+E: To: service@kitchenpro.example. From: Daniel Reyes. Date: August 3. I bought a K500 oven from your store on June 28 for my bakery. For the first month it worked well, but since last Friday the temperature has been wrong. When I set it to 200 degrees, it only reaches 160. I have had to throw away many cakes, and I am losing customers. I followed the cleaning steps in the manual, but nothing changed. Since I use this oven every day for my business, I need a solution as quickly as possible. I would prefer a new oven rather than a repair. My order number is KP-7714.
+Z: 收件人：service@kitchenpro.example。寄件人：Daniel Reyes。日期：8 月 3 日。我 6 月 28 日在貴店為我的麵包店買了一台 K500 烤箱。第一個月運作良好，但從上星期五起溫度不對，設定 200 度只到 160 度。我丟掉了很多蛋糕，也正在流失客人。我照手冊的清潔步驟做了，但沒有改善。我每天做生意都要用這台烤箱，需要盡快解決。比起維修，我希望換一台新的。訂單編號 KP-7714。
+H: since last Friday the temperature has been wrong => [Time: since last Friday] [S: the temperature] [V: has been] [C: wrong]
+P: e-mail
+E: To: Daniel Reyes. From: Mina Patel. Date: August 4. Dear Mr. Reyes, I am sorry to hear about the trouble with your oven. The problem you describe is usually caused by a small sensor, which can be changed in less than an hour. Our policy is to replace an oven only within thirty days of purchase. After that, we repair it free of charge for two years. However, because you depend on it for your business, I have arranged for a technician to visit you tomorrow at 7 a.m., before you open. She will also bring a smaller oven that you may borrow if the repair takes longer than expected. In addition, I would like to offer you $100 off your next purchase. Please reply to confirm the time. Mina Patel, Customer Care
+Z: 收件人：Daniel Reyes。寄件人：Mina Patel。日期：8 月 4 日。Reyes 先生您好：很遺憾得知您的烤箱出了問題。您描述的狀況通常是一個小感測器造成的，不到一小時就能更換。依規定，購買三十天內才能換新機，之後兩年內免費維修。不過考量到您做生意需要用到，我已安排技術人員明天早上 7 點、在您開店前過去。如果維修時間比預期長，她也會帶一台較小的烤箱借您使用。另外，下次購物可折抵 100 元。請回信確認時間。客戶服務 Mina Patel
+H: The problem you describe is usually caused by a small sensor => [S: The problem you describe] [V: is usually caused] [Agent: by a small sensor]
+Q: detail_scan|What is wrong with the oven?|It does not get hot enough.|It is too small.|It makes a loud noise.|It cannot be cleaned easily.|設定 200 度只到 160 度。
+Q: cross_passage|Why will Mr. Reyes not receive a new oven?|He bought it more than thirty days ago.|He did not clean it.|He lost his order number.|The K500 is no longer made by the company.|6 月 28 日購買，8 月 3 日反映，超過三十天。
+Q: detail_scan|What will the technician bring?|An oven to borrow|A new copy of the manual|A cake|A bill|a smaller oven that you may borrow（一台可以借你用的小烤箱）。
+Q: inference|Why was the visit arranged for 7 a.m.?|So that the bakery's work is not interrupted|Because the technician starts late|Because the store is closed in the afternoon|So that Mr. Reyes can travel|before you open，避免影響營業。
+Q: detail_scan|What does Ms. Patel ask Mr. Reyes to do?|Confirm an appointment|Send a photo of the oven|Visit the store|Pay $100|Please reply to confirm the time（請回信確認時間）。
+= read_ch4_05|Office Space: Listing, E-mail, and Reply|4|360
+P: advertisement
+E: Offices for Rent, Stanton Building. Suite 201: 60 square meters, $1,500 a month. Suite 305: 95 square meters, $2,200 a month, city view. Suite 410: 100 square meters, $2,400 a month, private kitchen. Suite 502: 140 square meters, $3,300 a month, two meeting rooms. All rents include Internet and cleaning. Leases are for two years or longer. The building is a three-minute walk from Grand Station. Contact: Irene Moss.
+Z: Stanton 大樓辦公室出租。201 室：60 平方公尺，月租 1,500 元。305 室：95 平方公尺，月租 2,200 元，有市景。410 室：100 平方公尺，月租 2,400 元，附獨立廚房。502 室：140 平方公尺，月租 3,300 元，有兩間會議室。租金皆含網路和清潔，租約至少兩年。走路三分鐘到 Grand 車站。聯絡人：Irene Moss。
+H: All rents include Internet and cleaning => [S: All rents] [V: include] [O: Internet and cleaning]
+P: e-mail
+E: Dear Ms. Moss, I run a small design company with twelve employees, and our current office is too crowded. We are looking for a space of at least 90 square meters, and we can pay up to $2,500 a month. A kitchen would be very useful because we often work late. We would like to move by July 1. Could I visit this week? Also, we have never signed a lease longer than one year. Is that possible? Best regards, Owen Clarke
+Z: Moss 女士您好：我經營一間有十二名員工的小型設計公司，目前的辦公室太擠了。我們想找至少 90 平方公尺的空間，月租最多可付 2,500 元。我們常加班，有廚房會很方便。希望 7 月 1 日前搬入。這週可以去看嗎？另外，我們從沒簽過超過一年的租約，可以簽一年嗎？Owen Clarke 敬上
+H: our current office is too crowded => [S: our current office] [V: is] [C: too crowded]
+P: e-mail
+E: Dear Mr. Clarke, Thank you for your message. I think I have exactly what you need, and I can show it to you on Thursday at 4 p.m. The current tenant leaves on June 20, and we will then paint the walls, so it will be ready in time for you. As for the lease, the owner may accept one year if you pay three months' rent in advance. I will ask him before we meet. Please bring some information about your company, such as a recent bank statement. Regards, Irene Moss
+Z: Clarke 先生您好：謝謝您的來信。我想我有完全符合您需求的辦公室，星期四下午 4 點可以帶您看。目前的租客 6 月 20 日搬走，之後我們會粉刷牆面，趕得上您的時間。至於租約，如果您預付三個月租金，屋主可能會接受一年。見面前我會先問他。請攜帶公司的相關資料，例如近期的銀行對帳單。Irene Moss 敬上
+H: The current tenant leaves on June 20 => [S: The current tenant] [V: leaves] [Time: on June 20]
+Q: detail_scan|Why does Mr. Clarke want to move?|His office does not have enough space.|His rent has increased.|His office is too far from the station.|His lease has ended.|our current office is too crowded（目前的辦公室太擠了）。
+Q: cross_passage|Which office will Ms. Moss most likely show Mr. Clarke?|Suite 410|Suite 201|Suite 305|Suite 502|要 90 平方公尺以上、2,500 元以內又有廚房，只有 410 室符合。
+Q: cross_passage|Which of Mr. Clarke's requests is different from the usual rules?|The length of the lease|The use of the Internet|The date of the visit|The number of employees|廣告寫租約至少兩年，他想簽一年。
+Q: detail_scan|What will be done after June 20?|The walls will be painted.|A kitchen will be built.|The rent will be lowered.|A new owner will arrive.|we will then paint the walls（之後會粉刷牆面）。
+Q: detail_scan|What is Mr. Clarke asked to bring?|A financial document|A design sample|Three months' rent|A list of employees|recent bank statement 屬於財務文件。
+= read_ch4_06|Job Opening and Application|4|300
+P: job advertisement
+E: Assistant Store Manager, Fresh Corner Market, Eastgate branch. Duties: lead a team of fifteen, plan weekly work schedules, order products, and deal with customer problems. Requirements: at least two years of experience in a food store, good computer skills, and a driver's license. Experience in training staff is a plus. The hours are Tuesday to Saturday, with some early mornings. We offer health insurance, a 15 percent staff discount, and the chance to become a store manager within two years. Send a letter and resume to Joan Ellis by February 20.
+Z: Fresh Corner Market 東門店誠徵副店長。職責：帶領十五人團隊、安排每週班表、訂貨、處理顧客問題。條件：至少兩年食品商店經驗、良好電腦能力、駕照。有員工訓練經驗者加分。工作時間為星期二至星期六，偶爾需要清晨上班。提供健康保險、員工八五折，以及兩年內升任店長的機會。請在 2 月 20 日前將求職信和履歷寄給 Joan Ellis。
+H: Experience in training staff is a plus => [S: Experience in training staff] [V: is] [C: a plus]
+P: letter
+E: Dear Ms. Ellis, I am writing to apply for the position of assistant store manager. For the past four years, I have worked at Daily Basket, a busy supermarket, where I am now a team leader in the fresh food section. I plan schedules for eight people, and last year I created a new ordering system that cut food waste by a quarter. I also teach every new worker in our section how to handle food safely. I am taking an evening course in accounting, which finishes in April. I do not have a driver's license yet, but I will take my test on March 3. I live only ten minutes from your Eastgate branch, so early mornings are not a problem. I would be glad to meet you at any time. Sincerely, Hugo Martins
+Z: Ellis 女士您好：我想應徵副店長一職。過去四年我在繁忙的超市 Daily Basket 工作，現在是生鮮區的組長。我負責安排八人的班表，去年建立了新的訂貨制度，讓食物浪費減少四分之一。我也負責教導本區每位新進人員安全處理食物。我正在上晚間會計課程，四月結束。我還沒有駕照，但 3 月 3 日會考試。我家離東門店只要十分鐘，清晨上班沒有問題。我隨時都能與您見面。Hugo Martins 敬上
+H: I created a new ordering system that cut food waste by a quarter => [S: I] [V: created] [O: a new ordering system that cut food waste by a quarter]
+Q: detail_scan|What is one duty of the job?|Making work schedules|Delivering food|Teaching accounting|Designing a website|plan weekly work schedules（安排每週班表）。
+Q: cross_passage|Which requirement does Mr. Martins NOT meet at the moment?|Having a driver's license|Having work experience|Working in a food store|Being able to work early|他說 I do not have a driver's license yet（我還沒有駕照）。
+Q: cross_passage|What experience of Mr. Martins is described as "a plus" in the advertisement?|Training new workers|Taking an evening course|Ordering products|Living near the store|廣告說有員工訓練經驗加分，他負責教新進人員。
+Q: detail_scan|What did Mr. Martins do last year?|He helped to reduce waste.|He became a store manager.|He passed a driving test.|He finished a course.|cut food waste by a quarter（讓食物浪費減少四分之一）。
+Q: inference|Why does Mr. Martins mention where he lives?|To show that he can start work early|To ask for a transfer|To explain why he does not need a car|To request a higher salary|住得近，所以清晨上班沒問題。
+= read_ch4_07|Team Trip: Memo, Options, and Survey|4|360
+P: memo
+E: To: All sales staff. From: Gina Torres. This year's team trip will be on Friday, September 27. We have a budget of $60 per person, including lunch. Last year, several people told us that the bus ride was too long, so we will only choose a place that is less than one hour away. Please look at the list of options and give me your first choice by Wednesday. Remember that thirty-two people are coming.
+Z: 收件人：全體業務同仁。寄件人：Gina Torres。今年的團隊旅遊訂在 9 月 27 日星期五，每人預算 60 元，含午餐。去年有幾位同仁反映車程太長，所以這次只選車程一小時內的地點。請看選項清單，並在星期三前告訴我你的首選。提醒大家，共有三十二人參加。
+H: several people told us that the bus ride was too long => [S: several people] [V: told] [O: us] [C: that the bus ride was too long]
+P: list
+E: Option 1: Boat trip on Lake Alder. $55 with lunch. 40 minutes by bus. Up to 25 people. Option 2: Cheese farm visit and cooking class. $58 with lunch. 50 minutes by bus. Up to 40 people. Option 3: Mountain walk with a guide. $35, lunch not included. 90 minutes by bus. Any number of people. Option 4: Art museum and pottery class. $72 with lunch. 20 minutes by bus. Up to 50 people.
+Z: 選項 1：Alder 湖遊船，55 元含午餐，車程 40 分鐘，最多 25 人。選項 2：參觀起司農場與烹飪課，58 元含午餐，車程 50 分鐘，最多 40 人。選項 3：導覽登山健行，35 元不含午餐，車程 90 分鐘，人數不限。選項 4：美術館與陶藝課，72 元含午餐，車程 20 分鐘，最多 50 人。
+H: lunch not included => [S: lunch] [V: (is) not included]
+P: e-mail
+E: Hi Gina, Thanks for organizing the trip. I looked at the four options, and it seems to me that only one of them fits everything in your memo. I'm happy with it, but I should mention that two people on my team, Kenji and Sara, cannot eat milk products. Could you ask whether they can prepare something different for lunch? Also, I have to be back in the city by 5 p.m. to pick up my daughter. If the bus returns later than that, I will drive my own car. Thanks, Philip
+Z: 嗨 Gina，謝謝你籌辦旅遊。我看了四個選項，看來只有一個完全符合你備忘錄裡的條件。我很滿意，不過要提醒一下，我們組的 Kenji 和 Sara 不能吃乳製品。可以問問他們能不能準備不同的午餐嗎？另外，我下午 5 點前要回市區接女兒。如果巴士比較晚回來，我就自己開車。謝謝，Philip
+H: only one of them fits everything in your memo => [S: only one of them] [V: fits] [O: everything in your memo]
+Q: detail_scan|What was the problem with last year's trip?|It took too long to get there.|The food was bad.|Too few people wanted to come.|It was too expensive.|the bus ride was too long（車程太長）。
+Q: cross_passage|Which option does Philip think is suitable?|Option 2|Option 1|Option 3|Option 4|32 人、60 元含午餐、車程一小時內，只有選項 2 符合。
+Q: cross_passage|Why is Option 1 not suitable?|It cannot take enough people.|It costs too much.|It does not include lunch.|It is too far away.|最多 25 人，但有 32 人參加。
+Q: detail_scan|What does Philip ask Gina to do?|Ask about a different meal|Drive his car|Pick up his daughter at five|Change the date|兩位同事不能吃乳製品，請她詢問能否準備其他午餐。
+Q: inference|Why might Philip not take the bus?|It may return too late.|He does not like buses.|It is full.|He lives near the farm.|他 5 點前要回市區接女兒。
+= read_ch4_08|A New Menu: Review and Response|4|300
+P: review
+E: I have eaten at Olive Street Kitchen every month for years, so I was excited to try the new spring menu. The grilled fish was perfect, and the lemon cake may be the best dessert in town. Unfortunately, other things have changed too. The portions are smaller, but the prices are about ten percent higher. We also waited forty minutes for our main dishes, and nobody told us why. Our waiter, Luis, was kind and gave us free drinks, but he looked very tired, and I counted only two waiters for the whole room. I hope the owner fixes these problems, because the cooking is still wonderful. Three stars. - Bea Lindqvist
+Z: 多年來我每個月都會到 Olive Street Kitchen 用餐，所以很期待試試春季新菜單。烤魚非常完美，檸檬蛋糕可能是全城最棒的甜點。可惜其他地方也變了：份量變小，價格卻高了一成左右。主菜等了四十分鐘，也沒人告訴我們原因。服務生 Luis 很親切，還送我們飲料，但他看起來很累，整個餐廳我只看到兩位服務生。希望老闆能改善這些問題，因為廚藝依然出色。三顆星。— Bea Lindqvist
+H: The portions are smaller, but the prices are about ten percent higher => [S: The portions] [V: are] [C: smaller] [Contrast: but the prices are about ten percent higher]
+P: response
+E: Dear Ms. Lindqvist, Thank you for your honest review and for visiting us for so many years. You are right about the service that evening. Two of our staff were sick, and I should have accepted fewer reservations. Since then, I have hired three more waiters. About the prices, the cost of fresh fish has gone up sharply, but I understand your point about the portions, and from this week the main dishes will be larger again. I have passed your kind words on to Luis, who was delighted. The dessert you enjoyed was his grandmother's recipe! Please come back as my guest. If you call me before your next visit, I will save the table by the window for you. Carmen Ruiz, Owner
+Z: Lindqvist 女士您好：謝謝您誠實的評論，也謝謝您多年來的光顧。那天晚上的服務您說得沒錯，有兩位員工生病，我應該少收一些訂位。之後我已多請了三位服務生。關於價格，新鮮魚類的成本大幅上漲，但我了解您對份量的意見，從這週起主菜會恢復較大的份量。我已把您的稱讚轉達給 Luis，他非常高興。您喜歡的那道甜點是他祖母的食譜！請再次光臨，由我招待。下次來之前先打電話給我，我會為您保留靠窗的座位。老闆 Carmen Ruiz
+H: from this week the main dishes will be larger again => [Time: from this week] [S: the main dishes] [V: will be] [C: larger again]
+Q: detail_scan|What did Ms. Lindqvist like about the restaurant?|The quality of the food|The lower prices|The fast service|The size of the dining room|烤魚完美、廚藝出色。
+Q: cross_passage|Why was the service slow that evening?|Some workers were absent.|The kitchen was being repaired.|The fish arrived late.|A new menu was being printed.|評論說只有兩位服務生，老闆說明有兩位員工生病。
+Q: cross_passage|What is suggested about the lemon cake?|It is made from a family recipe.|It is no longer sold at the restaurant.|It is Ms. Ruiz's favorite.|It is made without milk.|她喜歡的甜點是檸檬蛋糕，老闆說那是 Luis 祖母的食譜。
+Q: detail_scan|What change will be made this week?|The dishes will be bigger.|The prices will be lower.|The restaurant will close early.|More fish will be ordered.|the main dishes will be larger again（主菜會恢復較大的份量）。
+Q: detail_scan|What should Ms. Lindqvist do before her next visit?|Telephone the owner|Write another review|Pay in advance|Choose a dessert|If you call me before your next visit（下次來之前先打電話給我）。
+= read_ch4_09|Flight Change: Notice, Schedule, and E-mail|4|360
+P: notice
+E: Dear passenger, Because of a planned strike by airport workers, flight SW 118 from Zurich to Dublin on Thursday, November 7, at 9:20 a.m. has been canceled. You can move to any other flight in the next seven days at no cost, or ask for your money back. To choose a new flight, visit our website by 6 p.m. on Wednesday. Passengers who need a hotel should keep their receipts. We will pay up to $150 per night. Swift Air
+Z: 親愛的旅客：由於機場人員預定罷工，11 月 7 日星期四早上 9:20 由蘇黎世飛往都柏林的 SW 118 班機取消。您可以在七天內免費改搭其他班機，或申請退費。請在星期三下午 6 點前上網選擇新班機。需要住宿的旅客請保留收據，我們每晚最多補助 150 元。Swift Air
+H: You can move to any other flight in the next seven days at no cost => [S: You] [V: can move] [C: to any other flight in the next seven days] [Manner: at no cost]
+P: schedule
+E: Swift Air, Zurich to Dublin. SW 122: Thursday, November 7, departs 7:45 p.m. (full). SW 118: Friday, November 8, departs 9:20 a.m. SW 122: Friday, November 8, departs 7:45 p.m. SW 130: Saturday, November 9, departs 1:10 p.m. The flight takes two hours and twenty minutes. Please arrive at the airport two hours before departure.
+Z: Swift Air 蘇黎世飛都柏林。SW 122：11 月 7 日星期四晚上 7:45（已滿）。SW 118：11 月 8 日星期五早上 9:20。SW 122：11 月 8 日星期五晚上 7:45。SW 130：11 月 9 日星期六下午 1:10。飛行時間兩小時二十分，請於起飛前兩小時抵達機場。
+H: The flight takes two hours and twenty minutes => [S: The flight] [V: takes] [O: two hours and twenty minutes]
+P: e-mail
+E: To: Fiona Byrne. From: Stefan Keller. Hi Fiona, My flight on Thursday has been canceled, so I won't be able to join the Thursday afternoon meeting in person. Could you set up a video call for that instead? I still want to be there for the factory visit on Friday at 3 p.m., so I've booked the earliest flight I could get. I'll stay one extra night in Zurich, and the airline will pay for it, because my room costs $130. Can someone meet me at the airport? See you soon, Stefan
+Z: 收件人：Fiona Byrne。寄件人：Stefan Keller。嗨 Fiona，我星期四的班機取消了，沒辦法親自參加星期四下午的會議，可以改成視訊嗎？星期五下午 3 點的工廠參觀我還是想到場，所以訂了能訂到的最早班機。我會在蘇黎世多住一晚，航空公司會付錢，因為我的房間是 130 元。有人可以到機場接我嗎？到時見，Stefan
+H: I won't be able to join the Thursday afternoon meeting in person => [S: I] [V: won't be able to join] [O: the Thursday afternoon meeting] [Manner: in person]
+Q: detail_scan|Why was the flight canceled?|Airport staff will not be working.|The weather is bad.|The plane is broken.|Not enough tickets were sold.|planned strike by airport workers，罷工所以不上班。
+Q: cross_passage|When will Mr. Keller probably leave Zurich?|On Friday morning|On Thursday evening|On Friday evening|On Saturday afternoon|星期四晚班已滿，又要趕上星期五下午 3 點，只能搭星期五早上 9:20。
+Q: cross_passage|Why will the airline pay for the whole hotel room?|The price is below the limit.|The hotel is at the airport.|Mr. Keller is a frequent flyer.|The room was booked by the airline.|每晚補助上限 150 元，他的房間 130 元。
+Q: detail_scan|What does Mr. Keller ask Ms. Byrne to arrange?|A video call|A factory tour|A hotel room|A new flight|Could you set up a video call（可以安排視訊會議嗎）。
+Q: vocab_in_context|In the e-mail, the phrase "in person" is closest in meaning to|by being there himself|by telephone|with another person|as soon as possible|in person 指親自到場。
+= read_ch4_10|Community Garden: Article and Letter|4|300
+P: article
+E: City to Sell Land on Ash Street. The city council announced on Tuesday that it plans to sell an empty piece of land on Ash Street. The land, which was once a parking lot, has been used as a community garden since 2015. The council says it needs the money to repair three schools. A building company, Redwood Homes, has offered $900,000 and hopes to build forty apartments there. "The city needs both schools and homes," said council member Frank Doyle. The council will vote on May 30. Before that, people can share their views at a public meeting at City Hall on May 16, or by writing to the council.
+Z: 市府擬出售 Ash Street 土地。市議會星期二宣布，計畫出售 Ash Street 一塊空地。這塊地原本是停車場，2015 年起作為社區菜園使用。議會表示需要這筆錢整修三所學校。建商 Redwood Homes 出價 90 萬元，希望興建四十戶公寓。「這座城市既需要學校，也需要住宅，」議員 Frank Doyle 說。議會將於 5 月 30 日投票。在那之前，民眾可以在 5 月 16 日市政廳的公聽會上表達意見，或寫信給議會。
+H: The council says it needs the money to repair three schools => [S: The council] [V: says] [O: it needs the money to repair three schools]
+P: letter
+E: Dear Council Members, I am one of sixty people who grow vegetables in the Ash Street garden. I had hoped to speak at the meeting on May 16, but I will be traveling for work, so I am writing instead. I understand that our schools need repairs. My own children go to one of them. However, the garden is more than a piece of land. Last year, we gave over 800 kilos of fresh food to local families, and every week a class from Hill School comes to learn about plants. I would like to suggest another plan. The city also owns an empty building on Dock Road, which is larger and has not been used for ten years. Selling that instead would help the schools without hurting our community. I hope you will consider this idea before you vote. Yours truly, Martha Quinn
+Z: 各位議員您好：我是在 Ash Street 菜園種菜的六十人之一。我原本想在 5 月 16 日的會議上發言，但當天要出差，所以改用寫信。我了解學校需要整修，我的孩子就讀其中一所。但這座菜園不只是一塊土地。去年我們捐了超過 800 公斤新鮮食物給在地家庭，每週也有 Hill 學校的班級來認識植物。我想提出另一個方案：市府在 Dock Road 還有一棟閒置建築，面積更大，已經十年沒使用。改賣那棟既能幫助學校，也不會傷害我們的社區。希望各位投票前能考慮這個想法。Martha Quinn 敬上
+H: Selling that instead would help the schools without hurting our community => [S: Selling that instead] [V: would help] [O: the schools] [Manner: without hurting our community]
+Q: detail_scan|Why does the city want to sell the land?|To get money for schools|To build a parking lot|To create a larger garden|To move City Hall|議會需要這筆錢整修三所學校。
+Q: cross_passage|What will Ms. Quinn miss because of her trip?|A public meeting|A vote|A school class|A family dinner|文章說 5 月 16 日是公聽會，她那天要出差。
+Q: detail_scan|What has the garden provided to local people?|Food|Apartments|Jobs|Money|gave over 800 kilos of fresh food to local families（捐了超過 800 公斤新鮮食物給在地家庭）。
+Q: detail_scan|What does Ms. Quinn suggest?|Selling a different property|Closing Hill School|Building fewer apartments|Moving the garden to a school|改賣 Dock Road 的閒置建築。
+Q: cross_passage|By what date does Ms. Quinn hope the council will think about her idea?|May 30|May 16|Tuesday|Next year|她希望投票前考慮，文章說 5 月 30 日投票。
+= read_ch4_11|Software Trial: Offer, Notes, and E-mail|4|360
+P: advertisement
+E: PlanEasy helps teams organize their work in one place. Basic plan: $5 per user each month, up to 10 users. Team plan: $9 per user each month, up to 50 users, with phone support. Business plan: $15 per user each month, any number of users, with phone support and a personal trainer. Try any plan free for 30 days. Pay for a full year in advance and get two months free.
+Z: PlanEasy 幫助團隊在同一個地方管理工作。基本方案：每人每月 5 元，最多 10 人。團隊方案：每人每月 9 元，最多 50 人，附電話支援。企業方案：每人每月 15 元，人數不限，附電話支援與專屬教練。所有方案可免費試用 30 天。預付一整年可享兩個月免費。
+H: PlanEasy helps teams organize their work in one place => [S: PlanEasy] [V: helps] [O: teams] [C: organize their work in one place]
+P: meeting notes
+E: Meeting notes, March 3. Present: Yuki, Ben, Carla. Yuki reported on the trial of PlanEasy, which began on February 10. Fourteen people have used it. Most of them like the calendar, but the design team finds it hard to share large pictures. Carla said that phone support is necessary because the staff in the Lima office start work when our own help desk is closed. Ben is worried about the cost. Decision: Yuki will ask the company about large files. We will choose a plan before the trial ends. If we buy it, all 22 members of the department will use it.
+Z: 會議紀錄，3 月 3 日。出席：Yuki、Ben、Carla。Yuki 報告 2 月 10 日開始的 PlanEasy 試用情況，共有十四人使用。多數人喜歡行事曆，但設計組覺得很難分享大型圖片。Carla 表示電話支援是必要的，因為利馬辦公室上班時，我們自己的服務台已經下班。Ben 擔心費用。決議：Yuki 會向該公司詢問大型檔案的問題，並在試用結束前決定方案。如果購買，部門全部 22 人都會使用。
+H: the design team finds it hard to share large pictures => [S: the design team] [V: finds] [O: it] [C: hard to share large pictures]
+P: e-mail
+E: To: Yuki Mori. From: PlanEasy Support. Dear Ms. Mori, Thank you for your question. At the moment, each file must be smaller than 50 megabytes. However, from March 20, users of the Team and Business plans will be able to share files of up to 2 gigabytes. Since this matters to your designers, I would be happy to extend your free trial until the end of March, so that they can test the new feature. Please let me know if you would like me to do this. Best regards, Andre Silva
+Z: 收件人：Yuki Mori。寄件人：PlanEasy 客服。Mori 女士您好：謝謝您的提問。目前每個檔案必須小於 50 MB，不過從 3 月 20 日起，團隊方案和企業方案的使用者可分享最大 2 GB 的檔案。既然這對您的設計師很重要，我很樂意將免費試用延長到三月底，讓他們測試新功能。如果需要，請告訴我。Andre Silva 敬上
+H: each file must be smaller than 50 megabytes => [S: each file] [V: must be] [C: smaller than 50 megabytes]
+Q: detail_scan|What problem did the design team have?|Sharing large files|Using the calendar|Calling the help desk|Paying for the trial|hard to share large pictures（很難分享大型圖片）。
+Q: cross_passage|Which is the cheapest plan that meets the department's needs?|The Team plan|The Basic plan|The Business plan|None of the plans|22 人又需要電話支援，團隊方案最便宜且符合。
+Q: inference|Why is phone support important to Carla?|Some staff work at different hours.|The office has no Internet.|The designers do not use e-mail.|The software is hard to learn.|利馬同仁上班時，內部服務台已下班。
+Q: detail_scan|What does Mr. Silva offer to do?|Give the team more time to test|Lower the price|Send a trainer to the Lima office|Fix some pictures|extend your free trial until the end of March（把免費試用延長到三月底）。
+Q: cross_passage|Why would a longer trial be useful?|A new feature starts after the original trial ends.|More people from the office want to join the trial.|The price will drop in April.|The calendar is not ready.|2 月 10 日起試用 30 天，約 3 月中結束，新功能 3 月 20 日才推出。

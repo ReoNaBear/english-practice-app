@@ -1,2414 +1,2680 @@
 [
-  {
-    "id": "l4_005",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
+ {
+  "id": "l4_005",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_005_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Attention, shoppers. Our store will be closing in fifteen minutes.",
+    "zh": "各位顧客請注意，本店將在十五分鐘後打烊。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Please bring your items to the checkout counters at the front of the store.",
+    "zh": "請將商品拿到店門口的結帳櫃台。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "If you are buying ten items or fewer, you can use the express lane.",
+    "zh": "購買十件以下的顧客可以使用快速結帳櫃台。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "And don't forget, our summer sale begins tomorrow, with up to forty percent off all garden furniture. We open at eight. Thank you for shopping with us.",
+    "zh": "別忘了，明天起夏季特賣，所有庭園家具最低六折。我們八點開門，謝謝您的光臨。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the purpose of the announcement?",
+    "options": [
+     "To report a lost item",
+     "To introduce a new manager",
+     "To say that a store will close soon",
+     "To explain a change in the return policy"
     ],
-    "audio": "audio/l4_005.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the airport express shuttle.",
-        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
-        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
-        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
-      }
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：一開始就說 closing in fifteen minutes。這段的意思是「各位顧客請注意，本店將在十五分鐘後打烊」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Who can use the express lane?",
+    "options": [
+     "People who are paying in cash",
+     "People buying ten items or fewer",
+     "Store members",
+     "People buying furniture"
     ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the airport express shuttle",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of construction on the main road",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 construction on the main road。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Allow ten extra minutes",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
-      }
+    "answer_index": 1,
+    "explanation_zh": "ten items or fewer 可以走快速結帳。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen tomorrow?",
+    "options": [
+     "A garden will open.",
+     "The store will be closed.",
+     "A sale will start.",
+     "New counters will be built."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：summer sale begins tomorrow。這段的意思是「別忘了，明天起夏季特賣，所有庭園家具最低六折。我們八點開門，謝謝您的光臨」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_006",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_006_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Hello, this is Martin from Riverside Dental calling for Ms. Alice Wong.",
+    "zh": "您好，我是 Riverside 牙醫診所的 Martin，要找 Alice Wong 女士。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I'm calling to remind you of your cleaning appointment this Thursday at two thirty.",
+    "zh": "提醒您這星期四兩點半有洗牙預約。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Our clinic has moved, so please come to our new office at 88 King Street, next to the library.",
+    "zh": "我們診所搬家了，請到新地址 King Street 88 號，在圖書館旁邊。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "If you need to change the time, please call us by Wednesday noon at 555-0142. We look forward to seeing you.",
+    "zh": "如果需要改時間，請在星期三中午前來電 555-0142。期待您的光臨。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the speaker calling?",
+    "options": [
+     "To ask for payment of a dental bill",
+     "To cancel a visit",
+     "To remind a patient of an appointment",
+     "To offer a job"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：I'm calling to remind you of your cleaning appointment。這段的意思是「提醒您這星期四兩點半有洗牙預約」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What has recently changed?",
+    "options": [
+     "The clinic's location",
+     "The doctor's name",
+     "The clinic's phone number",
+     "The price of a cleaning"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：Our clinic has moved。這段的意思是「我們診所搬家了，請到新地址 King Street 88 號，在圖書館旁邊」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What should the listener do to change the time?",
+    "options": [
+     "Visit the library",
+     "Come early on Thursday afternoon",
+     "Call before Wednesday noon",
+     "Send an e-mail"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：call us by Wednesday noon。這段的意思是「如果需要改時間，請在星期三中午前來電 555-0142。期待您的光臨」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_007",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_007_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Good morning, everyone, and welcome to your first day at Brightline Electronics.",
+    "zh": "大家早安，歡迎來到 Brightline 電子公司上班的第一天。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "My name is Karen Doyle, and I'm in charge of training.",
+    "zh": "我是 Karen Doyle，負責教育訓練。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "This morning, we'll take a tour of the building and get your ID cards. After lunch, you'll meet your team leaders.",
+    "zh": "今天早上我們會參觀大樓並領取識別證，午餐後大家會和自己的組長見面。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Before we start, please check the folder on your desk. If your name is spelled wrong on any form, let me know now, so we can fix it before we print your cards.",
+    "zh": "開始之前，請先看桌上的資料夾。如果表格上的名字拼錯了，請現在告訴我，這樣印識別證之前才能更正。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who is the speaker addressing?",
+    "options": [
+     "Factory inspectors",
+     "Customers",
+     "Job applicants",
+     "New employees"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "welcome to your first day，聽眾是新進員工。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What will the listeners do after lunch?",
+    "options": [
+     "Meet their team leaders",
+     "Collect their ID cards",
+     "Go home",
+     "Tour the building"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：After lunch, you'll meet your team leaders。這段的意思是「今天早上我們會參觀大樓並領取識別證，午餐後大家會和自己的組長見面」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are the listeners asked to check?",
+    "options": [
+     "The number on their desk",
+     "The time of the tour",
+     "The price of a folder",
+     "The spelling of their names"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "確認表格上的名字有沒有拼錯。"
+   }
+  ]
+ },
+ {
+  "id": "l4_008",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_008_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "You're listening to Metro Radio, and here's your morning traffic report.",
+    "zh": "您正在收聽 Metro 廣播，以下是早上的路況報導。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Drivers on Highway 9 should expect delays of up to thirty minutes this morning, because a truck has broken down near the airport exit.",
+    "zh": "行駛九號公路的駕駛，今天早上可能會延誤三十分鐘，因為有貨車在機場出口附近拋錨。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Police say the road should be clear by ten. If you're going to the airport, take Harbor Road instead.",
+    "zh": "警方表示十點前道路應該會恢復暢通。要去機場的話，請改走 Harbor Road。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Coming up next, a look at the weekend weather, right after these messages.",
+    "zh": "接下來是週末天氣，廣告後馬上回來。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What has caused the delay?",
+    "options": [
+     "A sports event",
+     "Road construction",
+     "A vehicle problem",
+     "Heavy snow"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：a truck has broken down。這段的意思是「行駛九號公路的駕駛，今天早上可能會延誤三十分鐘，因為有貨車在機場出口附近拋錨」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker suggest?",
+    "options": [
+     "Taking a train to the airport",
+     "Staying at home",
+     "Using a different road",
+     "Leaving after noon"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：take Harbor Road instead。這段的意思是「警方表示十點前道路應該會恢復暢通。要去機場的話，請改走 Harbor Road」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will listeners hear next?",
+    "options": [
+     "Some advertisements",
+     "A weather report",
+     "A song",
+     "An interview"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "right after these messages，messages 指廣告，天氣在廣告之後。"
+   }
+  ]
+ },
+ {
+  "id": "l4_009",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_009_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Hi, Diane. This is Steve Miller from Miller Construction.",
+    "zh": "嗨 Diane，我是 Miller 營造的 Steve Miller。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I'm at your house now, and the kitchen floor is finished. It looks great.",
+    "zh": "我現在在你家，廚房地板完成了，看起來很棒。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "However, the paint you chose for the walls is out of stock. The store says it will take ten days to get more.",
+    "zh": "不過你選的牆面油漆缺貨，店家說要十天才會進貨。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "They have a very similar color that we could use tomorrow. I've left a sample on your table. Please have a look tonight and text me your decision.",
+    "zh": "他們有一個很接近的顏色，明天就能用。我在你桌上放了樣品，請今晚看一下，再傳簡訊告訴我你的決定。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker say about the floor?",
+    "options": [
+     "It must be replaced.",
+     "It cost more than planned.",
+     "It is the wrong color.",
+     "It has been completed."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：the kitchen floor is finished。這段的意思是「我現在在你家，廚房地板完成了，看起來很棒」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the problem?",
+    "options": [
+     "A worker is sick.",
+     "A kitchen table was damaged.",
+     "The house is locked.",
+     "Some paint is not available."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：the paint is out of stock。這段的意思是「不過你選的牆面油漆缺貨，店家說要十天才會進貨」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What is the listener asked to do?",
+    "options": [
+     "Pay an invoice",
+     "Look at a color sample",
+     "Visit a paint store",
+     "Wait ten days"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "樣品在桌上，請她今晚看一下。"
+   }
+  ]
+ },
+ {
+  "id": "l4_010",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_010_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Welcome aboard the Scenic River Cruise. I'm Fiona, your guide for this afternoon.",
+    "zh": "歡迎搭乘風景河遊船，我是今天下午的導覽員 Fiona。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Our trip will take about ninety minutes, and we'll pass under six of the city's famous bridges.",
+    "zh": "行程大約九十分鐘，會經過六座本市有名的橋。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "On your left, you can see the old fish market, which is now a popular art center.",
+    "zh": "各位左邊是舊魚市場，現在是很受歡迎的藝術中心。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Drinks and snacks are sold downstairs. For your safety, please stay in your seats when we go under a bridge, because some of them are very low.",
+    "zh": "樓下有販售飲料和點心。為了安全，經過橋下時請留在座位上，因為有些橋很低。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where is the announcement being made?",
+    "options": [
+     "At a market",
+     "On a boat",
+     "On a bus",
+     "In a museum"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：River Cruise 是遊船行程。這段的意思是「歡迎搭乘風景河遊船，我是今天下午的導覽員 Fiona」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the old fish market used for now?",
+    "options": [
+     "Sports",
+     "Shopping for food",
+     "Parking",
+     "Art"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：now a popular art center。這段的意思是「各位左邊是舊魚市場，現在是很受歡迎的藝術中心」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why should listeners stay seated at certain times?",
+    "options": [
+     "Some bridges are low.",
+     "Food is being served.",
+     "The water is rough.",
+     "The seats are numbered."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：because some of them are very low。這段的意思是「樓下有販售飲料和點心。為了安全，經過橋下時請留在座位上，因為有些橋很低」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_011",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_011_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Thank you all for coming to this month's sales meeting. I have good news and a challenge.",
+    "zh": "謝謝大家參加這個月的業務會議，我有一個好消息和一個挑戰。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "The good news is that online sales rose by eighteen percent, mostly thanks to the new mobile site.",
+    "zh": "好消息是線上銷售成長了百分之十八，主要歸功於新的手機版網站。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "The challenge is that more customers are returning clothes, and the main reason is size.",
+    "zh": "挑戰是退貨的顧客變多，主要原因是尺寸。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "So starting next week, we'll add a size guide with real measurements to every product page. I'd like each of you to test it today and give me your comments before you leave.",
+    "zh": "所以從下週開始，每個商品頁都會加上附實際尺寸的對照表。請各位今天先試用，下班前告訴我意見。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What helped to increase sales?",
+    "options": [
+     "A new store",
+     "Lower prices",
+     "A television advertisement",
+     "A mobile Web site"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：mostly thanks to the new mobile site。這段的意思是「好消息是線上銷售成長了百分之十八，主要歸功於新的手機版網站」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why are customers returning items?",
+    "options": [
+     "The size is wrong.",
+     "The quality is poor.",
+     "The color is different.",
+     "Delivery is slow."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：the main reason is size。這段的意思是「挑戰是退貨的顧客變多，主要原因是尺寸」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are the listeners asked to do today?",
+    "options": [
+     "Measure some clothes",
+     "Call some customers",
+     "Write a sales plan",
+     "Try a new feature"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "請大家先試用尺寸對照表。"
+   }
+  ]
+ },
+ {
+  "id": "l4_012",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_012_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Hello, passengers. This is an announcement for Flight 482 to Denver.",
+    "zh": "各位旅客您好，以下是飛往丹佛 482 班機的廣播。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Because of a late arriving aircraft, our new departure time is four fifteen.",
+    "zh": "由於來機晚到，新的起飛時間是四點十五分。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Our gate has also changed. Please go to Gate 22, not Gate 17.",
+    "zh": "登機門也更改了，請前往 22 號登機門，不是 17 號。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "We are offering each passenger a ten-dollar food voucher. Please show your boarding pass at the service desk to receive one. We're sorry for the inconvenience.",
+    "zh": "我們提供每位旅客十元餐券，請在服務台出示登機證領取。造成不便，敬請見諒。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the flight delayed?",
+    "options": [
+     "The weather is bad.",
+     "The gate is closed.",
+     "A crew member is sick.",
+     "The plane arrived late."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：Because of a late arriving aircraft。這段的意思是「由於來機晚到，新的起飛時間是四點十五分」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Where should passengers go?",
+    "options": [
+     "To the parking lot",
+     "To Denver by bus",
+     "To Gate 17",
+     "To Gate 22"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：Please go to Gate 22。這段的意思是「登機門也更改了，請前往 22 號登機門，不是 17 號」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What do passengers need to show to get a voucher?",
+    "options": [
+     "A boarding pass",
+     "A passport",
+     "A credit card",
+     "A receipt"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：show your boarding pass at the service desk。這段的意思是「我們提供每位旅客十元餐券，請在服務台出示登機證領取。造成不便，敬請見諒」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_013",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_013_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Good evening. Tonight, it's my pleasure to present the Community Service Award.",
+    "zh": "大家晚安，今晚很榮幸頒發社區服務獎。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "This year's winner, Robert Chang, started a free computer class for older people five years ago in his own garage.",
+    "zh": "今年的得主 Robert Chang，五年前在自家車庫為長輩開了免費電腦課。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Today, his program has twelve locations and more than two hundred volunteers.",
+    "zh": "如今他的課程有十二個據點，超過兩百位志工。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Next month, his book about the experience will be published, and all of the profits will go to the program. Please join me in welcoming Robert to the stage.",
+    "zh": "下個月他會出版一本書談這段經歷，所有收益都會捐給這個計畫。讓我們歡迎 Robert 上台。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the purpose of the talk?",
+    "options": [
+     "To welcome new volunteers",
+     "To advertise a computer",
+     "To introduce an award winner",
+     "To open a school"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "頒獎並介紹得主 Robert Chang。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What did Robert Chang do five years ago?",
+    "options": [
+     "He won a prize.",
+     "He wrote a book on computers.",
+     "He began teaching a class.",
+     "He bought a garage."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：started a free computer class。這段的意思是「今年的得主 Robert Chang，五年前在自家車庫為長輩開了免費電腦課」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen next month?",
+    "options": [
+     "A book will come out.",
+     "Volunteers will be paid.",
+     "A concert will be held.",
+     "A new location will close."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：his book will be published。這段的意思是「下個月他會出版一本書談這段經歷，所有收益都會捐給這個計畫。讓我們歡迎 Robert 上台」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_014",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_014_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Good morning, team. As you know, the office will be painted next week.",
+    "zh": "大家早安，如各位所知，辦公室下週要油漆。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Each department will work from home on the day its area is painted.",
+    "zh": "每個部門在自己區域油漆的那天在家工作。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Please put your personal things in a box the evening before, and cover your computer.",
+    "zh": "請在前一天傍晚把個人物品裝箱，並把電腦蓋好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "There is one change to the schedule. Accounting has an important client visit on Wednesday, so they will switch days with Design.",
+    "zh": "時程有一個變動：會計部星期三有重要客戶來訪，所以和設計部對調。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the listeners asked to do?",
+    "options": [
+     "Visit a client",
+     "Pack their personal items",
+     "Buy some boxes",
+     "Choose a new paint color"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：put your personal things in a box。這段的意思是「請在前一天傍晚把個人物品裝箱，並把電腦蓋好」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the schedule. When will the accounting area be painted?",
+    "options": [
+     "On Thursday",
+     "On Monday",
+     "On Tuesday",
+     "On Wednesday"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "會計部和設計部對調，改到星期四。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why was the schedule changed?",
+    "options": [
+     "A client is coming.",
+     "The paint is late.",
+     "A worker is unavailable.",
+     "A computer is broken."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：important client visit on Wednesday。這段的意思是「時程有一個變動：會計部星期三有重要客戶來訪，所以和設計部對調」。"
+   }
+  ],
+  "chart": {
+   "title": "Painting Schedule",
+   "headers": [
+    "Day",
+    "Area"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "Reception"
+    ],
+    [
+     "Tuesday",
+     "Sales"
+    ],
+    [
+     "Wednesday",
+     "Accounting"
+    ],
+    [
+     "Thursday",
+     "Design"
     ]
-  },
-  {
-    "id": "l4_006",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_006.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the internal payroll portal.",
-        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
-        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
-        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the internal payroll portal",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a security database upgrade",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a security database upgrade。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Submit timesheets by friday",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
-      }
-    ]
-  },
-  {
-    "id": "l4_007",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_007.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
-        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
-        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
-        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the downtown art museum tour",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a special restoration project",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a special restoration project。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Pick up audio guides at the desk",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
-      }
-    ]
-  },
-  {
-    "id": "l4_008",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_008.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the quarterly town hall.",
-        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
-        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
-        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the quarterly town hall",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of the annual budget presentation",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Bring employee id badges",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
-      }
-    ]
-  },
-  {
-    "id": "l4_009",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_009.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
-        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
-        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
-        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the medical clinic booking line",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of expanding patient capacity",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Leave a voicemail after hours",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
-      }
-    ]
-  },
-  {
-    "id": "l4_010",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_010.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the hardware recall notice.",
-        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
-        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
-        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the hardware recall notice",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of overheating risks",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 overheating risks。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Request a free replacement online",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
-      }
-    ]
-  },
-  {
-    "id": "l4_011",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_011.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the airport express shuttle.",
-        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
-        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
-        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the airport express shuttle",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of construction on the main road",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 construction on the main road。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Allow ten extra minutes",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
-      }
-    ]
-  },
-  {
-    "id": "l4_012",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_012.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the internal payroll portal.",
-        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
-        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
-        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the internal payroll portal",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a security database upgrade",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a security database upgrade。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Submit timesheets by friday",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
-      }
-    ]
-  },
-  {
-    "id": "l4_013",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_013.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
-        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
-        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
-        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the downtown art museum tour",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a special restoration project",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a special restoration project。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Pick up audio guides at the desk",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
-      }
-    ]
-  },
-  {
-    "id": "l4_014",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_014.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the quarterly town hall.",
-        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
-        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
-        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the quarterly town hall",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of the annual budget presentation",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Bring employee id badges",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
-      }
-    ]
-  },
-  {
-    "id": "l4_015",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_015.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
-        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
-        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
-        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the medical clinic booking line",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of expanding patient capacity",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Leave a voicemail after hours",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
-      }
-    ]
-  },
-  {
-    "id": "l4_016",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_016.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the hardware recall notice.",
-        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
-        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
-        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the hardware recall notice",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of overheating risks",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 overheating risks。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Request a free replacement online",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
-      }
-    ]
-  },
-  {
-    "id": "l4_017",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_017.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the airport express shuttle.",
-        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
-        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
-        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the airport express shuttle",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of construction on the main road",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 construction on the main road。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Allow ten extra minutes",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
-      }
-    ]
-  },
-  {
-    "id": "l4_018",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_018.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the internal payroll portal.",
-        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
-        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
-        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the internal payroll portal",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a security database upgrade",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a security database upgrade。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Submit timesheets by friday",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
-      }
-    ]
-  },
-  {
-    "id": "l4_019",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_019.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
-        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
-        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
-        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the downtown art museum tour",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a special restoration project",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a special restoration project。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Pick up audio guides at the desk",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
-      }
-    ]
-  },
-  {
-    "id": "l4_020",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_020.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the quarterly town hall.",
-        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
-        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
-        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the quarterly town hall",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of the annual budget presentation",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Bring employee id badges",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
-      }
-    ]
-  },
-  {
-    "id": "l4_021",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_021.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
-        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
-        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
-        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the medical clinic booking line",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of expanding patient capacity",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Leave a voicemail after hours",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
-      }
-    ]
-  },
-  {
-    "id": "l4_022",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_022.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the hardware recall notice.",
-        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
-        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
-        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the hardware recall notice",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of overheating risks",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 overheating risks。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Request a free replacement online",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
-      }
-    ]
-  },
-  {
-    "id": "l4_023",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_023.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the airport express shuttle.",
-        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
-        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
-        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the airport express shuttle",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of construction on the main road",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 construction on the main road。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Allow ten extra minutes",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
-      }
-    ]
-  },
-  {
-    "id": "l4_024",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_024.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the internal payroll portal.",
-        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
-        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
-        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the internal payroll portal",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a security database upgrade",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a security database upgrade。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Submit timesheets by friday",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
-      }
-    ]
-  },
-  {
-    "id": "l4_025",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_025.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
-        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
-        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
-        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the downtown art museum tour",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a special restoration project",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a special restoration project。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Pick up audio guides at the desk",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
-      }
-    ]
-  },
-  {
-    "id": "l4_026",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_026.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the quarterly town hall.",
-        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
-        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
-        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the quarterly town hall",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of the annual budget presentation",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Bring employee id badges",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
-      }
-    ]
-  },
-  {
-    "id": "l4_027",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_027.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
-        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
-        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
-        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the medical clinic booking line",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of expanding patient capacity",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Leave a voicemail after hours",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
-      }
-    ]
-  },
-  {
-    "id": "l4_028",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_028.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the hardware recall notice.",
-        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
-        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
-        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the hardware recall notice",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of overheating risks",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 overheating risks。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Request a free replacement online",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
-      }
-    ]
-  },
-  {
-    "id": "l4_029",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_029.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the airport express shuttle.",
-        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
-        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
-        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the airport express shuttle",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of construction on the main road",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 construction on the main road。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Allow ten extra minutes",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
-      }
-    ]
-  },
-  {
-    "id": "l4_030",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_030.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the internal payroll portal.",
-        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
-        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
-        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the internal payroll portal",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a security database upgrade",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a security database upgrade。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Submit timesheets by friday",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
-      }
-    ]
-  },
-  {
-    "id": "l4_031",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_031.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
-        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
-        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
-        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the downtown art museum tour",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a special restoration project",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a special restoration project。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Pick up audio guides at the desk",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
-      }
-    ]
-  },
-  {
-    "id": "l4_032",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_032.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the quarterly town hall.",
-        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
-        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
-        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the quarterly town hall",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of the annual budget presentation",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Bring employee id badges",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
-      }
-    ]
-  },
-  {
-    "id": "l4_033",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_033.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
-        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
-        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
-        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the medical clinic booking line",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of expanding patient capacity",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Leave a voicemail after hours",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
-      }
-    ]
-  },
-  {
-    "id": "l4_034",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_034.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the hardware recall notice.",
-        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
-        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
-        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the hardware recall notice",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of overheating risks",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 overheating risks。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Request a free replacement online",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
-      }
-    ]
-  },
-  {
-    "id": "l4_035",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_035.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the airport express shuttle.",
-        "zh": "各位請注意，這是一則關於 airport express shuttle 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to construction on the main road, operations have been adjusted at Gate 4.",
-        "zh": "由於construction on the main road，Gate 4的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to allow ten extra minutes. Thank you for your patience.",
-        "zh": "建議所有人員allow ten extra minutes。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the airport express shuttle",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 airport express shuttle。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of construction on the main road",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 construction on the main road。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Allow ten extra minutes",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 allow ten extra minutes。"
-      }
-    ]
-  },
-  {
-    "id": "l4_036",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_036.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the internal payroll portal.",
-        "zh": "各位請注意，這是一則關於 internal payroll portal 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to a security database upgrade, operations have been adjusted at this Sunday morning.",
-        "zh": "由於a security database upgrade，this Sunday morning的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to submit timesheets by Friday. Thank you for your patience.",
-        "zh": "建議所有人員submit timesheets by Friday。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the internal payroll portal",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 internal payroll portal。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a security database upgrade",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a security database upgrade。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Submit timesheets by friday",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 submit timesheets by Friday。"
-      }
-    ]
-  },
-  {
-    "id": "l4_037",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_037.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Attention please. This is an important update regarding the downtown art museum tour.",
-        "zh": "各位請注意，這是一則關於 downtown art museum tour 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "Due to a special restoration project, operations have been adjusted at the east wing gallery.",
-        "zh": "由於a special restoration project，the east wing gallery的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-GB",
-        "text": "All listeners are advised to pick up audio guides at the desk. Thank you for your patience.",
-        "zh": "建議所有人員pick up audio guides at the desk。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the downtown art museum tour",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 downtown art museum tour。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of a special restoration project",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 a special restoration project。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Pick up audio guides at the desk",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 pick up audio guides at the desk。"
-      }
-    ]
-  },
-  {
-    "id": "l4_038",
-    "part": 4,
-    "difficulty": 4,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_038.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Attention please. This is an important update regarding the quarterly town hall.",
-        "zh": "各位請注意，這是一則關於 quarterly town hall 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "Due to the annual budget presentation, operations have been adjusted at Auditorium B.",
-        "zh": "由於the annual budget presentation，Auditorium B的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-AU",
-        "text": "All listeners are advised to bring employee ID badges. Thank you for your patience.",
-        "zh": "建議所有人員bring employee ID badges。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the quarterly town hall",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 quarterly town hall。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of the annual budget presentation",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 the annual budget presentation。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Bring employee id badges",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 bring employee ID badges。"
-      }
-    ]
-  },
-  {
-    "id": "l4_039",
-    "part": 4,
-    "difficulty": 2,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_039.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Attention please. This is an important update regarding the medical clinic booking line.",
-        "zh": "各位請注意，這是一則關於 medical clinic booking line 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "Due to expanding patient capacity, operations have been adjusted at our new Oak Street branch.",
-        "zh": "由於expanding patient capacity，our new Oak Street branch的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-CA",
-        "text": "All listeners are advised to leave a voicemail after hours. Thank you for your patience.",
-        "zh": "建議所有人員leave a voicemail after hours。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the medical clinic booking line",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 medical clinic booking line。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of expanding patient capacity",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 expanding patient capacity。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Leave a voicemail after hours",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 leave a voicemail after hours。"
-      }
-    ]
-  },
-  {
-    "id": "l4_040",
-    "part": 4,
-    "difficulty": 3,
-    "domains": [
-      "TOEIC_Core"
-    ],
-    "audio": "audio/l4_040.mp3",
-    "script": [
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Attention please. This is an important update regarding the hardware recall notice.",
-        "zh": "各位請注意，這是一則關於 hardware recall notice 的重要通知。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "Due to overheating risks, operations have been adjusted at Model X-400 adapters.",
-        "zh": "由於overheating risks，Model X-400 adapters的作業已進行調整。"
-      },
-      {
-        "speaker": "narrator",
-        "accent": "en-US",
-        "text": "All listeners are advised to request a free replacement online. Thank you for your patience.",
-        "zh": "建議所有人員request a free replacement online。感謝您的耐心配合。"
-      }
-    ],
-    "questions": [
-      {
-        "q_id": "q1",
-        "question_en": "What is the main topic of the announcement?",
-        "options": [
-          "An update about the hardware recall notice",
-          "A new restaurant opening",
-          "A holiday party invitation",
-          "A weather forecast"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "獨白開頭即點明主題為 hardware recall notice。"
-      },
-      {
-        "q_id": "q2",
-        "question_en": "Why was the adjustment made?",
-        "options": [
-          "Because of overheating risks",
-          "Due to a staff strike",
-          "Because tickets sold out",
-          "Due to a power failure"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "廣播說明原因為 overheating risks。"
-      },
-      {
-        "q_id": "q3",
-        "question_en": "What are listeners advised to do?",
-        "options": [
-          "Request a free replacement online",
-          "Contact local police",
-          "Cancel all orders",
-          "Wait until next year"
-        ],
-        "answer_index": 0,
-        "explanation_zh": "結尾提醒聽眾 request a free replacement online。"
-      }
-    ]
+   ]
   }
+ },
+ {
+  "id": "l4_015",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_015_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Are you tired of spending your weekends cleaning? Let Sparkle Home do it for you.",
+    "zh": "厭倦把週末花在打掃上嗎？交給 Sparkle Home 吧。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Our trained cleaners bring everything they need, and we only use products that are safe for children and pets.",
+    "zh": "我們受過訓練的清潔人員會自備所有用品，而且只用對小孩和寵物安全的產品。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Booking is easy. Just open our app, choose a time, and tell us the size of your home.",
+    "zh": "預約很簡單，只要打開應用程式、選時間，告訴我們家裡的大小。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Book before the end of May, and your second visit will be half price.",
+    "zh": "五月底前預約，第二次服務半價。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is being advertised?",
+    "options": [
+     "A cleaning service",
+     "A pet shop",
+     "A children's program",
+     "A mobile phone"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "Sparkle Home 是居家清潔服務。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker say about the products?",
+    "options": [
+     "They are safe for pets.",
+     "They must be bought separately.",
+     "They are sold online.",
+     "They smell like flowers."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：safe for children and pets。這段的意思是「我們受過訓練的清潔人員會自備所有用品，而且只用對小孩和寵物安全的產品」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "How can customers get a discount?",
+    "options": [
+     "By booking before June",
+     "By calling at night",
+     "By writing a review",
+     "By bringing a friend"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "五月底前預約，也就是六月以前。"
+   }
+  ]
+ },
+ {
+  "id": "l4_016",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_016_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Hello, this is Greg Sanders, the building manager, with a message for all tenants.",
+    "zh": "大家好，我是大樓管理員 Greg Sanders，有事要通知所有住戶。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "On Sunday, the water will be turned off from six in the morning until noon while we replace some old pipes.",
+    "zh": "星期天早上六點到中午會停水，我們要更換老舊水管。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I suggest that you fill a few bottles on Saturday night.",
+    "zh": "建議各位星期六晚上先裝幾瓶水。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "The elevator will work as usual, but workers will be using the parking area behind the building, so please leave your cars on the street that day. Signs will be put up tomorrow.",
+    "zh": "電梯照常使用，但工人會用到大樓後方的停車場，當天請把車停在路邊。明天會貼出告示。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What will happen on Sunday?",
+    "options": [
+     "The elevator will be repaired.",
+     "The street will be closed.",
+     "The parking area will be closed for good.",
+     "The water service will stop for several hours."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "早上六點到中午停水。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker suggest listeners do on Saturday?",
+    "options": [
+     "Check the pipes",
+     "Move out",
+     "Store some water",
+     "Put up signs"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "fill a few bottles 就是先存水。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are listeners asked not to use on Sunday?",
+    "options": [
+     "The street",
+     "The elevator",
+     "The front door",
+     "A parking area"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "停車場工人要用，請把車停路邊。"
+   }
+  ]
+ },
+ {
+  "id": "l4_017",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_017_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Hi, this message is for Paul Turner. This is Jenny's assistant, Mark, at Westfield Publishing.",
+    "zh": "嗨，這是給 Paul Turner 的留言。我是 Westfield 出版社 Jenny 的助理 Mark。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Jenny read the first three chapters of your travel guide and really enjoyed them.",
+    "zh": "Jenny 讀了您旅遊書的前三章，非常喜歡。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "She'd like to meet you to talk about the photographs, because she thinks the book needs more of them.",
+    "zh": "她想和您見面談談照片，她覺得這本書需要更多照片。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "She'll be out of the office until the ninth, so could you call me back with a time that suits you after that? My number is on her e-mail.",
+    "zh": "她九號以前都不在辦公室，所以可以請您回電，告訴我九號之後哪個時間方便嗎？我的電話在她的信裡。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely is Paul Turner?",
+    "options": [
+     "A printer",
+     "A photographer's assistant",
+     "A tour guide",
+     "A writer"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他寫了旅遊書的前三章，是作者。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does Jenny want to discuss?",
+    "options": [
+     "Adding pictures to a book",
+     "Paying for a hotel room",
+     "Planning a trip",
+     "Changing a title"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：the book needs more of them，them 指照片。這段的意思是「她想和您見面談談照片，她覺得這本書需要更多照片」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the speaker say about Jenny?",
+    "options": [
+     "She is away at the moment.",
+     "She did not like a chapter.",
+     "She lost a phone number.",
+     "She is leaving the company."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：out of the office until the ninth。這段的意思是「她九號以前都不在辦公室，所以可以請您回電，告訴我九號之後哪個時間方便嗎？我的電話在她的信裡」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_018",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_018_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Now for business news. The coffee chain Northern Bean said today that it will buy its rival, Cup and Co., for sixty million dollars.",
+    "zh": "接下來是商業新聞。連鎖咖啡店 Northern Bean 今天表示，將以六千萬美元收購對手 Cup and Co.。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "The deal will make Northern Bean the second largest coffee company in the country.",
+    "zh": "這筆交易會讓 Northern Bean 成為全國第二大咖啡公司。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Chief executive Laura Finn said that no stores will be closed, and that all workers will keep their jobs.",
+    "zh": "執行長 Laura Finn 表示不會關閉任何門市，所有員工都能保住工作。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Customers will see the first changes in the fall, when both chains begin to use the same rewards card.",
+    "zh": "顧客會在秋天看到第一項改變，兩家連鎖店將開始共用同一張集點卡。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the news report about?",
+    "options": [
+     "The opening of a factory",
+     "One company buying another",
+     "A new chief executive",
+     "A rise in coffee prices"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "Northern Bean 收購 Cup and Co.。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does Laura Finn promise?",
+    "options": [
+     "Workers will not lose their jobs.",
+     "Prices will go down.",
+     "Coffee will be free.",
+     "New stores will open in every city."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：all workers will keep their jobs。這段的意思是「執行長 Laura Finn 表示不會關閉任何門市，所有員工都能保住工作」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen in the fall?",
+    "options": [
+     "A shared rewards card will be introduced.",
+     "Some stores will close.",
+     "A deal will be signed.",
+     "A new drink will be sold in both chains."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：both chains begin to use the same rewards card。這段的意思是「顧客會在秋天看到第一項改變，兩家連鎖店將開始共用同一張集點卡」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_019",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_019_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Hello and welcome to the Hillside Zoo. We're happy to have you here today.",
+    "zh": "大家好，歡迎來到 Hillside 動物園，很高興各位今天的光臨。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "The penguins will be fed at eleven, and it's a great time to take pictures.",
+    "zh": "十一點餵企鵝，是拍照的好時機。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Please don't give food to any of the animals, because it can make them sick.",
+    "zh": "請不要餵食任何動物，這會讓牠們生病。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Because of the hot weather, the bird show has been moved indoors to the Blue Hall. It starts at two, and seats fill up quickly, so please come early.",
+    "zh": "因為天氣炎熱，鳥類表演改到室內的藍廳，兩點開始。座位很快就會坐滿，請提早到。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What will happen at eleven o'clock?",
+    "options": [
+     "The zoo will close its gates.",
+     "A show will begin.",
+     "A tour will leave.",
+     "Some animals will be fed."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：The penguins will be fed at eleven。這段的意思是「十一點餵企鵝，是拍照的好時機」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What are visitors told not to do?",
+    "options": [
+     "Feed the animals",
+     "Bring children",
+     "Enter the Blue Hall",
+     "Take pictures"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：don't give food to any of the animals。這段的意思是「請不要餵食任何動物，這會讓牠們生病」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why was the bird show moved?",
+    "options": [
+     "The hall is larger.",
+     "The seats were broken.",
+     "The birds are sick.",
+     "The weather is hot."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：Because of the hot weather。這段的意思是「因為天氣炎熱，鳥類表演改到室內的藍廳，兩點開始。座位很快就會坐滿，請提早到」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_020",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_020_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Before we finish today's workshop, let me tell you about next week.",
+    "zh": "今天的工作坊結束前，跟大家說一下下週的安排。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "We'll be learning how to speak to difficult customers on the phone.",
+    "zh": "我們會學習如何在電話中應對難溝通的顧客。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "To prepare, please think of a real problem you've had with a customer, and write a few sentences about it.",
+    "zh": "請先想一個你真的遇過的顧客問題，寫幾句話描述。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "We'll use your stories for practice. Also, this room will be used for an exam next week, so we'll meet in Room 305 instead.",
+    "zh": "我們會用大家的故事來練習。另外，這間教室下週要當考場，所以改到 305 教室上課。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What will be the topic of the next workshop?",
+    "options": [
+     "Preparing for an exam",
+     "Writing stories",
+     "Repairing phones",
+     "Dealing with customers"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：speak to difficult customers on the phone。這段的意思是「我們會學習如何在電話中應對難溝通的顧客」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What should the listeners prepare?",
+    "options": [
+     "A description of a problem",
+     "A payment",
+     "A phone number",
+     "A list of phone numbers"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "寫下曾遇過的顧客問題。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will be different next week?",
+    "options": [
+     "The starting time",
+     "The price",
+     "The room",
+     "The teacher"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：改到 Room 305 上課。這段的意思是「我們會用大家的故事來練習。另外，這間教室下週要當考場，所以改到 305 教室上課」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_021",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_021_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Good afternoon. I'm Dr. Alan Brooks, and I'd like to share the results of our sleep study.",
+    "zh": "午安，我是 Alan Brooks 博士，想和大家分享我們的睡眠研究結果。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "We followed four hundred office workers for one year. Half of them stopped using their phones one hour before bed.",
+    "zh": "我們追蹤四百位上班族一年，其中一半的人睡前一小時不使用手機。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "The result surprised us. That group did not sleep longer, but they made far fewer mistakes at work.",
+    "zh": "結果讓我們很驚訝：這組人並沒有睡得比較久，但工作上的失誤少很多。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "We believe the quality of their sleep improved. Next year, we plan to repeat the study with hospital nurses, who often work at night.",
+    "zh": "我們認為他們的睡眠品質變好了。明年我們計畫以常值夜班的醫院護理師再做一次研究。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the talk mainly about?",
+    "options": [
+     "A job opportunity for nurses",
+     "A new telephone",
+     "The results of some research",
+     "A hospital opening"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：share the results of our sleep study。這段的意思是「午安，我是 Alan Brooks 博士，想和大家分享我們的睡眠研究結果」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What was surprising about one group?",
+    "options": [
+     "They left their jobs.",
+     "They made fewer mistakes at work.",
+     "They slept much longer.",
+     "They used their phones more often."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "沒睡比較久，但工作失誤少很多。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Who will take part in the next study?",
+    "options": [
+     "Drivers",
+     "Teachers",
+     "Nurses",
+     "Office workers"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：repeat the study with hospital nurses。這段的意思是「我們認為他們的睡眠品質變好了。明年我們計畫以常值夜班的醫院護理師再做一次研究」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_022",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_022_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Thank you for calling Harmon Bank. Our offices are closed for the national holiday and will reopen on Tuesday at nine.",
+    "zh": "感謝您來電 Harmon 銀行，國定假日本行休息，星期二九點恢復營業。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "If your card has been lost or stolen, please press one now to speak to someone. This service is open twenty-four hours a day.",
+    "zh": "如果您的卡片遺失或被竊，請按一與專人通話，此服務二十四小時開放。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "To hear your account balance, press two.",
+    "zh": "查詢帳戶餘額請按二。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "For all other questions, please visit our Web site, where you can also find a list of cash machines near you.",
+    "zh": "其他問題請上我們的網站，也可以查詢您附近的提款機。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the bank closed?",
+    "options": [
+     "It is a holiday.",
+     "It is being painted.",
+     "It is after midnight.",
+     "It is moving."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：closed for the national holiday。這段的意思是「感謝您來電 Harmon 銀行，國定假日本行休息，星期二九點恢復營業」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why should a caller press one?",
+    "options": [
+     "To check a balance",
+     "To find a cash machine",
+     "To open an account",
+     "To report a missing card"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "卡片遺失或被竊請按一。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What can callers find on the Web site?",
+    "options": [
+     "Holiday photos",
+     "A job application",
+     "The locations of cash machines",
+     "The phone number of the manager"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：a list of cash machines near you。這段的意思是「其他問題請上我們的網站，也可以查詢您附近的提款機」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_023",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_023_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Hi, everyone. I called this meeting because our biggest supplier is raising its prices by twelve percent in January.",
+    "zh": "大家好，召開這場會議是因為我們最大的供應商一月要漲價百分之十二。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "We have two choices. We can raise our own prices, or we can look for a second supplier.",
+    "zh": "我們有兩個選擇：調高自己的售價，或是找第二家供應商。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I don't want to lose customers, so I'd prefer the second option.",
+    "zh": "我不想流失顧客，所以傾向第二個做法。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Kevin has already found three companies that look good. Over the next two weeks, we'll order samples from each of them and compare the quality. Kevin, could you tell us more?",
+    "zh": "Kevin 已經找到三家看起來不錯的公司。接下來兩週，我們會向每家訂樣品比較品質。Kevin，可以跟我們多說一點嗎？"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What problem does the speaker mention?",
+    "options": [
+     "Higher costs",
+     "Poor training",
+     "A lack of customers",
+     "Late deliveries"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "供應商漲價 12%，成本會提高。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker prefer to do?",
+    "options": [
+     "Close one of the stores",
+     "Raise prices",
+     "Find another supplier",
+     "Reduce the staff"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "傾向第二個選項，找第二家供應商。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will most likely happen next?",
+    "options": [
+     "The meeting will end.",
+     "A contract will be signed.",
+     "Kevin will speak.",
+     "Samples will be tested."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "最後請 Kevin 多說一點。"
+   }
+  ]
+ },
+ {
+  "id": "l4_024",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_024_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Good morning, hikers. My name is Jake, and I'll be leading today's walk to Silver Falls.",
+    "zh": "各位健行的朋友早安，我是 Jake，今天帶大家走到銀瀑布。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "It's about eight kilometers, and we should be back by three o'clock.",
+    "zh": "全程大約八公里，三點前應該會回來。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "It rained last night, so the path is wet. Please walk slowly and stay behind me.",
+    "zh": "昨晚下過雨，步道很溼，請慢慢走，並跟在我後面。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "We'll stop for lunch near the falls. If you didn't bring any water, you can get some from the visitor center now. We leave in ten minutes.",
+    "zh": "我們會在瀑布附近吃午餐。沒帶水的人現在可以去遊客中心拿，十分鐘後出發。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely is the speaker?",
+    "options": [
+     "A hiking guide",
+     "A bus driver",
+     "A weather reporter",
+     "A cook"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：I'll be leading today's walk。這段的意思是「各位健行的朋友早安，我是 Jake，今天帶大家走到銀瀑布」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker warn listeners about?",
+    "options": [
+     "A wet path",
+     "Wild animals",
+     "A long line",
+     "Cold weather"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：It rained last night, so the path is wet。這段的意思是「昨晚下過雨，步道很溼，請慢慢走，並跟在我後面」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What can listeners get at the visitor center?",
+    "options": [
+     "Water",
+     "A map",
+     "Lunch",
+     "A ticket"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "沒帶水的人可以到遊客中心拿。"
+   }
+  ]
+ },
+ {
+  "id": "l4_025",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_025_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "This is Channel 6 News. I'm Tina Morales, reporting from the new Eastside Library, which opened its doors this morning.",
+    "zh": "這裡是六號頻道新聞，我是 Tina Morales，在今天早上啟用的 Eastside 圖書館為您報導。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "The four-story building took three years to complete, and it has a rooftop garden and a recording studio.",
+    "zh": "這棟四層樓建築花了三年完工，有屋頂花園和錄音室。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "The studio is free for anyone with a library card, but you have to reserve it a week in advance.",
+    "zh": "有借書證的人都可以免費使用錄音室，但要提前一週預約。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "This Saturday, children's author Neil Park will read from his latest book on the second floor. Back to you in the studio.",
+    "zh": "這個星期六，童書作家 Neil Park 會在二樓朗讀最新作品。以上，把現場交還給主播。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the report mainly about?",
+    "options": [
+     "A new library",
+     "A recording artist",
+     "A garden show",
+     "A bookstore sale"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "報導新啟用的 Eastside 圖書館。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is required to use the studio?",
+    "options": [
+     "A teacher",
+     "A reservation",
+     "A computer",
+     "A fee"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "要提前一週預約。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen on Saturday?",
+    "options": [
+     "A film will be shown.",
+     "A building will be completed.",
+     "An author will read a book.",
+     "A garden will be planted."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：Neil Park will read from his latest book。這段的意思是「這個星期六，童書作家 Neil Park 會在二樓朗讀最新作品。以上，把現場交還給主播」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_026",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_026_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Hello, Ms. Evans. It's Colin from Swift Movers, about your office move on Friday.",
+    "zh": "Evans 女士您好，我是 Swift 搬家公司的 Colin，關於您星期五的辦公室搬遷。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I visited the new building yesterday, and I noticed that the elevator is too small for your conference table.",
+    "zh": "我昨天去看了新大樓，發現電梯太小，會議桌進不去。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "We can take the table apart and put it back together upstairs, but that will add about two hours to the job.",
+    "zh": "我們可以把桌子拆開，到樓上再組裝，但會多花兩小時左右。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "If that's all right with you, we'd like to start at seven instead of nine. Please let me know by tomorrow, so I can tell my team.",
+    "zh": "如果您可以接受，我們想從九點提早到七點開始。請在明天前告訴我，我好通知團隊。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What did the speaker do yesterday?",
+    "options": [
+     "He met Ms. Evans.",
+     "He moved a table.",
+     "He looked at a building.",
+     "He repaired an elevator."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：I visited the new building yesterday。這段的意思是「我昨天去看了新大樓，發現電梯太小，會議桌進不去」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the problem?",
+    "options": [
+     "The moving team does not have enough people.",
+     "A truck is broken.",
+     "A piece of furniture is too large.",
+     "The building is locked."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "電梯太小，會議桌進不去。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the speaker want to do?",
+    "options": [
+     "Start work earlier",
+     "Buy a new table",
+     "Charge a lower price",
+     "Move on a different day"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：start at seven instead of nine。這段的意思是「如果您可以接受，我們想從九點提早到七點開始。請在明天前告訴我，我好通知團隊」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_027",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_027_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Welcome back to Kitchen Talk. Today, we're making a simple vegetable soup that's ready in twenty minutes.",
+    "zh": "歡迎回到《廚房聊聊》，今天要做二十分鐘就能完成的簡單蔬菜湯。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "First, cut the onions and carrots into small pieces. The smaller they are, the faster they cook.",
+    "zh": "首先把洋蔥和紅蘿蔔切小塊，切得越小，熟得越快。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "A lot of people add salt at the beginning, but I always wait until the end. That way, you won't use too much.",
+    "zh": "很多人一開始就加鹽，但我都等到最後才加，這樣才不會加太多。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "You can find the full recipe on our Web site. And stay with us, because after the break, a famous baker will join me to make bread.",
+    "zh": "完整食譜在我們的網站上。別轉台，廣告後會有知名烘焙師傅和我一起做麵包。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely is the speaker?",
+    "options": [
+     "The host of a cooking show",
+     "A Web designer",
+     "A customer at a restaurant",
+     "A farmer"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他在節目中教做菜。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker say about salt?",
+    "options": [
+     "It should be added last.",
+     "It is not necessary.",
+     "It is not healthy.",
+     "It should be added first."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：I always wait until the end。這段的意思是「很多人一開始就加鹽，但我都等到最後才加，這樣才不會加太多」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen after the break?",
+    "options": [
+     "A prize will be given.",
+     "A recipe will be tested by viewers.",
+     "The show will end.",
+     "A guest will appear."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：a famous baker will join me。這段的意思是「完整食譜在我們的網站上。別轉台，廣告後會有知名烘焙師傅和我一起做麵包」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_028",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_028_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Hello, this is Olivia Grant from the Lakeview Hotel, with a message for Mr. Sato.",
+    "zh": "您好，我是 Lakeview 飯店的 Olivia Grant，留言給 Sato 先生。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Thank you for choosing us for your company dinner on the twentieth.",
+    "zh": "感謝您選擇在我們飯店舉辦二十號的公司晚宴。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "You asked for the Garden Room, but your guest list has grown to ninety people, and that room holds only seventy.",
+    "zh": "您訂的是花園廳，但賓客名單已經增加到九十位，而那間只能容納七十位。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I'd like to offer you the Grand Hall at the same price, since this is your third event with us. Could you call me today? Another group is also interested in the hall.",
+    "zh": "由於這是您第三次在我們這裡辦活動，我想用同樣的價格提供宴會廳給您。今天可以回電給我嗎？也有其他團體對宴會廳有興趣。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the problem with the Garden Room?",
+    "options": [
+     "It is being repaired.",
+     "It is already booked.",
+     "It is too small.",
+     "It is too expensive."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "九十位賓客，但只能容納七十位。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why is Mr. Sato offered a special price?",
+    "options": [
+     "He is a hotel employee.",
+     "He has used the hotel before.",
+     "He booked very early.",
+     "He complained about a room."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：this is your third event with us。這段的意思是「由於這是您第三次在我們這裡辦活動，我想用同樣的價格提供宴會廳給您。今天可以回電給我嗎？也有其他團體對宴會廳有興趣」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why should Mr. Sato call today?",
+    "options": [
+     "The guest list is missing.",
+     "Someone else wants the hall.",
+     "The price will rise tomorrow.",
+     "The hotel will be closed."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：Another group is also interested in the hall。這段的意思是「由於這是您第三次在我們這裡辦活動，我想用同樣的價格提供宴會廳給您。今天可以回電給我嗎？也有其他團體對宴會廳有興趣」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_029",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_029_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Attention, all staff. The fire alarm will be tested this morning at ten thirty.",
+    "zh": "全體同仁請注意，今天早上十點半會測試火災警報器。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "You will hear a loud bell for about two minutes. This is only a test, so you do not need to leave the building.",
+    "zh": "會聽到約兩分鐘的響鈴，這只是測試，不需要離開大樓。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "However, if you have visitors at that time, please tell them about the test, so they are not worried.",
+    "zh": "不過如果當時有訪客，請先告知，免得他們擔心。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "A full fire drill will be held next month. Your floor leaders will explain the exit routes at your team meetings before then. Thank you.",
+    "zh": "下個月會舉行完整的消防演練，在那之前，各樓層負責人會在團隊會議上說明逃生路線。謝謝。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What will take place this morning?",
+    "options": [
+     "A visitors' tour",
+     "A team meeting",
+     "A fire drill",
+     "A test of an alarm"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：The fire alarm will be tested this morning。這段的意思是「全體同仁請注意，今天早上十點半會測試火災警報器」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What should staff tell their visitors?",
+    "options": [
+     "That the elevator is closed",
+     "That they must leave",
+     "That the meeting is canceled",
+     "That a test is planned"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "請告訴訪客有測試。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will floor leaders do?",
+    "options": [
+     "Welcome guests",
+     "Repair the alarm on each floor",
+     "Explain how to leave the building",
+     "Ring a bell"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：explain the exit routes。這段的意思是「下個月會舉行完整的消防演練，在那之前，各樓層負責人會在團隊會議上說明逃生路線。謝謝」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_030",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_030_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Good morning. As head of customer service, I'd like to talk about our new chat service.",
+    "zh": "早安，身為客服主管，我想談談我們新的線上聊天服務。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Since we started it in March, phone calls have fallen by a third, and customers get an answer in under a minute.",
+    "zh": "三月推出後，來電減少了三分之一，顧客不到一分鐘就能得到回覆。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "But some of you told me that you often answer the same questions again and again.",
+    "zh": "但有些同仁告訴我，常常要重複回答一樣的問題。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "So we're going to make a set of ready answers that you can send with one click. Please e-mail me the five questions you hear most by the end of the week.",
+    "zh": "所以我們要做一組現成的回答，按一下就能送出。請在這週結束前，把你最常聽到的五個問題寄給我。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker say about phone calls?",
+    "options": [
+     "There are fewer of them.",
+     "They cost more than before.",
+     "They take longer.",
+     "They are recorded."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：phone calls have fallen by a third。這段的意思是「三月推出後，來電減少了三分之一，顧客不到一分鐘就能得到回覆」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What have some listeners complained about?",
+    "options": [
+     "Slow computers",
+     "Repeating the same answers",
+     "Working late in the evening",
+     "Angry managers"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：answer the same questions again and again。這段的意思是「但有些同仁告訴我，常常要重複回答一樣的問題」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What should the listeners send?",
+    "options": [
+     "Their work schedules",
+     "Common questions",
+     "Customer addresses",
+     "Phone bills"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "最常聽到的五個問題。"
+   }
+  ]
+ },
+ {
+  "id": "l4_031",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_031_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Hi, Sam, it's Julia. I'm at the supermarket, getting things for the office party.",
+    "zh": "嗨 Sam，我是 Julia，我在超市買辦公室派對的東西。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I have the drinks and the snacks, but I forgot to write down how many people don't eat meat.",
+    "zh": "飲料和點心都買了，但我忘了記有多少人不吃肉。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I think the list is on my desk, next to the blue cup. Could you check it and send me the number?",
+    "zh": "名單應該在我桌上的藍色杯子旁邊，可以幫我看一下，把數字傳給我嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Also, the cake won't be ready until four, so I'll be back a little later than I planned. Thanks!",
+    "zh": "另外蛋糕四點才會好，所以我會比預計晚一點回去。謝啦！"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the speaker doing?",
+    "options": [
+     "Cleaning her desk",
+     "Cooking dinner",
+     "Shopping for a party",
+     "Writing a report"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：I'm at the supermarket, getting things for the office party。這段的意思是「嗨 Sam，我是 Julia，我在超市買辦公室派對的東西」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What information does the speaker need?",
+    "options": [
+     "The number of people who do not eat meat",
+     "The time of the party",
+     "The address of the supermarket near the office",
+     "The price of a cake"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：how many people don't eat meat。這段的意思是「飲料和點心都買了，但我忘了記有多少人不吃肉」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why will the speaker be late?",
+    "options": [
+     "She is stuck in traffic.",
+     "She has to wait for a cake.",
+     "She has another meeting.",
+     "She lost her list."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：the cake won't be ready until four。這段的意思是「另外蛋糕四點才會好，所以我會比預計晚一點回去。謝啦！」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_032",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_032_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Thank you for joining our online talk on starting a small business.",
+    "zh": "謝謝各位參加我們的創業線上講座。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Most new owners worry about finding money. But in my twenty years as an advisor, I've seen that the bigger problem is time.",
+    "zh": "大部分新老闆擔心找不到資金，但我當顧問二十年，發現更大的問題是時間。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "People try to do everything themselves, from accounting to cleaning.",
+    "zh": "大家什麼都想自己來，從記帳到打掃。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "So tonight, I'll show you how to decide which jobs to give to other people. Please type your questions in the box on the right, and I'll answer them during the last fifteen minutes.",
+    "zh": "所以今晚我會告訴大家，如何決定哪些工作該交給別人。請把問題打在右邊的欄位，最後十五分鐘我會回答。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who is the talk intended for?",
+    "options": [
+     "People starting a business",
+     "University accounting students",
+     "Bank employees",
+     "Professional cleaners"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：talk on starting a small business。這段的意思是「謝謝各位參加我們的創業線上講座」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "According to the speaker, what is the biggest problem?",
+    "options": [
+     "Not having enough time",
+     "Paying taxes",
+     "Not having enough money",
+     "Finding an office"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：the bigger problem is time。這段的意思是「大部分新老闆擔心找不到資金，但我當顧問二十年，發現更大的問題是時間」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "When will the speaker answer questions?",
+    "options": [
+     "At the end of the talk",
+     "At any time",
+     "Tomorrow",
+     "Before the talk begins"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：during the last fifteen minutes。這段的意思是「所以今晚我會告訴大家，如何決定哪些工作該交給別人。請把問題打在右邊的欄位，最後十五分鐘我會回答」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_033",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_033_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "And now, let's look at the weather for the holiday weekend.",
+    "zh": "接下來看看連假的天氣。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "If you're planning to travel on Friday, take an umbrella and allow extra time, because the roads will be wet.",
+    "zh": "星期五要出門的人請帶傘，並多留一點時間，因為路面溼滑。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "The city's outdoor concert has been scheduled for the best day of the weekend, when we'll see clear skies and plenty of sun.",
+    "zh": "市府的戶外音樂會安排在連假天氣最好的一天，屆時晴空萬里、陽光充足。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "But it may be cool in the evening, so bring a jacket. I'll be back at ten with an update.",
+    "zh": "不過傍晚可能偏涼，記得帶外套。十點我會再為您更新。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker advise people traveling on Friday to do?",
+    "options": [
+     "Wear a jacket",
+     "Allow more time",
+     "Take a train",
+     "Leave on Saturday"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：allow extra time。這段的意思是「星期五要出門的人請帶傘，並多留一點時間，因為路面溼滑」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the forecast. When will the concert be held?",
+    "options": [
+     "On Monday",
+     "On Sunday",
+     "On Saturday",
+     "On Friday"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "音樂會在晴天那天，表上是星期日。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the speaker do at ten?",
+    "options": [
+     "Go to a concert",
+     "Interview a driver",
+     "Play some music",
+     "Give more information"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：I'll be back at ten with an update。這段的意思是「不過傍晚可能偏涼，記得帶外套。十點我會再為您更新」。"
+   }
+  ],
+  "chart": {
+   "title": "Weekend Forecast",
+   "headers": [
+    "Day",
+    "Weather"
+   ],
+   "rows": [
+    [
+     "Friday",
+     "Rain"
+    ],
+    [
+     "Saturday",
+     "Cloudy"
+    ],
+    [
+     "Sunday",
+     "Sunny"
+    ],
+    [
+     "Monday",
+     "Windy"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l4_034",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_034_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Good afternoon, and thank you for visiting our stand at the Home Technology Fair.",
+    "zh": "午安，謝謝您參觀我們在家居科技展的攤位。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "This is the Air One, a small machine that cleans the air in your home and uses less power than a light bulb.",
+    "zh": "這是 Air One，一台小型空氣清淨機，用電比一顆燈泡還少。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "What makes it special is the filter. With other machines, you have to buy a new one every few months. Ours can simply be washed with water.",
+    "zh": "它的特色是濾網。其他機器每幾個月就要買新的，我們的只要用水洗就好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "The Air One will be in stores in September, but if you order here today, we'll ship it to you next week.",
+    "zh": "Air One 九月才會在門市販售，但今天在這裡訂購，下週就寄給您。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where is the talk taking place?",
+    "options": [
+     "At a private home",
+     "At a power station",
+     "At a repair shop",
+     "At a trade fair"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：Home Technology Fair 是展覽會。這段的意思是「午安，謝謝您參觀我們在家居科技展的攤位」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is special about the filter?",
+    "options": [
+     "It lasts one month.",
+     "It can be washed.",
+     "It is very small.",
+     "It is made of paper."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：can simply be washed with water。這段的意思是「它的特色是濾網。其他機器每幾個月就要買新的，我們的只要用水洗就好」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What is the advantage of ordering today?",
+    "options": [
+     "Earlier delivery",
+     "A longer guarantee",
+     "A lower price",
+     "A free light bulb"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "今天訂下週就寄，不用等到九月。"
+   }
+  ]
+ },
+ {
+  "id": "l4_035",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_035_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Hello, everyone. This is a quick message about the staff parking area.",
+    "zh": "大家好，關於員工停車場有一則簡短通知。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "From the first of next month, you will need a parking pass to enter. We're doing this because many people who don't work here have been using our spaces.",
+    "zh": "從下個月一號起，進入停車場需要停車證，因為有很多外人占用我們的車位。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "To get a pass, go to the security office with your staff card and your car's plate number.",
+    "zh": "領取停車證請帶員工證和車牌號碼到警衛室。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "There is no charge, and it takes about five minutes. If you come to work by bicycle, nothing will change for you.",
+    "zh": "不收費，大約五分鐘就好。騎腳踏車上班的人不受影響。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the message about?",
+    "options": [
+     "A new parking rule",
+     "A lost staff card",
+     "A bicycle race",
+     "A security job"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "下個月起需要停車證。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why is the change being made?",
+    "options": [
+     "The area is being repaired.",
+     "There are too many bicycles.",
+     "The company needs money.",
+     "Outsiders are using the area."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "很多非員工占用車位。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the speaker say about the pass?",
+    "options": [
+     "It must be bought online.",
+     "It is needed for bicycles.",
+     "It is free.",
+     "It takes a week to make."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "關鍵句：There is no charge。這段的意思是「不收費，大約五分鐘就好。騎腳踏車上班的人不受影響」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_036",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_036_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Hi, this is Dana from the finance team, calling for Eric.",
+    "zh": "嗨 Eric，我是財務部的 Dana。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I'm looking at the travel costs you sent in for your trip to Chicago, and I have two questions.",
+    "zh": "我正在看你芝加哥出差的費用，有兩個問題。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "First, there's no receipt for the hotel. Second, you wrote down two dinners on the same night. I think one of them may be a mistake.",
+    "zh": "第一，沒有飯店的收據；第二，同一天晚上寫了兩頓晚餐，我想其中一筆可能寫錯了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "If you can send me the receipt and a corrected form by Thursday, I can still pay you back this month. After that, you'll have to wait until the end of next month.",
+    "zh": "如果星期四前把收據和更正後的表格給我，這個月就能把錢退給你，超過的話就要等到下個月底。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the speaker calling about?",
+    "options": [
+     "Travel expenses",
+     "A hotel booking",
+     "A flight to Chicago",
+     "A dinner invitation"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "談的是出差費用。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is missing?",
+    "options": [
+     "A hotel receipt",
+     "A plane ticket",
+     "A passport",
+     "A signature"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：there's no receipt for the hotel。這段的意思是「第一，沒有飯店的收據；第二，同一天晚上寫了兩頓晚餐，我想其中一筆可能寫錯了」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen if Eric does not reply by Thursday?",
+    "options": [
+     "His trip will be canceled.",
+     "He will pay a fine.",
+     "He will lose his job.",
+     "He will be paid later."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "要等到下個月底才會付款。"
+   }
+  ]
+ },
+ {
+  "id": "l4_037",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_037_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Good evening, ladies and gentlemen, and welcome to the City Theater.",
+    "zh": "各位先生女士晚安，歡迎來到城市劇院。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Tonight's play will begin in five minutes. Please turn off your phones now.",
+    "zh": "今晚的戲五分鐘後開始，請現在關閉手機。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Taking pictures during the show is not allowed, but you are welcome to take photos with the actors in the lobby afterward.",
+    "zh": "演出期間禁止拍照，但歡迎結束後在大廳和演員合照。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "There will be one break of twenty minutes. Drinks can be ordered now, so they're ready for you at the break. Enjoy the show.",
+    "zh": "中場休息二十分鐘，飲料現在就可以先點，休息時就能取用。請欣賞演出。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are listeners asked to do now?",
+    "options": [
+     "Show their tickets",
+     "Turn off their phones",
+     "Take pictures",
+     "Leave the building"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：Please turn off your phones now。這段的意思是「今晚的戲五分鐘後開始，請現在關閉手機」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Where can listeners take photos with the actors?",
+    "options": [
+     "In the lobby",
+     "In the restaurant",
+     "On the stage",
+     "Outside the theater"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：with the actors in the lobby afterward。這段的意思是「演出期間禁止拍照，但歡迎結束後在大廳和演員合照」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the speaker say about drinks?",
+    "options": [
+     "They are free.",
+     "They can be ordered in advance.",
+     "They are not allowed.",
+     "They are sold after the show."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "現在先點，休息時就能拿。"
+   }
+  ]
+ },
+ {
+  "id": "l4_038",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_038_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Thank you all for helping to clean Pine Beach this morning. Over sixty people came, which is our best number ever.",
+    "zh": "謝謝大家今天早上來清理 Pine 海灘，來了超過六十人，是歷年最多。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Together, we collected almost three hundred kilos of trash.",
+    "zh": "我們一共撿了將近三百公斤的垃圾。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Most of it was plastic bottles, so we've asked the city to put more recycling bins near the parking lot.",
+    "zh": "大部分是寶特瓶，所以我們已經請市政府在停車場附近增設回收桶。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Sandwiches are ready at the white tent. And if you'd like to help again, please leave your e-mail address with Tony before you go.",
+    "zh": "白色帳篷那裡準備了三明治。如果您願意再來幫忙，離開前請把電子郵件留給 Tony。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What did the listeners do this morning?",
+    "options": [
+     "They built a tent.",
+     "They cleaned a beach.",
+     "They sold bottles.",
+     "They had a race."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：helping to clean Pine Beach。這段的意思是「謝謝大家今天早上來清理 Pine 海灘，來了超過六十人，是歷年最多」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What has the group asked the city to do?",
+    "options": [
+     "Close the beach parking lot",
+     "Provide more recycling bins",
+     "Sell sandwiches",
+     "Give a prize"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：put more recycling bins near the parking lot。這段的意思是「大部分是寶特瓶，所以我們已經請市政府在停車場附近增設回收桶」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why should listeners speak to Tony?",
+    "options": [
+     "To join a future event",
+     "To return a tool",
+     "To find a lost item",
+     "To get a sandwich"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "願意再來幫忙的人把電子郵件留給 Tony。"
+   }
+  ]
+ },
+ {
+  "id": "l4_039",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_039_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Good morning, everyone. I want to update you on the new warehouse in Portland.",
+    "zh": "大家早安，我要報告波特蘭新倉庫的進度。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Construction finished on time, but the robots that will move the boxes haven't arrived yet. They're being held at the port.",
+    "zh": "工程準時完成，但搬運箱子的機器人還沒到，卡在港口。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "So we will still open on June first, but for the first few weeks, our staff will do the work by hand.",
+    "zh": "所以我們還是六月一號啟用，但前幾週會由員工人工作業。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "We need twenty people from this location to help. We'll pay for your hotel and meals. If you're interested, please sign up with Rosa by noon.",
+    "zh": "我們需要這裡的二十位同仁去支援，飯店和餐費由公司支付。有興趣的人請在中午前向 Rosa 報名。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the problem with the new warehouse?",
+    "options": [
+     "Construction is not finished.",
+     "Some equipment has not arrived.",
+     "The rent is too high.",
+     "It is too small."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：the robots haven't arrived yet。這段的意思是「工程準時完成，但搬運箱子的機器人還沒到，卡在港口」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What will happen on June first?",
+    "options": [
+     "The warehouse will open.",
+     "The staff will take a holiday.",
+     "The robots will be delivered.",
+     "A new port will be built."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "關鍵句：we will still open on June first。這段的意思是「所以我們還是六月一號啟用，但前幾週會由員工人工作業」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are the volunteers offered?",
+    "options": [
+     "A higher position",
+     "Free hotel rooms and food",
+     "Three extra vacation days",
+     "A robot"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：We'll pay for your hotel and meals。這段的意思是「我們需要這裡的二十位同仁去支援，飯店和餐費由公司支付。有興趣的人請在中午前向 Rosa 報名」。"
+   }
+  ]
+ },
+ {
+  "id": "l4_040",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_040_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Hi, I'm Victor, and I'm the owner of Victor's Bikes. For thirty years, we've been helping people in this town ride safely.",
+    "zh": "嗨，我是 Victor 腳踏車店的老闆 Victor，三十年來我們一直幫助鎮上的人安全騎車。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "This month, bring in your bicycle, and we'll check the brakes and tires for free.",
+    "zh": "這個月把腳踏車帶來，我們免費檢查煞車和輪胎。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "If anything needs to be fixed, most repairs are done the same day.",
+    "zh": "如果需要維修，大部分當天就能完成。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "And if you're looking for something new, come and try one of our electric bikes on the path behind the store. We're on Mill Road, and we're closed on Mondays.",
+    "zh": "想買新車的話，歡迎到店後方的車道試騎電動腳踏車。我們在 Mill Road，星期一公休。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is offered for free this month?",
+    "options": [
+     "A class on safe riding",
+     "A bicycle safety check",
+     "A new tire",
+     "An electric bike"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：check the brakes and tires for free。這段的意思是「這個月把腳踏車帶來，我們免費檢查煞車和輪胎」。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the speaker say about repairs?",
+    "options": [
+     "They are done on Mondays only.",
+     "They are usually finished quickly.",
+     "They cost more this month.",
+     "They must be booked on the Web site."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "關鍵句：most repairs are done the same day。這段的意思是「如果需要維修，大部分當天就能完成」。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What can customers do behind the store?",
+    "options": [
+     "Watch a race",
+     "Park their cars",
+     "Wash their bicycles",
+     "Test an electric bike"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "關鍵句：try one of our electric bikes on the path behind the store。這段的意思是「想買新車的話，歡迎到店後方的車道試騎電動腳踏車。我們在 Mill Road，星期一公休」。"
+   }
+  ]
+ }
 ]

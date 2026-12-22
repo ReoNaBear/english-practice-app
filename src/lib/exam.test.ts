@@ -20,7 +20,9 @@ describe('exam & mock exam', () => {
     expect(mock.listening.length).toBeLessThanOrEqual(100)
     expect(mock.reading.length).toBeGreaterThan(0)
     expect(mock.reading.length).toBeLessThanOrEqual(100)
-    expect(mock.listening.some((q) => q.part === 1)).toBe(true)
+    const n = (part: number) => mock.listening.filter((q) => q.part === part).length
+    expect([n(1), n(2), n(3), n(4)]).toEqual([6, 25, 39, 30])
+    expect(mock.reading).toHaveLength(100)
     expect(mock.reading.some((q) => q.part === 6)).toBe(true)
   })
 

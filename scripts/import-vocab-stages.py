@@ -122,26 +122,6 @@ def main() -> None:
         chunk = []
         for idx_in_stage, (_, w, phon, pos, zh) in enumerate(picked[start:end]):
             cur_id += 1
-            if pos == "verb":
-                en_b = f"Our department plans to {w} the new process next quarter."
-                zh_b = f"我們部門計畫下一季執行 {w}（{zh}）這個新流程。"
-                en_w = f"Could you help {w} this before Friday's deadline?"
-                zh_w = f"週五截止前你能幫忙 {w}（{zh}）嗎？"
-            elif pos == "adjective":
-                en_b = f"The manager proposed a {w} solution for the regional office."
-                zh_b = f"經理為區域辦公室提出了一個 {w}（{zh}）的方案。"
-                en_w = f"Feedback from the client was surprisingly {w}."
-                zh_w = f"客戶給的回饋出乎意料地 {w}（{zh}）。"
-            elif pos == "adverb":
-                en_b = f"The support team responded {w} to every customer inquiry."
-                zh_b = f"客服團隊對每筆顧客詢問都 {w}（{zh}）地回覆。"
-                en_w = f"Please review the attached spreadsheet {w}."
-                zh_w = f"請 {w}（{zh}）檢視隨附的試算表。"
-            else:
-                en_b = f"Please review the {w} before tomorrow's client meeting."
-                zh_b = f"請在明天客戶會議前先檢視這份 {w}（{zh}）。"
-                en_w = f"We discussed the {w} during today's team sync."
-                zh_w = f"我們在今天的團隊會議討論了 {w}（{zh}）。"
             chunk.append({
                 "id": f"vocab_{cur_id:04d}",
                 "word": w,
@@ -152,15 +132,7 @@ def main() -> None:
                 "phase": phase,
                 "stage": stage,
                 "difficulty": diff,
-                "contexts": {
-                    "toeic_business": {"en": en_b, "zh": zh_b},
-                    "workplace_pro": {"en": en_w, "zh": zh_w},
-                    "local_usage": {
-                        "us_local": f"Let's check {w} before the deadline.",
-                        "uk_local": f"Shall we review {w} ahead of the deadline?",
-                        "slang_note_zh": "核心高頻字彙，建議搭配聽音與例句記憶。",
-                    },
-                },
+                # 例句由 scripts/vocab-curated/ 人工撰寫,不自動套版
             })
         out_path = os.path.join(out_dir, f"stage_{stage}.json")
         with open(out_path, "w", encoding="utf-8") as fp:

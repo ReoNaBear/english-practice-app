@@ -10,6 +10,7 @@ import {
   renameCat,
   toggleEquipCatItem,
 } from '../lib/companion'
+import CatArt, { CAT_POSES, CatItemIcon } from './CatArt'
 import { useProgress } from '../store/ProgressContext'
 import { CAT_STAGES } from '../lib/companion'
 import { todayStr } from '../lib/storage'
@@ -20,7 +21,8 @@ export default function DashCat() {
   const [shopOpen, setShopOpen] = useState(false)
   const [editingName, setEditingName] = useState(false)
   const [draftName, setDraftName] = useState('')
-  const [previewAdult, setPreviewAdult] = useState(false)
+  const [previewScore, setPreviewScore] = useState<number | null>(null)
+  const [pose, setPose] = useState(0)
   const petTimer = useRef<number | undefined>(undefined)
 
   useEffect(() => () => window.clearTimeout(petTimer.current), [])
@@ -29,9 +31,11 @@ export default function DashCat() {
   const coins = availableCoins(progress)
   const { current, next, pct } = catStageOf(progress.estScore)
   const msg = catDialogue(progress)
+  const displayStage = previewScore === null ? current : catStageOf(previewScore).current
 
   const handlePet = () => {
     setPurring(true)
+    setPose((currentPose) => (currentPose + 1) % CAT_POSES.length)
     update((p) => petCat(p))
     window.clearTimeout(petTimer.current)
     petTimer.current = window.setTimeout(() => setPurring(false), 1800)
@@ -50,15 +54,12 @@ export default function DashCat() {
           onClick={handlePet}
           title="摸摸貓咪"
           aria-label={`摸摸${c.name}`}
-          className="relative flex h-52 items-end justify-center overflow-hidden bg-[#e6e9dc] pt-3 transition-colors hover:bg-[#dfe6d8] md:h-full md:min-h-72"
+          className="relative flex h-64 items-end justify-center overflow-hidden bg-[#e6e9dc] px-2 pt-10 transition-colors hover:bg-[#dfe6d8] md:h-full md:min-h-72"
         >
           <span className="absolute left-4 top-3 rounded-full bg-surface/80 px-3 py-1 text-xs font-medium text-strong">一起慢慢長大</span>
-          <span className={`cat-motion ${purring ? 'cat-motion--petting' : ''}`}>
-            <img src={`${import.meta.env.BASE_URL}images/${current.id === 'newborn' && !previewAdult ? 'cat-kitten-awake.png' : 'cat-companion.png'}`} alt="" className="cat-motion__image" />
-            <img src={`${import.meta.env.BASE_URL}images/${current.id === 'newborn' && !previewAdult ? 'cat-kitten.png' : 'cat-blink.png'}`} alt="" aria-hidden="true" className={`cat-motion__blink ${current.id === 'newborn' && !previewAdult ? 'cat-motion__blink--kitten' : ''} ${purring ? 'cat-motion__blink--petting' : ''}`} />
-          </span>
+          <CatArt stage={CAT_STAGES.indexOf(displayStage)} pose={CAT_POSES[pose]} items={c.equipped} happy={purring} />
           {purring && <span aria-hidden="true" className="cat-affection">♥</span>}
-          <span className="absolute bottom-2 right-3 rounded-full bg-surface/85 px-2 py-1 text-xs text-strong">點我摸摸</span>
+          <span className="absolute bottom-2 right-3 rounded-full bg-surface/85 px-2 py-1 text-xs text-strong">摸摸・換姿勢</span>
         </button>
 
         <div className="w-full space-y-3 p-4 md:p-6">
@@ -129,7 +130,12 @@ export default function DashCat() {
               {shopOpen ? '收起裝扮' : `裝扮小舖 ${c.unlocked.length}/${CAT_ITEMS.length}`}
             </button>
           </div>
-          {current.id === 'newborn' && <button type="button" onClick={() => setPreviewAdult((show) => !show)} aria-pressed={previewAdult} className="min-h-11 text-sm text-accent underline underline-offset-4">{previewAdult ? '回到目前的小奶貓' : '看看長大後的樣子'}</button>}
+          <label className="flex flex-wrap items-center gap-2 text-sm text-muted">預覽成長階段
+            <select value={previewScore === null ? '' : previewScore} onChange={(e) => { setPreviewScore(e.target.value === '' ? null : Number(e.target.value)); setPose(0) }} className="min-h-11 rounded-xl border border-line bg-bg px-3 text-strong">
+              <option value="">目前階段</option>
+              {CAT_STAGES.map((stage) => <option key={stage.id} value={stage.minScore}>{stage.minScore} 分・{stage.title}</option>)}
+            </select>
+          </label>
           <details className="text-xs text-muted"><summary className="cursor-pointer py-1">查看成長階段</summary><p className="pt-1">{current.desc}</p><p className="pt-1">{CAT_STAGES.map((stage) => `${stage.minScore} 分 ${stage.title}`).join(' · ')}</p></details>
         </div>
       </div>
@@ -145,7 +151,8 @@ export default function DashCat() {
               return (
                 <div key={item.id} className="flex flex-col justify-between gap-2 rounded-xl border border-line bg-bg p-3">
                   <div>
-                    <div className="flex flex-wrap items-center justify-between gap-2">
+                    <CatItemIcon id={item.id} />
+                    <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
                       <span className="font-medium text-strong">{item.name}</span>
                       <span className="font-mono text-xs text-muted">{owned ? '已擁有' : `${item.cost} 喵幣`}</span>
                     </div>

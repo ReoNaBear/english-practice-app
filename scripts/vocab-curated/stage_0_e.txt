@@ -1,0 +1,219 @@
+# 單字|詞性|意思|例句|例句中文
+reveal|verb|透露；揭露|They will reveal the winner tonight.|他們今晚會公布得獎者。
+responsibility|noun|責任|Safety is everyone's responsibility.|安全是每個人的責任。
+arrive|verb|抵達|What time does the plane arrive?|飛機幾點抵達？
+east|noun|東方；東部|The sun rises in the east.|太陽從東邊升起。
+improve|verb|改善；進步|I want to improve my English.|我想加強英文。
+protect|verb|保護|Wear a hat to protect your face.|戴帽子保護臉部。
+discussion|noun|討論|We had a long discussion about it.|我們針對這件事討論了很久。
+fish|noun|魚|We had fish for dinner.|我們晚餐吃魚。
+phone|noun|電話；手機|My phone is ringing.|我的電話在響。
+happy|adjective|快樂的|I am happy to see you.|很高興見到你。
+sex|noun|性別；性|Please write your age and sex on the form.|請在表格上填寫年齡和性別。
+suffer|verb|受苦；患有|Many people suffer from back pain.|很多人有背痛的困擾。
+bit|noun|一點點|I am a bit tired.|我有一點累。
+necessary|adjective|必要的|It is not necessary to pay now.|現在不需要付款。
+fire|noun|火；火災|Do not use the lift in a fire.|火災時請勿搭電梯。
+introduce|verb|介紹|Let me introduce my coworker.|讓我介紹我的同事。
+card|noun|卡片|Here is my business card.|這是我的名片。
+feature|noun|特色；功能|The best feature is the camera.|最棒的特色是相機。
+traditional|adjective|傳統的|We tried traditional Thai food.|我們嘗試了傳統泰國菜。
+hang|verb|掛|You can hang your coat here.|你可以把外套掛在這裡。
+forward|adverb|向前|I look forward to seeing you.|我很期待見到你。
+rock|noun|岩石；搖滾樂|He sat on a big rock.|他坐在一塊大石頭上。
+publish|verb|出版；發布|They publish a new book every month.|他們每個月出版一本新書。
+heavy|adjective|重的；大量的|This suitcase is too heavy.|這個行李箱太重了。
+crime|noun|犯罪|There is little crime in this town.|這個小鎮很少有犯罪。
+artist|noun|藝術家|The artist lives by the sea.|那位藝術家住在海邊。
+executive|noun|主管；高階主管|She is a senior executive at the bank.|她是銀行的高階主管。
+enjoy|verb|享受；喜歡|Enjoy your meal!|請慢用！
+announce|verb|宣布|They will announce the news today.|他們今天會宣布消息。
+dog|noun|狗|The dog is sleeping under the table.|狗在桌子下面睡覺。
+attempt|noun|嘗試|He passed the test on his first attempt.|他第一次考就通過了。
+answer|verb|回答；接聽|Please answer the phone.|請接電話。
+strategy|noun|策略|We need a new sales strategy.|我們需要新的銷售策略。
+chair|noun|椅子|This chair is very comfortable.|這張椅子很舒服。
+admit|verb|承認|I admit that I was wrong.|我承認我錯了。
+assume|verb|假設；以為|I assume you know the rules.|我想你應該知道規則。
+customer|noun|顧客|The customer wants a refund.|那位顧客想退款。
+village|noun|村莊|She grew up in a small village.|她在小村莊長大。
+item|noun|項目；物品|This item is on sale.|這項商品在特價。
+fill|verb|填滿；填寫|Please fill the bottle with water.|請把瓶子裝滿水。
+bar|noun|酒吧；條狀物|We met at the hotel bar.|我們在飯店的酒吧見面。
+network|noun|網路；人脈|The office network is down.|辦公室的網路斷了。
+shop|noun|商店|The shop closes at eight.|那間店八點打烊。
+surface|noun|表面|Clean the surface with a soft cloth.|用軟布擦拭表面。
+trouble|noun|麻煩；困難|I had trouble finding the office.|我好不容易才找到辦公室。
+shoot|verb|拍攝；射擊|They will shoot the video on Friday.|他們星期五會拍影片。
+goods|noun|商品；貨物|The goods will arrive next week.|貨物下星期會到。
+six|number|六|The shop closes at six.|這間店六點打烊。
+radio|noun|廣播；收音機|I listen to the radio in the car.|我在車上聽廣播。
+basis|noun|基礎；依據|We meet on a weekly basis.|我們每週開一次會。
+truth|noun|真相；實話|Please tell me the truth.|請告訴我真相。
+demand|noun|需求；要求|There is a high demand for nurses.|護理師的需求很高。
+weight|noun|重量；體重|What is the weight of this box?|這個箱子多重？
+environmental|adjective|環境的|The company cares about environmental issues.|這間公司關心環境議題。
+successful|adjective|成功的|She is a successful writer.|她是成功的作家。
+argument|noun|爭吵；論點|They had an argument about money.|他們為了錢吵架。
+per|preposition|每一|The room costs 80 dollars per night.|房間每晚八十美元。
+shake|verb|搖動；握（手）|Shake the bottle before you drink.|喝之前先搖一搖瓶子。
+prevent|verb|預防；防止|Washing your hands can prevent disease.|洗手可以預防疾病。
+push|verb|推|Push the door to open it.|推門就能打開。
+normal|adjective|正常的|It is normal to feel nervous.|覺得緊張是正常的。
+above|preposition|在…上方；超過|The clock is above the door.|時鐘在門的上方。
+professional|adjective|專業的；職業的|She gave us professional advice.|她給了我們專業的建議。
+fly|verb|飛；搭飛機|We fly to London tomorrow.|我們明天飛倫敦。
+fear|noun|害怕；恐懼|He has a fear of dogs.|他怕狗。
+wish|verb|希望；祝福|I wish you good luck.|祝你好運。
+original|adjective|原本的；原創的|Do you have the original receipt?|你有收據正本嗎？
+basic|adjective|基本的|I know some basic French.|我會一些基礎法文。
+peace|noun|和平；平靜|I need some peace and quiet.|我需要一點安靜。
+element|noun|要素；元素|Trust is a key element of teamwork.|信任是團隊合作的關鍵要素。
+edge|noun|邊緣|Don't sit on the edge of the table.|不要坐在桌邊。
+nice|adjective|好的；親切的|Have a nice day.|祝你有美好的一天。
+employee|noun|員工|Every employee gets a name tag.|每位員工都會拿到名牌。
+generally|adverb|一般來說；通常|Shops here generally open at ten.|這裡的商店通常十點開門。
+principle|noun|原則|Honesty is an important principle.|誠實是重要的原則。
+trial|noun|試用；審判|You can try it with a free trial.|你可以免費試用。
+encourage|verb|鼓勵|My parents encourage me to travel.|我爸媽鼓勵我去旅行。
+means|noun|方法；手段|The bus is a cheap means of travel.|公車是便宜的交通方式。
+author|noun|作者|Who is the author of this book?|這本書的作者是誰？
+mouth|noun|嘴巴|Open your mouth, please.|請張開嘴巴。
+majority|noun|大多數|The majority of our customers are women.|我們的顧客大多是女性。
+attitude|noun|態度|He has a positive attitude.|他態度很正面。
+replace|verb|更換；取代|I need to replace the battery.|我需要換電池。
+notice|noun|通知；公告|There is a notice on the door.|門上有張公告。
+horse|noun|馬|She can ride a horse.|她會騎馬。
+outside|adverb|在外面|Let's wait outside.|我們在外面等吧。
+collection|noun|收藏；收集|He has a large collection of stamps.|他收藏了很多郵票。
+version|noun|版本|Please use the new version.|請使用新版本。
+box|noun|箱子；盒子|What is in the box?|箱子裡是什麼？
+perform|verb|表演；執行|The band will perform tonight.|樂團今晚會表演。
+previous|adjective|先前的|Do you have any previous experience?|你有相關經驗嗎？
+imagine|verb|想像|I can't imagine life without coffee.|我無法想像沒有咖啡的生活。
+forget|verb|忘記|Don't forget your keys.|別忘了帶鑰匙。
+stone|noun|石頭|The wall is made of stone.|這面牆是石頭做的。
+express|verb|表達|It is hard to express my feelings.|我的感受很難表達。
+access|noun|進入；使用權|Guests have free access to the pool.|房客可以免費使用泳池。
+immediately|adverb|立刻|Please call me immediately.|請立刻打給我。
+sound|noun|聲音|I heard a strange sound.|我聽到奇怪的聲音。
+pain|noun|疼痛|I have a pain in my back.|我背痛。
+union|noun|工會；聯盟|The workers joined a union.|工人們加入了工會。
+application|noun|申請；應用程式|Please send your application by Friday.|請在星期五前寄出申請。
+leg|noun|腿|He hurt his leg playing football.|他踢足球時腿受傷了。
+shoulder|noun|肩膀|My shoulder hurts.|我肩膀痛。
+present|noun|禮物；現在|I bought a present for my mother.|我買了禮物給媽媽。
+clearly|adverb|清楚地|Please speak clearly.|請說清楚一點。
+sea|noun|海|The hotel is by the sea.|飯店在海邊。
+press|verb|按；壓|Press this button to start.|按這個按鈕開始。
+effective|adjective|有效的|This is an effective way to study.|這是有效的讀書方法。
+huge|adjective|巨大的|They live in a huge house.|他們住在超大的房子裡。
+variety|noun|多樣；種類|The menu has a variety of dishes.|菜單上有各式各樣的菜。
+finger|noun|手指|I cut my finger.|我割到手指了。
+beautiful|adjective|美麗的|What a beautiful garden!|好美的花園！
+marriage|noun|婚姻|They have a happy marriage.|他們婚姻幸福。
+owner|noun|擁有者；老闆|Who is the owner of this car?|這輛車的車主是誰？
+kitchen|noun|廚房|My father is in the kitchen.|我爸爸在廚房。
+title|noun|標題；職稱|What is the title of the book?|這本書的書名是什麼？
+object|noun|物體；物品|What is that object on the table?|桌上那個東西是什麼？
+impact|noun|影響；衝擊|The change had a big impact on sales.|這項改變對銷售影響很大。
+refuse|verb|拒絕|He may refuse our offer.|他可能會拒絕我們的提議。
+candidate|noun|候選人；應徵者|She is the best candidate for the job.|她是這份工作的最佳人選。
+obviously|adverb|顯然|He is obviously tired.|他顯然累了。
+option|noun|選項；選擇|We have only one option.|我們只有一個選擇。
+miss|verb|錯過；想念|Hurry, or you will miss the bus.|快點，不然會錯過公車。
+opinion|noun|意見；看法|What is your opinion?|你的看法如何？
+partner|noun|夥伴；伴侶|He is my business partner.|他是我的事業夥伴。
+eventually|adverb|最後；終究|We eventually found the hotel.|我們最後找到了飯店。
+minister|noun|部長|The minister will visit the school.|部長會來參觀學校。
+adult|noun|成人|One adult ticket, please.|請給我一張成人票。
+complete|verb|完成|Please complete the form.|請填完表格。
+civil|adjective|公民的；民事的|He is a civil engineer.|他是土木工程師。
+travel|verb|旅行；出差|I travel for work every month.|我每個月都要出差。
+easily|adverb|容易地|You can easily find it online.|你在網路上很容易找到。
+examine|verb|檢查|The doctor will examine you now.|醫生現在要為你檢查。
+visit|verb|拜訪；參觀|We will visit the museum tomorrow.|我們明天要參觀博物館。
+forest|noun|森林|We walked through the forest.|我們穿過森林。
+aspect|noun|方面|Price is only one aspect of the deal.|價格只是這筆交易的其中一個方面。
+following|adjective|接下來的；下列的|Please answer the following questions.|請回答下列問題。
+realize|verb|意識到；發現|I didn't realize it was so late.|我沒發現已經這麼晚了。
+speech|noun|演講|She gave a short speech.|她做了簡短的演講。
+hot|adjective|熱的；辣的|Be careful, the soup is hot.|小心，湯很燙。
+function|noun|功能|What is the function of this button?|這個按鈕的功能是什麼？
+possibility|noun|可能性|There is a possibility of snow.|有可能會下雪。
+anyway|adverb|無論如何；總之|It was raining, but we went anyway.|當時在下雨，但我們還是去了。
+gas|noun|瓦斯；汽油（美式）|We need to stop for gas.|我們需要停下來加油。
+newspaper|noun|報紙|He reads the newspaper at breakfast.|他吃早餐時看報紙。
+respond|verb|回應；回覆|Please respond by Monday.|請在星期一前回覆。
+unless|conjunction|除非|I will go unless it rains.|除非下雨，不然我會去。
+agent|noun|代理人；專員|Please speak to a ticket agent.|請洽票務人員。
+expert|noun|專家|She is an expert on wine.|她是葡萄酒專家。
+chairman|noun|主席；董事長|The chairman opened the meeting.|主席宣布開會。
+politics|noun|政治|I don't want to talk about politics.|我不想談政治。
+whom|pronoun|誰（當受詞，正式用語）|To whom should I send this letter?|這封信我該寄給誰？
+beat|verb|打敗；敲打|Our team beat them last night.|我們隊昨晚打敗了他們。
+past|preposition|經過；超過|Walk past the bank and turn left.|走過銀行後左轉。
+positive|adjective|正面的；積極的|We got positive feedback from customers.|我們收到顧客的正面回饋。
+survey|noun|問卷調查|Please take our short survey.|請填寫我們的簡短問卷。
+concept|noun|概念|The concept is easy to understand.|這個概念很容易懂。
+commercial|adjective|商業的|This is a commercial building.|這是商業大樓。
+define|verb|定義；界定|Can you define this word?|你可以為這個字下定義嗎？
+inside|preposition|在…裡面|The keys are inside the drawer.|鑰匙在抽屜裡。
+procedure|noun|程序；步驟|Please follow the safety procedure.|請遵守安全程序。
+attend|verb|參加；出席|I have to attend a meeting.|我得參加一場會議。
+decade|noun|十年|They have worked together for a decade.|他們共事十年了。
+advantage|noun|優點；優勢|One advantage of this phone is its size.|這支手機的優點之一是尺寸。
+left|adjective|左邊的|Raise your left hand.|舉起你的左手。
+wind|noun|風|The wind is strong today.|今天風很大。
+independent|adjective|獨立的|She is a very independent child.|她是個很獨立的孩子。
+operate|verb|操作；營運|Do you know how to operate this machine?|你知道怎麼操作這台機器嗎？
+solution|noun|解決方法|We found a simple solution.|我們找到了簡單的解決方法。
+store|noun|商店|The store opens at nine.|商店九點開門。
+technique|noun|技巧；技術|He taught me a new cooking technique.|他教我新的烹飪技巧。
+communication|noun|溝通|Good communication is important at work.|良好的溝通在工作上很重要。
+lady|noun|女士|The lady at the desk helped me.|櫃台的女士幫了我。
+text|noun|文字；簡訊|I sent you a text this morning.|我今天早上傳了簡訊給你。
+debate|noun|辯論|The debate lasted for two hours.|辯論持續了兩小時。
+safety|noun|安全|Safety comes first.|安全第一。
+county|noun|郡；縣|He works for the county government.|他在縣政府工作。
+safe|adjective|安全的|Is the water safe to drink?|這裡的水可以安全飲用嗎？
+affair|noun|事務；事情|The dinner was a small family affair.|那頓晚餐是小型的家庭聚會。
+vote|verb|投票|You can vote at the school.|你可以在學校投票。
+skin|noun|皮膚|This cream is good for dry skin.|這款乳霜適合乾燥肌膚。
+yourself|pronoun|你自己|Please introduce yourself.|請自我介紹。
+least|adverb|最少；（at least）至少|I sleep at least seven hours.|我至少睡七小時。
+towards|preposition|朝向|He is walking towards the station.|他正朝車站走去。
+reform|noun|改革|People want education reform.|民眾希望教育改革。
+stare|verb|盯著看|It is rude to stare at people.|盯著別人看很沒禮貌。
+religious|adjective|宗教的；虔誠的|It is a religious holiday.|那是宗教節日。
+reality|noun|現實|Her dream became a reality.|她的夢想成真了。
+third|adjective|第三的|This is my third visit to Paris.|這是我第三次來巴黎。
+lack|noun|缺乏|The problem is a lack of time.|問題在於時間不夠。
+united|adjective|團結的；聯合的|We are united as a team.|我們是團結的團隊。
+competition|noun|比賽；競爭|She won a singing competition.|她贏了歌唱比賽。
+district|noun|區；行政區|Our office is in the business district.|我們的辦公室在商業區。
+scale|noun|規模；磅秤|Put the fruit on the scale.|把水果放在磅秤上。
+nor|conjunction|也不|He doesn't drink, nor does he smoke.|他不喝酒，也不抽菸。
+sister|noun|姊妹|My sister works in a hotel.|我姊姊在飯店工作。
+recognize|verb|認出；承認|I didn't recognize you with short hair.|你剪短髮，我沒認出來。
+release|verb|發布；釋放|They will release the album in June.|他們六月會發行專輯。
+laugh|verb|笑|His jokes always make me laugh.|他的笑話總是讓我發笑。
+army|noun|軍隊；陸軍|He was in the army for two years.|他當過兩年兵。
+aware|adjective|知道的；意識到的|Are you aware of the new rule?|你知道新規定嗎？
+key|noun|鑰匙；關鍵|I lost my room key.|我弄丟了房間鑰匙。
+interview|noun|面試；訪問|I have a job interview tomorrow.|我明天有工作面試。
+gain|verb|獲得；增加|You will gain a lot of experience.|你會獲得很多經驗。
+spirit|noun|精神|I love the team's spirit.|我喜歡這個團隊的精神。
+generation|noun|世代|The young generation loves this app.|年輕世代很愛這個應用程式。
+stuff|noun|東西（口語）|You can leave your stuff here.|你可以把東西放這裡。
+appropriate|adjective|適當的|Jeans are not appropriate for the interview.|面試不適合穿牛仔褲。
+target|noun|目標|We reached our sales target.|我們達成了銷售目標。
+video|noun|影片|Please watch this short video.|請看這段短片。
+credit|noun|信用；學分|I lost my credit card.|我的信用卡不見了。
+obtain|verb|取得|You must obtain a visa first.|你必須先取得簽證。
+sexual|adjective|性的；性別的|The company has rules against sexual harassment.|公司有防治性騷擾的規定。
+alone|adverb|獨自|She lives alone.|她一個人住。
+nuclear|adjective|核能的；核子的|The nuclear plant is far from the city.|核電廠離市區很遠。
+cultural|adjective|文化的|We enjoyed the cultural events.|我們很喜歡那些文化活動。
+painting|noun|畫；繪畫|There is a painting on the wall.|牆上有一幅畫。
+spring|noun|春天|The flowers bloom in spring.|花在春天綻放。
