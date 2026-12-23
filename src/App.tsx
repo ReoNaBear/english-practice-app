@@ -2,6 +2,7 @@ import { Suspense, lazy, useEffect, useState } from 'react'
 import { HashRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { ProgressProvider, useProgress } from './store/ProgressContext'
 import { clearKept, pruneKept } from './lib/keep'
+import { useAutoBackup } from './store/useAutoBackup'
 import { useApplyTheme } from './store/useTheme'
 import DashboardPage, { ProgressPage } from './pages/DashboardPage'
 import DashActions from './components/DashActions'
@@ -20,6 +21,7 @@ const WordsPage = lazy(() => import('./pages/WordsPage'))
 const ReportsPage = lazy(() => import('./pages/ReportsPage'))
 const SaveCenter = lazy(() => import('./pages/SaveCenter'))
 const PhonicsPage = lazy(() => import('./pages/PhonicsPage'))
+const OutputPage = lazy(() => import('./pages/OutputPage'))
 const GrammarLessonsPage = lazy(() => import('./pages/GrammarLessonsPage'))
 
 const tabs = [
@@ -30,7 +32,7 @@ const tabs = [
   { to: '/save', label: '存檔' },
 ]
 
-const LEARN_PATHS = ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/drill', '/exam', '/mistakes', '/words', '/reports']
+const LEARN_PATHS = ['/vocab', '/reading', '/part5', '/part6', '/listening', '/shadow', '/phonics', '/grammar', '/output', '/drill', '/exam', '/mistakes', '/words', '/reports']
 
 function Shell() {
   const { progress, replace, update, ready } = useProgress()
@@ -42,6 +44,7 @@ function Shell() {
     if (learning || pathname === '/learn') setLastLearn(pathname + search)
   }, [learning, pathname, search])
   useEffect(pruneKept, [])
+  useAutoBackup()
   useApplyTheme()
   const cycle = () =>
     update((p) => {
@@ -92,6 +95,7 @@ function Shell() {
               <Route path="/phonics" element={<PhonicsPage />} />
               <Route path="/grammar" element={<GrammarLessonsPage />} />
               <Route path="/listening" element={<ListeningPage />} />
+              <Route path="/output" element={<OutputPage />} />
               <Route path="/part6" element={<Part6Page />} />
               <Route path="/mistakes" element={<MistakesPage />} />
               <Route path="/words" element={<WordsPage />} />

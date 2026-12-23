@@ -32,7 +32,7 @@ export function skillOf(itemId: string | undefined): LabSkill | null {
   if (/^l[1-4]_/.test(itemId)) return 'listening'
   if (itemId.startsWith('p5_')) return 'grammar'
   if (itemId.startsWith('p6_')) return 'part6'
-  if (itemId.startsWith('read_')) return 'reading'
+  if (itemId.startsWith('read_') || itemId.startsWith('pp_')) return 'reading'
   return null
 }
 

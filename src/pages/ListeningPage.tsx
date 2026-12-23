@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { allListening } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, wrongMessage } from '../lib/gamify'
@@ -6,18 +6,35 @@ import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
 import { LISTENING_ROUND, isBeginner, loadHeard, orderListening, pickDailyListening, pushHeard } from '../lib/daily'
 import { pauseOthers } from '../lib/audio'
+import { SCENES, loadNoise, playNoise, rateFor, saveNoise, stopNoise, type NoiseSetting, type Scene } from '../lib/ambience'
 import ReportButton from '../components/ReportButton'
 import WhyWrong from '../components/WhyWrong'
 import SentenceListen from '../components/SentenceListen'
 import type { ListeningPart, ListeningSet } from '../types'
 
 const LETTERS = ['A', 'B', 'C', 'D']
-const RATES = [0.75, 0.85, 1, 1.15] as const
+const RATES = [0.75, 0.85, 1, 1.15, 1.3, 'mix'] as const
 const PART_LABEL: Record<ListeningPart, string> = {
   1: 'Part 1 照片描述',
   2: 'Part 2 應答問題',
   3: 'Part 3 簡短對話',
   4: 'Part 4 簡短獨白',
+}
+
+/** 背景雜音:真實環境不會像錄音室那麼安靜 */
+function NoisePicker({ value, onChange }: { value: NoiseSetting; onChange: (v: NoiseSetting) => void }) {
+  const cls = (on: boolean) => `min-h-11 rounded-xl border px-3 text-sm ${on ? 'border-accent bg-accent-soft text-strong' : 'border-line bg-bg text-fg'}`
+  return (
+    <div className="flex flex-wrap items-center gap-2" role="group" aria-label="背景聲音">
+      <span className="text-sm text-muted">背景聲音</span>
+      {(Object.keys(SCENES) as Scene[]).map((s) => (
+        <button key={s} type="button" aria-pressed={value.scene === s} onClick={() => onChange({ ...value, scene: s })} className={cls(value.scene === s)}>{SCENES[s]}</button>
+      ))}
+      {value.scene !== 'off' && (
+        <button type="button" aria-pressed={value.level === 'high'} onClick={() => onChange({ ...value, level: value.level === 'high' ? 'low' : 'high' })} className={cls(value.level === 'high')}>大聲一點</button>
+      )}
+    </div>
+  )
 }
 
 export default function ListeningPage({ daily }: { daily?: { slot?: string; nextLabel: string; onDone: () => void } } = {}) {
@@ -38,6 +55,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
   const [answeredTotal, setAnsweredTotal] = useKept(slot, 'answeredTotal', 0)
   const [playCount, setPlayCount] = useKept(slot, 'playCount', 0)
   const [showScript, setShowScript] = useKept(slot, 'showScript', false)
+  const [noise, setNoise] = useState(loadNoise)
   const audioRef = useRef<HTMLAudioElement | null>(null)
 
   const filtered = useMemo(
@@ -51,8 +69,15 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
   useDropWhenDone(slot, !daily && done)
 
   useEffect(() => {
-    if (audioRef.current) audioRef.current.playbackRate = rate
-  }, [rate, setIdx])
+    if (audioRef.current) audioRef.current.playbackRate = rateFor(rate, currentSet)
+  }, [rate, currentSet])
+  // 換題或離開時,背景音要跟著停
+  useEffect(() => stopNoise, [setIdx, queue])
+  const changeNoise = (v: NoiseSetting) => {
+    setNoise(v)
+    saveNoise(v)
+    if (audioRef.current && !audioRef.current.paused) playNoise(v)
+  }
 
   const start = () => {
     if (filtered.length === 0) return
@@ -73,9 +98,10 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
     if (!el) return
     if (examMode && playCount >= 1) return
     pauseOthers(el)
-    el.playbackRate = rate
+    el.playbackRate = rateFor(rate, currentSet)
     el.currentTime = 0
-    void el.play()
+    playNoise(noise)
+    void el.play().catch(stopNoise)
     setPlayCount((c) => c + 1)
   }
 
@@ -181,6 +207,8 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
           <span className="text-base text-strong">考場實戰模式（每題限播 1 次、作答前隱藏 Part 1/2 選項文字）</span>
         </label>
 
+        <NoisePicker value={noise} onChange={changeNoise} />
+
         <p className="text-sm text-muted">
           每輪 {LISTENING_ROUND} 組，沒聽過的先出。這個分類還有 {filtered.filter((s) => !heardIds.has(s.id)).length} 組沒聽過。
         </p>
@@ -241,7 +269,7 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
       </div>
 
       <section className="space-y-4 rounded-xl border border-line bg-surface p-5 md:p-6">
-        <audio ref={audioRef} src={`./${currentSet.audio}`} preload="none" />
+        <audio ref={audioRef} src={`./${currentSet.audio}`} preload="none" onPause={stopNoise} onEnded={stopNoise} />
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="button"
@@ -262,11 +290,12 @@ export default function ListeningPage({ daily }: { daily?: { slot?: string; next
                   rate === r ? 'border-accent bg-accent-soft text-strong' : 'border-line bg-bg text-fg'
                 }`}
               >
-                {r}x
+                {r === 'mix' ? '每題不同' : `${r}x`}
               </button>
             ))}
           </div>
         </div>
+        <NoisePicker value={noise} onChange={changeNoise} />
 
         {currentSet.image && (
           <img

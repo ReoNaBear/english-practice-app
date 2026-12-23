@@ -11,7 +11,7 @@ const str = (v) => typeof v === 'string' && v.trim().length > 0
 const doms = (v) => Array.isArray(v) && v.length > 0 && v.every((x) => D.includes(x))
 const jsonIn = (d) => fs.readdirSync(d).filter((f) => f.endsWith('.json'))
 const anchorFiles = jsonIn(path.join(dir, 'anchor'))
-const files = [...jsonIn(dir), ...anchorFiles]
+const files = [...jsonIn(dir).filter((f) => f !== 'paraphrase.json'), ...anchorFiles]
 const fileOf = (f) => path.join(dir, anchorFiles.includes(f) ? 'anchor' : '', f)
 const seen = new Set()
 const count = { vocab: 0, reading: 0, part5: 0, part6: 0, listening: 0 }
@@ -145,6 +145,14 @@ for (const f of ['listening_p1_bank.json', 'listening_p2_bank.json', 'listening_
 const cues = JSON.parse(fs.readFileSync('src/lib/audioCues.json', 'utf8'))
 for (const f of files.filter((x) => x.startsWith('listening_'))) for (const x of load(f)) {
   if (cues[x.audio]?.length !== x.script.length) err(f, x.id, '逐句時間對不上，請重跑 scripts/gen-audio-cues.py')
+}
+// 同義詞替換：被替換的片語要在句子裡，選項四個不重複，正解不能靠長短或位置猜
+{
+  const qs = load('paraphrase.json')
+  for (const q of qs) if (!q.text.includes(q.phrase) || new Set(q.options).size !== 4 || !str(q.zh) || !str(q.note)) err('paraphrase', q.id, '欄位不完整')
+  const longest = qs.filter((q) => q.options.every((o, i) => i === q.answer_index || o.length < q.options[q.answer_index].length)).length
+  if (longest > qs.length * 0.45) err('paraphrase', '-', '正解太常是最長的')
+  for (const i of [0, 1, 2, 3]) if (qs.filter((q) => q.answer_index === i).length > qs.length * 0.4) err('paraphrase', '-', `正解過度集中在選項 ${'ABCD'[i]}`)
 }
 // 量尺模考：兩卷的題數與難度要相同，而且題目不可以和平常練習重複，不然量不準
 {

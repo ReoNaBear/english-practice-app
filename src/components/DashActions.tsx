@@ -12,6 +12,8 @@ const ENTRIES = [
   { to: '/part5', title: '文法(Part 5)', desc: '10 題,每題都有解析' },
   { to: '/part6', title: '段落填空(Part 6)', desc: '4 格短文與句子插入題' },
   { to: '/reading', title: '閱讀闖關(Part 7)', desc: '章節關卡與長難句' },
+  { to: '/drill?kind=type&key=paraphrase', title: '同義詞替換', desc: '同一件事換個說法,多益最愛考' },
+  { to: '/output', title: '口說與寫作', desc: '錄音、寫信,再對照範例' },
   { to: '/shadow', title: '下班跟讀模式', desc: '已學單字與例句連播' },
   { to: '/phonics', title: '音標與發音入門', desc: '母音子音辨析與字根拼讀' },
   { to: '/grammar', title: '基礎文法課', desc: '12 單元從零建立句型觀念' },

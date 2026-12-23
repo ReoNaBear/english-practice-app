@@ -45,6 +45,14 @@ class DB extends Dexie {
 }
 const db = new DB()
 
+export async function kvGet<T>(key: string): Promise<T | undefined> {
+  return (await db.kv.get(key))?.value as T | undefined
+}
+export async function kvPut(key: string, value: unknown): Promise<void> {
+  if (value === undefined) await db.kv.delete(key)
+  else await db.kv.put({ key, value })
+}
+
 export async function loadProgress(): Promise<UserProgress> {
   const row = await db.kv.get('progress')
   return row ? mergeProgress(row.value as Partial<UserProgress>) : defaultProgress()

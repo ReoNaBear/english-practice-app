@@ -244,4 +244,6 @@ export interface UserProgress {
   wrongWhy?: Record<string, WrongWhy>
   /** 選填:做過的題組 id → 最近一次作答是第幾天(1970-01-01 起算),模擬考用來優先抽沒做過的 */
   seenSets?: Record<string, number>
+  /** 選填:口說寫作題 id → 做過幾次 */
+  outputDone?: Record<string, number>
 }

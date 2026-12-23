@@ -1,5 +1,6 @@
 import { listeningQuestions, part6Questions, readingQuestions, type AnchorData, type AnchorForm, type MockQuestion } from './exam'
 import { shuffleSet, shuffleQuestion } from './shuffleOptions'
+import paraphraseData from '../data/paraphrase.json'
 import type { ListeningSet, Part5Question, Part6Passage, Reading, Vocab } from '../types'
 
 const load = <T,>(mods: Record<string, { default: T[] }>): T[] =>
@@ -87,10 +88,17 @@ export async function loadVocabFor(maxStage: number, ids: Iterable<string>): Pro
   return loaded
 }
 
+/** 同義詞替換:用特訓頁練,錯題也會進錯題本 */
+const paraphrases: MockQuestion[] = paraphraseData.map((q) => ({
+  id: q.id, setId: q.id, typeKey: 'paraphrase', domains: ['TOEIC_Core'], section: 'reading', part: 7,
+  prompt: `和「${q.phrase}」意思最接近的是？`, options: q.options, answerIndex: q.answer_index,
+  note: `${q.note}。`, passageEn: q.text, passageZh: q.zh,
+}))
+
 let bank: MockQuestion[] | null = null
 /** 聽力、Part 6、閱讀的所有題目(Part 5 有自己的題型,不在這裡) */
 export function questionBank(): MockQuestion[] {
-  bank ??= [...allListening.flatMap(listeningQuestions), ...allPart6.flatMap(part6Questions), ...allReading.flatMap(readingQuestions)]
+  bank ??= [...allListening.flatMap(listeningQuestions), ...allPart6.flatMap(part6Questions), ...allReading.flatMap(readingQuestions), ...paraphrases]
   return bank
 }
 

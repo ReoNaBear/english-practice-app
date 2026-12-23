@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "pp_001",
+  "text": "The meeting has been put off until Friday.",
+  "phrase": "put off",
+  "options": [
+   "canceled",
+   "recorded",
+   "delayed",
+   "started"
+  ],
+  "answer_index": 2,
+  "zh": "會議延到星期五。",
+  "note": "put off 是「延後」，和 delayed 一樣；canceled 是取消，不辦了"
+ },
+ {
+  "id": "pp_002",
+  "text": "All sales are final.",
+  "phrase": "final",
+  "options": [
+   "finished early",
+   "very cheap",
+   "not able to be returned",
+   "the last in the store"
+  ],
+  "answer_index": 2,
+  "zh": "售出後不能退換。",
+  "note": "final 用在買賣時，意思是不能退"
+ },
+ {
+  "id": "pp_003",
+  "text": "The shop is open around the clock.",
+  "phrase": "around the clock",
+  "options": [
+   "near a clock tower",
+   "every morning",
+   "until midnight",
+   "24 hours a day"
+  ],
+  "answer_index": 3,
+  "zh": "這間店二十四小時營業。",
+  "note": "around the clock 是「整天整夜」"
+ },
+ {
+  "id": "pp_004",
+  "text": "Parking is free of charge for guests.",
+  "phrase": "free of charge",
+  "options": [
+   "easy to find",
+   "only for a short time",
+   "not allowed",
+   "at no cost"
+  ],
+  "answer_index": 3,
+  "zh": "客人停車免費。",
+  "note": "free of charge 就是不用錢"
+ },
+ {
+  "id": "pp_005",
+  "text": "We are short of staff this week.",
+  "phrase": "short of staff",
+  "options": [
+   "paying workers less",
+   "training new workers",
+   "working fewer hours",
+   "in need of more workers"
+  ],
+  "answer_index": 3,
+  "zh": "這星期我們人手不足。",
+  "note": "short of 是「不夠」"
+ },
+ {
+  "id": "pp_006",
+  "text": "Ms. Reyes is in charge of the project.",
+  "phrase": "in charge of",
+  "options": [
+   "paid by",
+   "new to",
+   "responsible for",
+   "worried about"
+  ],
+  "answer_index": 2,
+  "zh": "Reyes 女士負責這個專案。",
+  "note": "in charge of 和 responsible for 都是「負責」"
+ },
+ {
+  "id": "pp_007",
+  "text": "The new phone sold out in one day.",
+  "phrase": "sold out",
+  "options": [
+   "was taken off sale",
+   "became cheaper",
+   "was sold by mail",
+   "became unavailable"
+  ],
+  "answer_index": 3,
+  "zh": "新手機一天就賣完。",
+  "note": "賣完就是買不到了，常換成 unavailable"
+ },
+ {
+  "id": "pp_008",
+  "text": "Please turn in your report by noon.",
+  "phrase": "turn in",
+  "options": [
+   "print",
+   "correct",
+   "rewrite",
+   "submit"
+  ],
+  "answer_index": 3,
+  "zh": "請在中午前交報告。",
+  "note": "turn in 是「交出去」，正式說法是 submit"
+ },
+ {
+  "id": "pp_009",
+  "text": "The hotel is within walking distance of the station.",
+  "phrase": "within walking distance of",
+  "options": [
+   "close to",
+   "behind",
+   "connected to",
+   "across from"
+  ],
+  "answer_index": 0,
+  "zh": "飯店從車站走路就到。",
+  "note": "走路就到，也就是很近"
+ },
+ {
+  "id": "pp_010",
+  "text": "The company laid off fifty workers.",
+  "phrase": "laid off",
+  "options": [
+   "hired",
+   "rewarded",
+   "trained",
+   "let go"
+  ],
+  "answer_index": 3,
+  "zh": "公司裁掉五十名員工。",
+  "note": "lay off 和 let go 都是「裁員」"
+ },
+ {
+  "id": "pp_011",
+  "text": "Our prices are subject to change.",
+  "phrase": "subject to change",
+  "options": [
+   "not fixed",
+   "fair to everyone",
+   "printed on the back",
+   "changed every day"
+  ],
+  "answer_index": 0,
+  "zh": "我們的價格可能會變動。",
+  "note": "subject to change 是「可能會變」，也就是不固定"
+ },
+ {
+  "id": "pp_012",
+  "text": "The manager turned down the offer.",
+  "phrase": "turned down",
+  "options": [
+   "accepted",
+   "forgot",
+   "refused",
+   "improved"
+  ],
+  "answer_index": 2,
+  "zh": "經理拒絕了那個提議。",
+  "note": "turn down 是「拒絕」"
+ },
+ {
+  "id": "pp_013",
+  "text": "The gym will be closed for renovation.",
+  "phrase": "renovation",
+  "options": [
+   "lack of money",
+   "a private event",
+   "improvement work",
+   "a holiday"
+  ],
+  "answer_index": 2,
+  "zh": "健身房因整修關閉。",
+  "note": "renovation 是「整修」，常換成 improvement work"
+ },
+ {
+  "id": "pp_014",
+  "text": "You must sign up in advance.",
+  "phrase": "in advance",
+  "options": [
+   "for a fee",
+   "on time",
+   "in person",
+   "ahead of time"
+  ],
+  "answer_index": 3,
+  "zh": "您必須事先報名。",
+  "note": "in advance 和 ahead of time 都是「事先」"
+ },
+ {
+  "id": "pp_015",
+  "text": "The tour lasts approximately two hours.",
+  "phrase": "approximately",
+  "options": [
+   "exactly",
+   "at least",
+   "about",
+   "less than"
+  ],
+  "answer_index": 2,
+  "zh": "導覽大約兩小時。",
+  "note": "approximately 是 about 的正式說法"
+ },
+ {
+  "id": "pp_016",
+  "text": "The store offers a wide range of shoes.",
+  "phrase": "a wide range of",
+  "options": [
+   "the newest",
+   "expensive",
+   "many kinds of",
+   "large sizes of"
+  ],
+  "answer_index": 2,
+  "zh": "這間店有各式各樣的鞋子。",
+  "note": "a wide range of 是「很多種」"
+ },
+ {
+  "id": "pp_017",
+  "text": "Mr. Bell will step down next month.",
+  "phrase": "step down",
+  "options": [
+   "leave his position",
+   "take a vacation",
+   "move downstairs",
+   "get a promotion"
+  ],
+  "answer_index": 0,
+  "zh": "Bell 先生下個月會卸任。",
+  "note": "step down 是「離開職位」"
+ },
+ {
+  "id": "pp_018",
+  "text": "We ran out of paper.",
+  "phrase": "ran out of",
+  "options": [
+   "threw away",
+   "used all of",
+   "bought more",
+   "looked for"
+  ],
+  "answer_index": 1,
+  "zh": "我們的紙用完了。",
+  "note": "run out of 是「用光」"
+ },
+ {
+  "id": "pp_019",
+  "text": "The invoice must be paid within 30 days.",
+  "phrase": "invoice",
+  "options": [
+   "salary",
+   "ticket",
+   "receipt",
+   "bill"
+  ],
+  "answer_index": 3,
+  "zh": "帳單必須在三十天內付清。",
+  "note": "invoice 是要你付錢的 bill；receipt 是付完後的收據"
+ },
+ {
+  "id": "pp_020",
+  "text": "The room can accommodate 200 people.",
+  "phrase": "accommodate",
+  "options": [
+   "hold",
+   "count",
+   "invite",
+   "feed"
+  ],
+  "answer_index": 0,
+  "zh": "這個房間可容納兩百人。",
+  "note": "accommodate 在這裡是「容納」"
+ },
+ {
+  "id": "pp_021",
+  "text": "Employees are entitled to 15 days of vacation.",
+  "phrase": "are entitled to",
+  "options": [
+   "must pay for",
+   "have the right to",
+   "have already used",
+   "are asked to take"
+  ],
+  "answer_index": 1,
+  "zh": "員工享有十五天休假。",
+  "note": "be entitled to 是「有權得到」"
+ },
+ {
+  "id": "pp_022",
+  "text": "The flight was delayed due to bad weather.",
+  "phrase": "due to",
+  "options": [
+   "instead of",
+   "before",
+   "in spite of",
+   "because of"
+  ],
+  "answer_index": 3,
+  "zh": "班機因天氣不佳延誤。",
+  "note": "due to 就是 because of"
+ },
+ {
+  "id": "pp_023",
+  "text": "Breakfast is complimentary.",
+  "phrase": "complimentary",
+  "options": [
+   "optional",
+   "free",
+   "served late",
+   "delicious"
+  ],
+  "answer_index": 1,
+  "zh": "早餐免費。",
+  "note": "complimentary 是「免費贈送的」"
+ },
+ {
+  "id": "pp_024",
+  "text": "The factory will be shut down for a week.",
+  "phrase": "shut down",
+  "options": [
+   "cleaned",
+   "sold",
+   "rebuilt",
+   "closed"
+  ],
+  "answer_index": 3,
+  "zh": "工廠會停工一週。",
+  "note": "shut down 是「關閉、停工」"
+ },
+ {
+  "id": "pp_025",
+  "text": "Ms. Cho was promoted last spring.",
+  "phrase": "was promoted",
+  "options": [
+   "changed companies",
+   "was on television",
+   "got a higher position",
+   "received a prize"
+  ],
+  "answer_index": 2,
+  "zh": "Cho 女士去年春天升職。",
+  "note": "promote 是「升職」"
+ },
+ {
+  "id": "pp_026",
+  "text": "The two firms have merged.",
+  "phrase": "merged",
+  "options": [
+   "become one company",
+   "stopped talking",
+   "signed a lease",
+   "moved to one street"
+  ],
+  "answer_index": 0,
+  "zh": "兩間公司合併了。",
+  "note": "merge 是「合併成一間」"
+ },
+ {
+  "id": "pp_027",
+  "text": "He filled in for his coworker.",
+  "phrase": "filled in for",
+  "options": [
+   "wrote about",
+   "waited for",
+   "did the job of",
+   "gave a form to"
+  ],
+  "answer_index": 2,
+  "zh": "他幫同事代班。",
+  "note": "fill in for 是「代替某人工作」；fill in 才是填表"
+ },
+ {
+  "id": "pp_028",
+  "text": "The machine is out of order.",
+  "phrase": "out of order",
+  "options": [
+   "for sale",
+   "in the wrong place",
+   "very old",
+   "not working"
+  ],
+  "answer_index": 3,
+  "zh": "機器故障了。",
+  "note": "out of order 是「故障」"
+ },
+ {
+  "id": "pp_029",
+  "text": "The seminar is mandatory for new staff.",
+  "phrase": "mandatory",
+  "options": [
+   "free",
+   "boring",
+   "required",
+   "helpful"
+  ],
+  "answer_index": 2,
+  "zh": "新進員工必須參加研討會。",
+  "note": "mandatory 和 required 都是「一定要」"
+ },
+ {
+  "id": "pp_030",
+  "text": "Please refrain from using your phone.",
+  "phrase": "refrain from using",
+  "options": [
+   "use only",
+   "be careful when using",
+   "remember to use",
+   "do not use"
+  ],
+  "answer_index": 3,
+  "zh": "請勿使用手機。",
+  "note": "refrain from 是「不要做」"
+ },
+ {
+  "id": "pp_031",
+  "text": "We look forward to serving you.",
+  "phrase": "look forward to",
+  "options": [
+   "have finished",
+   "are proud of",
+   "remember",
+   "are excited about"
+  ],
+  "answer_index": 3,
+  "zh": "我們期待為您服務。",
+  "note": "look forward to 是「期待」"
+ },
+ {
+  "id": "pp_032",
+  "text": "The author gave a brief talk.",
+  "phrase": "brief",
+  "options": [
+   "popular",
+   "funny",
+   "difficult",
+   "short"
+  ],
+  "answer_index": 3,
+  "zh": "作者做了簡短的演講。",
+  "note": "brief 就是 short"
+ },
+ {
+  "id": "pp_033",
+  "text": "Sales have dropped sharply.",
+  "phrase": "dropped sharply",
+  "options": [
+   "stayed the same",
+   "risen a little",
+   "gone down a lot",
+   "ended suddenly"
+  ],
+  "answer_index": 2,
+  "zh": "業績大幅下滑。",
+  "note": "sharply 是「幅度很大」"
+ },
+ {
+  "id": "pp_034",
+  "text": "The package must be signed for.",
+  "phrase": "signed for",
+  "options": [
+   "opened right away",
+   "sent by air",
+   "marked with a name",
+   "received by someone in person"
+  ],
+  "answer_index": 3,
+  "zh": "這個包裹要有人簽收。",
+  "note": "sign for 是「簽收」，也就是要有人在場收"
+ },
+ {
+  "id": "pp_035",
+  "text": "The café is located on the ground floor.",
+  "phrase": "on the ground floor",
+  "options": [
+   "under the building",
+   "at street level",
+   "near a park",
+   "outdoors"
+  ],
+  "answer_index": 1,
+  "zh": "咖啡店在一樓。",
+  "note": "ground floor 是英式說法的一樓，和街道同高"
+ },
+ {
+  "id": "pp_036",
+  "text": "Mr. Han came up with a new idea.",
+  "phrase": "came up with",
+  "options": [
+   "asked about",
+   "voted for",
+   "thought of",
+   "disagreed with"
+  ],
+  "answer_index": 2,
+  "zh": "Han 先生想出一個新點子。",
+  "note": "come up with 是「想出」"
+ },
+ {
+  "id": "pp_037",
+  "text": "The deadline has been extended by a week.",
+  "phrase": "extended",
+  "options": [
+   "made later",
+   "missed",
+   "made earlier",
+   "announced"
+  ],
+  "answer_index": 0,
+  "zh": "期限延長了一週。",
+  "note": "extend 是「延長」，期限變得更晚"
+ },
+ {
+  "id": "pp_038",
+  "text": "Customers can exchange items within 14 days.",
+  "phrase": "exchange items",
+  "options": [
+   "pay in cash",
+   "get a different product",
+   "get their money back",
+   "leave a review"
+  ],
+  "answer_index": 1,
+  "zh": "顧客可在十四天內換貨。",
+  "note": "exchange 是換貨，refund 才是退錢"
+ },
+ {
+  "id": "pp_039",
+  "text": "The museum is currently seeking volunteers.",
+  "phrase": "seeking",
+  "options": [
+   "thanking",
+   "looking for",
+   "training",
+   "paying"
+  ],
+  "answer_index": 1,
+  "zh": "博物館正在找志工。",
+  "note": "seek 是 look for 的正式說法"
+ },
+ {
+  "id": "pp_040",
+  "text": "The bridge is under construction.",
+  "phrase": "under construction",
+  "options": [
+   "open to cars",
+   "below the road",
+   "being built",
+   "very dangerous"
+  ],
+  "answer_index": 2,
+  "zh": "橋正在興建。",
+  "note": "under construction 是「施工中」"
+ },
+ {
+  "id": "pp_041",
+  "text": "Ms. Vega has over ten years of experience.",
+  "phrase": "over ten years",
+  "options": [
+   "more than a decade",
+   "exactly ten years",
+   "almost ten years",
+   "the next ten years"
+  ],
+  "answer_index": 0,
+  "zh": "Vega 女士有十年以上經驗。",
+  "note": "decade 是十年，over 是「超過」"
+ },
+ {
+  "id": "pp_042",
+  "text": "The report contains several errors.",
+  "phrase": "errors",
+  "options": [
+   "questions",
+   "charts",
+   "pages",
+   "mistakes"
+  ],
+  "answer_index": 3,
+  "zh": "報告裡有幾個錯誤。",
+  "note": "error 和 mistake 都是「錯誤」"
+ },
+ {
+  "id": "pp_043",
+  "text": "The city plans to widen the road.",
+  "phrase": "widen the road",
+  "options": [
+   "make the street larger",
+   "name the street",
+   "clean the street",
+   "close the street"
+  ],
+  "answer_index": 0,
+  "zh": "市府計畫拓寬道路。",
+  "note": "widen 是「變寬」"
+ },
+ {
+  "id": "pp_044",
+  "text": "Tickets can be purchased online.",
+  "phrase": "purchased",
+  "options": [
+   "returned",
+   "designed",
+   "bought",
+   "checked"
+  ],
+  "answer_index": 2,
+  "zh": "可以上網買票。",
+  "note": "purchase 是 buy 的正式說法"
+ },
+ {
+  "id": "pp_045",
+  "text": "He was absent from the meeting.",
+  "phrase": "was absent from",
+  "options": [
+   "was late for",
+   "led",
+   "did not attend",
+   "spoke at"
+  ],
+  "answer_index": 2,
+  "zh": "他沒有參加會議。",
+  "note": "absent 是「缺席」"
+ },
+ {
+  "id": "pp_046",
+  "text": "The staff were extremely courteous.",
+  "phrase": "courteous",
+  "options": [
+   "quick",
+   "polite",
+   "busy",
+   "young"
+  ],
+  "answer_index": 1,
+  "zh": "員工非常有禮貌。",
+  "note": "courteous 是 polite 的正式說法"
+ },
+ {
+  "id": "pp_047",
+  "text": "We regret to inform you that the item is discontinued.",
+  "phrase": "discontinued",
+  "options": [
+   "no longer made",
+   "damaged",
+   "out of stock for now",
+   "more expensive"
+  ],
+  "answer_index": 0,
+  "zh": "很遺憾通知您，這項商品已停產。",
+  "note": "discontinued 是不再生產，不是暫時缺貨"
+ },
+ {
+  "id": "pp_048",
+  "text": "The firm relocated to Boston.",
+  "phrase": "relocated",
+  "options": [
+   "sent workers",
+   "moved",
+   "expanded",
+   "sold products"
+  ],
+  "answer_index": 1,
+  "zh": "公司搬到波士頓。",
+  "note": "relocate 是「搬遷」"
+ },
+ {
+  "id": "pp_049",
+  "text": "Please keep your receipt as proof of purchase.",
+  "phrase": "proof of purchase",
+  "options": [
+   "a record of your address",
+   "a sign of quality",
+   "a way to save money",
+   "evidence that you bought it"
+  ],
+  "answer_index": 3,
+  "zh": "請保留收據作為購買證明。",
+  "note": "proof 和 evidence 都是「證明」"
+ },
+ {
+  "id": "pp_050",
+  "text": "The offer is valid until June 30.",
+  "phrase": "valid until",
+  "options": [
+   "starting on",
+   "planned for",
+   "good through",
+   "not available before"
+  ],
+  "answer_index": 2,
+  "zh": "優惠到六月三十日有效。",
+  "note": "valid 和 good 都可以表示「有效」"
+ },
+ {
+  "id": "pp_051",
+  "text": "The event attracted a large crowd.",
+  "phrase": "attracted a large crowd",
+  "options": [
+   "brought many people",
+   "was held outdoors",
+   "cost a lot of money",
+   "made a lot of noise"
+  ],
+  "answer_index": 0,
+  "zh": "活動吸引很多人。",
+  "note": "a large crowd 就是很多人"
+ },
+ {
+  "id": "pp_052",
+  "text": "We have not heard back from the client.",
+  "phrase": "heard back from",
+  "options": [
+   "written to",
+   "worked for",
+   "met",
+   "received a reply from"
+  ],
+  "answer_index": 3,
+  "zh": "我們還沒收到客戶回覆。",
+  "note": "hear back 是「得到回覆」"
+ },
+ {
+  "id": "pp_053",
+  "text": "The shipment arrived ahead of schedule.",
+  "phrase": "ahead of schedule",
+  "options": [
+   "earlier than expected",
+   "at the right time",
+   "in the wrong order",
+   "later than planned"
+  ],
+  "answer_index": 0,
+  "zh": "貨比預定時間早到。",
+  "note": "ahead of schedule 是「提早」"
+ },
+ {
+  "id": "pp_054",
+  "text": "The apartment comes fully furnished.",
+  "phrase": "fully furnished",
+  "options": [
+   "with furniture included",
+   "newly painted",
+   "completely empty",
+   "with free parking"
+  ],
+  "answer_index": 0,
+  "zh": "這間公寓附全套家具。",
+  "note": "furnished 是「附家具的」"
+ },
+ {
+  "id": "pp_055",
+  "text": "Ms. Dunn is on leave this month.",
+  "phrase": "on leave",
+  "options": [
+   "leading a team",
+   "quitting her job",
+   "traveling for business",
+   "away from work"
+  ],
+  "answer_index": 3,
+  "zh": "Dunn 女士這個月休假。",
+  "note": "on leave 是「請假中」，不是離職"
+ },
+ {
+  "id": "pp_056",
+  "text": "The restaurant caters to families.",
+  "phrase": "caters to",
+  "options": [
+   "is owned by",
+   "is closed to",
+   "delivers food to",
+   "is designed to serve"
+  ],
+  "answer_index": 3,
+  "zh": "這間餐廳主要服務家庭客群。",
+  "note": "cater to 是「專門滿足某類人的需要」"
+ },
+ {
+  "id": "pp_057",
+  "text": "Demand for electric cars has soared.",
+  "phrase": "soared",
+  "options": [
+   "become normal",
+   "been studied",
+   "increased greatly",
+   "fallen slowly"
+  ],
+  "answer_index": 2,
+  "zh": "電動車需求暴增。",
+  "note": "soar 是「快速大幅上升」"
+ },
+ {
+  "id": "pp_058",
+  "text": "The warranty covers all repairs for two years.",
+  "phrase": "covers",
+  "options": [
+   "lists",
+   "pays for",
+   "hides",
+   "delays"
+  ],
+  "answer_index": 1,
+  "zh": "保固兩年內負擔所有維修。",
+  "note": "cover 在這裡是「負擔費用」"
+ },
+ {
+  "id": "pp_059",
+  "text": "He is a renowned chef.",
+  "phrase": "renowned",
+  "options": [
+   "trained",
+   "private",
+   "retired",
+   "famous"
+  ],
+  "answer_index": 3,
+  "zh": "他是知名主廚。",
+  "note": "renowned 就是 famous"
+ },
+ {
+  "id": "pp_060",
+  "text": "The form must be completed in full.",
+  "phrase": "completed in full",
+  "options": [
+   "sent on time",
+   "written by hand",
+   "filled out entirely",
+   "copied twice"
+  ],
+  "answer_index": 2,
+  "zh": "表格必須完整填寫。",
+  "note": "complete 用在表格時是「填寫」"
+ },
+ {
+  "id": "pp_061",
+  "text": "Traffic was heavier than usual.",
+  "phrase": "heavier than usual",
+  "options": [
+   "busier than normal",
+   "slower to start",
+   "made up of trucks",
+   "louder than before"
+  ],
+  "answer_index": 0,
+  "zh": "交通比平常擁擠。",
+  "note": "heavy traffic 是車很多"
+ },
+ {
+  "id": "pp_062",
+  "text": "The speaker touched on several topics.",
+  "phrase": "touched on",
+  "options": [
+   "briefly mentioned",
+   "wrote down",
+   "disagreed about",
+   "felt sad about"
+  ],
+  "answer_index": 0,
+  "zh": "講者簡單提到幾個主題。",
+  "note": "touch on 是「稍微談到」"
+ },
+ {
+  "id": "pp_063",
+  "text": "Visitors are required to wear a badge.",
+  "phrase": "are required to",
+  "options": [
+   "may",
+   "should not",
+   "must",
+   "would like to"
+  ],
+  "answer_index": 2,
+  "zh": "訪客必須佩戴識別證。",
+  "note": "be required to 就是 must"
+ },
+ {
+  "id": "pp_064",
+  "text": "The new policy takes effect on Monday.",
+  "phrase": "takes effect",
+  "options": [
+   "ends",
+   "begins",
+   "is discussed",
+   "is printed"
+  ],
+  "answer_index": 1,
+  "zh": "新規定星期一生效。",
+  "note": "take effect 是「開始生效」"
+ },
+ {
+  "id": "pp_065",
+  "text": "The shop is under new management.",
+  "phrase": "under new management",
+  "options": [
+   "hiring managers",
+   "having a sale",
+   "in a new building",
+   "run by different people"
+  ],
+  "answer_index": 3,
+  "zh": "這間店換人經營。",
+  "note": "management 是「經營的人」"
+ },
+ {
+  "id": "pp_066",
+  "text": "We guarantee next-day delivery.",
+  "phrase": "guarantee",
+  "options": [
+   "recommend",
+   "charge for",
+   "promise",
+   "stopped"
+  ],
+  "answer_index": 2,
+  "zh": "我們保證隔天送達。",
+  "note": "guarantee 和 promise 都是「保證」"
+ },
+ {
+  "id": "pp_067",
+  "text": "The company is on the verge of signing a deal.",
+  "phrase": "on the verge of",
+  "options": [
+   "against",
+   "about to finish",
+   "tired of",
+   "famous for"
+  ],
+  "answer_index": 1,
+  "zh": "公司即將簽約。",
+  "note": "on the verge of 是「就快要」"
+ },
+ {
+  "id": "pp_068",
+  "text": "Only a handful of people showed up.",
+  "phrase": "a handful of",
+  "options": [
+   "a small number of",
+   "the same",
+   "most of the",
+   "twice as many"
+  ],
+  "answer_index": 0,
+  "zh": "只有少數人出現。",
+  "note": "a handful of 是「一小把」，表示很少"
+ },
+ {
+  "id": "pp_069",
+  "text": "The manager praised the team for its hard work.",
+  "phrase": "praised",
+  "options": [
+   "took a photo of",
+   "asked questions about",
+   "spoke highly of",
+   "paid extra to"
+  ],
+  "answer_index": 2,
+  "zh": "經理稱讚團隊很努力。",
+  "note": "praise 和 speak highly of 都是「稱讚」"
+ },
+ {
+  "id": "pp_070",
+  "text": "Admission is half price for students.",
+  "phrase": "Admission",
+  "options": [
+   "The cost to enter",
+   "The guided tour",
+   "The hotel room",
+   "The gift shop"
+  ],
+  "answer_index": 0,
+  "zh": "學生門票半價。",
+  "note": "admission 是「入場、入場費」"
+ },
+ {
+  "id": "pp_071",
+  "text": "He got a flat tire on the way.",
+  "phrase": "got a flat tire",
+  "options": [
+   "had car trouble",
+   "took a shortcut",
+   "drove too fast",
+   "bought a new car"
+  ],
+  "answer_index": 0,
+  "zh": "他路上爆胎了。",
+  "note": "爆胎就是車子出問題，選項常這樣概括"
+ },
+ {
+  "id": "pp_072",
+  "text": "She teaches English, French, and Korean.",
+  "phrase": "English, French, and Korean",
+  "options": [
+   "online courses",
+   "several languages",
+   "three cities",
+   "her own children"
+  ],
+  "answer_index": 1,
+  "zh": "她教英文、法文和韓文。",
+  "note": "把具體的東西概括成一類，是多益最常見的換句話說"
+ },
+ {
+  "id": "pp_073",
+  "text": "The store sells sofas, desks, and lamps.",
+  "phrase": "sofas, desks, and lamps",
+  "options": [
+   "kitchen tools",
+   "art supplies",
+   "office clothing",
+   "home furnishings"
+  ],
+  "answer_index": 3,
+  "zh": "這間店賣沙發、書桌和燈。",
+  "note": "具體物品概括成 home furnishings（家具家飾）"
+ },
+ {
+  "id": "pp_074",
+  "text": "I will e-mail you the map and the schedule.",
+  "phrase": "e-mail you the map and the schedule",
+  "options": [
+   "plan a trip for you",
+   "call you later",
+   "draw a picture",
+   "send some information"
+  ],
+  "answer_index": 3,
+  "zh": "我會把地圖和時間表寄給你。",
+  "note": "地圖和時間表概括成 some information"
+ },
+ {
+  "id": "pp_075",
+  "text": "Could you give me a hand with these boxes?",
+  "phrase": "give me a hand",
+  "options": [
+   "wait for me",
+   "give me a box",
+   "help me",
+   "shake my hand"
+  ],
+  "answer_index": 2,
+  "zh": "可以幫我搬這些箱子嗎？",
+  "note": "give someone a hand 是「幫忙」"
+ },
+ {
+  "id": "pp_076",
+  "text": "The company cut its travel budget in half.",
+  "phrase": "cut its travel budget in half",
+  "options": [
+   "booked half of the seats",
+   "doubled the cost of travel",
+   "reduced spending on trips by 50 percent",
+   "canceled all trips"
+  ],
+  "answer_index": 2,
+  "zh": "公司把差旅預算砍半。",
+  "note": "cut in half 就是減少 50%"
+ },
+ {
+  "id": "pp_077",
+  "text": "The bakery has been in business since 1950.",
+  "phrase": "in business since 1950",
+  "options": [
+   "closed for many years",
+   "selling old furniture",
+   "operating for many years",
+   "owned by one person"
+  ],
+  "answer_index": 2,
+  "zh": "這間麵包店從 1950 年營業至今。",
+  "note": "年份常換成 for many years"
+ },
+ {
+  "id": "pp_078",
+  "text": "Mr. Ito is out of the office today.",
+  "phrase": "out of the office",
+  "options": [
+   "not at work",
+   "in a meeting room",
+   "looking for a job",
+   "outside smoking"
+  ],
+  "answer_index": 0,
+  "zh": "Ito 先生今天不在辦公室。",
+  "note": "out of the office 就是「不在」"
+ },
+ {
+  "id": "pp_079",
+  "text": "The hotel overlooks the harbor.",
+  "phrase": "overlooks",
+  "options": [
+   "has a view of",
+   "is far from",
+   "is older than",
+   "forgets about"
+  ],
+  "answer_index": 0,
+  "zh": "飯店可以俯瞰港口。",
+  "note": "overlook 指地點時是「看得到風景」，指事情時才是「忽略」"
+ },
+ {
+  "id": "pp_080",
+  "text": "The project was completed on a tight budget.",
+  "phrase": "on a tight budget",
+  "options": [
+   "by a small group",
+   "in a short time",
+   "with little money",
+   "in a small room"
+  ],
+  "answer_index": 2,
+  "zh": "專案在有限預算下完成。",
+  "note": "tight budget 是錢不多"
+ }
+]

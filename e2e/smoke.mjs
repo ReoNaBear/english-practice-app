@@ -30,7 +30,7 @@ async function flow(name, fn) {
   await context.close()
 }
 
-const PAGES = ['', 'learn', 'daily', 'progress', 'save', 'vocab', 'listening', 'part5', 'part6', 'reading', 'exam', 'mistakes', 'words', 'reports', 'phonics', 'grammar', 'shadow']
+const PAGES = ['', 'learn', 'daily', 'progress', 'save', 'vocab', 'listening', 'part5', 'part6', 'reading', 'exam', 'mistakes', 'words', 'reports', 'phonics', 'grammar', 'shadow', 'output', 'drill?kind=type&key=paraphrase']
 
 await Promise.all([
   flow('每一頁', async (page, go) => {
@@ -70,6 +70,72 @@ await Promise.all([
     await page.getByText('播放中').waitFor({ state: 'detached' })
     const at = await page.locator('section[aria-label="逐句精聽"] audio').evaluate((a) => [a.currentTime, a.duration])
     check('單句播完會停在句尾', at[0] > 0.5 && at[0] < at[1] - 1)
+  }),
+  flow('背景聲音', async (page, go) => {
+    await page.addInitScript(() => {
+      window.__bg = []
+      const play = HTMLMediaElement.prototype.play
+      HTMLMediaElement.prototype.play = function () { if (this.src.includes('/bg_')) window.__bg.push(this); return play.call(this) }
+    })
+    await go('listening')
+    await page.getByRole('button', { name: /Part 3/ }).click()
+    await page.getByRole('button', { name: '咖啡廳' }).click()
+    await page.getByRole('button', { name: /開始聽力/ }).click()
+    await page.getByRole('button', { name: '每題不同' }).click()
+    await page.getByRole('button', { name: '播放音檔' }).click()
+    await page.waitForFunction(() => window.__bg[0]?.currentTime > 0.3 && document.querySelector('audio').currentTime > 0.3)
+    check('背景聲音和題目一起播', true)
+    await page.evaluate(() => { const a = document.querySelector('audio'); a.currentTime = a.duration - 0.3 })
+    await page.waitForFunction(() => window.__bg.every((a) => a.paused))
+    check('題目播完，背景聲音跟著停', true)
+  }),
+  flow('同義詞替換', async (page, go) => {
+    await go('learn')
+    await page.getByRole('link', { name: /同義詞替換/ }).click()
+    for (let i = 0; i < 10; i++) {
+      await page.locator('main button', { hasText: '(A)' }).click()
+      await page.getByRole('button', { name: i < 9 ? '下一題' : '看本組摘要' }).click()
+    }
+    await page.getByRole('button', { name: '再來一組' }).click()
+    await page.getByText('第 1 / 10 題').waitFor()
+    check('做完一組可以再來一組', true)
+  }),
+  flow('口說寫作', async (page, go) => {
+    await go('output')
+    await page.getByRole('tab', { name: '寫作' }).click()
+    await page.getByRole('button', { name: '購物車' }).click()
+    await page.getByRole('textbox').fill('A woman is pushing a cart.')
+    await page.waitForTimeout(300)
+    await page.reload()
+    await page.getByRole('button', { name: '寫好了，對照範例' }).click()
+    await page.getByText('字數、大寫和標點都沒問題').waitFor()
+    await page.getByRole('button', { name: '完成這題' }).click()
+    await page.getByRole('button', { name: '選下一題' }).click()
+    await page.getByText('做過 1 次').waitFor()
+    check('寫到一半重新整理還在，完成後記得做過', true)
+  }),
+  flow('自動備份', async (page, go) => {
+    // 用瀏覽器自己的私有檔案代替選檔視窗，其他都走真的流程
+    await page.addInitScript(() => {
+      window.showSaveFilePicker = async () => (await navigator.storage.getDirectory()).getFileHandle('auto.json', { create: true })
+    })
+    const read = () => page.evaluate(async () => (await (await (await navigator.storage.getDirectory()).getFileHandle('auto.json')).getFile()).text())
+    await go('save')
+    await page.getByRole('button', { name: '選擇備份檔位置' }).click()
+    await page.getByText('已開啟，正在寫入「auto.json」').waitFor()
+    const before = await read()
+    await go('part5')
+    await page.getByRole('button', { name: '開始速刷' }).click()
+    await page.getByRole('group', { name: '選項' }).getByRole('button').first().click()
+    await page.waitForTimeout(6500)
+    const after = await read()
+    check('練習後自動寫進備份檔', JSON.parse(after) && after !== before && /"answered":\s*1/.test(after))
+    await page.reload()
+    await go('save')
+    await page.getByText('回到前幾天的進度').click()
+    await page.getByRole('button', { name: '看看並還原' }).first().click()
+    await page.getByRole('dialog').getByText(/的進度/).first().waitFor()
+    check('每日快照可以看並還原', true)
   }),
   flow('閱讀', async (page, go) => {
     await go('reading')

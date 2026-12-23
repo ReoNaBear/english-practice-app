@@ -137,6 +137,15 @@ function DrillSession({ weak }: { weak: DrillTarget }) {
     setTab('toeic')
   }
 
+  function again() {
+    setItems(buildItems(weak, progress))
+    setResults([])
+    setCombo(0)
+    setXpGained(0)
+    advance()
+    setIdx(0)
+  }
+
   function pickP5(i: number) {
     const cur = items[idx]
     if (cur.kind !== 'p5' || answered !== null) return
@@ -188,6 +197,7 @@ function DrillSession({ weak }: { weak: DrillTarget }) {
           {correctCount === total ? '全部答對,這個弱點越來越穩了。' : '答錯的題目會記起來,之後還會再出現讓你複習。'}
         </p>
         <div className="flex flex-wrap gap-3">
+          {weak.kind === 'type' && <button type="button" onClick={again} className="min-h-11 rounded-xl bg-accent px-5 text-bg">再來一組</button>}
           {backLink}
           <Link to="/mistakes" className="inline-flex min-h-11 items-center rounded-xl bg-surface2 px-5 text-strong">看錯題本</Link>
         </div>

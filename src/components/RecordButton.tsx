@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import SpeechButton from './SpeechButton'
 
 /** 錄下自己的跟讀,和原音輪流聽。錄音只留在這個畫面,離開就清掉 */
-export default function RecordButton({ text }: { text: string }) {
+export default function RecordButton({ text, hideSample = false }: { text: string; hideSample?: boolean }) {
   const [state, setState] = useState<'idle' | 'recording'>('idle')
   const [url, setUrl] = useState<string | null>(null)
   const [error, setError] = useState('')
@@ -46,7 +46,7 @@ export default function RecordButton({ text }: { text: string }) {
   return (
     <div className="flex w-full flex-col items-center gap-3">
       <div className="flex flex-wrap items-center justify-center gap-3">
-        <SpeechButton text={text} />
+        {!hideSample && <SpeechButton text={text} />}
         <button
           type="button"
           onClick={() => (state === 'recording' ? recorder.current?.stop() : void start())}

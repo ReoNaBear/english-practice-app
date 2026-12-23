@@ -20,7 +20,7 @@ const TYPE_LABEL: Record<string, string> = {
   listening_p1: '聽力 Part 1 照片描述', listening_p2: '聽力 Part 2 應答問題', listening_p3: '聽力 Part 3 簡短對話', listening_p4: '聽力 Part 4 簡短獨白',
   part6_grammar: 'Part 6 文法', part6_vocab: 'Part 6 單字', part6_sentence_insertion: 'Part 6 句子插入',
   detail_scan: '閱讀細節題', sentence_insertion: '閱讀插入句子題', cross_passage: '閱讀多篇對照題', main_idea: '閱讀主旨題',
-  inference: '閱讀推論題', vocab_in_context: '閱讀詞彙題',
+  inference: '閱讀推論題', vocab_in_context: '閱讀詞彙題', paraphrase: '同義詞替換',
 }
 export const typeLabel = (key: string): string => TYPE_LABEL[key] ?? key
 
@@ -104,7 +104,7 @@ export function buildDrill(weak: WeakItem, opts: DrillOpts): DrillItem[] {
     const pool = allPart5.filter((q) => q.tested === weak.key)
     if (pool.length === 0) {
       const others = (opts.allQuestions ?? []).filter((q) => q.typeKey === weak.key)
-      return topByScore(others, (q) => wrong(q.id), count, rng).map((question) => ({ kind: 'q' as const, question }))
+      return topByScore(others, (q) => wrong(q.id) + (progress.seenSets?.[q.setId] ? 0 : 0.5), count, rng).map((question) => ({ kind: 'q' as const, question }))
     }
     const picked = topByScore(pool, (q) => wrong(q.id), count, rng)
     return shuffle(picked, rng).map((question) => ({ kind: 'p5' as const, question }))
@@ -142,7 +142,7 @@ export function mistakeGroup(id: string): MistakeGroup | null {
   if (/^l[1-4]_/.test(id)) return 'listening'
   if (id.startsWith('p5_')) return 'grammar'
   if (id.startsWith('p6_')) return 'part6'
-  if (id.startsWith('read_')) return 'reading'
+  if (id.startsWith('read_') || id.startsWith('pp_')) return 'reading'
   return null
 }
 

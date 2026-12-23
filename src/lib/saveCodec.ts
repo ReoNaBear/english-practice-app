@@ -67,6 +67,7 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
       x.why.every((w) => isStr(w) && Object.hasOwn(REPORT_REASONS, w)) && (x.note === undefined || isStr(x.note))),
   wrongWhy: (v) => isObj(v) && Object.values(v).every((w) => isStr(w) && Object.hasOwn(WHY_LABEL, w)),
   seenSets: (v) => isObj(v) && Object.values(v).every(isNum),
+  outputDone: (v) => isObj(v) && Object.values(v).every(isNum),
   companion: (v) =>
     isObj(v) &&
     isStr(v.name) &&

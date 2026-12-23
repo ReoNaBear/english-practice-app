@@ -56,6 +56,8 @@ export function unfinishedPaths(): Set<string> {
     ['/part6', !!peekKept('part6').activeId],
     ['/reading', !!peekKept('reading').active],
     ['/grammar', !!peekKept('lesson').activeId],
+    ['/drill?kind=type&key=paraphrase', ((peekKept('drill:type:paraphrase').idx as number | undefined) ?? 0) > 0],
+    ['/output', !!peekKept('output').activeId],
     ['/exam', !!quick.items && !quick.done],
   ]
   return new Set(checks.filter(([, on]) => on).map(([path]) => path))

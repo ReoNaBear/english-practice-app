@@ -3,6 +3,7 @@ import type { UserProgress } from '../types'
 import { getLab, mergeLab } from '../lib/lab'
 import { todayStr } from '../lib/storage'
 import { decodeShareCode, collectQrPart, encodeShareCode, encodeShareUrls, exportToJson, fileName, parseQrPart, parseSave, summarize, type QrCollect } from '../lib/saveCodec'
+import AutoBackup from '../components/AutoBackup'
 import OfflineCard from '../components/OfflineCard'
 import { QrScan, QrShow } from '../components/SaveQr'
 
@@ -190,6 +191,13 @@ export default function SaveCenter({
         </button>
       </section>
 
+      <AutoBackup
+        progress={progress}
+        onBackedUp={(msg) => { onReplace({ ...progress, lab: { ...getLab(progress), backupAt: todayStr() } }); showNotice(msg) }}
+        onRestore={(s) => stage(s.progress, `檔案「${s.date} 的進度」`)}
+        onError={showError}
+      />
+
       <OfflineCard />
 
       <section className="space-y-4 rounded-xl border border-line bg-surface p-6">
@@ -200,7 +208,7 @@ export default function SaveCenter({
         <input
           ref={fileRef}
           type="file"
-          accept="application/json,.json"
+          accept="application/json,.json,text/plain,.txt"
           className="hidden"
           onChange={handleFile}
         />

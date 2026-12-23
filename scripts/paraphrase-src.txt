@@ -1,0 +1,81 @@
+# 同義詞替換。句子|句中片語|正解|錯|錯|錯|句子中文|說明。只能加在最後面，題號才不會變
+The meeting has been put off until Friday.|put off|delayed|canceled|started|recorded|會議延到星期五。|put off 是「延後」，和 delayed 一樣；canceled 是取消，不辦了
+All sales are final.|final|not able to be returned|finished early|very cheap|the last in the store|售出後不能退換。|final 用在買賣時，意思是不能退
+The shop is open around the clock.|around the clock|24 hours a day|near a clock tower|every morning|until midnight|這間店二十四小時營業。|around the clock 是「整天整夜」
+Parking is free of charge for guests.|free of charge|at no cost|not allowed|only for a short time|easy to find|客人停車免費。|free of charge 就是不用錢
+We are short of staff this week.|short of staff|in need of more workers|training new workers|paying workers less|working fewer hours|這星期我們人手不足。|short of 是「不夠」
+Ms. Reyes is in charge of the project.|in charge of|responsible for|paid by|worried about|new to|Reyes 女士負責這個專案。|in charge of 和 responsible for 都是「負責」
+The new phone sold out in one day.|sold out|became unavailable|became cheaper|was taken off sale|was sold by mail|新手機一天就賣完。|賣完就是買不到了，常換成 unavailable
+Please turn in your report by noon.|turn in|submit|correct|rewrite|print|請在中午前交報告。|turn in 是「交出去」，正式說法是 submit
+The hotel is within walking distance of the station.|within walking distance of|close to|across from|connected to|behind|飯店從車站走路就到。|走路就到，也就是很近
+The company laid off fifty workers.|laid off|let go|hired|trained|rewarded|公司裁掉五十名員工。|lay off 和 let go 都是「裁員」
+Our prices are subject to change.|subject to change|not fixed|changed every day|fair to everyone|printed on the back|我們的價格可能會變動。|subject to change 是「可能會變」，也就是不固定
+The manager turned down the offer.|turned down|refused|accepted|forgot|improved|經理拒絕了那個提議。|turn down 是「拒絕」
+The gym will be closed for renovation.|renovation|improvement work|a holiday|a private event|lack of money|健身房因整修關閉。|renovation 是「整修」，常換成 improvement work
+You must sign up in advance.|in advance|ahead of time|in person|on time|for a fee|您必須事先報名。|in advance 和 ahead of time 都是「事先」
+The tour lasts approximately two hours.|approximately|about|less than|at least|exactly|導覽大約兩小時。|approximately 是 about 的正式說法
+The store offers a wide range of shoes.|a wide range of|many kinds of|large sizes of|expensive|the newest|這間店有各式各樣的鞋子。|a wide range of 是「很多種」
+Mr. Bell will step down next month.|step down|leave his position|get a promotion|move downstairs|take a vacation|Bell 先生下個月會卸任。|step down 是「離開職位」
+We ran out of paper.|ran out of|used all of|bought more|threw away|looked for|我們的紙用完了。|run out of 是「用光」
+The invoice must be paid within 30 days.|invoice|bill|receipt|ticket|salary|帳單必須在三十天內付清。|invoice 是要你付錢的 bill；receipt 是付完後的收據
+The room can accommodate 200 people.|accommodate|hold|invite|feed|count|這個房間可容納兩百人。|accommodate 在這裡是「容納」
+Employees are entitled to 15 days of vacation.|are entitled to|have the right to|are asked to take|have already used|must pay for|員工享有十五天休假。|be entitled to 是「有權得到」
+The flight was delayed due to bad weather.|due to|because of|in spite of|before|instead of|班機因天氣不佳延誤。|due to 就是 because of
+Breakfast is complimentary.|complimentary|free|delicious|optional|served late|早餐免費。|complimentary 是「免費贈送的」
+The factory will be shut down for a week.|shut down|closed|cleaned|rebuilt|sold|工廠會停工一週。|shut down 是「關閉、停工」
+Ms. Cho was promoted last spring.|was promoted|got a higher position|changed companies|was on television|received a prize|Cho 女士去年春天升職。|promote 是「升職」
+The two firms have merged.|merged|become one company|stopped talking|moved to one street|signed a lease|兩間公司合併了。|merge 是「合併成一間」
+He filled in for his coworker.|filled in for|did the job of|wrote about|waited for|gave a form to|他幫同事代班。|fill in for 是「代替某人工作」；fill in 才是填表
+The machine is out of order.|out of order|not working|very old|in the wrong place|for sale|機器故障了。|out of order 是「故障」
+The seminar is mandatory for new staff.|mandatory|required|helpful|free|boring|新進員工必須參加研討會。|mandatory 和 required 都是「一定要」
+Please refrain from using your phone.|refrain from using|do not use|be careful when using|use only|remember to use|請勿使用手機。|refrain from 是「不要做」
+We look forward to serving you.|look forward to|are excited about|are proud of|remember|have finished|我們期待為您服務。|look forward to 是「期待」
+The author gave a brief talk.|brief|short|popular|difficult|funny|作者做了簡短的演講。|brief 就是 short
+Sales have dropped sharply.|dropped sharply|gone down a lot|stayed the same|risen a little|ended suddenly|業績大幅下滑。|sharply 是「幅度很大」
+The package must be signed for.|signed for|received by someone in person|sent by air|marked with a name|opened right away|這個包裹要有人簽收。|sign for 是「簽收」，也就是要有人在場收
+The café is located on the ground floor.|on the ground floor|at street level|outdoors|near a park|under the building|咖啡店在一樓。|ground floor 是英式說法的一樓，和街道同高
+Mr. Han came up with a new idea.|came up with|thought of|voted for|disagreed with|asked about|Han 先生想出一個新點子。|come up with 是「想出」
+The deadline has been extended by a week.|extended|made later|made earlier|missed|announced|期限延長了一週。|extend 是「延長」，期限變得更晚
+Customers can exchange items within 14 days.|exchange items|get a different product|get their money back|leave a review|pay in cash|顧客可在十四天內換貨。|exchange 是換貨，refund 才是退錢
+The museum is currently seeking volunteers.|seeking|looking for|training|thanking|paying|博物館正在找志工。|seek 是 look for 的正式說法
+The bridge is under construction.|under construction|being built|very dangerous|below the road|open to cars|橋正在興建。|under construction 是「施工中」
+Ms. Vega has over ten years of experience.|over ten years|more than a decade|exactly ten years|almost ten years|the next ten years|Vega 女士有十年以上經驗。|decade 是十年，over 是「超過」
+The report contains several errors.|errors|mistakes|charts|pages|questions|報告裡有幾個錯誤。|error 和 mistake 都是「錯誤」
+The city plans to widen the road.|widen the road|make the street larger|close the street|clean the street|name the street|市府計畫拓寬道路。|widen 是「變寬」
+Tickets can be purchased online.|purchased|bought|returned|checked|designed|可以上網買票。|purchase 是 buy 的正式說法
+He was absent from the meeting.|was absent from|did not attend|was late for|spoke at|led|他沒有參加會議。|absent 是「缺席」
+The staff were extremely courteous.|courteous|polite|busy|young|quick|員工非常有禮貌。|courteous 是 polite 的正式說法
+We regret to inform you that the item is discontinued.|discontinued|no longer made|out of stock for now|more expensive|damaged|很遺憾通知您，這項商品已停產。|discontinued 是不再生產，不是暫時缺貨
+The firm relocated to Boston.|relocated|moved|sold products|sent workers|expanded|公司搬到波士頓。|relocate 是「搬遷」
+Please keep your receipt as proof of purchase.|proof of purchase|evidence that you bought it|a record of your address|a sign of quality|a way to save money|請保留收據作為購買證明。|proof 和 evidence 都是「證明」
+The offer is valid until June 30.|valid until|good through|starting on|not available before|planned for|優惠到六月三十日有效。|valid 和 good 都可以表示「有效」
+The event attracted a large crowd.|attracted a large crowd|brought many people|was held outdoors|cost a lot of money|made a lot of noise|活動吸引很多人。|a large crowd 就是很多人
+We have not heard back from the client.|heard back from|received a reply from|met|worked for|written to|我們還沒收到客戶回覆。|hear back 是「得到回覆」
+The shipment arrived ahead of schedule.|ahead of schedule|earlier than expected|later than planned|in the wrong order|at the right time|貨比預定時間早到。|ahead of schedule 是「提早」
+The apartment comes fully furnished.|fully furnished|with furniture included|completely empty|newly painted|with free parking|這間公寓附全套家具。|furnished 是「附家具的」
+Ms. Dunn is on leave this month.|on leave|away from work|quitting her job|leading a team|traveling for business|Dunn 女士這個月休假。|on leave 是「請假中」，不是離職
+The restaurant caters to families.|caters to|is designed to serve|is owned by|is closed to|delivers food to|這間餐廳主要服務家庭客群。|cater to 是「專門滿足某類人的需要」
+Demand for electric cars has soared.|soared|increased greatly|fallen slowly|become normal|been studied|電動車需求暴增。|soar 是「快速大幅上升」
+The warranty covers all repairs for two years.|covers|pays for|hides|delays|lists|保固兩年內負擔所有維修。|cover 在這裡是「負擔費用」
+He is a renowned chef.|renowned|famous|retired|trained|private|他是知名主廚。|renowned 就是 famous
+The form must be completed in full.|completed in full|filled out entirely|copied twice|sent on time|written by hand|表格必須完整填寫。|complete 用在表格時是「填寫」
+Traffic was heavier than usual.|heavier than usual|busier than normal|louder than before|slower to start|made up of trucks|交通比平常擁擠。|heavy traffic 是車很多
+The speaker touched on several topics.|touched on|briefly mentioned|disagreed about|wrote down|felt sad about|講者簡單提到幾個主題。|touch on 是「稍微談到」
+Visitors are required to wear a badge.|are required to|must|may|should not|would like to|訪客必須佩戴識別證。|be required to 就是 must
+The new policy takes effect on Monday.|takes effect|begins|ends|is discussed|is printed|新規定星期一生效。|take effect 是「開始生效」
+The shop is under new management.|under new management|run by different people|in a new building|hiring managers|having a sale|這間店換人經營。|management 是「經營的人」
+We guarantee next-day delivery.|guarantee|promise|charge for|recommend|stopped|我們保證隔天送達。|guarantee 和 promise 都是「保證」
+The company is on the verge of signing a deal.|on the verge of|about to finish|against|famous for|tired of|公司即將簽約。|on the verge of 是「就快要」
+Only a handful of people showed up.|a handful of|a small number of|most of the|the same|twice as many|只有少數人出現。|a handful of 是「一小把」，表示很少
+The manager praised the team for its hard work.|praised|spoke highly of|paid extra to|asked questions about|took a photo of|經理稱讚團隊很努力。|praise 和 speak highly of 都是「稱讚」
+Admission is half price for students.|Admission|The cost to enter|The guided tour|The gift shop|The hotel room|學生門票半價。|admission 是「入場、入場費」
+He got a flat tire on the way.|got a flat tire|had car trouble|bought a new car|took a shortcut|drove too fast|他路上爆胎了。|爆胎就是車子出問題，選項常這樣概括
+She teaches English, French, and Korean.|English, French, and Korean|several languages|her own children|three cities|online courses|她教英文、法文和韓文。|把具體的東西概括成一類，是多益最常見的換句話說
+The store sells sofas, desks, and lamps.|sofas, desks, and lamps|home furnishings|office clothing|kitchen tools|art supplies|這間店賣沙發、書桌和燈。|具體物品概括成 home furnishings（家具家飾）
+I will e-mail you the map and the schedule.|e-mail you the map and the schedule|send some information|draw a picture|call you later|plan a trip for you|我會把地圖和時間表寄給你。|地圖和時間表概括成 some information
+Could you give me a hand with these boxes?|give me a hand|help me|shake my hand|give me a box|wait for me|可以幫我搬這些箱子嗎？|give someone a hand 是「幫忙」
+The company cut its travel budget in half.|cut its travel budget in half|reduced spending on trips by 50 percent|canceled all trips|doubled the cost of travel|booked half of the seats|公司把差旅預算砍半。|cut in half 就是減少 50%
+The bakery has been in business since 1950.|in business since 1950|operating for many years|closed for many years|selling old furniture|owned by one person|這間麵包店從 1950 年營業至今。|年份常換成 for many years
+Mr. Ito is out of the office today.|out of the office|not at work|outside smoking|looking for a job|in a meeting room|Ito 先生今天不在辦公室。|out of the office 就是「不在」
+The hotel overlooks the harbor.|overlooks|has a view of|forgets about|is far from|is older than|飯店可以俯瞰港口。|overlook 指地點時是「看得到風景」，指事情時才是「忽略」
+The project was completed on a tight budget.|on a tight budget|with little money|in a small room|by a small group|in a short time|專案在有限預算下完成。|tight budget 是錢不多
