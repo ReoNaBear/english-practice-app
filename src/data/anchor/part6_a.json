@@ -1,0 +1,132 @@
+[
+ {
+  "id": "p6_901",
+  "title": "New Bicycle Parking",
+  "doc_type": "Notice",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "To all tenants of Park Tower:\n\nBeginning next Monday, a new bicycle parking area will be available [1] the building. It has space for eighty bicycles and is covered, so your bicycle will stay dry.\n\nTo use the area, you will need a special key. [2] There is no charge for the first key, but a second one [3] five dollars.\n\nPlease do not leave bicycles in the hallways after Monday. This is a fire safety [4], and we appreciate your help.",
+  "content_zh": "Park Tower 全體住戶：\n\n從下星期一起，大樓後方會開放新的腳踏車停車區，可停八十輛，有屋頂，您的腳踏車不會淋濕。\n\n使用停車區需要專用鑰匙。您可以到管理室領取。第一把免費，第二把要五元。\n\n星期一以後請不要把腳踏車放在走廊。這是消防安全的規定，謝謝您的配合。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "between",
+     "behind",
+     "among",
+     "during"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "停車區在大樓「後面」，單一地點用 behind。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "Bicycles are popular in this city.",
+     "You can get one from the building office.",
+     "The old area had no roof at all.",
+     "The key was lost last Monday."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "前一句說需要鑰匙，接著說明去哪裡領，one 指的就是鑰匙。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "grammar",
+    "options": [
+     "costing",
+     "to cost",
+     "costs",
+     "cost"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "主詞是單數 a second one，用 costs。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "rule",
+     "roof",
+     "result",
+     "role"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "「規定」用 rule；role 是角色，roof 是屋頂。"
+   }
+  ]
+ },
+ {
+  "id": "p6_902",
+  "title": "An Update on Your Order",
+  "doc_type": "E-mail",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "content_en": "Dear Mr. Osei,\n\nThank you for ordering the Lakeside dining table. We are writing to let you know that your order will be [1] than we first promised. The workshop that makes our tables was damaged by a storm, and it will not be fully open until the end of the month.\n\nWe now expect to deliver your table in the week of May 20. [2] If you would rather not wait, you may cancel at any time and receive a full refund.\n\n[3] you decide to keep your order, we will take fifteen percent off the price. We are sorry for the inconvenience and hope that you will [4] us another chance.\n\nSincerely,\nHome and Oak",
+  "content_zh": "Osei 先生您好：\n\n感謝您訂購 Lakeside 餐桌。寫這封信是要告訴您，訂單會比原先說的晚。製作餐桌的工坊因暴風雨受損，要到月底才能完全恢復。\n\n現在預計在 5 月 20 日那一週送達。確切日期確定後，我們會打電話給您。如果不想等，隨時可以取消並全額退費。\n\n如果您決定保留訂單，我們會打八五折。造成不便非常抱歉，希望您能再給我們一次機會。\n\nHome and Oak 敬上",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "latest",
+     "later",
+     "lately",
+     "late"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "後面有 than，用比較級 later。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "We will call you as soon as we know the exact day.",
+     "The storm lasted for almost a week.",
+     "Our tables are made of strong wood.",
+     "You have already canceled your order."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "前一句只說了哪一週，接著說知道確切日期後會打電話。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "grammar",
+    "options": [
+     "So",
+     "If",
+     "Although",
+     "Unless"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "表示「如果您決定保留」，用 If。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "bring",
+     "make",
+     "give",
+     "take"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "give us another chance 是「再給我們一次機會」。"
+   }
+  ]
+ }
+]

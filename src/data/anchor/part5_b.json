@@ -1,0 +1,257 @@
+[
+ {
+  "id": "p5_951",
+  "sentence": "The new bakery ____ its doors next Friday morning.",
+  "options": [
+   "has opened",
+   "opened",
+   "will open",
+   "opening"
+  ],
+  "answer_index": 2,
+  "tested": "時態：未來式",
+  "explanation_zh": "next Friday 表示未來，用 will open，所以選 will open。句意：新的麵包店下星期五早上開幕。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "p5_952",
+  "sentence": "The meeting room is ____ the third floor.",
+  "options": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer_index": 2,
+  "tested": "介系詞：地點與方向",
+  "explanation_zh": "在幾樓用 on，所以選 on。句意：會議室在三樓。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "p5_953",
+  "sentence": "The company gives each worker ____ own locker.",
+  "options": [
+   "them",
+   "they",
+   "their",
+   "theirs"
+  ],
+  "answer_index": 2,
+  "tested": "代名詞",
+  "explanation_zh": "own 前面用所有格，所以選 their。句意：公司給每位員工自己的置物櫃。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_954",
+  "sentence": "The hotel made a quick ____ to change our room.",
+  "options": [
+   "decisive",
+   "decide",
+   "decision",
+   "decisively"
+  ],
+  "answer_index": 2,
+  "tested": "詞性：名詞",
+  "explanation_zh": "a quick 後面接名詞，所以選 decision。句意：飯店很快決定幫我們換房間。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_955",
+  "sentence": "Please ____ off the lights when you leave the office.",
+  "options": [
+   "bring",
+   "make",
+   "give",
+   "turn"
+  ],
+  "answer_index": 3,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "關燈是 turn off，所以選 turn。句意：離開辦公室時請關燈。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_956",
+  "sentence": "The winner ____ by a team of five judges last night.",
+  "options": [
+   "was chosen",
+   "chose",
+   "has chosen",
+   "choosing"
+  ],
+  "answer_index": 0,
+  "tested": "語態：被動",
+  "explanation_zh": "得獎者是「被選出」，用被動 was chosen，所以選 was chosen。句意：得獎者昨晚由五位評審選出。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_957",
+  "sentence": "____ it was raining heavily, the game continued.",
+  "options": [
+   "Despite",
+   "Because of",
+   "During",
+   "Although"
+  ],
+  "answer_index": 3,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "後面是完整句子，前後意思相反，用 Although，所以選 Although。句意：雖然雨下得很大，比賽還是繼續。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_958",
+  "sentence": "Please read the contract ____ before you sign it.",
+  "options": [
+   "caring",
+   "care",
+   "carefully",
+   "careful"
+  ],
+  "answer_index": 2,
+  "tested": "詞性：副詞",
+  "explanation_zh": "修飾動詞 read，用副詞，所以選 carefully。句意：簽約前請仔細閱讀合約。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_959",
+  "sentence": "The price includes breakfast and free ____ to the airport.",
+  "options": [
+   "transportation",
+   "translation",
+   "transaction",
+   "transition"
+  ],
+  "answer_index": 0,
+  "tested": "詞彙：名詞",
+  "explanation_zh": "到機場的「接送」用 transportation，所以選 transportation。句意：價格包含早餐和免費機場接送。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_960",
+  "sentence": "The machine ____ we bought last year is already broken.",
+  "options": [
+   "whose",
+   "who",
+   "where",
+   "which"
+  ],
+  "answer_index": 3,
+  "tested": "關係代名詞",
+  "explanation_zh": "前面是物品，後面缺受詞，用 which，所以選 which。句意：我們去年買的機器已經壞了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_961",
+  "sentence": "The team finished ____ the new Web site on time.",
+  "options": [
+   "build",
+   "building",
+   "built",
+   "to build"
+  ],
+  "answer_index": 1,
+  "tested": "動名詞",
+  "explanation_zh": "finish 後面接 V-ing，所以選 building。句意：團隊準時完成新網站。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_962",
+  "sentence": "Tickets are ____ to change, so please check the price before you pay.",
+  "options": [
+   "subject",
+   "sudden",
+   "subjective",
+   "suspect"
+  ],
+  "answer_index": 0,
+  "tested": "詞彙：形容詞與副詞",
+  "explanation_zh": "be subject to change 是「可能會變動」，所以選 subject。句意：票價可能變動，付款前請先確認價格。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_963",
+  "sentence": "When the fire truck arrived, the workers ____ the building.",
+  "options": [
+   "had already left",
+   "will already leave",
+   "already leaving",
+   "have already left"
+  ],
+  "answer_index": 0,
+  "tested": "時態：完成式",
+  "explanation_zh": "消防車到之前就已經離開，用過去完成式，所以選 had already left。句意：消防車抵達時，工人已經離開大樓了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_964",
+  "sentence": "The report ____ by Ms. Okada contains several useful charts.",
+  "options": [
+   "wrote",
+   "written",
+   "writes",
+   "writing"
+  ],
+  "answer_index": 1,
+  "tested": "分詞",
+  "explanation_zh": "報告是「被寫」的，用過去分詞 written，所以選 written。句意：Okada 女士寫的報告有幾張很實用的圖表。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_965",
+  "sentence": "Only when the bill arrived ____ how much we had eaten.",
+  "options": [
+   "we realized",
+   "did we realize",
+   "have realized we",
+   "we did realize"
+  ],
+  "answer_index": 1,
+  "tested": "進階句型",
+  "explanation_zh": "Only when 放句首，主要子句要倒裝，所以選 did we realize。句意：帳單來了，我們才發現自己吃了多少。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ }
+]

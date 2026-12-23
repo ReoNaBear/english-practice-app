@@ -45,3 +45,88 @@ T: Thursday Program|Time,Speaker|9:30,Priya Nair|10:30,Olga Petrov|11:15,Peter L
 Q: Why did the woman change her speaking time?|Her train arrives too late.|She has not finished her slides.|She wants to speak after lunch.|Another speaker is sick.|她的火車十點十五分才到，趕不上九點半的場次。
 Q: Look at the graphic. When will the woman speak?|At 11:15|At 9:30|At 10:30|At 1:30|她和 Mr. Lund 交換，對照表格 Peter Lund 的時間是 11:15。
 Q: What does the man imply about the printed programs?|It is too late to correct them.|They are too expensive to print.|They contain several spelling mistakes.|They will be given out at lunch.|早上已經送印，所以他改成在門口貼告示，暗示來不及改了。
+= l3_045|US|GB|5
+A: Did you hear that the Riverside project has been given to another firm?|你聽說 Riverside 案子給了別的公司嗎？
+B: I did. After all the evenings we spent on that proposal!|聽說了。虧我們花了那麼多個晚上寫提案！
+A: Apparently our price was fine, but they wanted someone who could begin in March.|聽說我們的價格沒問題，但他們要三月就能開始的公司。
+B: Well, we couldn't have done that. Half of our team is on the hospital job until May.|那我們也沒辦法。我們一半的人在做醫院的案子，要到五月。
+A: True. Still, I'd like to ask them for some feedback. It might help us next time.|也對。不過我還是想請他們給點意見，下次可能用得上。
+B: Good thinking. Ms. Ortega was our contact there, and she's always been very open.|好主意。那邊的窗口是 Ortega 女士，她一向很願意說。
+Q: What are the speakers mainly discussing?|A contract they did not win|A hospital they visited|A price that was much too high|A coworker who is leaving|案子給了別家公司，他們的提案沒被選上。
+Q: Why was another firm chosen?|It was available sooner.|It charged less money.|It had worked at the hospital before.|It wrote a longer proposal.|客戶要三月就能開始的公司，價格不是問題。
+Q: What will the woman most likely do next?|Contact Ms. Ortega|Lower a price|Hire more workers|Start a new job in May|她想要對方的意見，男士說窗口是 Ortega 女士。
+= l3_046|GB|AU|5
+B: Hello, I'm calling about the apartment on Finch Lane. Is it still for rent?|您好，我想問 Finch Lane 的公寓，還在出租嗎？
+A: It is, but I've already shown it to six people since Monday.|還在，不過從星期一到現在已經有六個人看過了。
+B: Oh. In that case, could I see it today?|喔，那我今天可以看嗎？
+A: I'm free at half past five. Just so you know, the owner doesn't allow pets.|我五點半有空。先跟您說一聲，房東不接受寵物。
+B: That's all right. My sister has agreed to take my cat. What about parking?|沒關係，我姊姊答應幫我養貓。那停車呢？
+A: There's one space behind the building, and it's included in the rent.|大樓後面有一個車位，包含在房租裡。
+B: Perfect. I'll come straight from work.|太好了，我下班直接過去。
+Q: Who most likely is the woman?|A rental agent|A building cleaner|The man's sister|A pet shop owner|她帶人看公寓，並代替房東說明規定，是租屋仲介。
+Q: What does the woman imply when she says, "I've already shown it to six people since Monday"?|The man should act quickly.|The apartment is too small.|She is tired of showing apartments.|The apartment has been rented.|已經很多人來看，暗示很搶手，要看就要快。
+Q: What is mentioned about parking?|It does not cost extra.|It is across the street.|It is only for the owner.|It must be booked online.|included in the rent 就是包含在房租裡，不用另外付錢。
+= l3_047|CA|US|4
+A: Dan, the printer company just emailed. They can't deliver our brochures until next Thursday.|Dan，印刷公司剛寄信來，手冊要到下星期四才能送到。
+B: But the trade fair opens on Wednesday! Can't they send at least some of them early?|可是商展星期三就開始了！不能至少先送一部分嗎？
+A: I asked. They could have two hundred ready by Tuesday if we pick them up ourselves.|我問了。如果我們自己去拿，星期二前可以準備好兩百份。
+B: Two hundred might be enough for the first day. Who has a car?|兩百份第一天應該夠。誰有車？
+A: I do, but I'm training the new staff all day Tuesday.|我有，可是我星期二整天都要訓練新人。
+B: Then lend me your keys, and I'll go during lunch.|那車鑰匙借我，我午休的時候去。
+Q: What problem are the speakers discussing?|Some printed materials will be late.|A trade fair has been canceled.|A printer is not working.|Some of the new staff are absent today.|手冊要到商展開始之後才送得到。
+Q: What did the printing company offer to do?|Finish part of an order early|Give back some money|Deliver all of the brochures on Tuesday|Print a different design|自己去拿的話，星期二前可以先完成兩百份。
+Q: What will the man probably do on Tuesday?|Drive to the printing company|Train some employees|Give a talk at a fair|Buy a car|他要借車鑰匙，午休時去拿手冊。
+= l3_048|AU|CA|5
+A: Before we start, Lucas, how is the new ordering system working out in your department?|開始之前，Lucas，你們部門用新的訂購系統還順利嗎？
+B: It depends on who you ask. The younger staff picked it up in a day.|看你問誰。年輕同事一天就學會了。
+A: And the others?|其他人呢？
+B: Some of them still print everything out, just in case. But mistakes are down by half, so it's worth it.|有些人還是什麼都印出來，以防萬一。不過錯誤少了一半，所以值得。
+A: Would another training session help? I could ask Rosa to come back.|再辦一次訓練會有幫助嗎？我可以請 Rosa 再來。
+B: Honestly, I think sitting with them for ten minutes would do more than a class.|老實說，我覺得坐在旁邊教十分鐘，比上課更有用。
+A: Then I'll ask Rosa to do that instead.|那我就請 Rosa 這樣做。
+Q: What are the speakers talking about?|How staff are using a new system|Why an order was wrong|Who will lead a department|When a printer will be fixed|女士問新的訂購系統用得順不順。
+Q: What does the man mean when he says, "It depends on who you ask"?|Staff members have different experiences.|He does not know the answer.|The woman should ask her own manager instead.|Only a few people were questioned.|年輕同事很快上手，其他人還不習慣，表示每個人狀況不同。
+Q: What will Rosa most likely be asked to do?|Help some workers one by one|Teach another large class|Print out some orders|Choose a new system|男士說坐在旁邊教比上課有用，女士決定請 Rosa 這樣做。
+= l3_049|GB|US|4
+B: Welcome to the Orchard Museum. Two adults?|歡迎來到 Orchard 博物館。兩位成人嗎？
+A: One adult and one student, please. Is the glass exhibit included?|一位成人、一位學生。包含玻璃展嗎？
+B: It needs a separate ticket, but it's half price after three o'clock.|那要另外買票，不過三點以後半價。
+A: It's two forty now. We could look around the first floor and then come back.|現在兩點四十分。我們可以先逛一樓再回來。
+B: You won't even need to come back here. There's a ticket machine right at the entrance to the exhibit.|您甚至不用回到這裡，展覽入口就有售票機。
+A: Even better. Can we leave our coats somewhere?|那更好。外套可以寄放嗎？
+B: Yes, the lockers are behind you. They're free, but you'll need a coin to open one.|可以，置物櫃在您後面。免費，不過需要一枚硬幣才能打開。
+Q: Why will the woman wait to visit the glass exhibit?|To pay a lower price|To meet a friend first|To avoid a large group|To join a guided tour|三點以後半價，所以她打算先逛一樓。
+Q: Where can the woman buy tickets for the exhibit?|At a machine near its entrance|At the front desk only|On the museum's Web site|On the second floor|展覽入口就有售票機。
+Q: What does the man say about the lockers?|A coin is needed to use them.|They cost one dollar for a whole day.|They are full at the moment.|They are next to the exhibit.|免費，但需要一枚硬幣才能打開。
+= l3_050|US|AU|5
+A: Peter, I've just read your article about the harbor. It's excellent, but it's nine hundred words.|Peter，我剛看完你寫港口的文章，寫得很好，可是有九百字。
+B: And you only have room for six hundred. I was afraid of that.|而版面只放得下六百字，我就怕這樣。
+A: I could cut it myself, but you know the subject far better than I do.|我可以自己刪，可是這個題目你比我熟得多。
+B: Say no more. When do you need it?|不用多說。你什麼時候要？
+A: The page goes to the printer at eight tonight, so by seven, if possible.|版面今晚八點送印，可以的話七點前給我。
+B: I'll take out the part about the old lighthouse. We could run that as a separate story next month.|我把老燈塔那段拿掉，下個月可以另外寫成一篇。
+A: I like that. Do you have a photograph to go with it?|我喜歡這個主意。你有照片可以搭配嗎？
+Q: Where do the speakers most likely work?|At a newspaper|At a harbor office|At a bookstore|At a camera shop|他們討論文章字數、版面和送印時間，是在報社工作。
+Q: What does the man mean when he says, "Say no more"?|He will shorten the article himself.|He does not want to discuss the harbor.|He thinks that the woman talks too much.|He has finished writing for today.|女士暗示希望由他來刪，他馬上懂了並答應。
+Q: What does the man suggest doing next month?|Using a removed section as a new article|Visiting the old lighthouse by the harbor together|Taking photographs of the harbor|Printing more pages|他提議把老燈塔那段下個月另外寫成一篇。
+= l3_051|CA|GB|4
+A: Oliver, the hotel says our group can check out at noon instead of eleven.|Oliver，飯店說我們團可以十二點退房，不用十一點。
+B: Great. That gives everyone time to shop at the morning market.|太好了，這樣大家就有時間逛早市。
+A: There's one problem, though. The bus company still thinks we're leaving at eleven fifteen.|不過有一個問題，巴士公司還以為我們十一點十五分出發。
+B: I'll call them. Lunch is booked for one, so if we leave by twelve fifteen, we'll still make it.|我來打給他們。午餐訂一點，十二點十五分前出發還是趕得上。
+A: Should I tell the guests now or wait until you've spoken to the driver?|我要現在就告訴客人，還是等你跟司機談過再說？
+B: Better wait. I don't want to have to change it twice.|最好等一下，我不想改兩次。
+Q: Who most likely are the speakers?|Tour guides|Bus drivers|Hotel guests|Market sellers|他們安排團體退房、巴士和午餐，是帶團的導遊。
+Q: What does the man say he will do?|Contact a bus company|Change a lunch booking|Go shopping at a market|Pay for an extra night|他說會打給巴士公司改時間。
+Q: What does the man ask the woman to do?|Delay an announcement|Call the restaurant|Pack her bags|Speak to the driver|他說最好先等一下，不要現在告訴客人。
+= l3_052|AU|GB|5
+A: I've gone through all forty applications for the designer job.|設計師職缺的四十份應徵資料我都看完了。
+B: That was fast. Anyone interesting?|真快。有不錯的人選嗎？
+A: Three. One of them, Mei Tran, designed the signs at the new airport.|三位。其中一位 Mei Tran 設計了新機場的指標。
+B: Really? I got lost there only last week!|真的嗎？我上星期才在那裡迷路！
+A: Well, she says she wasn't allowed to choose where they were placed. Her drawings are beautiful, though.|她說擺放的位置不是她能決定的。不過她的圖很漂亮。
+B: Fair enough. Let's talk to all three. Can you set up the interviews before I leave for Rome on the twentieth?|有道理，三位都談談吧。可以在我二十號去羅馬之前安排好面試嗎？
+A: I'll see what times they have.|我問問看他們什麼時間方便。
+Q: What has the woman done?|Reviewed some applications|Designed some signs|Interviewed three people|Booked a trip to Rome|她把四十份應徵資料都看完了。
+Q: Why does the man say, "I got lost there only last week"?|To express doubt about someone's work|To explain why he was late|To ask for directions|To recommend a new airport|剛聽到對方設計機場指標，他就說自己迷路，是在懷疑指標設計得好不好。
+Q: What does the man want to do before the twentieth?|Meet the applicants|Visit the airport|Finish a drawing|Move to another country|他要在去羅馬前安排好面試，和三位都談談。

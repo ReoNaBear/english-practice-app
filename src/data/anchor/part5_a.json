@@ -1,0 +1,257 @@
+[
+ {
+  "id": "p5_901",
+  "sentence": "The new manager ____ the staff at the meeting yesterday.",
+  "options": [
+   "will meet",
+   "meets",
+   "met",
+   "meeting"
+  ],
+  "answer_index": 2,
+  "tested": "時態：過去式",
+  "explanation_zh": "yesterday 表示過去，用過去式 met，所以選 met。句意：新經理昨天在會議上和員工見面。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "p5_902",
+  "sentence": "The library is closed ____ Sundays.",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "in"
+  ],
+  "answer_index": 0,
+  "tested": "介系詞：時間",
+  "explanation_zh": "星期幾前面用 on，所以選 on。句意：圖書館星期日不開放。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "p5_903",
+  "sentence": "Ms. Chen will present the results ____ at the conference.",
+  "options": [
+   "her",
+   "hers",
+   "herself",
+   "she"
+  ],
+  "answer_index": 2,
+  "tested": "代名詞",
+  "explanation_zh": "強調「親自」用反身代名詞 herself，所以選 herself。句意：陳女士會在研討會上親自報告結果。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_904",
+  "sentence": "Our hotel offers ____ rooms with a view of the sea.",
+  "options": [
+   "spaces",
+   "space",
+   "spaciously",
+   "spacious"
+  ],
+  "answer_index": 3,
+  "tested": "詞性：形容詞",
+  "explanation_zh": "修飾名詞 rooms，用形容詞 spacious，所以選 spacious。句意：我們飯店提供寬敞的海景房。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_905",
+  "sentence": "Please leave a ____ if no one answers the phone.",
+  "options": [
+   "matter",
+   "message",
+   "manager",
+   "messenger"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：名詞",
+  "explanation_zh": "沒人接電話時「留言」是 leave a message，所以選 message。句意：如果沒有人接電話，請留言。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "p5_906",
+  "sentence": "All orders ____ within two days of payment.",
+  "options": [
+   "ship",
+   "shipping",
+   "are shipped",
+   "are shipping"
+  ],
+  "answer_index": 2,
+  "tested": "語態：被動",
+  "explanation_zh": "訂單是「被寄出」，用被動 are shipped，所以選 are shipped。句意：所有訂單在付款後兩天內寄出。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_907",
+  "sentence": "____ the roof was being repaired, the gym was moved to another building.",
+  "options": [
+   "Despite",
+   "So",
+   "During",
+   "While"
+  ],
+  "answer_index": 3,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "後面是完整句子，表示「在…期間」用 While，所以選 While。句意：整修屋頂期間，健身房搬到另一棟大樓。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_908",
+  "sentence": "The two companies have worked together ____ for many years.",
+  "options": [
+   "success",
+   "successfully",
+   "succeed",
+   "successful"
+  ],
+  "answer_index": 1,
+  "tested": "詞性：副詞",
+  "explanation_zh": "修飾動詞 worked，用副詞，所以選 successfully。句意：這兩間公司多年來合作得很成功。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_909",
+  "sentence": "Visitors must ____ their badges at the front desk before leaving.",
+  "options": [
+   "refuse",
+   "repeat",
+   "remain",
+   "return"
+  ],
+  "answer_index": 3,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "離開前要「歸還」識別證，所以選 return。句意：訪客離開前必須在櫃台歸還識別證。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_910",
+  "sentence": "The employee ____ found the wallet gave it to the police.",
+  "options": [
+   "who",
+   "which",
+   "whose",
+   "whom"
+  ],
+  "answer_index": 0,
+  "tested": "關係代名詞",
+  "explanation_zh": "前面是人，後面缺主詞，用 who，所以選 who。句意：撿到錢包的員工把它交給警察。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_911",
+  "sentence": "The city plans ____ three new parks by next summer.",
+  "options": [
+   "open",
+   "to open",
+   "opening",
+   "opened"
+  ],
+  "answer_index": 1,
+  "tested": "不定詞",
+  "explanation_zh": "plan 後面接 to 加原形動詞，所以選 to open。句意：市政府計畫在明年夏天前開放三座新公園。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "p5_912",
+  "sentence": "The hotel gave us a ____ response to our complaint within the hour.",
+  "options": [
+   "previous",
+   "prompt",
+   "private",
+   "probable"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：形容詞與副詞",
+  "explanation_zh": "一小時內就回覆，用 prompt「迅速的」，所以選 prompt。句意：飯店在一小時內就迅速回應我們的客訴。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_913",
+  "sentence": "By the time the guests arrive, the cooks ____ the meal.",
+  "options": [
+   "will have prepared",
+   "had prepared",
+   "preparing",
+   "prepared"
+  ],
+  "answer_index": 0,
+  "tested": "時態：完成式",
+  "explanation_zh": "by the time 加現在式表示未來，主要子句用未來完成式，所以選 will have prepared。句意：客人到的時候，廚師就會把餐點準備好了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_914",
+  "sentence": "Passengers ____ large suitcases should use the elevator.",
+  "options": [
+   "carried",
+   "carries",
+   "carry",
+   "carrying"
+  ],
+  "answer_index": 3,
+  "tested": "分詞",
+  "explanation_zh": "修飾 Passengers，主動，用現在分詞 carrying，所以選 carrying。句意：提大行李箱的旅客請搭電梯。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_915",
+  "sentence": "Had it not been for the guide, we ____ lost in the old town.",
+  "options": [
+   "had gotten",
+   "would have gotten",
+   "have gotten",
+   "will get"
+  ],
+  "answer_index": 1,
+  "tested": "進階句型",
+  "explanation_zh": "Had it not been for 和過去事實相反，用 would have 加過去分詞，所以選 would have gotten。句意：當時要不是有導遊，我們就會在老城區迷路。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ }
+]

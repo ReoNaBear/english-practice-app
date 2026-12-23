@@ -72,7 +72,7 @@ async def main() -> None:
     args = parser.parse_args()
 
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
-    files = sorted(glob.glob(os.path.join("src", "data", "listening_*.json")))
+    files = sorted(glob.glob("src/data/listening_*.json") + glob.glob("src/data/anchor/listening_*.json"))
     items = []
     for f in files:
         with open(f, "r", encoding="utf-8") as fp:

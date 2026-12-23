@@ -1,4 +1,4 @@
-import { listeningQuestions, part6Questions, readingQuestions, type MockQuestion } from './exam'
+import { listeningQuestions, part6Questions, readingQuestions, type AnchorData, type AnchorForm, type MockQuestion } from './exam'
 import { shuffleSet, shuffleQuestion } from './shuffleOptions'
 import type { ListeningSet, Part5Question, Part6Passage, Reading, Vocab } from '../types'
 
@@ -12,6 +12,14 @@ export const allPart6: Part6Passage[] = load<Part6Passage>(import.meta.glob('../
 export const allListening: ListeningSet[] = load<ListeningSet>(import.meta.glob('../data/listening_*.json', { eager: true }))
   // Part 1/2 的 (A)(B)(C) 是音檔念出來的,順序不能動
   .map((s) => (s.part >= 3 ? shuffleSet(s) : s))
+
+/** 量尺模考的題目。只給量尺模考和考後的錯題本用,不可以放進一般練習或隨機抽題 */
+const anchorFiles = import.meta.glob<{ default: unknown[] }>('../data/anchor/*.json', { eager: true })
+const anchorOf = <T,>(kind: string, form: AnchorForm): T[] => anchorFiles[`../data/anchor/${kind}_${form.toLowerCase()}.json`].default as T[]
+const anchorData = (form: AnchorForm): AnchorData => ({
+  listening: anchorOf('listening', form), part5: anchorOf('part5', form), part6: anchorOf('part6', form), reading: anchorOf('reading', form),
+})
+export const anchors: Record<AnchorForm, AnchorData> = { A: anchorData('A'), B: anchorData('B') }
 
 export type VocabStage = 0 | 1 | 2 | 3 | 4
 export interface VocabManifest {
@@ -84,4 +92,12 @@ let bank: MockQuestion[] | null = null
 export function questionBank(): MockQuestion[] {
   bank ??= [...allListening.flatMap(listeningQuestions), ...allPart6.flatMap(part6Questions), ...allReading.flatMap(readingQuestions)]
   return bank
+}
+
+/** 錯題本查題目用:一般題庫加上量尺模考(考過之後可以檢討) */
+export const mistakePart5: Part5Question[] = [...allPart5, ...anchors.A.part5, ...anchors.B.part5]
+let lookup: MockQuestion[] | null = null
+export function mistakeBank(): MockQuestion[] {
+  lookup ??= [...questionBank(), ...[anchors.A, anchors.B].flatMap((a) => [...a.listening.flatMap(listeningQuestions), ...a.part6.flatMap(part6Questions), ...a.reading.flatMap(readingQuestions)])]
+  return lookup
 }

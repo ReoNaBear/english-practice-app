@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
-import { allListening, loadVocabManifest } from '../lib/data'
+import { allListening, anchors, loadVocabManifest } from '../lib/data'
 
 /** 要離線使用的檔案,快取名稱要和 vite.config.ts 的設定一致 */
 async function offlineFiles(): Promise<{ cache: string; url: string }[]> {
   const manifest = await loadVocabManifest()
   const abs = (path: string) => new URL(path, document.baseURI).href
+  const listening = [...allListening, ...anchors.A.listening, ...anchors.B.listening]
   return [
-    ...allListening.map((s) => ({ cache: 'devtoeic-audio', url: abs(s.audio) })),
-    ...allListening.flatMap((s) => (s.image ? [{ cache: 'devtoeic-images', url: abs(s.image) }] : [])),
+    ...listening.map((s) => ({ cache: 'devtoeic-audio', url: abs(s.audio) })),
+    ...listening.flatMap((s) => (s.image ? [{ cache: 'devtoeic-images', url: abs(s.image) }] : [])),
     { cache: 'devtoeic-data', url: abs('data/vocab/manifest.json') },
     ...Object.values(manifest?.stages ?? {}).flat().map((f) => ({ cache: 'devtoeic-data', url: abs(`data/vocab/${f}`) })),
   ]

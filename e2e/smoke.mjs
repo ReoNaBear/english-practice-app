@@ -88,6 +88,21 @@ await Promise.all([
     await page.getByText(/剩餘/).waitFor()
     check('重新整理後直接接著考，答案還在', (await page.getByRole('radio', { checked: true }).count()) === 1)
   }),
+  flow('量尺模考', async (page, go) => {
+    await go('exam')
+    await page.getByRole('button', { name: '開始考 A 卷' }).click()
+    await page.getByText('第 1 / 50 題・量尺 A 卷').waitFor()
+    await page.getByRole('radio').first().click()
+    await page.getByRole('button', { name: '結束聽力，開始閱讀' }).click()
+    await page.getByRole('button', { name: '確定，結束聽力，開始閱讀' }).click()
+    await page.getByRole('radio').first().click()
+    await page.getByRole('button', { name: '交卷' }).click()
+    await page.getByRole('button', { name: '確定，交卷' }).click()
+    await page.getByText('這是量尺 A 卷').waitFor()
+    await page.reload()
+    await page.getByRole('button', { name: '還是現在就考 B 卷' }).waitFor()
+    check('A 卷考完會記成績，並建議三個月後再考 B 卷', (await page.getByText(/^A 卷：\d+ 分/).count()) === 1 && (await page.getByText(/建議再等 90 天/).count()) === 1)
+  }),
 ])
 
 await browser.close()

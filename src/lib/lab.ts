@@ -252,7 +252,7 @@ export function toCsv(lab: LabState): string {
       date, d ? Math.round(d.sec / 60) : '', d ? d.est : '', d ? d.words : '',
       ...LAB_SKILLS.flatMap((s): (string | number)[] => d?.q[s.key] ?? ['', '']),
       ...RECALL_BUCKETS.flatMap((_, i): (string | number)[] => d?.ret[i] ?? ['', '']),
-      ex.map((e) => e.score).join(' / '), ex.map((e) => (e.source === 'official' ? '正式多益' : 'app 段考')).join(' / '), lab.notes[date] ?? '',
+      ex.map((e) => e.score).join(' / '), ex.map((e) => (e.source === 'official' ? '正式多益' : e.form ? `量尺 ${e.form} 卷` : 'app 段考')).join(' / '), lab.notes[date] ?? '',
     ]
     return row.map(cell).join(',')
   })

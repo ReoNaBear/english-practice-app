@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { allPart5, getLoadedVocab, loadVocabFor, questionBank } from '../lib/data'
+import { getLoadedVocab, loadVocabFor, mistakeBank, mistakePart5 } from '../lib/data'
 import { MISTAKE_GROUPS, MISTAKE_LABEL, listMistakes, type Mistake, type MistakeGroup } from '../lib/weakness'
 import { WHY_ADVICE, WHY_KEYS, WHY_LABEL } from '../lib/why'
 import { useProgress } from '../store/ProgressContext'
@@ -33,7 +33,7 @@ export default function MistakesPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  const all = useMemo(() => listMistakes(progress, vocab, allPart5, questionBank()), [progress, vocab])
+  const all = useMemo(() => listMistakes(progress, vocab, mistakePart5, mistakeBank()), [progress, vocab])
   const shown = all.filter((m) => group === 'all' || m.group === group)
   const reasons = WHY_KEYS.map((w) => ({ w, n: all.filter((m) => m.why === w).length })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n)
   if (!ready) return <p className="p-6 text-muted">整理錯題中…</p>

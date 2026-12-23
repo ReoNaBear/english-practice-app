@@ -121,7 +121,60 @@ export function readingQuestions(r: Reading): MockQuestion[] {
   }))
 }
 
-/** 依目標題數上限組出全真/半回多益模擬考（聽力 Part 1-4 + 閱讀 Part 5-7） */
+export interface MockPaper {
+  listening: MockQuestion[]
+  reading: MockQuestion[]
+  listeningMinutes: number
+  readingMinutes: number
+  /** 以前做過的題數;越多,分數越可能偏高 */
+  repeated: number
+}
+
+const paper = (listening: MockQuestion[], reading: MockQuestion[], seen: Record<string, number>): MockPaper => ({
+  listening, reading,
+  listeningMinutes: Math.max(5, Math.round((listening.length / 100) * 45)),
+  readingMinutes: Math.max(10, Math.round((reading.length / 100) * 75)),
+  repeated: [...listening, ...reading].filter((q) => seen[q.setId]).length,
+})
+
+type Group = { difficulty: number; questions: MockQuestion[] }
+/** 難易比例:[1–2 級, 3 級, 4–5 級] */
+type Mix = [number, number, number]
+const band = (g: Group) => (g.difficulty <= 2 ? 0 : g.difficulty === 3 ? 1 : 2)
+
+/** 依難易比例選出剛好 n 題:每一級都先選沒做過的,再選最久以前做的;整組一起選,湊不齊才截斷最後一組 */
+function pickGroups(groups: Group[], n: number, mix: Mix, seen: Record<string, number>, rng: Rng): MockQuestion[] {
+  const order = shuffle(groups, rng).sort((a, b) => (seen[a.questions[0].setId] ?? 0) - (seen[b.questions[0].setId] ?? 0))
+  const picked = new Set<Group>()
+  let left = n
+  const take = (list: Group[], quota: number) => {
+    for (const g of list) {
+      const size = g.questions.length
+      if (picked.has(g) || size > quota || size > left) continue
+      picked.add(g)
+      quota -= size
+      left -= size
+    }
+    return quota
+  }
+  const isNew = (g: Group) => !seen[g.questions[0].setId]
+  const hard = Math.round(n * mix[2])
+  const easy = Math.round(n * mix[0])
+  ;[easy, n - easy - hard, hard].forEach((quota, b) => {
+    const list = order.filter((g) => band(g) === b)
+    const short = take(list.filter(isNew), quota)
+    // 這一級的新題全用完了,才拿做過的來補
+    if (list.every((g) => picked.has(g) || !isNew(g))) take(list, short)
+  })
+  take(order.filter(isNew), left)
+  if (order.every((g) => picked.has(g) || !isNew(g))) take(order, left)
+  const rest = left > 0 ? order.find((g) => !picked.has(g)) : undefined
+  // 和正式考試一樣,由淺到深
+  const out = [...picked].sort((a, b) => band(a) - band(b)).flatMap((g) => g.questions)
+  return rest ? [...out, ...rest.questions.slice(0, left)] : out
+}
+
+/** 組出全真/半回多益模擬考;難易比例固定,優先抽沒做過的題目(seen:題組 id → 最近作答日) */
 export function buildMockExam(
   data: {
     listening: readonly ListeningSet[]
@@ -131,34 +184,39 @@ export function buildMockExam(
   },
   mode: MockMode,
   rng: Rng = Math.random,
-): { listening: MockQuestion[]; reading: MockQuestion[]; listeningMinutes: number; readingMinutes: number } {
-  const factor = mode === 'full' ? 1 : 0.5
-  // 聽力各大題題數比照正式多益:6 / 25 / 39 / 30(半回 3 / 11 / 21 / 15)
-  const lTargets = mode === 'full' ? { 1: 6, 2: 25, 3: 39, 4: 30 } : { 1: 3, 2: 11, 3: 21, 4: 15 }
-  const p5Target = Math.round(30 * factor)
-  const p6Sets = Math.round(4 * factor)
-  const p7Target = Math.round(54 * factor)
+  seen: Record<string, number> = {},
+): MockPaper {
+  const full = mode === 'full'
+  const listen = (part: 1 | 2 | 3 | 4, n: number, mix: Mix) =>
+    pickGroups(data.listening.filter((s) => s.part === part).map((s) => ({ difficulty: s.difficulty, questions: listeningQuestions(s) })), n, mix, seen, rng)
+  const group = <T extends { difficulty: number }>(list: readonly T[], fn: (x: T) => MockQuestion[]): Group[] =>
+    list.map((x) => ({ difficulty: x.difficulty, questions: fn(x) }))
 
-  const listening: MockQuestion[] = []
-  const lCount = { 1: 0, 2: 0, 3: 0, 4: 0 }
-  const sortedL = [...shuffle(data.listening, rng)].sort((a, b) => a.part - b.part)
-  for (const s of sortedL) {
-    for (const q of listeningQuestions(s)) {
-      if (lCount[s.part] >= lTargets[s.part]) break
-      lCount[s.part]++
-      listening.push(q)
-    }
-  }
-
-  const reading: MockQuestion[] = [
-    ...shuffle(data.part5, rng).slice(0, p5Target).map(part5Question),
-    ...shuffle(data.part6, rng).slice(0, p6Sets).flatMap(part6Questions),
-    ...shuffle(data.reading, rng).flatMap(readingQuestions).slice(0, p7Target),
+  // 各大題題數比照正式多益:聽力 6 / 25 / 39 / 30、閱讀 30 / 16 / 54(半回約一半)
+  const listening = [
+    ...listen(1, full ? 6 : 3, [1, 0, 0]),
+    ...listen(2, full ? 25 : 11, [0.7, 0.3, 0]),
+    ...listen(3, full ? 39 : 21, [0.2, 0.4, 0.4]),
+    ...listen(4, full ? 30 : 15, [0.2, 0.4, 0.4]),
   ]
+  const reading = [
+    ...pickGroups(group(data.part5, (q) => [part5Question(q)]), full ? 30 : 15, [0.3, 0.4, 0.3], seen, rng),
+    ...pickGroups(group(data.part6, part6Questions), full ? 16 : 8, [0.25, 0.25, 0.5], seen, rng),
+    ...pickGroups(group(data.reading, readingQuestions), full ? 54 : 27, [0.2, 0.3, 0.5], seen, rng),
+  ]
+  return paper(listening, reading, seen)
+}
 
-  const listeningMinutes = Math.max(5, Math.round((listening.length / 100) * 45))
-  const readingMinutes = Math.max(10, Math.round((reading.length / 100) * 75))
-  return { listening, reading, listeningMinutes, readingMinutes }
+export type AnchorForm = 'A' | 'B'
+export interface AnchorData { listening: ListeningSet[]; part5: Part5Question[]; part6: Part6Passage[]; reading: Reading[] }
+
+/** 量尺模考:題目與順序固定,平常練習完全碰不到,用來比較兩次考試之間真的進步多少 */
+export function buildAnchorExam(data: AnchorData): MockPaper {
+  return paper(
+    data.listening.flatMap(listeningQuestions),
+    [...data.part5.map(part5Question), ...data.part6.flatMap(part6Questions), ...data.reading.flatMap(readingQuestions)],
+    {},
+  )
 }
 
 const round5 = (n: number) => Math.round(n / 5) * 5

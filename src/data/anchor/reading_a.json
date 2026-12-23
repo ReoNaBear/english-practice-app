@@ -1,0 +1,561 @@
+[
+ {
+  "id": "read_ch4_81",
+  "chapter": 4,
+  "title": "Lost Cat",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 2,
+  "estimated_seconds": 90,
+  "passages": [
+   {
+    "type": "notice",
+    "content_en": "Lost cat! Our cat, Pepper, has been missing since Tuesday evening. She is small and gray, and she has one white foot. She is wearing a blue collar with a bell. Pepper is afraid of strangers, so please do not try to catch her. If you see her, call us right away at 555-0148, day or night. We live at 22 Elm Street. A reward of $50 is offered.",
+    "content_zh": "尋貓！我們的貓 Pepper 從星期二晚上就不見了。她體型小、灰色，有一隻腳是白的，戴著有鈴鐺的藍色項圈。Pepper 怕陌生人，請不要試著抓她。如果看到她，不分日夜請立刻打 555-0148。我們住在 Elm 街 22 號。酬謝 50 元。",
+    "grammar_highlights": [
+     {
+      "sentence": "She is wearing a blue collar with a bell",
+      "structure": "[S: She] [V: is wearing] [O: a blue collar with a bell]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What does Pepper look like?",
+    "options": [
+     "She is large and black.",
+     "She is gray with a white tail.",
+     "She is white with blue eyes.",
+     "She is gray with one white foot."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "灰色，有一隻腳是白的。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What should people do if they see Pepper?",
+    "options": [
+     "Bring her to Elm Street",
+     "Catch her gently",
+     "Make a phone call",
+     "Give her some food"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "看到她請立刻打電話，不要試著抓。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "inference",
+    "question_en": "What is suggested about Pepper?",
+    "options": [
+     "She is a very young cat.",
+     "She may run away from people.",
+     "She does not wear anything.",
+     "She was lost in the morning."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她怕陌生人，有人靠近可能會跑掉。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_82",
+  "chapter": 4,
+  "title": "Changes at the Staff Restaurant",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 150,
+  "passages": [
+   {
+    "type": "e-mail",
+    "content_en": "To: All staff. From: Mina Kovac, Office Services. Thank you to the 212 people who answered our questions about the staff restaurant. Many of you said that the lines are too long at noon. From next month, therefore, the restaurant will open at 11:15 instead of 11:45. You also asked for more dishes without meat, and there will now be two every day rather than one. We are not able to lower prices this year, but coffee will be free after 2 p.m. If you have more ideas, my door is always open.",
+    "content_zh": "收件人：全體員工。寄件人：辦公室服務部 Mina Kovac。感謝 212 位同事回答員工餐廳的問卷。許多人說中午排隊太久，所以下個月起，餐廳改成 11:15 開門，不是 11:45。大家也希望有更多無肉餐點，現在每天會有兩種，不是一種。今年沒辦法降價，但下午兩點後咖啡免費。如果還有其他想法，隨時歡迎來找我。",
+    "grammar_highlights": [
+     {
+      "sentence": "Many of you said that the lines are too long at noon",
+      "structure": "[S: Many of you] [V: said] [O: that the lines are too long at noon]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "Why was the e-mail sent?",
+    "options": [
+     "To announce improvements",
+     "To introduce a new cook",
+     "To explain higher prices",
+     "To ask staff to answer questions"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "根據問卷結果，宣布餐廳要做的改善。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Why will the restaurant open earlier?",
+    "options": [
+     "To close before 2 p.m.",
+     "To save money",
+     "To make the lines shorter",
+     "To serve breakfast"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "很多人說中午排隊太久。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "vocab_in_context",
+    "question_en": "What does Ms. Kovac mean by \"my door is always open\"?",
+    "options": [
+     "The staff restaurant never closes.",
+     "Staff are welcome to share ideas.",
+     "She is looking for a new office.",
+     "Her office has a broken door."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "意思是歡迎大家隨時來提意見。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_83",
+  "chapter": 4,
+  "title": "Text Messages: The Wrong Room",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "estimated_seconds": 120,
+  "passages": [
+   {
+    "type": "text message chain",
+    "content_en": "Amy Fong (1:52): I'm in Room 304, but nobody is here. Did the meeting move? Jorge Silva (1:53): Yes, to 410. There was a problem with the lights in 304. Didn't you get the e-mail? Amy Fong (1:54): I've been with clients since nine. Jorge Silva (1:55): No worries. We haven't started, because the visitors from Osaka are still downstairs. Amy Fong (1:56): Good. I have their gift with me. Do I have time to buy a card for it? Jorge Silva (1:57): If you're quick. They're signing in now. Amy Fong (1:58): Then I'll just write something on nice paper. See you in a minute.",
+    "content_zh": "Amy Fong（1:52）：我在 304 室，可是沒人。會議換地方了嗎？Jorge Silva（1:53）：對，換到 410。304 的燈有問題。你沒收到電子郵件嗎？Amy Fong（1:54）：我從九點就一直在見客戶。Jorge Silva（1:55）：沒關係，還沒開始，大阪來的訪客還在樓下。Amy Fong（1:56）：太好了，要送他們的禮物在我這裡。我來得及去買張卡片嗎？Jorge Silva（1:57）：要快，他們正在簽到。Amy Fong（1:58）：那我寫在漂亮的紙上就好，等等見。",
+    "grammar_highlights": [
+     {
+      "sentence": "There was a problem with the lights in 304",
+      "structure": "[S: a problem with the lights] [V: was] [Place: in 304]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "inference",
+    "question_en": "At 1:54, what does Ms. Fong mean when she writes, \"I've been with clients since nine\"?",
+    "options": [
+     "She has not read her e-mail.",
+     "She started work late.",
+     "Her clients are in Room 304.",
+     "She is tired of meetings."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她一直在忙，所以沒看到換地點的電子郵件。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "Why was the meeting moved?",
+    "options": [
+     "Another group was using the room.",
+     "The room was too small.",
+     "The lights were not working.",
+     "The visitors asked for it."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "304 的燈有問題。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What will Ms. Fong most likely do next?",
+    "options": [
+     "Go to a card shop",
+     "Fix some lights",
+     "Meet the visitors downstairs",
+     "Write a short note"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "時間不夠買卡片，她決定寫在漂亮的紙上。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_84",
+  "chapter": 4,
+  "title": "Why This City Paints Its Roofs White",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "estimated_seconds": 240,
+  "passages": [
+   {
+    "type": "article",
+    "content_en": "On a hot July afternoon, a black roof in the city of Marlow can reach eighty degrees. A white one next to it stays below fifty. That simple fact is behind a program that has painted more than two thousand roofs since 2018. The city pays for the paint, and volunteers do most of the work. The idea did not come from an engineer but from a school nurse, Patricia Ndlovu, who noticed that more children felt sick on the top floor of her school than anywhere else. She asked the principal whether the roof could be painted, and a group of parents finished the job in one weekend. The next summer, the rooms on the top floor were four degrees cooler. The program does have limits. White roofs get dirty and must be washed every two years, and in winter, heating costs go up slightly. Even so, a study found that families save about ninety dollars a year on average. Marlow now hopes to do the same with its bus stops.",
+    "content_zh": "炎熱的七月午後，Marlow 市的黑色屋頂可達八十度，旁邊的白色屋頂則不到五十度。這個簡單的事實促成了一項計畫，從 2018 年起已漆了兩千多個屋頂。油漆由市府出錢，工作大多由志工完成。這個點子不是來自工程師，而是學校護理師 Patricia Ndlovu，她注意到學校頂樓不舒服的孩子比其他地方多。她問校長能不能漆屋頂，一群家長一個週末就完成了。隔年夏天，頂樓教室涼了四度。計畫也有限制：白色屋頂會變髒，每兩年要清洗一次，冬天暖氣費也會稍微增加。即使如此，一項研究發現家庭平均每年省下約九十元。Marlow 現在希望公車站也這樣做。",
+    "grammar_highlights": [
+     {
+      "sentence": "The city pays for the paint",
+      "structure": "[S: The city] [V: pays for] [O: the paint]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "main_idea",
+    "question_en": "What is the article mainly about?",
+    "options": [
+     "A school that needs repairs",
+     "A way to keep buildings cooler",
+     "A new kind of bus stop",
+     "The rising price of paint"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "把屋頂漆成白色讓建築物比較涼。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "How did the idea begin?",
+    "options": [
+     "A city worker read a study.",
+     "An engineer measured some roofs.",
+     "A nurse noticed a problem at a school.",
+     "Parents complained about high heating costs."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "護理師注意到頂樓不舒服的孩子比較多。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What is a disadvantage of white roofs?",
+    "options": [
+     "They last only two years.",
+     "They need regular cleaning.",
+     "They make rooms hotter in winter.",
+     "They cost families ninety dollars."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "白色屋頂會變髒，每兩年要清洗。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "inference",
+    "question_en": "What is suggested about the program?",
+    "options": [
+     "It relies on people who work for free.",
+     "It is only for schools.",
+     "It is paid for by a group of parents.",
+     "It ended in 2018."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "工作大多由志工完成。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_85",
+  "chapter": 4,
+  "title": "The Hotel with No Front Desk",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5,
+  "estimated_seconds": 270,
+  "passages": [
+   {
+    "type": "article",
+    "content_en": "Guests arriving at the Pell Hotel in Bergen sometimes think they have come to the wrong place. There is no front desk, no bell, and nobody in a uniform. Instead, there is a kitchen, and someone is usually cooking. \"Checking in at a desk is something people put up with,\" says owner Sigrid Dahl. \"Nobody has ever told me it was the best part of a trip.\" Guests receive a room code on their phones before they arrive, so the staff are free to do other things: make soup, suggest a walk, or simply talk. When the Pell opened, many people in the business were doubtful. They predicted that travelers would feel lost and that things would be stolen. Neither has happened. What Ms. Dahl did not expect was the effect on her staff. In most hotels in the area, one worker in three leaves each year. At the Pell, only two people have left since it opened four years ago, and one of them has come back. The model would not suit every hotel, she admits. The Pell has just eighteen rooms. \"With two hundred,\" she says, \"I would need a much bigger pot.\"",
+    "content_zh": "抵達 Bergen 的 Pell 飯店時，客人有時會以為走錯地方。沒有櫃台、沒有服務鈴，也沒有人穿制服。取而代之的是一間廚房，通常有人在煮東西。「在櫃台辦入住是大家忍耐的事，」老闆 Sigrid Dahl 說，「從來沒有人跟我說那是旅程中最棒的部分。」客人到達前手機就會收到房間密碼，所以員工可以做別的事：煮湯、推薦散步路線，或只是聊天。Pell 開幕時，許多同業都懷疑，預測旅客會不知所措、東西會被偷。兩件事都沒發生。Dahl 女士沒料到的是對員工的影響。當地大多數飯店，每年三個員工就有一個離職。Pell 開業四年來只有兩個人離開，其中一個還回來了。她承認這種做法不是每間飯店都適合，Pell 只有十八個房間。「如果有兩百間，」她說，「我需要一個大得多的鍋子。」",
+    "grammar_highlights": [
+     {
+      "sentence": "Guests receive a room code on their phones before they arrive",
+      "structure": "[S: Guests] [V: receive] [O: a room code] [Time: before they arrive]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "vocab_in_context",
+    "question_en": "The phrase \"put up with\" is closest in meaning to",
+    "options": [
+     "look forward to",
+     "build by hand",
+     "accept without enjoying",
+     "pay extra for"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "後面說沒有人覺得那是最棒的部分，表示只是「忍耐」。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "detail_scan",
+    "question_en": "What did other people in the business expect?",
+    "options": [
+     "That the staff would stay longer",
+     "That there would be crimes",
+     "That hotel prices in the area would fall",
+     "That the soup would be popular"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他們預測東西會被偷。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "What surprised Ms. Dahl?",
+    "options": [
+     "Many travelers get lost.",
+     "Her employees rarely leave.",
+     "Guests want to cook.",
+     "Her phone system often fails."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她沒料到對員工的影響：四年只有兩個人離開。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "inference",
+    "question_en": "What does Ms. Dahl imply when she says, \"I would need a much bigger pot\"?",
+    "options": [
+     "Her kitchen equipment is old.",
+     "Her idea works best in a small hotel.",
+     "She plans to add more rooms.",
+     "Guests eat too much soup."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她是說這種做法適合小飯店，兩百間就很難做到。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_86",
+  "chapter": 4,
+  "title": "A Job Offer and a Reply",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "estimated_seconds": 300,
+  "passages": [
+   {
+    "type": "letter",
+    "content_en": "Dear Ms. Aoki, We were delighted to meet you last week, and we would like to offer you the position of assistant editor at Lantern Press. The salary is $48,000 a year, with twenty days of vacation. You would work in our Harbor Street office from Monday to Thursday and from home on Fridays. We would like you to start on September 1. During your first three months, you would work closely with our senior editor, Paul Reiner. Please let us know your decision by August 10. Sincerely, Gwen Marsh, Human Resources",
+    "content_zh": "Aoki 女士您好：很高興上週和您見面，我們想邀請您擔任 Lantern 出版社的助理編輯。年薪 48,000 元，休假二十天。週一到週四在 Harbor Street 辦公室上班，週五在家工作。希望您 9 月 1 日到職。前三個月會和資深編輯 Paul Reiner 密切合作。請在 8 月 10 日前告訴我們您的決定。人力資源部 Gwen Marsh 敬上",
+    "grammar_highlights": [
+     {
+      "sentence": "we would like to offer you the position of assistant editor",
+      "structure": "[S: we] [V: would like to offer] [O: you / the position of assistant editor]"
+     }
+    ]
+   },
+   {
+    "type": "e-mail",
+    "content_en": "Dear Ms. Marsh, Thank you very much for your letter. I would be very happy to join Lantern Press, and the salary and vacation are fine. I have just one question. I must give my present employer six weeks' notice, and if I do so today, August 4, I will not be free until the middle of September. Would it be possible to begin on September 18? I was especially pleased to read about Mr. Reiner. His book on children's stories was the reason I chose this career. Kind regards, Emi Aoki",
+    "content_zh": "Marsh 女士您好：非常謝謝您的來信。我很樂意加入 Lantern 出版社，薪水和休假都沒問題。只有一個問題：我必須提前六週通知現在的公司，如果今天 8 月 4 日提出，要到九月中才有空。可以改成 9 月 18 日開始嗎？看到會和 Reiner 先生共事，我特別高興，他那本談兒童故事的書正是我選擇這一行的原因。Emi Aoki 敬上",
+    "grammar_highlights": [
+     {
+      "sentence": "I must give my present employer six weeks' notice",
+      "structure": "[S: I] [V: must give] [O: my present employer / six weeks' notice]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "detail_scan",
+    "question_en": "What is true about the position?",
+    "options": [
+     "It offers forty days of vacation.",
+     "It includes one day a week at home.",
+     "It is for three months only.",
+     "It is based in two cities."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "週五在家工作。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "cross_passage",
+    "question_en": "Which part of the offer does Ms. Aoki want to change?",
+    "options": [
+     "The starting date",
+     "The office location",
+     "The number of vacation days",
+     "The salary"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "信上希望 9 月 1 日到職，她想改到 9 月 18 日。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "detail_scan",
+    "question_en": "Why is Ms. Aoki unable to start earlier?",
+    "options": [
+     "She will be on vacation until mid-September.",
+     "She has to give notice at her current job.",
+     "She is moving to a new house.",
+     "She is finishing a book."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "她必須提前六週通知現在的公司。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "cross_passage",
+    "question_en": "What is suggested about the person who will guide Ms. Aoki at first?",
+    "options": [
+     "He works from home every day.",
+     "He interviewed her last week.",
+     "He has written a book.",
+     "He is leaving the company."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "前三個月和 Reiner 先生合作，她提到他寫過一本書。"
+   },
+   {
+    "q_id": "q5",
+    "question_type": "inference",
+    "question_en": "What is suggested about Ms. Aoki's reply?",
+    "options": [
+     "It was written by hand.",
+     "It was sent to Mr. Reiner.",
+     "It was her second letter.",
+     "It was sent before the deadline."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "期限是 8 月 10 日，她 8 月 4 日就回覆了。"
+   }
+  ]
+ },
+ {
+  "id": "read_ch4_87",
+  "chapter": 4,
+  "title": "A Garden Tour: Advertisement, Ticket, and Review",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5,
+  "estimated_seconds": 360,
+  "passages": [
+   {
+    "type": "advertisement",
+    "content_en": "Hidden Gardens of Avonlea. Join our small walking tours and see private gardens that are normally closed to visitors. The Morning Tour (two hours, four gardens) starts at 9:30 every day except Monday. The Sunset Tour (three hours, six gardens) runs on Fridays and Saturdays only and ends with a light supper. Tickets are $30 and $55. Children under ten may join the Morning Tour free of charge. If it rains, tours still take place, and we will lend you an umbrella. If we have to cancel a tour, you will receive a full refund.",
+    "content_zh": "Avonlea 的祕密花園。加入我們的小團步行導覽，參觀平常不對外開放的私人花園。早晨團（兩小時、四座花園）除星期一外每天 9:30 出發。日落團（三小時、六座花園）只在星期五、六舉行，最後有輕食晚餐。票價分別是 30 元和 55 元。十歲以下兒童可免費參加早晨團。下雨照常舉行，我們會借您雨傘。如果由我們取消，將全額退費。",
+    "grammar_highlights": [
+     {
+      "sentence": "tours still take place",
+      "structure": "[S: tours] [V: still take place]"
+     }
+    ]
+   },
+   {
+    "type": "ticket",
+    "content_en": "Hidden Gardens of Avonlea. Booking number: 5530. Name: Martin Hale. Number of people: 2 adults. Total paid: $110. Meeting point: the fountain in Queen's Square. Please arrive ten minutes early and wear comfortable shoes. Questions? Call Beth at 555-0193.",
+    "content_zh": "Avonlea 的祕密花園。預約編號：5530。姓名：Martin Hale。人數：成人 2 位。已付總額：110 元。集合地點：Queen's Square 噴水池。請提早十分鐘到，並穿舒適的鞋子。有問題請打 555-0193 找 Beth。",
+    "grammar_highlights": [
+     {
+      "sentence": "Please arrive ten minutes early",
+      "structure": "[S: (you)] [V: arrive] [Time: ten minutes early]"
+     }
+    ]
+   },
+   {
+    "type": "review",
+    "content_en": "My wife and I had been looking forward to this for months, so when we woke up to heavy rain, we nearly stayed at the hotel. I am glad we did not. Our guide, Beth, handed out bright yellow umbrellas, and the wet roses smelled wonderful. We saw only five gardens, because one owner was ill, but nobody seemed to mind. The high point was the last stop, where we ate at a long table under an old apple tree. My one piece of advice is to bring a sweater. Martin Hale",
+    "content_zh": "我和太太期待了好幾個月，所以那天醒來看到下大雨，差點就待在飯店。很慶幸我們沒有。導覽 Beth 發給大家鮮黃色的雨傘，淋濕的玫瑰香極了。因為有一位主人生病，我們只看了五座花園，但似乎沒人在意。最精彩的是最後一站，我們在老蘋果樹下的長桌用餐。我唯一的建議是帶件毛衣。Martin Hale",
+    "grammar_highlights": [
+     {
+      "sentence": "one owner was ill",
+      "structure": "[S: one owner] [V: was] [C: ill]"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_type": "cross_passage",
+    "question_en": "What tour did Mr. Hale take?",
+    "options": [
+     "A private tour",
+     "A tour for children",
+     "The Morning Tour",
+     "The Sunset Tour"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "兩人付了 110 元，一人 55 元，而且最後有用餐，是日落團。"
+   },
+   {
+    "q_id": "q2",
+    "question_type": "cross_passage",
+    "question_en": "On which day could Mr. Hale have taken the tour?",
+    "options": [
+     "Monday",
+     "Sunday",
+     "Wednesday",
+     "Saturday"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "日落團只在星期五、六舉行。"
+   },
+   {
+    "q_id": "q3",
+    "question_type": "cross_passage",
+    "question_en": "How was Mr. Hale's tour different from the advertisement?",
+    "options": [
+     "It did not include a meal.",
+     "It started in a different place.",
+     "It included fewer gardens.",
+     "It cost less money."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "廣告寫六座花園，他們只看到五座。"
+   },
+   {
+    "q_id": "q4",
+    "question_type": "vocab_in_context",
+    "question_en": "The phrase \"high point\" in the review is closest in meaning to",
+    "options": [
+     "final step",
+     "best part",
+     "tallest hill",
+     "highest price"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "The high point was the last stop 是說「最棒的部分」。"
+   },
+   {
+    "q_id": "q5",
+    "question_type": "inference",
+    "question_en": "What is suggested about the weather?",
+    "options": [
+     "It caused the whole tour to be canceled.",
+     "It was dry all day.",
+     "It was cool in the evening.",
+     "It was too hot for walking."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他建議帶件毛衣，表示傍晚有點冷。"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1710 @@
+[
+ {
+  "id": "l1_901",
+  "part": 1,
+  "difficulty": 1,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l1_901.mp3",
+  "image": "images/part1/q_birds.svg",
+  "image_alt": "一位女士坐在長椅上餵地上的鳥",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "A. She's eating lunch at a table.",
+    "zh": "(A) 她正在桌邊吃午餐。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "B. She's walking through a park.",
+    "zh": "(B) 她正走過公園。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "C. She's planting a small tree.",
+    "zh": "(C) 她正在種一棵小樹。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "D. She's feeding some birds.",
+    "zh": "(D) 她正在餵鳥。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Choose the statement that best describes the picture.",
+    "options": [
+     "She's eating lunch at a table.",
+     "She's walking through a park.",
+     "She's planting a small tree.",
+     "She's feeding some birds."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "圖中是一位女士坐在長椅上餵地上的鳥，所以選「她正在餵鳥」。"
+   }
+  ]
+ },
+ {
+  "id": "l1_902",
+  "part": 1,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l1_902.mp3",
+  "image": "images/part1/q_fishing.svg",
+  "image_alt": "一位男士站在碼頭上釣魚",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "A. A man is carrying a bucket of fish.",
+    "zh": "(A) 一位男士正提著一桶魚。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "B. A man is fishing from a dock.",
+    "zh": "(B) 一位男士正在碼頭上釣魚。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "C. A man is tying a boat to a dock.",
+    "zh": "(C) 一位男士正把船綁在碼頭上。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "D. A man is swimming in a lake.",
+    "zh": "(D) 一位男士正在湖裡游泳。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Choose the statement that best describes the picture.",
+    "options": [
+     "A man is carrying a bucket of fish.",
+     "A man is fishing from a dock.",
+     "A man is tying a boat to a dock.",
+     "A man is swimming in a lake."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "圖中是一位男士站在碼頭上釣魚，所以選「一位男士正在碼頭上釣魚」。"
+   }
+  ]
+ },
+ {
+  "id": "l1_903",
+  "part": 1,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l1_903.mp3",
+  "image": "images/part1/q_doorboxes.svg",
+  "image_alt": "幾個紙箱疊在門旁邊，沒有人",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "A. A door has been left wide open.",
+    "zh": "(A) 一扇門敞開著。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "B. Some boxes are stacked near a door.",
+    "zh": "(B) 幾個箱子疊在門附近。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "C. Some boxes are being opened.",
+    "zh": "(C) 幾個箱子正被打開。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "D. Packages are being put into a car.",
+    "zh": "(D) 包裹正被放進車裡。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Choose the statement that best describes the picture.",
+    "options": [
+     "A door has been left wide open.",
+     "Some boxes are stacked near a door.",
+     "Some boxes are being opened.",
+     "Packages are being put into a car."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "圖中是幾個紙箱疊在門旁邊，沒有人，所以選「幾個箱子疊在門附近」。"
+   }
+  ]
+ },
+ {
+  "id": "l2_901",
+  "part": 2,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_901.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Who's going to lead the workshop tomorrow?",
+    "zh": "明天的工作坊由誰主持？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-US",
+    "text": "A. In the large meeting room upstairs.",
+    "zh": "(A) 在樓上的大會議室。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-US",
+    "text": "B. Ms. Varga from the Paris office.",
+    "zh": "(B) 巴黎辦公室的 Varga 女士。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-US",
+    "text": "C. It works very well, thank you.",
+    "zh": "(C) 運作得很好，謝謝。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "In the large meeting room upstairs.",
+     "Ms. Varga from the Paris office.",
+     "It works very well, thank you."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "問句是「明天的工作坊由誰主持？」who 問人，回答人名。"
+   }
+  ]
+ },
+ {
+  "id": "l2_902",
+  "part": 2,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_902.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "When will the new chairs be delivered?",
+    "zh": "新椅子什麼時候會送到？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-GB",
+    "text": "A. To the office on the second floor.",
+    "zh": "(A) 送到二樓的辦公室。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-GB",
+    "text": "B. Not until next week.",
+    "zh": "(B) 要到下星期。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-GB",
+    "text": "C. They're quite comfortable to sit in.",
+    "zh": "(C) 坐起來滿舒服的。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "To the office on the second floor.",
+     "Not until next week.",
+     "They're quite comfortable to sit in."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "問句是「新椅子什麼時候會送到？」when 問時間，回答要到下星期。"
+   }
+  ]
+ },
+ {
+  "id": "l2_903",
+  "part": 2,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_903.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Where did you park the car?",
+    "zh": "你把車停在哪裡？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-AU",
+    "text": "A. Behind the post office.",
+    "zh": "(A) 郵局後面。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-AU",
+    "text": "B. The park closes at sunset.",
+    "zh": "(B) 公園日落時關門。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-AU",
+    "text": "C. I drove for two hours.",
+    "zh": "(C) 我開了兩小時。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "Behind the post office.",
+     "The park closes at sunset.",
+     "I drove for two hours."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "問句是「你把車停在哪裡？」where 問地點，回答位置；park 在題目裡是停車。"
+   }
+  ]
+ },
+ {
+  "id": "l2_904",
+  "part": 2,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_904.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Would you like some help with those bags?",
+    "zh": "需要我幫你拿那些袋子嗎？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-CA",
+    "text": "A. They were on sale last week.",
+    "zh": "(A) 它們上星期特價。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-CA",
+    "text": "B. Yes, she liked the bag a lot.",
+    "zh": "(B) 對，她很喜歡那個包包。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-CA",
+    "text": "C. That's very kind of you.",
+    "zh": "(C) 你人真好。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "They were on sale last week.",
+     "Yes, she liked the bag a lot.",
+     "That's very kind of you."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "問句是「需要我幫你拿那些袋子嗎？」對方主動幫忙，道謝就是接受。"
+   }
+  ]
+ },
+ {
+  "id": "l2_905",
+  "part": 2,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_905.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "How often do you visit your grandmother?",
+    "zh": "你多久去看一次奶奶？"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-US",
+    "text": "A. By bus, usually.",
+    "zh": "(A) 通常搭公車。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-US",
+    "text": "B. She's eighty-two years old.",
+    "zh": "(B) 她八十二歲。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-US",
+    "text": "C. Every other Sunday.",
+    "zh": "(C) 每隔一個星期天。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "By bus, usually.",
+     "She's eighty-two years old.",
+     "Every other Sunday."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "問句是「你多久去看一次奶奶？」how often 問頻率，回答每隔一個星期天。"
+   }
+  ]
+ },
+ {
+  "id": "l2_906",
+  "part": 2,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_906.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Didn't you already send the invitations?",
+    "zh": "你不是已經寄出邀請函了嗎？"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-GB",
+    "text": "A. It's an invitation to a wedding.",
+    "zh": "(A) 那是婚禮的邀請函。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-GB",
+    "text": "B. No, I'm still waiting for the addresses.",
+    "zh": "(B) 還沒，我還在等地址。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-GB",
+    "text": "C. Yes, he was invited too.",
+    "zh": "(C) 對，他也受邀了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "It's an invitation to a wedding.",
+     "No, I'm still waiting for the addresses.",
+     "Yes, he was invited too."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "問句是「你不是已經寄出邀請函了嗎？」否定問句問寄了沒，回答還在等地址。"
+   }
+  ]
+ },
+ {
+  "id": "l2_907",
+  "part": 2,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_907.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Should we eat here or take the food home?",
+    "zh": "我們要在這裡吃還是帶回家？"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-AU",
+    "text": "A. There aren't any seats left.",
+    "zh": "(A) 已經沒有座位了。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-AU",
+    "text": "B. Yes, I'd love to come along.",
+    "zh": "(B) 好，我很樂意一起去。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-AU",
+    "text": "C. I took it to the office.",
+    "zh": "(C) 我把它帶去辦公室了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "There aren't any seats left.",
+     "Yes, I'd love to come along.",
+     "I took it to the office."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "問句是「我們要在這裡吃還是帶回家？」二選一的問句；沒有座位，暗示要帶回家。"
+   }
+  ]
+ },
+ {
+  "id": "l2_908",
+  "part": 2,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_908.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Why is the elevator out of service again?",
+    "zh": "電梯怎麼又停用了？"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-CA",
+    "text": "A. I was about to ask you that.",
+    "zh": "(A) 我正想問你呢。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-CA",
+    "text": "B. The service was excellent.",
+    "zh": "(B) 服務非常好。"
+   },
+   {
+    "speaker": "C",
+    "accent": "en-CA",
+    "text": "C. To the ninth floor, please.",
+    "zh": "(C) 請到九樓。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "I was about to ask you that.",
+     "The service was excellent.",
+     "To the ninth floor, please."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "問句是「電梯怎麼又停用了？」why 問原因，回答自己也不知道，是常見的間接回答。"
+   }
+  ]
+ },
+ {
+  "id": "l2_909",
+  "part": 2,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_909.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "You've met the new director, haven't you?",
+    "zh": "你見過新的主任了吧？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-US",
+    "text": "A. She only arrived this morning.",
+    "zh": "(A) 她今天早上才到。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-US",
+    "text": "B. The meeting ran for an hour.",
+    "zh": "(B) 會議開了一小時。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-US",
+    "text": "C. In a completely different direction.",
+    "zh": "(C) 在完全不同的方向。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "She only arrived this morning.",
+     "The meeting ran for an hour.",
+     "In a completely different direction."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "問句是「你見過新的主任了吧？」附加問句；她今天早上才到，暗示還沒見過。"
+   }
+  ]
+ },
+ {
+  "id": "l2_910",
+  "part": 2,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_910.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Who can unlock the supply room for me?",
+    "zh": "誰可以幫我開備品室的鎖？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-GB",
+    "text": "A. Because it was locked last night.",
+    "zh": "(A) 因為昨晚鎖上了。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-GB",
+    "text": "B. It should be open.",
+    "zh": "(B) 應該是開著的。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-GB",
+    "text": "C. A new supply of printer paper.",
+    "zh": "(C) 一批新的印表機用紙。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "Because it was locked last night.",
+     "It should be open.",
+     "A new supply of printer paper."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "問句是「誰可以幫我開備品室的鎖？」who 問人，回答門應該是開的，意思是不用找人開鎖。"
+   }
+  ]
+ },
+ {
+  "id": "l2_911",
+  "part": 2,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l2_911.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I can't find the sales report anywhere.",
+    "zh": "我到處都找不到業績報告。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-AU",
+    "text": "A. He reported it to the police.",
+    "zh": "(A) 他向警方報案了。"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-AU",
+    "text": "B. Have you checked the shared folder?",
+    "zh": "(B) 你看過共用資料夾了嗎？"
+   },
+   {
+    "speaker": "narrator",
+    "accent": "en-AU",
+    "text": "C. The sale ends on Friday.",
+    "zh": "(C) 特賣星期五結束。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Listen to the question and choose the best response.",
+    "options": [
+     "He reported it to the police.",
+     "Have you checked the shared folder?",
+     "The sale ends on Friday."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "問句是「我到處都找不到業績報告。」對方說找不到東西，反問有沒有找過某處來幫忙。"
+   }
+  ]
+ },
+ {
+  "id": "l3_901",
+  "part": 3,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_901.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Good morning. I'd like to change this shirt for a larger one, please.",
+    "zh": "早安，我想把這件襯衫換大一點的。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Of course. Do you have the receipt?",
+    "zh": "沒問題，您有收據嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Yes, here it is. I bought it on Saturday for my son.",
+    "zh": "有，在這裡。我星期六買給兒子的。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Thank you. I'm afraid we don't have this color in a larger size, but we have it in green.",
+    "zh": "謝謝。這個顏色沒有大一點的尺寸，不過有綠色的。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Green is his favorite color, so that's fine.",
+    "zh": "綠色是他最喜歡的顏色，那沒問題。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where does the conversation take place?",
+    "options": [
+     "In a paint shop",
+     "In a post office",
+     "In a school",
+     "In a clothing store"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "女士要換襯衫的尺寸，是在服飾店。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man ask the woman for?",
+    "options": [
+     "Her home address",
+     "Her son's name",
+     "A bank card",
+     "A receipt"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "Do you have the receipt? 他要收據。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman agree to do?",
+    "options": [
+     "Pay a little more",
+     "Take a different color",
+     "Come back on Saturday",
+     "Order from another store"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "原色沒有大尺寸，她接受綠色的。"
+   }
+  ]
+ },
+ {
+  "id": "l3_902",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_902.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Hi, Leo. Are you still planning to drive to the conference on Thursday?",
+    "zh": "嗨 Leo，你星期四還是打算開車去研討會嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I was, but my car is making a strange noise. I'm taking it to the garage tonight.",
+    "zh": "本來是，可是我的車有怪聲音，今晚要送去修車廠。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Then why don't we go together by train? It leaves at seven fifteen.",
+    "zh": "那我們一起搭火車吧？七點十五分開。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "That early? Well, at least I could finish my slides on the way.",
+    "zh": "這麼早？好吧，至少我可以在路上把投影片做完。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I'll book both seats now, before the price goes up tomorrow.",
+    "zh": "我現在就訂兩個位子，明天要漲價了。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What problem does the man have?",
+    "options": [
+     "His car may need repairs.",
+     "He lost some slides.",
+     "His seat was given away.",
+     "He missed a train."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他的車有怪聲音，要送修車廠。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the woman suggest?",
+    "options": [
+     "Calling the conference office",
+     "Leaving for the conference on a different day",
+     "Traveling by train together",
+     "Renting a car"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "why don't we go together by train，建議一起搭火車。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why does the woman want to book right away?",
+    "options": [
+     "The man asked her to hurry.",
+     "There is only one seat left.",
+     "The price will increase.",
+     "The office closes soon."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "before the price goes up tomorrow，明天要漲價。"
+   }
+  ]
+ },
+ {
+  "id": "l3_903",
+  "part": 3,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_903.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Excuse me, does this bus go to the science museum?",
+    "zh": "不好意思，這班公車到科學博物館嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "It used to, but the route changed this month. You need number twelve now.",
+    "zh": "以前有，不過這個月改路線了，現在要搭十二號。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Oh, no. Does it stop here too?",
+    "zh": "糟糕，它也停這裡嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "No, across the street, in front of the bakery. It comes every ten minutes.",
+    "zh": "不是，在對面的麵包店前面，十分鐘一班。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Thank you. The map on my phone must be out of date.",
+    "zh": "謝謝，我手機上的地圖一定是舊的。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "You can get a new one from me for free. Here you are.",
+    "zh": "我可以免費給你一張新的，拿去。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely is the woman?",
+    "options": [
+     "A phone salesperson",
+     "A museum guide",
+     "A bus driver",
+     "A baker"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "男士問公車路線，她說明改線並提供路線圖，是公車司機。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the woman say about the route?",
+    "options": [
+     "It was recently changed.",
+     "It is closed for a month.",
+     "It is the longest in the city.",
+     "It takes ten minutes."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "這個月改了路線。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman give the man?",
+    "options": [
+     "A ticket",
+     "Some bread",
+     "A phone number",
+     "A map"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他說手機地圖過時，她給他一張新的。"
+   }
+  ]
+ },
+ {
+  "id": "l3_904",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_904.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Greg, the tile company has raised its prices again. That's the second time this year.",
+    "zh": "Greg，磁磚公司又漲價了，今年第二次。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "And we promised the Rossi family a fixed price for their kitchen.",
+    "zh": "而我們答應 Rossi 一家廚房用固定價格。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Exactly. We'd lose about four hundred dollars on the job.",
+    "zh": "沒錯，這個案子我們會賠大約四百元。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "What about the tiles left over from the hotel? They're almost the same shade.",
+    "zh": "飯店剩下的磁磚呢？顏色幾乎一樣。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "That could work, if the family doesn't mind. I'll take a sample over this afternoon.",
+    "zh": "他們不介意的話可行。我下午帶一塊樣品過去。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Bring two. They like to have a choice.",
+    "zh": "帶兩塊，他們喜歡有得選。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers concerned about?",
+    "options": [
+     "A complaint from a family",
+     "A delay at a hotel",
+     "The size of a kitchen",
+     "The rising cost of a material"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "磁磚又漲價，但他們答應了固定價格。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man suggest using?",
+    "options": [
+     "A cheaper kind of kitchen paint",
+     "Workers from a hotel",
+     "Tiles from an earlier job",
+     "A different tile company"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他提議用飯店案子剩下的磁磚。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman do this afternoon?",
+    "options": [
+     "Return some money",
+     "Write to the tile company",
+     "Show some samples to a customer",
+     "Measure the floor of the hotel lobby again"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "她要帶樣品去給 Rossi 一家看。"
+   }
+  ]
+ },
+ {
+  "id": "l3_905",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_905.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Have you seen the schedule for the staff training? I just printed it.",
+    "zh": "你看過員工訓練的時間表了嗎？我剛印好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Yes. I'm supposed to teach the safety class, but I have a dentist appointment that morning.",
+    "zh": "看過了。我要教安全課程，可是那天早上約了牙醫。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Could you switch with Hana? She has the last class of the day.",
+    "zh": "可以跟 Hana 換嗎？她教當天最後一堂。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "I asked her, but she has to pick up her kids at four.",
+    "zh": "我問過，可是她四點要接小孩。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Then how about Omar? His is right after lunch.",
+    "zh": "那 Omar 呢？他的是午餐後第一堂。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "That would be perfect. I'll go and talk to him now.",
+    "zh": "那太好了，我現在就去跟他說。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why does the man want to change his class time?",
+    "options": [
+     "He has a medical appointment.",
+     "He is not ready to teach.",
+     "He wants to attend another class.",
+     "He has to pick up his children at four."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他那天早上約了牙醫。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. When will the man most likely teach?",
+    "options": [
+     "At 1:00",
+     "At 3:00",
+     "At 10:30",
+     "At 9:00"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他要和 Omar 換，表格上 Omar 是 1:00。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man probably do next?",
+    "options": [
+     "Call his dentist",
+     "Speak to a coworker",
+     "Print a new schedule",
+     "Go to lunch"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他說現在就去跟 Omar 談。"
+   }
+  ],
+  "chart": {
+   "title": "Staff Training",
+   "headers": [
+    "Time",
+    "Class",
+    "Teacher"
+   ],
+   "rows": [
+    [
+     "9:00",
+     "Safety",
+     "Ben"
+    ],
+    [
+     "10:30",
+     "Computers",
+     "Lucy"
+    ],
+    [
+     "1:00",
+     "Customer Service",
+     "Omar"
+    ],
+    [
+     "3:00",
+     "Writing",
+     "Hana"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l3_906",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_906.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Fiona, the photographer sent the pictures for the menu. What do you think?",
+    "zh": "Fiona，攝影師把菜單的照片寄來了，你覺得怎樣？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "The desserts look wonderful. But the soup looks like dishwater.",
+    "zh": "甜點看起來很棒，可是湯看起來像洗碗水。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "That's what I was afraid of. He said the light was poor that day.",
+    "zh": "我就怕這樣。他說那天光線不好。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Can he come back? The menus don't go to print until the fifteenth.",
+    "zh": "他可以再來一趟嗎？菜單十五號才送印。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "He's free on the tenth, but he'll charge us for another half day.",
+    "zh": "他十號有空，不過會再收半天的費用。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Let's ask him to do the new salads as well, then. That way it's money well spent.",
+    "zh": "那就請他順便拍新的沙拉，這樣錢花得值得。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers discussing?",
+    "options": [
+     "A recipe for a new soup",
+     "Photographs of some food",
+     "A broken dishwasher",
+     "The price of desserts"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他們在看攝影師拍的菜單照片。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the woman mean when she says, \"the soup looks like dishwater\"?",
+    "options": [
+     "The soup should be thrown away.",
+     "Some dishes are still dirty.",
+     "A picture is not attractive.",
+     "The recipe needs more water."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "她是說湯的照片拍得不好看。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the woman suggest?",
+    "options": [
+     "Taking salads off the menu",
+     "Printing the menu earlier",
+     "Hiring another photographer",
+     "Having more pictures taken"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "既然要再付半天費用，就順便拍新沙拉。"
+   }
+  ]
+ },
+ {
+  "id": "l3_907",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_907.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "So, Victor, the board has read your plan to open a store in Lisbon.",
+    "zh": "Victor，董事會看過你在里斯本開店的計畫了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "And? I've been checking my phone all morning.",
+    "zh": "結果呢？我整個早上都在看手機。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "They like the location and the numbers. They'd just feel better if someone with local experience ran it.",
+    "zh": "他們喜歡地點和數字，只是希望由有當地經驗的人來負責。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I lived there for six years. I even worked in a shop two streets away.",
+    "zh": "我在那裡住過六年，還在兩條街外的店工作過。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "That isn't in the plan. You should have put it on the first page!",
+    "zh": "計畫裡沒寫，你應該放在第一頁！"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "I didn't think it mattered. Should I send them a note?",
+    "zh": "我以為不重要。要我寫封信給他們嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Do it before lunch. They're meeting again at two.",
+    "zh": "午餐前寄，他們兩點還要開會。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why does the man say, \"I've been checking my phone all morning\"?",
+    "options": [
+     "He is eager to hear a decision.",
+     "He forgot about an important meeting.",
+     "His phone is not working well.",
+     "He has been too busy to work."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他急著想知道董事會的決定。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the board want?",
+    "options": [
+     "More detailed numbers",
+     "A cheaper location",
+     "A manager who knows the area",
+     "A store with two floors"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "希望由有當地經驗的人負責。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man most likely do before lunch?",
+    "options": [
+     "Describe his background in a message",
+     "Look for a new manager",
+     "Meet with the board",
+     "Fly to Lisbon"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他要寫信告訴董事會自己在那裡住過、工作過。"
+   }
+  ]
+ },
+ {
+  "id": "l4_901",
+  "part": 4,
+  "difficulty": 2,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_901.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Hello, shoppers. Thank you for visiting Green Valley Market.",
+    "zh": "各位顧客您好，謝謝光臨 Green Valley 超市。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Today only, all fresh fish is half price. You will find it at the back of the store, next to the milk.",
+    "zh": "只有今天，所有新鮮的魚都半價，就在店的後面、牛奶旁邊。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "If you need help carrying your bags to your car, please ask any member of our staff.",
+    "zh": "需要幫忙把袋子提到車上，請告訴任何一位店員。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "The store will close at nine tonight. Have a lovely evening.",
+    "zh": "本店今晚九點打烊，祝您有個愉快的夜晚。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is on sale today?",
+    "options": [
+     "Bags",
+     "Fish",
+     "Milk",
+     "Bread"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "今天所有新鮮的魚都半價。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What can the staff help shoppers do?",
+    "options": [
+     "Find a parking space",
+     "Take bags to their cars",
+     "Order food by phone",
+     "Cook a meal"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "店員可以幫忙把袋子提到車上。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will happen at nine o'clock?",
+    "options": [
+     "A sale will begin.",
+     "The staff will change.",
+     "Fresh milk will arrive.",
+     "The store will close."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "今晚九點打烊。"
+   }
+  ]
+ },
+ {
+  "id": "l4_902",
+  "part": 4,
+  "difficulty": 3,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_902.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Hello, this is a message for Ms. Dalton. I'm calling from Bright Smile Dental Office.",
+    "zh": "您好，這是給 Dalton 女士的留言，我是 Bright Smile 牙醫診所。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "You have an appointment with Dr. Singh on Tuesday at ten, but the doctor will be out of town that day.",
+    "zh": "您星期二十點約了 Singh 醫師，不過醫師那天不在城裡。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "We can offer you the same time on Thursday, or you can see Dr. Moore on Tuesday instead.",
+    "zh": "可以改到星期四同一時間，或是星期二改看 Moore 醫師。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Please call us back by five today and let us know which you prefer.",
+    "zh": "請在今天五點前回電，告訴我們您想要哪一種。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why is the speaker calling?",
+    "options": [
+     "To change an appointment",
+     "To give some test results",
+     "To introduce a new office",
+     "To ask for a payment"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "醫師不在，要更改預約。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is mentioned about Dr. Singh?",
+    "options": [
+     "He will be away on Tuesday.",
+     "He is new to the office.",
+     "He only works on Thursdays.",
+     "He will retire soon."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "醫師星期二不在城裡。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What is Ms. Dalton asked to do?",
+    "options": [
+     "Write to Dr. Moore",
+     "Come to the office at five",
+     "Bring a form on Tuesday",
+     "Return a call today"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "請她今天五點前回電。"
+   }
+  ]
+ },
+ {
+  "id": "l4_903",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_903.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "This is Karen Blythe with your weekend weather and travel report.",
+    "zh": "我是 Karen Blythe，為您播報週末天氣與交通。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Saturday starts out sunny, but strong winds will arrive in the afternoon. If you were planning to be on the lake, go early.",
+    "zh": "星期六一早晴朗，下午會有強風。如果打算去湖上，請早點出發。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "On Sunday, the bridge on Route 6 will be closed for the bicycle race from eight until noon.",
+    "zh": "星期日 6 號公路的橋因為自行車賽，八點到中午封閉。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Drivers can use the old tunnel instead, but bring some coins. The machine there doesn't take cards.",
+    "zh": "駕駛可以改走舊隧道，但請帶零錢，那裡的機器不收卡。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Now, here's Paul with the sports.",
+    "zh": "接下來由 Paul 播報體育新聞。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker recommend about Saturday?",
+    "options": [
+     "Watching a bicycle race",
+     "Staying away from the lake all weekend",
+     "Doing lake activities in the morning",
+     "Leaving after the wind stops"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "下午有強風，要去湖上請早點出發。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why will the bridge be closed?",
+    "options": [
+     "Because of heavy traffic",
+     "Because of strong winds",
+     "For repairs",
+     "For a sporting event"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "自行車賽期間封閉。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What should people using the tunnel bring?",
+    "options": [
+     "Cash",
+     "A bicycle light",
+     "A credit card",
+     "A map"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "那裡的機器不收卡，要帶零錢。"
+   }
+  ]
+ },
+ {
+  "id": "l4_904",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_904.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Welcome back, everyone. I hope you enjoyed the coffee.",
+    "zh": "歡迎回來，希望大家喜歡剛才的咖啡。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "This morning we talked about how to speak to angry customers. Now you're going to practice.",
+    "zh": "早上談了怎麼和生氣的客人說話，現在要來練習。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Please look at the list on the screen and find your group. Each group has a different problem to solve.",
+    "zh": "請看螢幕上的名單，找到自己的組，每組要解決不同的問題。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "You'll have fifteen minutes. One person plays the customer, and don't be too nice! Real customers won't be.",
+    "zh": "有十五分鐘。一個人演客人，不要太客氣！真的客人可不會客氣。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "When you hear the bell, please come back to your seats and tell us what worked.",
+    "zh": "聽到鈴聲請回座位，告訴大家哪些做法有效。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the topic of the training?",
+    "options": [
+     "Writing correct bills",
+     "Making better coffee",
+     "Dealing with unhappy customers",
+     "Using a new screen"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "早上談了怎麼和生氣的客人說話。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Look at the graphic. What will Group 2 practice?",
+    "options": [
+     "A package that is late",
+     "A worker who was rude",
+     "A product that is broken",
+     "A mistake in a bill"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "表格上第 2 組是 Wrong bill，帳單出錯。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "Why does the speaker say, \"Real customers won't be\"?",
+    "options": [
+     "To explain why a store closed",
+     "To suggest being kinder",
+     "To complain about some of the store's customers",
+     "To encourage people to act realistically"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他要扮演客人的人不要太客氣，才像真實狀況。"
+   }
+  ],
+  "chart": {
+   "title": "Practice Groups",
+   "headers": [
+    "Group",
+    "Problem"
+   ],
+   "rows": [
+    [
+     "1",
+     "Late delivery"
+    ],
+    [
+     "2",
+     "Wrong bill"
+    ],
+    [
+     "3",
+     "Broken item"
+    ],
+    [
+     "4",
+     "Rude service"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "l4_905",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_905.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Good afternoon. As many of you know, our founder, Mr. Adler, planned to retire last spring.",
+    "zh": "午安。很多人知道，創辦人 Adler 先生原本打算去年春天退休。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Then we lost our biggest client, and he put his fishing rod back in the closet.",
+    "zh": "後來我們失去了最大的客戶，他就把釣竿收回櫃子裡了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Since then, he has visited thirty companies, and twelve of them are now our customers. Last month was the best in our history.",
+    "zh": "從那之後他拜訪了三十間公司，其中十二間成了我們的客戶。上個月的業績是史上最好。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "So today, we're finally letting him go. His daughter Clara, who has run our Dublin office since 2019, will take over on Monday.",
+    "zh": "所以今天，我們終於要放他走了。從 2019 年起負責都柏林辦公室的女兒 Clara，星期一會接手。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Mr. Adler, there's something outside with your name on it, and it floats.",
+    "zh": "Adler 先生，外面有個東西寫著您的名字，而且會浮在水上。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker mean when she says, \"he put his fishing rod back in the closet\"?",
+    "options": [
+     "Mr. Adler decided to keep working.",
+     "Mr. Adler sold his equipment.",
+     "Mr. Adler cleaned his house.",
+     "Mr. Adler did not enjoy fishing."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "失去大客戶後，他沒有退休去釣魚，而是繼續工作。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is mentioned about the company?",
+    "options": [
+     "It was founded in 2019.",
+     "It closed its Dublin office.",
+     "It had record sales recently.",
+     "It has thirty clients."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "上個月的業績是史上最好。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What gift will Mr. Adler most likely receive?",
+    "options": [
+     "A boat",
+     "A trip to Dublin",
+     "A fishing rod",
+     "A painting"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "外面有他的名字、又會浮在水上的東西，應該是船。"
+   }
+  ]
+ }
+]

@@ -3570,5 +3570,715 @@
     ]
    ]
   }
+ },
+ {
+  "id": "l3_045",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_045_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Did you hear that the Riverside project has been given to another firm?",
+    "zh": "你聽說 Riverside 案子給了別的公司嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I did. After all the evenings we spent on that proposal!",
+    "zh": "聽說了。虧我們花了那麼多個晚上寫提案！"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Apparently our price was fine, but they wanted someone who could begin in March.",
+    "zh": "聽說我們的價格沒問題，但他們要三月就能開始的公司。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Well, we couldn't have done that. Half of our team is on the hospital job until May.",
+    "zh": "那我們也沒辦法。我們一半的人在做醫院的案子，要到五月。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "True. Still, I'd like to ask them for some feedback. It might help us next time.",
+    "zh": "也對。不過我還是想請他們給點意見，下次可能用得上。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Good thinking. Ms. Ortega was our contact there, and she's always been very open.",
+    "zh": "好主意。那邊的窗口是 Ortega 女士，她一向很願意說。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers mainly discussing?",
+    "options": [
+     "A hospital they visited",
+     "A coworker who is leaving",
+     "A price that was much too high",
+     "A contract they did not win"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "案子給了別家公司，他們的提案沒被選上。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why was another firm chosen?",
+    "options": [
+     "It charged less money.",
+     "It wrote a longer proposal.",
+     "It was available sooner.",
+     "It had worked at the hospital before."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "客戶要三月就能開始的公司，價格不是問題。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the woman most likely do next?",
+    "options": [
+     "Hire more workers",
+     "Start a new job in May",
+     "Contact Ms. Ortega",
+     "Lower a price"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "她想要對方的意見，男士說窗口是 Ortega 女士。"
+   }
+  ]
+ },
+ {
+  "id": "l3_046",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_046_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Hello, I'm calling about the apartment on Finch Lane. Is it still for rent?",
+    "zh": "您好，我想問 Finch Lane 的公寓，還在出租嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "It is, but I've already shown it to six people since Monday.",
+    "zh": "還在，不過從星期一到現在已經有六個人看過了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Oh. In that case, could I see it today?",
+    "zh": "喔，那我今天可以看嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "I'm free at half past five. Just so you know, the owner doesn't allow pets.",
+    "zh": "我五點半有空。先跟您說一聲，房東不接受寵物。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "That's all right. My sister has agreed to take my cat. What about parking?",
+    "zh": "沒關係，我姊姊答應幫我養貓。那停車呢？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "There's one space behind the building, and it's included in the rent.",
+    "zh": "大樓後面有一個車位，包含在房租裡。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Perfect. I'll come straight from work.",
+    "zh": "太好了，我下班直接過去。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely is the woman?",
+    "options": [
+     "A pet shop owner",
+     "A building cleaner",
+     "The man's sister",
+     "A rental agent"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "她帶人看公寓，並代替房東說明規定，是租屋仲介。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the woman imply when she says, \"I've already shown it to six people since Monday\"?",
+    "options": [
+     "She is tired of showing apartments.",
+     "The apartment is too small.",
+     "The man should act quickly.",
+     "The apartment has been rented."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "已經很多人來看，暗示很搶手，要看就要快。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What is mentioned about parking?",
+    "options": [
+     "It does not cost extra.",
+     "It is across the street.",
+     "It must be booked online.",
+     "It is only for the owner."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "included in the rent 就是包含在房租裡，不用另外付錢。"
+   }
+  ]
+ },
+ {
+  "id": "l3_047",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_047_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Dan, the printer company just emailed. They can't deliver our brochures until next Thursday.",
+    "zh": "Dan，印刷公司剛寄信來，手冊要到下星期四才能送到。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "But the trade fair opens on Wednesday! Can't they send at least some of them early?",
+    "zh": "可是商展星期三就開始了！不能至少先送一部分嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I asked. They could have two hundred ready by Tuesday if we pick them up ourselves.",
+    "zh": "我問了。如果我們自己去拿，星期二前可以準備好兩百份。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Two hundred might be enough for the first day. Who has a car?",
+    "zh": "兩百份第一天應該夠。誰有車？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "I do, but I'm training the new staff all day Tuesday.",
+    "zh": "我有，可是我星期二整天都要訓練新人。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Then lend me your keys, and I'll go during lunch.",
+    "zh": "那車鑰匙借我，我午休的時候去。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What problem are the speakers discussing?",
+    "options": [
+     "A trade fair has been canceled.",
+     "Some printed materials will be late.",
+     "Some of the new staff are absent today.",
+     "A printer is not working."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "手冊要到商展開始之後才送得到。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What did the printing company offer to do?",
+    "options": [
+     "Print a different design",
+     "Deliver all of the brochures on Tuesday",
+     "Give back some money",
+     "Finish part of an order early"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "自己去拿的話，星期二前可以先完成兩百份。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will the man probably do on Tuesday?",
+    "options": [
+     "Drive to the printing company",
+     "Train some employees",
+     "Give a talk at a fair",
+     "Buy a car"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他要借車鑰匙，午休時去拿手冊。"
+   }
+  ]
+ },
+ {
+  "id": "l3_048",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_048_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Before we start, Lucas, how is the new ordering system working out in your department?",
+    "zh": "開始之前，Lucas，你們部門用新的訂購系統還順利嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "It depends on who you ask. The younger staff picked it up in a day.",
+    "zh": "看你問誰。年輕同事一天就學會了。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "And the others?",
+    "zh": "其他人呢？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Some of them still print everything out, just in case. But mistakes are down by half, so it's worth it.",
+    "zh": "有些人還是什麼都印出來，以防萬一。不過錯誤少了一半，所以值得。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Would another training session help? I could ask Rosa to come back.",
+    "zh": "再辦一次訓練會有幫助嗎？我可以請 Rosa 再來。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Honestly, I think sitting with them for ten minutes would do more than a class.",
+    "zh": "老實說，我覺得坐在旁邊教十分鐘，比上課更有用。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Then I'll ask Rosa to do that instead.",
+    "zh": "那我就請 Rosa 這樣做。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What are the speakers talking about?",
+    "options": [
+     "How staff are using a new system",
+     "Why an order was wrong",
+     "When a printer will be fixed",
+     "Who will lead a department"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "女士問新的訂購系統用得順不順。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man mean when he says, \"It depends on who you ask\"?",
+    "options": [
+     "He does not know the answer.",
+     "Only a few people were questioned.",
+     "The woman should ask her own manager instead.",
+     "Staff members have different experiences."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "年輕同事很快上手，其他人還不習慣，表示每個人狀況不同。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will Rosa most likely be asked to do?",
+    "options": [
+     "Choose a new system",
+     "Teach another large class",
+     "Help some workers one by one",
+     "Print out some orders"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "男士說坐在旁邊教比上課有用，女士決定請 Rosa 這樣做。"
+   }
+  ]
+ },
+ {
+  "id": "l3_049",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_049_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Welcome to the Orchard Museum. Two adults?",
+    "zh": "歡迎來到 Orchard 博物館。兩位成人嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "One adult and one student, please. Is the glass exhibit included?",
+    "zh": "一位成人、一位學生。包含玻璃展嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "It needs a separate ticket, but it's half price after three o'clock.",
+    "zh": "那要另外買票，不過三點以後半價。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "It's two forty now. We could look around the first floor and then come back.",
+    "zh": "現在兩點四十分。我們可以先逛一樓再回來。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "You won't even need to come back here. There's a ticket machine right at the entrance to the exhibit.",
+    "zh": "您甚至不用回到這裡，展覽入口就有售票機。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Even better. Can we leave our coats somewhere?",
+    "zh": "那更好。外套可以寄放嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Yes, the lockers are behind you. They're free, but you'll need a coin to open one.",
+    "zh": "可以，置物櫃在您後面。免費，不過需要一枚硬幣才能打開。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why will the woman wait to visit the glass exhibit?",
+    "options": [
+     "To avoid a large group",
+     "To pay a lower price",
+     "To join a guided tour",
+     "To meet a friend first"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "三點以後半價，所以她打算先逛一樓。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Where can the woman buy tickets for the exhibit?",
+    "options": [
+     "At the front desk only",
+     "On the second floor",
+     "On the museum's Web site",
+     "At a machine near its entrance"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "展覽入口就有售票機。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man say about the lockers?",
+    "options": [
+     "A coin is needed to use them.",
+     "They are full at the moment.",
+     "They cost one dollar for a whole day.",
+     "They are next to the exhibit."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "免費，但需要一枚硬幣才能打開。"
+   }
+  ]
+ },
+ {
+  "id": "l3_050",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_050_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Peter, I've just read your article about the harbor. It's excellent, but it's nine hundred words.",
+    "zh": "Peter，我剛看完你寫港口的文章，寫得很好，可是有九百字。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "And you only have room for six hundred. I was afraid of that.",
+    "zh": "而版面只放得下六百字，我就怕這樣。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I could cut it myself, but you know the subject far better than I do.",
+    "zh": "我可以自己刪，可是這個題目你比我熟得多。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "Say no more. When do you need it?",
+    "zh": "不用多說。你什麼時候要？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "The page goes to the printer at eight tonight, so by seven, if possible.",
+    "zh": "版面今晚八點送印，可以的話七點前給我。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-AU",
+    "text": "I'll take out the part about the old lighthouse. We could run that as a separate story next month.",
+    "zh": "我把老燈塔那段拿掉，下個月可以另外寫成一篇。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "I like that. Do you have a photograph to go with it?",
+    "zh": "我喜歡這個主意。你有照片可以搭配嗎？"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Where do the speakers most likely work?",
+    "options": [
+     "At a bookstore",
+     "At a camera shop",
+     "At a newspaper",
+     "At a harbor office"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他們討論文章字數、版面和送印時間，是在報社工作。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man mean when he says, \"Say no more\"?",
+    "options": [
+     "He thinks that the woman talks too much.",
+     "He will shorten the article himself.",
+     "He does not want to discuss the harbor.",
+     "He has finished writing for today."
+    ],
+    "answer_index": 1,
+    "explanation_zh": "女士暗示希望由他來刪，他馬上懂了並答應。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man suggest doing next month?",
+    "options": [
+     "Taking photographs of the harbor",
+     "Printing more pages",
+     "Visiting the old lighthouse by the harbor together",
+     "Using a removed section as a new article"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他提議把老燈塔那段下個月另外寫成一篇。"
+   }
+  ]
+ },
+ {
+  "id": "l3_051",
+  "part": 3,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_051_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Oliver, the hotel says our group can check out at noon instead of eleven.",
+    "zh": "Oliver，飯店說我們團可以十二點退房，不用十一點。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Great. That gives everyone time to shop at the morning market.",
+    "zh": "太好了，這樣大家就有時間逛早市。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "There's one problem, though. The bus company still thinks we're leaving at eleven fifteen.",
+    "zh": "不過有一個問題，巴士公司還以為我們十一點十五分出發。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I'll call them. Lunch is booked for one, so if we leave by twelve fifteen, we'll still make it.",
+    "zh": "我來打給他們。午餐訂一點，十二點十五分前出發還是趕得上。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-CA",
+    "text": "Should I tell the guests now or wait until you've spoken to the driver?",
+    "zh": "我要現在就告訴客人，還是等你跟司機談過再說？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Better wait. I don't want to have to change it twice.",
+    "zh": "最好等一下，我不想改兩次。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who most likely are the speakers?",
+    "options": [
+     "Bus drivers",
+     "Market sellers",
+     "Tour guides",
+     "Hotel guests"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他們安排團體退房、巴士和午餐，是帶團的導遊。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What does the man say he will do?",
+    "options": [
+     "Change a lunch booking",
+     "Contact a bus company",
+     "Pay for an extra night",
+     "Go shopping at a market"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他說會打給巴士公司改時間。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man ask the woman to do?",
+    "options": [
+     "Pack her bags",
+     "Call the restaurant",
+     "Delay an announcement",
+     "Speak to the driver"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "他說最好先等一下，不要現在告訴客人。"
+   }
+  ]
+ },
+ {
+  "id": "l3_052",
+  "part": 3,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l3_052_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I've gone through all forty applications for the designer job.",
+    "zh": "設計師職缺的四十份應徵資料我都看完了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "That was fast. Anyone interesting?",
+    "zh": "真快。有不錯的人選嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Three. One of them, Mei Tran, designed the signs at the new airport.",
+    "zh": "三位。其中一位 Mei Tran 設計了新機場的指標。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Really? I got lost there only last week!",
+    "zh": "真的嗎？我上星期才在那裡迷路！"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Well, she says she wasn't allowed to choose where they were placed. Her drawings are beautiful, though.",
+    "zh": "她說擺放的位置不是她能決定的。不過她的圖很漂亮。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Fair enough. Let's talk to all three. Can you set up the interviews before I leave for Rome on the twentieth?",
+    "zh": "有道理，三位都談談吧。可以在我二十號去羅馬之前安排好面試嗎？"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "I'll see what times they have.",
+    "zh": "我問問看他們什麼時間方便。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What has the woman done?",
+    "options": [
+     "Reviewed some applications",
+     "Interviewed three people",
+     "Booked a trip to Rome",
+     "Designed some signs"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她把四十份應徵資料都看完了。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why does the man say, \"I got lost there only last week\"?",
+    "options": [
+     "To explain why he was late",
+     "To ask for directions",
+     "To recommend a new airport",
+     "To express doubt about someone's work"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "剛聽到對方設計機場指標，他就說自己迷路，是在懷疑指標設計得好不好。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the man want to do before the twentieth?",
+    "options": [
+     "Meet the applicants",
+     "Visit the airport",
+     "Move to another country",
+     "Finish a drawing"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "他要在去羅馬前安排好面試，和三位都談談。"
+   }
+  ]
  }
 ]

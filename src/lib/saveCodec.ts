@@ -2,6 +2,7 @@ import { compressToEncodedURIComponent, decompressFromEncodedURIComponent } from
 import { DOMAINS, SAVE_VERSION, type Domain, type SrsState, type UserProgress } from '../types'
 import { REPORT_REASONS } from './report'
 import { WHY_LABEL } from './why'
+import { packSeen, unpackSeen } from './seen'
 import { defaultProgress, todayStr } from './storage'
 
 export type ParseResult = { ok: true; progress: UserProgress } | { ok: false; error: string }
@@ -65,6 +66,7 @@ const FIELD_CHECKS: Record<Exclude<keyof UserProgress, 'version'>, (v: unknown) 
     Object.values(v).every((x) => isObj(x) && isStr(x.at) && isStr(x.title) && Array.isArray(x.why) &&
       x.why.every((w) => isStr(w) && Object.hasOwn(REPORT_REASONS, w)) && (x.note === undefined || isStr(x.note))),
   wrongWhy: (v) => isObj(v) && Object.values(v).every((w) => isStr(w) && Object.hasOwn(WHY_LABEL, w)),
+  seenSets: (v) => isObj(v) && Object.values(v).every(isNum),
   companion: (v) =>
     isObj(v) &&
     isStr(v.name) &&
@@ -99,8 +101,9 @@ export function fileName(): string {
  * 舊格式(純壓縮 JSON)仍可匯入。
  */
 export function encodeShareCode(p: UserProgress): string {
-  const { srs, wrongItems, listeningStats, part6Done, grammarLessonsDone, companion, lab, ...rest } = p
+  const { srs, wrongItems, listeningStats, part6Done, grammarLessonsDone, companion, lab, seenSets, ...rest } = p
   const extra: Record<string, unknown> = {}
+  if (seenSets) extra.seenBits = packSeen(seenSets)
   if (listeningStats && (listeningStats.answered > 0 || listeningStats.correct > 0)) extra.listeningStats = listeningStats
   if (part6Done && Object.keys(part6Done).length > 0) extra.part6Done = part6Done
   if (grammarLessonsDone && grammarLessonsDone.length > 0) extra.grammarLessonsDone = grammarLessonsDone
@@ -300,6 +303,7 @@ export function decodeShareCode(code: string): unknown {
       const u = bin ? unpackSrs(b64ToBytes(bin)) : { srs: {}, wrong: {} }
       return {
         ...raw,
+        ...(isObj(raw.seenBits) ? { seenSets: unpackSeen(raw.seenBits) } : {}),
         srs: { ...(isObj(raw.srs) ? raw.srs : {}), ...u.srs },
         wrongItems: { ...(isObj(raw.wrongItems) ? raw.wrongItems : {}), ...u.wrong },
       }

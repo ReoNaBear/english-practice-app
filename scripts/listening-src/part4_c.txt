@@ -39,3 +39,57 @@ T: Volunteer Sheet|Job,Arrive at|Set up tables,6:00|Give out water,7:00|Guide ru
 Q: Why has the schedule changed?|The weather will be hot.|A road will be closed.|Too few runners signed up.|The coffee has not arrived.|the weather report says it will be very hot，因為天氣會很熱。
 Q: Look at the graphic. When should people giving out water arrive?|At 6:00|At 7:00|At 7:30|At 11:00|表上寫 7:00，但所有時間提早一小時，所以是 6:00。
 Q: What does the speaker ask some volunteers to do?|Stay longer to help at the finish line|Bring their own coffee|Call him before the weekend|Run in the race|終點線還需要三個人，請能多留一會兒的人幫忙。
+= l4_045|US|5|F
+S: Good evening, and thank you for coming to the opening of our new community kitchen.|大家晚安，謝謝各位來參加我們社區廚房的開幕。
+S: Three years ago, this building was an empty shoe factory, and most people thought it should be torn down.|三年前這裡是一座廢棄的鞋廠，多數人覺得應該拆掉。
+S: Mr. Alvarez saw something else. He not only gave us the building; he also spent his weekends painting it.|Alvarez 先生看到的不一樣。他不只把建築捐給我們，週末還親自來油漆。
+S: Starting tomorrow, anyone in the neighborhood can learn to cook here for free.|從明天起，附近的居民都可以免費來這裡學做菜。
+S: But tonight is for eating. Before we begin, please join me in thanking the man who made it possible.|不過今晚是來吃東西的。開動之前，請和我一起感謝促成這一切的人。
+Q: What is the purpose of the event?|To celebrate the opening of a facility|To raise money for a new shoe factory|To say goodbye to an employee|To announce a cooking contest|謝謝大家來參加社區廚房開幕。
+Q: What is mentioned about the building?|It used to be a factory.|It will be torn down.|It was painted by students.|It is three years old.|三年前是一座廢棄的鞋廠。
+Q: What will most likely happen next?|Mr. Alvarez will be thanked.|A class will begin.|The guests will paint a wall.|The speaker will leave the building.|她請大家在開動前一起感謝促成這件事的人。
+= l4_046|GB|5|M
+S: Hi, Julia, it's Mark. I've just come out of the meeting with the Hanson group.|嗨 Julia，我是 Mark，我剛和 Hanson 集團開完會。
+S: They loved the garden and the lobby. When I showed them the cost of the roof, though, the room went very quiet.|他們很喜歡花園和大廳。可是我給他們看屋頂的費用時，全場都安靜了。
+S: I think we need another option before Friday. Could you find out what it would cost to use metal instead of stone?|我想我們星期五前需要另一個方案。可以請你問問看改用金屬、不用石材要多少錢嗎？
+S: I'm on the train until four, and the signal is terrible, so just send me the numbers by e-mail.|我到四點都在火車上，收訊很差，所以數字用電子郵件寄給我就好。
+S: Oh, and they asked after you. They still talk about the library you did for them.|對了，他們有問起你，到現在還會聊到你幫他們做的圖書館。
+Q: What does the speaker suggest when he says, "the room went very quiet"?|The clients thought a price was too high.|The clients had to leave early.|The meeting room was very comfortable.|A machine stopped working.|看到屋頂費用後全場安靜，暗示客戶覺得太貴。
+Q: What is the listener asked to do?|Find the price of another material|Call the speaker before four|Send some samples of stone to a client|Visit the library on Friday|請她問改用金屬要多少錢。
+Q: What is implied about the listener?|She has worked for the Hanson group before.|She is on the same train.|She will retire on Friday.|She designed the garden and the lobby alone.|客戶還會聊到她幫他們做的圖書館，表示以前合作過。
+= l4_047|AU|4|F
+S: You're listening to City Morning. If you drive to work, today may be a good day to take the train.|您正在收聽《City Morning》。如果您平常開車上班，今天也許適合搭火車。
+S: A water pipe broke under Mill Road overnight, and two of its three lanes are closed.|昨晚 Mill Road 地下的水管破裂，三線道封了兩線。
+S: Repair crews are already there, but the city says the work will continue until at least six this evening.|維修人員已經到場，但市府表示施工至少會到今天傍晚六點。
+S: Homes and shops nearby still have water, though it may look a little brown. Let it run for a few minutes before you use it.|附近的住家和商店仍有水，不過可能有點黃，使用前先放幾分鐘。
+S: We'll speak with the city engineer right after this song.|這首歌之後，我們會訪問市府工程師。
+Q: Why does the speaker recommend taking the train?|A road is partly closed.|The price of gas has gone up.|Train tickets are free today.|Heavy rain is expected.|水管破裂，道路三線封了兩線。
+Q: What are people near Mill Road advised to do?|Run the water before using it|Buy bottled water|Stay at home until six|Call the repair crew|水可能有點黃，使用前先放幾分鐘。
+Q: What will listeners hear next?|Some music|An interview|A weather report|An advertisement|訪問是在這首歌「之後」，所以接下來是音樂。
+= l4_048|CA|5|M
+S: Welcome to your first day at Norwell Books. I'm Simon, and I run the shipping floor.|歡迎第一天來 Norwell Books 上班。我是 Simon，負責出貨樓層。
+S: You may have heard that we send out ten thousand books a day. In December, it's closer to thirty.|大家可能聽說我們一天寄出一萬本書，到了十二月會接近三萬本。
+S: So we care about speed, but we care even more about accuracy. A late book makes one customer unhappy. A wrong book makes two.|所以我們重視速度，但更重視正確。晚到的書讓一位客人不開心，寄錯的書讓兩位不開心。
+S: This morning you'll each work beside someone with experience. Don't try to keep up with them. Just watch and ask questions.|今天早上每個人都會跟著一位有經驗的同事。不用想追上他們的速度，看和問就好。
+S: Now, please put on the gloves in front of you, and follow me.|現在請戴上面前的手套，跟我來。
+Q: Who are the listeners?|New employees|Book writers|Regular customers|Delivery drivers|歡迎他們第一天上班，聽眾是新進員工。
+Q: Why does the speaker say, "A wrong book makes two"?|To stress the importance of being correct|To explain how the books are counted every day|To describe a popular story|To apologize for a delay|他說寄錯會讓兩位客人不開心，是在強調正確最重要。
+Q: What are the listeners told to do this morning?|Learn by watching others|Work as fast as they can|Read a book about shipping|Answer customers' questions|他要大家跟著有經驗的同事，看和問就好。
+= l4_049|US|4|M
+S: Thank you all for joining this call on such short notice.|謝謝大家臨時加入這場電話會議。
+S: As you know, the Bellford store was supposed to open on June first. The furniture is in, and the staff are trained.|如各位所知，Bellford 店原定六月一日開幕。家具到了，員工也訓練好了。
+S: What we don't have is the final safety approval from the city. The inspector found a problem with one of the doors.|我們缺的是市府最後的安全核准。檢查人員發現有一扇門有問題。
+S: A new door will be put in on Monday, and the inspector will return on Wednesday.|新的門星期一會裝好，檢查人員星期三會再來。
+S: To be safe, I'd like to move the opening to June eighth. Marketing, how quickly can you change the advertisements?|為了保險起見，我想把開幕改到六月八日。行銷部，你們多快可以改好廣告？
+Q: What is the call mainly about?|A delay in opening a store|A problem with new staff|The design of some furniture|The price of advertisements|安全核准還沒下來，開幕要延後。
+Q: What needs to be replaced?|A door|A sign|Some furniture|A safety manager|檢查人員發現一扇門有問題，星期一會換新的。
+Q: What does the speaker ask the marketing team about?|How soon some ads can be changed|How many people will attend the opening|Where the store is located|Who trained the staff|他問行銷部多快可以改好廣告。
+= l4_050|GB|5|F
+S: And that brings us to the end of the factory tour. I hope you now know more about chocolate than you did an hour ago.|工廠導覽到這裡結束，希望大家比一小時前更了解巧克力。
+S: Several of you asked whether you could try the new orange bar. It doesn't go on sale until spring, but I happen to have a box right here.|有幾位問可不可以試吃新的柳橙口味。它春天才上市，不過我手邊剛好有一盒。
+S: Please help yourselves, one piece each. If you have a nut allergy, please skip this one.|請自己拿，每人一塊。對堅果過敏的人請不要吃。
+S: The shop is through the blue door, and your tour ticket gives you ten percent off until closing time today.|商店在藍色的門後面，憑導覽票今天關門前都打九折。
+S: Before you go, please return your white coats to the hooks by the wall.|離開前，請把白外套掛回牆邊的掛鉤。
+Q: What does the speaker imply when she says, "I happen to have a box right here"?|The listeners may taste a new product.|She forgot to put away a box.|The new product is already on sale in the shop.|She wants to sell a box to someone.|有人問能不能試吃，她說手邊剛好有一盒，意思是可以吃。
+Q: Who should not take a piece?|People with a certain allergy|People without a ticket|Children under twelve|Employees of the shop|對堅果過敏的人請不要吃。
+Q: What are the listeners asked to do before leaving?|Give back some clothing|Show their tickets|Fill out a survey|Close the blue door|請把白外套掛回牆邊。

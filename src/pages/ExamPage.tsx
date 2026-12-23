@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { allListening, allPart5, allPart6, allReading, allVocab, loadVocabFor } from '../lib/data'
+import { allListening, allPart5, allPart6, allReading, allVocab, anchors, loadVocabFor } from '../lib/data'
 import MockExam, { type MockState } from '../components/MockExam'
+import AnchorCard from '../components/AnchorCard'
 import { stageOf } from '../lib/curriculum'
 import { recordExamAnswers } from '../lib/gamify'
-import { buildExam, buildMockExam, part5Question, type ExamItem, type MockMode } from '../lib/exam'
+import { buildAnchorExam, buildExam, buildMockExam, part5Question, type AnchorForm, type ExamItem, type MockMode } from '../lib/exam'
 import { EXAM_PASS_ACC, HALF_MAX_CAP, QUICK_MAX_CAP, applyExam, daysUntilExam, scoreCap } from '../lib/score'
+import { seenMap } from '../lib/seen'
 import { loadMock, saveMock, todayStr } from '../lib/storage'
 import { useDropWhenDone, useKept } from '../lib/keep'
 import { useProgress } from '../store/ProgressContext'
@@ -60,12 +62,14 @@ export default function ExamPage() {
     since.current = Date.now()
   }
 
-  const startMock = (mode: MockMode) => {
-    const b = buildMockExam({ listening: allListening, part5: allPart5, part6: allPart6, reading: allReading }, mode)
+  const startMock = (mode: MockMode, form?: AnchorForm) => {
+    const b = form
+      ? buildAnchorExam(anchors[form])
+      : buildMockExam({ listening: allListening, part5: allPart5, part6: allPart6, reading: allReading }, mode, Math.random, seenMap(progress))
     const questions = [...b.listening, ...b.reading]
     setKind(mode)
     setMock({
-      mode, counted: wait === 0, questions, listeningCount: b.listening.length, readingSec: b.readingMinutes * 60, section: 'listening', idx: 0,
+      mode, ...(form ? { form } : {}), repeated: b.repeated, counted: !form && wait === 0, questions, listeningCount: b.listening.length, readingSec: b.readingMinutes * 60, section: 'listening', idx: 0,
       answers: questions.map(() => null), flags: [], played: [], secLeft: b.listeningMinutes * 60, spentSec: 0,
     })
   }
@@ -104,7 +108,7 @@ export default function ExamPage() {
 
         {saved && (
           <div className="space-y-3 rounded-xl bg-accent-soft p-4 text-strong">
-            <p>上次的{saved.mode === 'full' ? '全真模擬考' : '半回模考'}還沒考完，已作答 {saved.answers.filter((a) => a !== null).length} / {saved.questions.length} 題，剩餘時間也保留著。</p>
+            <p>上次的{saved.form ? `量尺 ${saved.form} 卷` : saved.mode === 'full' ? '全真模擬考' : '半回模考'}還沒考完，已作答 {saved.answers.filter((a) => a !== null).length} / {saved.questions.length} 題，剩餘時間也保留著。</p>
             <div className="flex flex-wrap gap-3">
               <button type="button" onClick={() => { setKind(saved.mode); setMock(saved) }} className="min-h-11 rounded-xl bg-accent px-5 text-bg">接著考</button>
               <button type="button" onClick={() => { void saveMock(null); setSaved(null) }} className="min-h-11 rounded-xl border border-line bg-surface px-5">不考了，丟掉這份</button>
@@ -141,6 +145,7 @@ export default function ExamPage() {
             </button>
           </div>
         )}
+        {!saved && <AnchorCard onStart={(form) => startMock('half', form)} />}
       </section>
     )
   }

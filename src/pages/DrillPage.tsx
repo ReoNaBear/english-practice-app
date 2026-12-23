@@ -5,7 +5,7 @@ import { useProgress } from '../store/ProgressContext'
 import { part5Question } from '../lib/exam'
 import { review } from '../lib/srs'
 import { PracticeQuestionCard } from '../components/QuestionParts'
-import { allPart5, allVocab, getLoadedVocab, loadVocabFor, questionBank } from '../lib/data'
+import { allPart5, allVocab, getLoadedVocab, loadVocabFor, questionBank, mistakeBank, mistakePart5 } from '../lib/data'
 import { answerXp, checkBadges, comboMessage, recordAnswer, recordQuestion, wrongMessage } from '../lib/gamify'
 import { MISTAKE_GROUPS, MISTAKE_LABEL, buildDrill, listMistakes, typeLabel, type MistakeGroup, type DrillItem, type WeakItem } from '../lib/weakness'
 import { DOMAINS, type Domain, type UserProgress, type WrongWhy } from '../types'
@@ -59,7 +59,7 @@ interface Result { correct: boolean }
 
 function buildItems(weak: DrillTarget, progress: UserProgress): DrillItem[] {
   if (weak.kind !== 'mistakes') return buildDrill(weak, { allVocab, allPart5, allQuestions: questionBank(), progress, count: 10 })
-  return listMistakes(progress, getLoadedVocab(), allPart5, questionBank())
+  return listMistakes(progress, getLoadedVocab(), mistakePart5, mistakeBank())
     .filter((m) => weak.key === 'all' || m.group === weak.key || `why-${m.why}` === weak.key)
     .slice(0, 10)
     .map((m) => m.item)

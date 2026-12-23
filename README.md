@@ -36,6 +36,7 @@ npm run build                   # 建置生產環境 PWA
 - `python scripts/build-listening.py`、`python scripts/build-reading.py`：把 `scripts/listening-src/`、`scripts/reading-src/` 的人工原稿轉成 Part 2/3/4 與 Part 7 題庫。
 - `python scripts/build-part1.py`、`build-part5.py`、`build-part6.py`：產生 Part 1（含情境圖）、Part 5、Part 6 題庫。 Part 5 新題請加在 `scripts/part5-src/extra/`，編號才不會動到舊題。
 - `python scripts/gen-audio-cues.py`：產生音檔後執行，算出逐句精聽要用的每句時間。
+- `python scripts/build-anchor.py`：產生量尺模考 A、B 卷（`scripts/anchor-src/`）。有人考過後就不要再改題目，也不要搬進一般題庫。
 - `npm run e2e`：先 `npm run build`，再用真的 Chrome 走一遍主要流程；推上 GitHub 時也會自動跑。
 - `python scripts/gen-audio.py --rate +18%`：使用 `edge-tts` + `imageio-ffmpeg` 生成四國口音 32kbps MP3。
 - `node scripts/pack-vocab-stages.mjs`：合併 `scripts/vocab-curated/` 的人工例句，並將擴充單字切分為 500 字一片放進 `public/data/vocab/`。沒有人工例句的字只顯示單字、音標與意思。

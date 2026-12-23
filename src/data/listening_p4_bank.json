@@ -3097,5 +3097,479 @@
     ]
    ]
   }
+ },
+ {
+  "id": "l4_045",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_045_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Good evening, and thank you for coming to the opening of our new community kitchen.",
+    "zh": "大家晚安，謝謝各位來參加我們社區廚房的開幕。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Three years ago, this building was an empty shoe factory, and most people thought it should be torn down.",
+    "zh": "三年前這裡是一座廢棄的鞋廠，多數人覺得應該拆掉。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Mr. Alvarez saw something else. He not only gave us the building; he also spent his weekends painting it.",
+    "zh": "Alvarez 先生看到的不一樣。他不只把建築捐給我們，週末還親自來油漆。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "Starting tomorrow, anyone in the neighborhood can learn to cook here for free.",
+    "zh": "從明天起，附近的居民都可以免費來這裡學做菜。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-US",
+    "text": "But tonight is for eating. Before we begin, please join me in thanking the man who made it possible.",
+    "zh": "不過今晚是來吃東西的。開動之前，請和我一起感謝促成這一切的人。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the purpose of the event?",
+    "options": [
+     "To raise money for a new shoe factory",
+     "To announce a cooking contest",
+     "To say goodbye to an employee",
+     "To celebrate the opening of a facility"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "謝謝大家來參加社區廚房開幕。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is mentioned about the building?",
+    "options": [
+     "It is three years old.",
+     "It will be torn down.",
+     "It used to be a factory.",
+     "It was painted by students."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "三年前是一座廢棄的鞋廠。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will most likely happen next?",
+    "options": [
+     "Mr. Alvarez will be thanked.",
+     "The guests will paint a wall.",
+     "The speaker will leave the building.",
+     "A class will begin."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "她請大家在開動前一起感謝促成這件事的人。"
+   }
+  ]
+ },
+ {
+  "id": "l4_046",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_046_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Hi, Julia, it's Mark. I've just come out of the meeting with the Hanson group.",
+    "zh": "嗨 Julia，我是 Mark，我剛和 Hanson 集團開完會。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "They loved the garden and the lobby. When I showed them the cost of the roof, though, the room went very quiet.",
+    "zh": "他們很喜歡花園和大廳。可是我給他們看屋頂的費用時，全場都安靜了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I think we need another option before Friday. Could you find out what it would cost to use metal instead of stone?",
+    "zh": "我想我們星期五前需要另一個方案。可以請你問問看改用金屬、不用石材要多少錢嗎？"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "I'm on the train until four, and the signal is terrible, so just send me the numbers by e-mail.",
+    "zh": "我到四點都在火車上，收訊很差，所以數字用電子郵件寄給我就好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-GB",
+    "text": "Oh, and they asked after you. They still talk about the library you did for them.",
+    "zh": "對了，他們有問起你，到現在還會聊到你幫他們做的圖書館。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker suggest when he says, \"the room went very quiet\"?",
+    "options": [
+     "The clients thought a price was too high.",
+     "The clients had to leave early.",
+     "A machine stopped working.",
+     "The meeting room was very comfortable."
+    ],
+    "answer_index": 0,
+    "explanation_zh": "看到屋頂費用後全場安靜，暗示客戶覺得太貴。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What is the listener asked to do?",
+    "options": [
+     "Visit the library on Friday",
+     "Find the price of another material",
+     "Send some samples of stone to a client",
+     "Call the speaker before four"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "請她問改用金屬要多少錢。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What is implied about the listener?",
+    "options": [
+     "She is on the same train.",
+     "She designed the garden and the lobby alone.",
+     "She has worked for the Hanson group before.",
+     "She will retire on Friday."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "客戶還會聊到她幫他們做的圖書館，表示以前合作過。"
+   }
+  ]
+ },
+ {
+  "id": "l4_047",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_047_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "You're listening to City Morning. If you drive to work, today may be a good day to take the train.",
+    "zh": "您正在收聽《City Morning》。如果您平常開車上班，今天也許適合搭火車。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "A water pipe broke under Mill Road overnight, and two of its three lanes are closed.",
+    "zh": "昨晚 Mill Road 地下的水管破裂，三線道封了兩線。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Repair crews are already there, but the city says the work will continue until at least six this evening.",
+    "zh": "維修人員已經到場，但市府表示施工至少會到今天傍晚六點。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "Homes and shops nearby still have water, though it may look a little brown. Let it run for a few minutes before you use it.",
+    "zh": "附近的住家和商店仍有水，不過可能有點黃，使用前先放幾分鐘。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-AU",
+    "text": "We'll speak with the city engineer right after this song.",
+    "zh": "這首歌之後，我們會訪問市府工程師。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Why does the speaker recommend taking the train?",
+    "options": [
+     "Heavy rain is expected.",
+     "The price of gas has gone up.",
+     "A road is partly closed.",
+     "Train tickets are free today."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "水管破裂，道路三線封了兩線。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What are people near Mill Road advised to do?",
+    "options": [
+     "Run the water before using it",
+     "Stay at home until six",
+     "Buy bottled water",
+     "Call the repair crew"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "水可能有點黃，使用前先放幾分鐘。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What will listeners hear next?",
+    "options": [
+     "Some music",
+     "An advertisement",
+     "An interview",
+     "A weather report"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "訪問是在這首歌「之後」，所以接下來是音樂。"
+   }
+  ]
+ },
+ {
+  "id": "l4_048",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_048_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Welcome to your first day at Norwell Books. I'm Simon, and I run the shipping floor.",
+    "zh": "歡迎第一天來 Norwell Books 上班。我是 Simon，負責出貨樓層。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "You may have heard that we send out ten thousand books a day. In December, it's closer to thirty.",
+    "zh": "大家可能聽說我們一天寄出一萬本書，到了十二月會接近三萬本。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "So we care about speed, but we care even more about accuracy. A late book makes one customer unhappy. A wrong book makes two.",
+    "zh": "所以我們重視速度，但更重視正確。晚到的書讓一位客人不開心，寄錯的書讓兩位不開心。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "This morning you'll each work beside someone with experience. Don't try to keep up with them. Just watch and ask questions.",
+    "zh": "今天早上每個人都會跟著一位有經驗的同事。不用想追上他們的速度，看和問就好。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-CA",
+    "text": "Now, please put on the gloves in front of you, and follow me.",
+    "zh": "現在請戴上面前的手套，跟我來。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "Who are the listeners?",
+    "options": [
+     "Book writers",
+     "Regular customers",
+     "Delivery drivers",
+     "New employees"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "歡迎他們第一天上班，聽眾是新進員工。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Why does the speaker say, \"A wrong book makes two\"?",
+    "options": [
+     "To explain how the books are counted every day",
+     "To describe a popular story",
+     "To apologize for a delay",
+     "To stress the importance of being correct"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他說寄錯會讓兩位客人不開心，是在強調正確最重要。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are the listeners told to do this morning?",
+    "options": [
+     "Work as fast as they can",
+     "Read a book about shipping",
+     "Answer customers' questions",
+     "Learn by watching others"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "他要大家跟著有經驗的同事，看和問就好。"
+   }
+  ]
+ },
+ {
+  "id": "l4_049",
+  "part": 4,
+  "difficulty": 4,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_049_v2.mp3",
+  "script": [
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "Thank you all for joining this call on such short notice.",
+    "zh": "謝謝大家臨時加入這場電話會議。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "As you know, the Bellford store was supposed to open on June first. The furniture is in, and the staff are trained.",
+    "zh": "如各位所知，Bellford 店原定六月一日開幕。家具到了，員工也訓練好了。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "What we don't have is the final safety approval from the city. The inspector found a problem with one of the doors.",
+    "zh": "我們缺的是市府最後的安全核准。檢查人員發現有一扇門有問題。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "A new door will be put in on Monday, and the inspector will return on Wednesday.",
+    "zh": "新的門星期一會裝好，檢查人員星期三會再來。"
+   },
+   {
+    "speaker": "B",
+    "accent": "en-US",
+    "text": "To be safe, I'd like to move the opening to June eighth. Marketing, how quickly can you change the advertisements?",
+    "zh": "為了保險起見，我想把開幕改到六月八日。行銷部，你們多快可以改好廣告？"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What is the call mainly about?",
+    "options": [
+     "The price of advertisements",
+     "The design of some furniture",
+     "A problem with new staff",
+     "A delay in opening a store"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "安全核准還沒下來，開幕要延後。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "What needs to be replaced?",
+    "options": [
+     "A sign",
+     "Some furniture",
+     "A safety manager",
+     "A door"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "檢查人員發現一扇門有問題，星期一會換新的。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What does the speaker ask the marketing team about?",
+    "options": [
+     "Where the store is located",
+     "How soon some ads can be changed",
+     "Who trained the staff",
+     "How many people will attend the opening"
+    ],
+    "answer_index": 1,
+    "explanation_zh": "他問行銷部多快可以改好廣告。"
+   }
+  ]
+ },
+ {
+  "id": "l4_050",
+  "part": 4,
+  "difficulty": 5,
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "audio": "audio/l4_050_v2.mp3",
+  "script": [
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "And that brings us to the end of the factory tour. I hope you now know more about chocolate than you did an hour ago.",
+    "zh": "工廠導覽到這裡結束，希望大家比一小時前更了解巧克力。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Several of you asked whether you could try the new orange bar. It doesn't go on sale until spring, but I happen to have a box right here.",
+    "zh": "有幾位問可不可以試吃新的柳橙口味。它春天才上市，不過我手邊剛好有一盒。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Please help yourselves, one piece each. If you have a nut allergy, please skip this one.",
+    "zh": "請自己拿，每人一塊。對堅果過敏的人請不要吃。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "The shop is through the blue door, and your tour ticket gives you ten percent off until closing time today.",
+    "zh": "商店在藍色的門後面，憑導覽票今天關門前都打九折。"
+   },
+   {
+    "speaker": "A",
+    "accent": "en-GB",
+    "text": "Before you go, please return your white coats to the hooks by the wall.",
+    "zh": "離開前，請把白外套掛回牆邊的掛鉤。"
+   }
+  ],
+  "questions": [
+   {
+    "q_id": "q1",
+    "question_en": "What does the speaker imply when she says, \"I happen to have a box right here\"?",
+    "options": [
+     "She forgot to put away a box.",
+     "The new product is already on sale in the shop.",
+     "The listeners may taste a new product.",
+     "She wants to sell a box to someone."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "有人問能不能試吃，她說手邊剛好有一盒，意思是可以吃。"
+   },
+   {
+    "q_id": "q2",
+    "question_en": "Who should not take a piece?",
+    "options": [
+     "Children under twelve",
+     "People without a ticket",
+     "Employees of the shop",
+     "People with a certain allergy"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "對堅果過敏的人請不要吃。"
+   },
+   {
+    "q_id": "q3",
+    "question_en": "What are the listeners asked to do before leaving?",
+    "options": [
+     "Show their tickets",
+     "Fill out a survey",
+     "Close the blue door",
+     "Give back some clothing"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "請把白外套掛回牆邊。"
+   }
+  ]
  }
 ]

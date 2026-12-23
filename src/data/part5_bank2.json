@@ -678,5 +678,1756 @@
    "TOEIC_Core"
   ],
   "difficulty": 4
+ },
+ {
+  "id": "p5_455",
+  "sentence": "Should the package ____ damaged, contact us within three days.",
+  "options": [
+   "arrives",
+   "arrived",
+   "arriving",
+   "arrive"
+  ],
+  "answer_index": 3,
+  "tested": "進階句型",
+  "explanation_zh": "Should 放句首等於 if，後面的動詞用原形，所以選 arrive。句意：包裹送達時如有損壞，請在三天內聯絡我們。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_456",
+  "sentence": "Were the rent any higher, we ____ to move out.",
+  "options": [
+   "would have",
+   "have had",
+   "had",
+   "will have"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "Were 放句首是和現在事實相反的假設，主要子句用 would，所以選 would have。句意：房租要是再高一點，我們就得搬走了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_457",
+  "sentence": "Had the driver checked the address, he ____ the building easily.",
+  "options": [
+   "would have found",
+   "has found",
+   "would be finding",
+   "will find"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "Had 放句首是和過去事實相反的假設，主要子句用 would have 加過去分詞，所以選 would have found。句意：司機當時要是有核對地址，就會很容易找到大樓。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_458",
+  "sentence": "Not only ____ the hotel clean, but it was also cheap.",
+  "options": [
+   "being",
+   "did",
+   "has",
+   "was"
+  ],
+  "answer_index": 3,
+  "tested": "進階句型",
+  "explanation_zh": "Not only 放句首要倒裝，把 be 動詞移到主詞前面，所以選 was。句意：這間飯店不只乾淨，還很便宜。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_459",
+  "sentence": "Rarely ____ the store offer discounts on new products.",
+  "options": [
+   "is",
+   "has",
+   "does",
+   "being"
+  ],
+  "answer_index": 2,
+  "tested": "進階句型",
+  "explanation_zh": "Rarely 放句首要倒裝，後面動詞 offer 是原形，所以用 does，所以選 does。句意：這間店很少替新產品打折。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_460",
+  "sentence": "Under no circumstances ____ visitors enter the laboratory alone.",
+  "options": [
+   "may",
+   "being",
+   "have",
+   "are"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "否定片語放句首要倒裝，後面 enter 是原形，所以用助動詞 may，所以選 may。句意：訪客在任何情況下都不可以單獨進入實驗室。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_461",
+  "sentence": "The board recommended that the plan ____ until next year.",
+  "options": [
+   "was delayed",
+   "is delayed",
+   "has delayed",
+   "be delayed"
+  ],
+  "answer_index": 3,
+  "tested": "進階句型",
+  "explanation_zh": "recommend that 後面的動詞用原形，被動就是 be 加過去分詞，所以選 be delayed。句意：董事會建議把計畫延到明年。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_462",
+  "sentence": "It is essential that each driver ____ a valid license.",
+  "options": [
+   "carry",
+   "carries",
+   "carrying",
+   "carried"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "It is essential that 後面的動詞用原形，所以選 carry。句意：每位司機都必須攜帶有效駕照。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_463",
+  "sentence": "So popular ____ the new phone that it sold out in an hour.",
+  "options": [
+   "it was",
+   "was",
+   "did",
+   "had"
+  ],
+  "answer_index": 1,
+  "tested": "進階句型",
+  "explanation_zh": "So 加形容詞放句首要倒裝，用 be 動詞 was，所以選 was。句意：新手機太受歡迎，一小時就賣完了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_464",
+  "sentence": "Attached ____ the documents you asked for last week.",
+  "options": [
+   "is",
+   "has",
+   "are",
+   "being"
+  ],
+  "answer_index": 2,
+  "tested": "進階句型",
+  "explanation_zh": "主詞是後面的 documents，複數所以用 are，所以選 are。句意：附件是您上週要的文件。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_465",
+  "sentence": "The larger the order, the ____ the price per item.",
+  "options": [
+   "lower",
+   "more low",
+   "lowest",
+   "low"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "the 比較級，the 比較級，表示「越…就越…」，所以選 lower。句意：訂單越大，單價越低。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_466",
+  "sentence": "No sooner had we sat down ____ the show began.",
+  "options": [
+   "then",
+   "that",
+   "than",
+   "when"
+  ],
+  "answer_index": 2,
+  "tested": "進階句型",
+  "explanation_zh": "no sooner 要和 than 搭配，所以選 than。句意：我們才剛坐下，表演就開始了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_467",
+  "sentence": "But for your help, we ____ the deadline last month.",
+  "options": [
+   "will have missed",
+   "would have missed",
+   "had missed",
+   "have missed"
+  ],
+  "answer_index": 1,
+  "tested": "進階句型",
+  "explanation_zh": "But for 是「要不是有」，和過去事實相反，用 would have 加過去分詞，所以選 would have missed。句意：上個月要不是有你幫忙，我們就趕不上期限了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_468",
+  "sentence": "It was not until Friday ____ the error was discovered.",
+  "options": [
+   "which",
+   "when",
+   "that",
+   "since"
+  ],
+  "answer_index": 2,
+  "tested": "進階句型",
+  "explanation_zh": "It was not until … that 是固定的強調句型，所以選 that。句意：直到星期五才發現那個錯誤。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_469",
+  "sentence": "What the customers want most ____ faster delivery.",
+  "options": [
+   "are",
+   "being",
+   "is",
+   "to be"
+  ],
+  "answer_index": 2,
+  "tested": "進階句型",
+  "explanation_zh": "What 開頭的子句當主詞，視為單數，用 is，所以選 is。句意：顧客最想要的是更快的送貨。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_470",
+  "sentence": "Little ____ the staff know that the company was about to be sold.",
+  "options": [
+   "were",
+   "had",
+   "have",
+   "did"
+  ],
+  "answer_index": 3,
+  "tested": "進階句型",
+  "explanation_zh": "Little 放句首要倒裝，後面 know 是原形，所以用 did，所以選 did。句意：員工完全不知道公司就要被賣掉了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_471",
+  "sentence": "The new model uses half as ____ electricity as the old one.",
+  "options": [
+   "most",
+   "more",
+   "many",
+   "much"
+  ],
+  "answer_index": 3,
+  "tested": "進階句型",
+  "explanation_zh": "倍數加 as…as，electricity 不可數，用 much，所以選 much。句意：新機型的耗電量只有舊款的一半。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_472",
+  "sentence": "If Ms. Reed had taken the earlier train, she ____ here by now.",
+  "options": [
+   "would be",
+   "has been",
+   "will be",
+   "would have"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "條件講過去，結果講現在（by now），主要子句用 would 加原形，所以選 would be。句意：Reed 女士當時要是搭早一班火車，現在就已經到了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_473",
+  "sentence": "The contract requires that payment ____ within thirty days.",
+  "options": [
+   "is made",
+   "be made",
+   "was making",
+   "makes"
+  ],
+  "answer_index": 1,
+  "tested": "進階句型",
+  "explanation_zh": "require that 後面的動詞用原形，付款是被動，用 be made，所以選 be made。句意：合約規定三十天內必須付款。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_474",
+  "sentence": "Seldom ____ such a clear report been written by a new employee.",
+  "options": [
+   "has",
+   "does",
+   "did",
+   "is"
+  ],
+  "answer_index": 0,
+  "tested": "進階句型",
+  "explanation_zh": "Seldom 放句首要倒裝，後面是 been written，所以用 has，所以選 has。句意：很少有新進員工寫得出這麼清楚的報告。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_475",
+  "sentence": "____ in 1920, the hotel is the oldest in the city.",
+  "options": [
+   "To build",
+   "Built",
+   "Building",
+   "Having built"
+  ],
+  "answer_index": 1,
+  "tested": "分詞",
+  "explanation_zh": "飯店是「被建造」的，用過去分詞開頭，所以選 Built。句意：這間飯店建於 1920 年，是城裡最老的。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_476",
+  "sentence": "____ finished the report, Mr. Cho went home.",
+  "options": [
+   "Being",
+   "Had",
+   "Having",
+   "Have"
+  ],
+  "answer_index": 2,
+  "tested": "分詞",
+  "explanation_zh": "先完成報告才回家，用 Having 加過去分詞，所以選 Having。句意：Cho 先生寫完報告後就回家了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_477",
+  "sentence": "The road ____ to the airport will be closed tonight.",
+  "options": [
+   "leads",
+   "to led",
+   "led",
+   "leading"
+  ],
+  "answer_index": 3,
+  "tested": "分詞",
+  "explanation_zh": "路「通往」機場是主動，用現在分詞 leading 修飾 road，所以選 leading。句意：通往機場的路今晚會封閉。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_478",
+  "sentence": "Anyone ____ to join the tour should sign up today.",
+  "options": [
+   "wish",
+   "wishing",
+   "wished",
+   "wishes"
+  ],
+  "answer_index": 1,
+  "tested": "分詞",
+  "explanation_zh": "修飾 Anyone，主動，用 wishing，所以選 wishing。句意：想參加導覽的人請今天報名。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_479",
+  "sentence": "The items ____ on this page are no longer available.",
+  "options": [
+   "showing",
+   "shown",
+   "show",
+   "to show"
+  ],
+  "answer_index": 1,
+  "tested": "分詞",
+  "explanation_zh": "商品是「被展示」的，用過去分詞 shown，所以選 shown。句意：這一頁上的商品已經沒有了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_480",
+  "sentence": "The company, ____ by two brothers, now has sixty stores.",
+  "options": [
+   "founder",
+   "founding",
+   "founded",
+   "found"
+  ],
+  "answer_index": 2,
+  "tested": "分詞",
+  "explanation_zh": "公司是「被創立」的，用過去分詞 founded，所以選 founded。句意：這間公司由兩兄弟創立，現在有六十間店。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_481",
+  "sentence": "With sales ____ quickly, the firm is hiring more people.",
+  "options": [
+   "grow",
+   "growing",
+   "grown",
+   "grew"
+  ],
+  "answer_index": 1,
+  "tested": "分詞",
+  "explanation_zh": "with 加名詞加分詞，業績成長是主動，用 growing，所以選 growing。句意：業績快速成長，公司正在招募更多人。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_482",
+  "sentence": "Unless otherwise ____, all prices include tax.",
+  "options": [
+   "note",
+   "noting",
+   "noted",
+   "notes"
+  ],
+  "answer_index": 2,
+  "tested": "分詞",
+  "explanation_zh": "unless otherwise noted 是「除非另外註明」，所以選 noted。句意：除非另外註明，所有價格都含稅。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_483",
+  "sentence": "____ from the air, the island looks like a fish.",
+  "options": [
+   "Seeing",
+   "To see",
+   "Seen",
+   "Having seen"
+  ],
+  "answer_index": 2,
+  "tested": "分詞",
+  "explanation_zh": "島是「被看」的，用過去分詞，所以選 Seen。句意：從空中看，這座島像一條魚。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_484",
+  "sentence": "Not ____ received a reply, she called the office again.",
+  "options": [
+   "being",
+   "having",
+   "have",
+   "had"
+  ],
+  "answer_index": 1,
+  "tested": "分詞",
+  "explanation_zh": "先沒收到回覆才再打，用 Not having 加過去分詞，所以選 having。句意：她沒收到回覆，所以又打電話到辦公室。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_485",
+  "sentence": "All things ____, the project was a success.",
+  "options": [
+   "consider",
+   "to consider",
+   "considered",
+   "considering"
+  ],
+  "answer_index": 2,
+  "tested": "分詞",
+  "explanation_zh": "all things considered 是固定說法「整體來說」，所以選 considered。句意：整體來說，這個計畫很成功。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_486",
+  "sentence": "The tickets, most of them already ____, went on sale yesterday.",
+  "options": [
+   "sell",
+   "to sell",
+   "selling",
+   "sold"
+  ],
+  "answer_index": 3,
+  "tested": "分詞",
+  "explanation_zh": "票是「被賣掉」的，用過去分詞 sold，所以選 sold。句意：票昨天開賣，大部分已經賣掉了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_487",
+  "sentence": "Weather ____, the concert will be held in the park.",
+  "options": [
+   "permit",
+   "permitted",
+   "permits",
+   "permitting"
+  ],
+  "answer_index": 3,
+  "tested": "分詞",
+  "explanation_zh": "weather permitting 是固定說法「天氣許可的話」，所以選 permitting。句意：天氣許可的話，音樂會將在公園舉行。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_488",
+  "sentence": "The architect ____ design won the prize is only twenty-six.",
+  "options": [
+   "whom",
+   "who",
+   "which",
+   "whose"
+  ],
+  "answer_index": 3,
+  "tested": "關係代名詞",
+  "explanation_zh": "後面接名詞 design，表示「他的設計」，用 whose，所以選 whose。句意：設計得獎的那位建築師才二十六歲。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_489",
+  "sentence": "We interviewed ten people, two of ____ were hired.",
+  "options": [
+   "whom",
+   "which",
+   "them",
+   "who"
+  ],
+  "answer_index": 0,
+  "tested": "關係代名詞",
+  "explanation_zh": "介系詞 of 後面指人，用 whom，所以選 whom。句意：我們面試了十個人，錄取了其中兩位。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_490",
+  "sentence": "The hotel in ____ we stayed had no elevator.",
+  "options": [
+   "that",
+   "what",
+   "where",
+   "which"
+  ],
+  "answer_index": 3,
+  "tested": "關係代名詞",
+  "explanation_zh": "介系詞 in 後面指地方，用 which，所以選 which。句意：我們住的那間飯店沒有電梯。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_491",
+  "sentence": "____ arrives first should turn on the lights.",
+  "options": [
+   "Who",
+   "Whomever",
+   "Whoever",
+   "Whichever of"
+  ],
+  "answer_index": 2,
+  "tested": "關係代名詞",
+  "explanation_zh": "「任何先到的人」當主詞，用 Whoever，所以選 Whoever。句意：誰先到就請開燈。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_492",
+  "sentence": "This is exactly ____ our customers have been asking for.",
+  "options": [
+   "whose",
+   "that",
+   "which",
+   "what"
+  ],
+  "answer_index": 3,
+  "tested": "關係代名詞",
+  "explanation_zh": "前面沒有名詞，用 what 表示「…的東西」，所以選 what。句意：這正是我們的顧客一直想要的。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_493",
+  "sentence": "The reason ____ the flight was delayed is still unclear.",
+  "options": [
+   "whose",
+   "which",
+   "why",
+   "what"
+  ],
+  "answer_index": 2,
+  "tested": "關係代名詞",
+  "explanation_zh": "reason 後面說明原因，用 why，所以選 why。句意：班機延誤的原因還不清楚。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_494",
+  "sentence": "The speaker, ____ I had met before, remembered my name.",
+  "options": [
+   "whose",
+   "that",
+   "whom",
+   "what"
+  ],
+  "answer_index": 2,
+  "tested": "關係代名詞",
+  "explanation_zh": "I had met 缺受詞，指人又有逗號，用 whom，所以選 whom。句意：我以前見過那位講者，他還記得我的名字。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_495",
+  "sentence": "You may choose ____ seat you like.",
+  "options": [
+   "whoever",
+   "whichever",
+   "however",
+   "wherever"
+  ],
+  "answer_index": 1,
+  "tested": "關係代名詞",
+  "explanation_zh": "後面接名詞 seat，表示「任何一個」，用 whichever，所以選 whichever。句意：你喜歡哪個座位都可以選。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_496",
+  "sentence": "The town has three parks, all of ____ are free to enter.",
+  "options": [
+   "that",
+   "them",
+   "which",
+   "whom"
+  ],
+  "answer_index": 2,
+  "tested": "關係代名詞",
+  "explanation_zh": "逗號後連接兩個句子，of 後面指物，用 which，所以選 which。句意：鎮上有三座公園，全部都免費入場。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_497",
+  "sentence": "The conditions under ____ the food is stored must be checked daily.",
+  "options": [
+   "that",
+   "where",
+   "which",
+   "what"
+  ],
+  "answer_index": 2,
+  "tested": "關係代名詞",
+  "explanation_zh": "under 後面指 conditions，用 which，所以選 which。句意：食物的存放條件必須每天檢查。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_498",
+  "sentence": "Mr. Diaz is the manager ____ I believe is best for the job.",
+  "options": [
+   "which",
+   "whose",
+   "whom",
+   "who"
+  ],
+  "answer_index": 3,
+  "tested": "關係代名詞",
+  "explanation_zh": "I believe 是插入語，後面 is 缺主詞，用 who，所以選 who。句意：Diaz 先生是我認為最適合這份工作的經理。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_499",
+  "sentence": "By the end of next month, we ____ the new system for a year.",
+  "options": [
+   "will use",
+   "are using",
+   "have used",
+   "will have used"
+  ],
+  "answer_index": 3,
+  "tested": "時態：完成式",
+  "explanation_zh": "by 加未來時間，表示到那時已經持續多久，用未來完成式，所以選 will have used。句意：到下個月底，我們使用新系統就滿一年了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_500",
+  "sentence": "The bus ____ by the time we reached the station.",
+  "options": [
+   "will leave",
+   "has left",
+   "leaves",
+   "had left"
+  ],
+  "answer_index": 3,
+  "tested": "時態：完成式",
+  "explanation_zh": "到站之前車已經開走，用過去完成式，所以選 had left。句意：我們到站時，巴士已經開走了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_501",
+  "sentence": "Ms. Wells ____ here since she finished college.",
+  "options": [
+   "has worked",
+   "works",
+   "had worked",
+   "worked"
+  ],
+  "answer_index": 0,
+  "tested": "時態：完成式",
+  "explanation_zh": "since 加過去時間，主要子句用現在完成式，所以選 has worked。句意：Wells 女士大學畢業後就一直在這裡工作。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_502",
+  "sentence": "This is the third time the printer ____ this week.",
+  "options": [
+   "breaks",
+   "is breaking",
+   "broke",
+   "has broken"
+  ],
+  "answer_index": 3,
+  "tested": "時態：完成式",
+  "explanation_zh": "This is the third time 後面用現在完成式，所以選 has broken。句意：這是印表機這星期第三次壞掉。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_503",
+  "sentence": "Prices ____ steadily over the past ten years.",
+  "options": [
+   "were rising",
+   "have been rising",
+   "are rising",
+   "rise"
+  ],
+  "answer_index": 1,
+  "tested": "時態：完成式",
+  "explanation_zh": "over the past ten years 表示一直持續到現在，用完成進行式，所以選 have been rising。句意：過去十年來，物價一直穩定上漲。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_504",
+  "sentence": "Until last week, no one ____ about the problem.",
+  "options": [
+   "is complaining",
+   "has complained",
+   "had complained",
+   "complains"
+  ],
+  "answer_index": 2,
+  "tested": "時態：完成式",
+  "explanation_zh": "到過去某個時間以前都沒發生，用過去完成式，所以選 had complained。句意：直到上週以前，都沒有人抱怨過這個問題。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_505",
+  "sentence": "____ the price is high, the quality is not very good.",
+  "options": [
+   "Because",
+   "Despite",
+   "Unless",
+   "While"
+  ],
+  "answer_index": 3,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "前後意思相反，後面是完整句子，用 While，所以選 While。句意：雖然價格很高，品質卻不太好。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_506",
+  "sentence": "Please keep the receipt ____ you need to return the item.",
+  "options": [
+   "in case",
+   "as though",
+   "so as",
+   "in spite of"
+  ],
+  "answer_index": 0,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "in case 是「以防萬一」，後面接句子，所以選 in case。句意：請保留收據，以防您需要退貨。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_507",
+  "sentence": "____ the work is done well, the hours do not matter.",
+  "options": [
+   "Even",
+   "As long as",
+   "So that",
+   "As soon as possible"
+  ],
+  "answer_index": 1,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "as long as 是「只要」，所以選 As long as。句意：只要工作做得好，時間長短不重要。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_508",
+  "sentence": "We will not ship the order ____ we receive your payment.",
+  "options": [
+   "during",
+   "by",
+   "since",
+   "until"
+  ],
+  "answer_index": 3,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "not … until 是「直到…才」，所以選 until。句意：我們收到您的款項才會出貨。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_509",
+  "sentence": "____ that the store is closed, we will have to order online.",
+  "options": [
+   "Because",
+   "Due",
+   "Now",
+   "Since"
+  ],
+  "answer_index": 2,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "now that 是「既然」，所以選 Now。句意：既然店關了，我們只好上網訂。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_510",
+  "sentence": "Take a map with you ____ you will not get lost.",
+  "options": [
+   "in order",
+   "because of",
+   "so that",
+   "even though"
+  ],
+  "answer_index": 2,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "so that 是「這樣才」，後面接句子，所以選 so that。句意：帶張地圖，這樣才不會迷路。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_511",
+  "sentence": "____ hard the job may be, she never gives up.",
+  "options": [
+   "However",
+   "Whatever",
+   "Whenever",
+   "Although"
+  ],
+  "answer_index": 0,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "後面緊接形容詞 hard，用 However 表示「不管多麼」，所以選 However。句意：不管工作多辛苦，她從不放棄。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_512",
+  "sentence": "Young ____ he is, Mr. Park has a lot of experience.",
+  "options": [
+   "because",
+   "so",
+   "as",
+   "that"
+  ],
+  "answer_index": 2,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "形容詞放句首加 as，表示「雖然」，所以選 as。句意：Park 先生雖然年輕，經驗卻很豐富。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_513",
+  "sentence": "____ you change your mind, here is my number.",
+  "options": [
+   "Whether",
+   "Should",
+   "If only",
+   "Even"
+  ],
+  "answer_index": 1,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "Should 放句首等於 if，表示「萬一」，所以選 Should。句意：萬一您改變主意，這是我的電話。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_514",
+  "sentence": "The rule applies to everyone, ____ they are new or not.",
+  "options": [
+   "unless",
+   "if",
+   "whether",
+   "either"
+  ],
+  "answer_index": 2,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "whether … or not 是「不論是不是」，所以選 whether。句意：不論是不是新人，這條規定人人適用。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_515",
+  "sentence": "Provided ____ the weather is good, we will eat outside.",
+  "options": [
+   "that",
+   "for",
+   "if",
+   "when"
+  ],
+  "answer_index": 0,
+  "tested": "連接詞：副詞子句",
+  "explanation_zh": "provided that 是「只要、條件是」，所以選 that。句意：只要天氣好，我們就在外面用餐。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_516",
+  "sentence": "____ repeated calls, the company never sent a repair person.",
+  "options": [
+   "Although",
+   "However",
+   "Because",
+   "Despite"
+  ],
+  "answer_index": 3,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "後面是名詞 repeated calls，用介系詞 Despite，所以選 Despite。句意：儘管打了好幾次電話，公司還是沒派人來修。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_517",
+  "sentence": "All staff ____ the manager must wear a uniform.",
+  "options": [
+   "except",
+   "unless",
+   "besides of",
+   "without that"
+  ],
+  "answer_index": 0,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "「除了…以外都」用 except，所以選 except。句意：除了經理以外，所有員工都必須穿制服。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_518",
+  "sentence": "The event was canceled ____ to a lack of interest.",
+  "options": [
+   "because",
+   "since",
+   "owing",
+   "according"
+  ],
+  "answer_index": 2,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "owing to 是「由於」，because 要接 of，所以選 owing。句意：由於報名人數太少，活動取消了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_519",
+  "sentence": "The package was sent ____ mistake to our old office.",
+  "options": [
+   "by",
+   "with",
+   "for",
+   "in"
+  ],
+  "answer_index": 0,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "by mistake 是固定說法「不小心、弄錯」，所以選 by。句意：包裹不小心寄到我們的舊辦公室。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_520",
+  "sentence": "We offer free parking ____ addition to breakfast.",
+  "options": [
+   "for",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer_index": 3,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "in addition to 是「除了…還有」，所以選 in。句意：除了早餐，我們還提供免費停車。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_521",
+  "sentence": "Ms. Lin spoke ____ behalf of the whole team.",
+  "options": [
+   "on",
+   "by",
+   "in",
+   "at"
+  ],
+  "answer_index": 0,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "on behalf of 是「代表」，所以選 on。句意：Lin 女士代表整個團隊發言。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_522",
+  "sentence": "The museum is within walking ____ of the hotel.",
+  "options": [
+   "distant",
+   "long",
+   "distance",
+   "away"
+  ],
+  "answer_index": 2,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "within walking distance of 是「走路就到」，所以選 distance。句意：博物館從飯店走路就到。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_523",
+  "sentence": "____ the exception of Monday, the shop is open daily.",
+  "options": [
+   "By",
+   "On",
+   "With",
+   "In"
+  ],
+  "answer_index": 2,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "with the exception of 是「除了」，所以選 With。句意：除了星期一，這間店每天營業。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_524",
+  "sentence": "Orders are filled in ____ with the date they were received.",
+  "options": [
+   "accordance",
+   "accord to",
+   "accordingly",
+   "according"
+  ],
+  "answer_index": 0,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "in accordance with 是「依照」，所以選 accordance。句意：訂單依照收到的日期處理。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_525",
+  "sentence": "Mr. Ito will be in charge ____ of who is the president.",
+  "options": [
+   "regards",
+   "regarding",
+   "regardless",
+   "regard"
+  ],
+  "answer_index": 2,
+  "tested": "介系詞：意思辨別",
+  "explanation_zh": "regardless of 是「不管」，所以選 regardless。句意：不管總經理是誰，都由 Ito 先生負責。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_526",
+  "sentence": "Ms. Hall is used to ____ in front of large groups.",
+  "options": [
+   "spoke",
+   "speaking",
+   "spoken",
+   "speak"
+  ],
+  "answer_index": 1,
+  "tested": "動名詞",
+  "explanation_zh": "be used to 是「習慣」，to 是介系詞，後面接 V-ing，所以選 speaking。句意：Hall 女士習慣在很多人面前說話。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_527",
+  "sentence": "We look forward to ____ from you soon.",
+  "options": [
+   "be heard",
+   "hear",
+   "hearing",
+   "heard"
+  ],
+  "answer_index": 2,
+  "tested": "動名詞",
+  "explanation_zh": "look forward to 的 to 是介系詞，後面接 V-ing，所以選 hearing。句意：期待很快收到您的消息。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_528",
+  "sentence": "The new software prevents users from ____ the same file twice.",
+  "options": [
+   "to save",
+   "save",
+   "saved",
+   "saving"
+  ],
+  "answer_index": 3,
+  "tested": "動名詞",
+  "explanation_zh": "prevent … from 後面接 V-ing，所以選 saving。句意：新軟體防止使用者重複儲存同一個檔案。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_529",
+  "sentence": "It is no use ____ about the weather.",
+  "options": [
+   "complaining",
+   "complain",
+   "complained",
+   "to be complained"
+  ],
+  "answer_index": 0,
+  "tested": "動名詞",
+  "explanation_zh": "It is no use 後面接 V-ing，所以選 complaining。句意：抱怨天氣是沒有用的。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_530",
+  "sentence": "The windows need ____ before the guests arrive.",
+  "options": [
+   "clean",
+   "cleaning",
+   "cleaned",
+   "to clean"
+  ],
+  "answer_index": 1,
+  "tested": "動名詞",
+  "explanation_zh": "need 加 V-ing 表示「需要被…」，所以選 cleaning。句意：客人來之前，窗戶需要擦一擦。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_531",
+  "sentence": "He objected to ____ asked to work on Sunday.",
+  "options": [
+   "being",
+   "be",
+   "been",
+   "have"
+  ],
+  "answer_index": 0,
+  "tested": "動名詞",
+  "explanation_zh": "object to 後面接 V-ing，這裡是被動，用 being asked，所以選 being。句意：他反對被要求星期天上班。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_532",
+  "sentence": "The two machines are ____ identical, but one is quieter.",
+  "options": [
+   "near",
+   "nearing",
+   "nearly",
+   "nearby"
+  ],
+  "answer_index": 2,
+  "tested": "詞性：副詞",
+  "explanation_zh": "修飾形容詞 identical，用副詞 nearly「幾乎」，所以選 nearly。句意：這兩台機器幾乎一模一樣，只是其中一台比較安靜。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_533",
+  "sentence": "The instructions were written so ____ that anyone could follow them.",
+  "options": [
+   "clearness",
+   "clearly",
+   "clear",
+   "clearer"
+  ],
+  "answer_index": 1,
+  "tested": "詞性：副詞",
+  "explanation_zh": "修飾動詞 written，用副詞 clearly，所以選 clearly。句意：說明寫得很清楚，任何人都看得懂。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_534",
+  "sentence": "Sales rose ____ after the price was cut.",
+  "options": [
+   "sharper",
+   "sharply",
+   "sharp",
+   "sharpness"
+  ],
+  "answer_index": 1,
+  "tested": "詞性：副詞",
+  "explanation_zh": "修飾動詞 rose，用副詞 sharply「大幅地」，所以選 sharply。句意：降價後業績大幅上升。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_535",
+  "sentence": "The office is ____ located near two train stations.",
+  "options": [
+   "convenient",
+   "convenience",
+   "conveniently",
+   "more convenient"
+  ],
+  "answer_index": 2,
+  "tested": "詞性：副詞",
+  "explanation_zh": "修飾過去分詞 located，用副詞，所以選 conveniently。句意：辦公室地點方便，靠近兩個車站。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_536",
+  "sentence": "Ms. Kaya's ____ of the budget took three hours.",
+  "options": [
+   "explained",
+   "explanation",
+   "explain",
+   "explanatory"
+  ],
+  "answer_index": 1,
+  "tested": "詞性：名詞",
+  "explanation_zh": "所有格後面要接名詞，所以選 explanation。句意：Kaya 女士花了三小時說明預算。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_537",
+  "sentence": "The ____ of the bridge will take two years.",
+  "options": [
+   "widely",
+   "wide",
+   "widen",
+   "widening"
+  ],
+  "answer_index": 3,
+  "tested": "詞性：名詞",
+  "explanation_zh": "the 和 of 之間要接名詞，widening 是「拓寬工程」，所以選 widening。句意：這座橋的拓寬工程要花兩年。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_538",
+  "sentence": "Your ____ in this matter would be greatly appreciated.",
+  "options": [
+   "cooperative",
+   "cooperatively",
+   "cooperate",
+   "cooperation"
+  ],
+  "answer_index": 3,
+  "tested": "詞性：名詞",
+  "explanation_zh": "所有格 Your 後面接名詞，所以選 cooperation。句意：感謝您在這件事上的配合。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_539",
+  "sentence": "Only ____ members may vote at the meeting.",
+  "options": [
+   "activity",
+   "actively",
+   "active",
+   "activate"
+  ],
+  "answer_index": 2,
+  "tested": "詞性：形容詞",
+  "explanation_zh": "修飾名詞 members，用形容詞 active，所以選 active。句意：只有有效會員可以在會議上投票。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_540",
+  "sentence": "The staff were very ____ to our needs.",
+  "options": [
+   "responsively",
+   "response",
+   "respond",
+   "responsive"
+  ],
+  "answer_index": 3,
+  "tested": "詞性：形容詞",
+  "explanation_zh": "be 動詞後面接形容詞，responsive to 是「反應很快、很照顧」，所以選 responsive。句意：員工很照顧我們的需求。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_541",
+  "sentence": "We need a more ____ way to store old files.",
+  "options": [
+   "efficiently",
+   "efficiency",
+   "efficiencies",
+   "efficient"
+  ],
+  "answer_index": 3,
+  "tested": "詞性：形容詞",
+  "explanation_zh": "修飾名詞 way，用形容詞，所以選 efficient。句意：我們需要更有效率的方法來存放舊檔案。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_542",
+  "sentence": "The airline agreed to ____ passengers for the long delay.",
+  "options": [
+   "complete",
+   "compensate",
+   "compete",
+   "compose"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "「補償」某人用 compensate，所以選 compensate。句意：航空公司同意補償旅客因長時間延誤的損失。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_543",
+  "sentence": "The manager ____ the meeting because two people were sick.",
+  "options": [
+   "prevented",
+   "proposed",
+   "postponed",
+   "promoted"
+  ],
+  "answer_index": 2,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "因為有人生病所以「延後」會議，所以選 postponed。句意：因為兩個人生病，經理把會議延後了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_544",
+  "sentence": "Please ____ that the door is locked before you leave.",
+  "options": [
+   "insure",
+   "ensure",
+   "assure",
+   "measure"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "ensure that 是「確認、確保」，所以選 ensure。句意：離開前請確認門已經鎖好。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_545",
+  "sentence": "The bank ____ his request for a loan because he had no job.",
+  "options": [
+   "depended",
+   "declined",
+   "deserved",
+   "decreased"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "「婉拒、不批准」申請用 declined，所以選 declined。句意：銀行因為他沒有工作而拒絕了貸款申請。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_546",
+  "sentence": "The new manager was able to ____ the problem without spending any money.",
+  "options": [
+   "resume",
+   "resemble",
+   "resolve",
+   "resign"
+  ],
+  "answer_index": 2,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "解決問題用 resolve，所以選 resolve。句意：新經理沒花一毛錢就解決了問題。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_547",
+  "sentence": "The report ____ three reasons for the delay.",
+  "options": [
+   "outlives",
+   "outlines",
+   "overtakes",
+   "outgrows"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "「概略說明」用 outline，所以選 outlines。句意：報告概略說明了延誤的三個原因。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_548",
+  "sentence": "The offer will ____ at midnight on Sunday.",
+  "options": [
+   "expose",
+   "expand",
+   "expire",
+   "export"
+  ],
+  "answer_index": 2,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "優惠「到期」用 expire，所以選 expire。句意：這項優惠將在星期日午夜到期。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_549",
+  "sentence": "Heavy traffic ____ for most of the late deliveries.",
+  "options": [
+   "explains",
+   "causes",
+   "results",
+   "accounts"
+  ],
+  "answer_index": 3,
+  "tested": "詞彙：動詞",
+  "explanation_zh": "account for 是「是…的原因」，其他三個字不接 for，所以選 accounts。句意：大部分延遲送貨都是塞車造成的。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 5
+ },
+ {
+  "id": "p5_550",
+  "sentence": "The two schedules are not ____, so we need to change one.",
+  "options": [
+   "comfortable",
+   "comparable to",
+   "competitive",
+   "compatible"
+  ],
+  "answer_index": 3,
+  "tested": "詞彙：形容詞與副詞",
+  "explanation_zh": "「相容、配合得起來」用 compatible，所以選 compatible。句意：兩份行程配合不起來，所以要改其中一份。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_551",
+  "sentence": "The seats are limited, so ____ booking is advised.",
+  "options": [
+   "advancing",
+   "advancement",
+   "advance",
+   "advanced"
+  ],
+  "answer_index": 2,
+  "tested": "詞彙：形容詞與副詞",
+  "explanation_zh": "advance booking 是「提前預訂」，advanced 是「進階的」，所以選 advance。句意：座位有限，建議提前預訂。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_552",
+  "sentence": "The instructions are not ____ enough for new users.",
+  "options": [
+   "clearest",
+   "clear",
+   "clearance",
+   "clearly"
+  ],
+  "answer_index": 1,
+  "tested": "詞彙：形容詞與副詞",
+  "explanation_zh": "be 動詞後面接形容詞，enough 放在形容詞後面，所以選 clear。句意：說明對新使用者來說不夠清楚。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_553",
+  "sentence": "Every one of the reports ____ checked twice before it is printed.",
+  "options": [
+   "were",
+   "have",
+   "is",
+   "are"
+  ],
+  "answer_index": 2,
+  "tested": "主詞與動詞一致",
+  "explanation_zh": "every one of 後面視為單數，所以選 is。句意：每一份報告在印出來之前都會檢查兩次。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_554",
+  "sentence": "Neither the manager nor the workers ____ aware of the change.",
+  "options": [
+   "is",
+   "was",
+   "were",
+   "has been"
+  ],
+  "answer_index": 2,
+  "tested": "主詞與動詞一致",
+  "explanation_zh": "neither … nor 的動詞跟後面的主詞 workers 一致，所以選 were。句意：經理和員工都不知道這項變動。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_555",
+  "sentence": "The number of visitors ____ doubled this year.",
+  "options": [
+   "are",
+   "have",
+   "has",
+   "were"
+  ],
+  "answer_index": 2,
+  "tested": "主詞與動詞一致",
+  "explanation_zh": "The number of 是「…的數量」，視為單數，所以選 has。句意：今年的訪客人數增加了一倍。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_556",
+  "sentence": "A number of customers ____ asked for longer hours.",
+  "options": [
+   "is",
+   "have",
+   "was",
+   "has"
+  ],
+  "answer_index": 1,
+  "tested": "主詞與動詞一致",
+  "explanation_zh": "A number of 是「許多」，視為複數，所以選 have。句意：許多顧客希望延長營業時間。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
+ },
+ {
+  "id": "p5_557",
+  "sentence": "Three hundred dollars ____ too much for one night.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "have"
+  ],
+  "answer_index": 1,
+  "tested": "主詞與動詞一致",
+  "explanation_zh": "金額當作一個整體，視為單數，所以選 is。句意：住一晚三百元太貴了。",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4
  }
 ]

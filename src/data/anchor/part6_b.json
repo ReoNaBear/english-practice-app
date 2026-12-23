@@ -1,0 +1,132 @@
+[
+ {
+  "id": "p6_951",
+  "title": "Window Cleaning",
+  "doc_type": "Notice",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 3,
+  "content_en": "To all tenants of River House:\n\nThe outside of all windows will be cleaned [1] Wednesday, April 9. Work will begin at 8 a.m. and should be finished by 4 p.m.\n\nPlease keep your windows closed during this time. [2] If you have plants or chairs on your balcony, they should be [3] inside before the workers arrive.\n\nThe workers will not need to enter your apartment, so you do not have to be at home. If you have any [4], please call the building office.",
+  "content_zh": "River House 全體住戶：\n\n所有窗戶的外側將在 4 月 9 日星期三清潔。早上八點開始，下午四點前應該會完成。\n\n這段時間請關好窗戶，不然水可能會流進屋裡。陽台上如果有植物或椅子，請在工人抵達前移到室內。\n\n工人不需要進入您的住處，所以您不必在家。如有任何問題，請打電話到管理室。",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "for",
+     "at",
+     "in",
+     "on"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "日期前面用 on。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "The workers will have lunch at noon.",
+     "Most tenants enjoy the view of the river.",
+     "Otherwise, water may come into your rooms.",
+     "The windows were put in ten years ago."
+    ],
+    "answer_index": 2,
+    "explanation_zh": "前一句請大家關窗，接著說明不關的後果。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "grammar",
+    "options": [
+     "move",
+     "to move",
+     "moving",
+     "moved"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "植物和椅子是「被移」進去，用過去分詞 moved。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "quantities",
+     "quarters",
+     "qualities",
+     "questions"
+    ],
+    "answer_index": 3,
+    "explanation_zh": "如有「問題」請來電，用 questions。"
+   }
+  ]
+ },
+ {
+  "id": "p6_952",
+  "title": "Welcome to the Program",
+  "doc_type": "E-mail",
+  "domains": [
+   "TOEIC_Core"
+  ],
+  "difficulty": 4,
+  "content_en": "Dear Ms. Farrow,\n\nWelcome to the Skyline Rewards Program! From today, you will earn one point for [1] dollar you spend on our flights.\n\nYou already have 500 points in your account as a welcome gift. [2] Points can also be used for a better seat or an extra bag.\n\nPlease note that points are good for two years. [3] they are not used within that time, they will be lost. We will send you a reminder one month before this [4].\n\nWe look forward to seeing you on board.\n\nSkyline Air",
+  "content_zh": "Farrow 女士您好：\n\n歡迎加入 Skyline 會員回饋計畫！從今天起，購買我們的機票每花一元就能得到一點。\n\n您的帳戶已經有 500 點迎新禮。這些點數足夠換一趟短程免費機票。點數也可以用來升等座位或多帶一件行李。\n\n請注意，點數效期兩年，期限內沒有使用就會失效。我們會在失效前一個月提醒您。\n\n期待您的搭乘。\n\nSkyline 航空",
+  "questions": [
+   {
+    "q_id": "q1",
+    "blank_num": 1,
+    "kind": "grammar",
+    "options": [
+     "every",
+     "many",
+     "several",
+     "all"
+    ],
+    "answer_index": 0,
+    "explanation_zh": "後面接單數名詞 dollar，用 every。"
+   },
+   {
+    "q_id": "q2",
+    "blank_num": 2,
+    "kind": "sentence_insertion",
+    "options": [
+     "Your bag was too heavy last time.",
+     "You will have to pay for your account.",
+     "Our planes were built two years ago.",
+     "That is enough for one short flight."
+    ],
+    "answer_index": 3,
+    "explanation_zh": "前一句說有 500 點，That 指的就是這些點數；後一句用 also 接著說其他用途。"
+   },
+   {
+    "q_id": "q3",
+    "blank_num": 3,
+    "kind": "grammar",
+    "options": [
+     "Whether",
+     "Although",
+     "If",
+     "Until"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "表示「如果沒有在期限內使用」，用 If。"
+   },
+   {
+    "q_id": "q4",
+    "blank_num": 4,
+    "kind": "vocab",
+    "options": [
+     "holds",
+     "hides",
+     "happens",
+     "heads"
+    ],
+    "answer_index": 2,
+    "explanation_zh": "在這件事「發生」之前一個月提醒，用 happens。"
+   }
+  ]
+ }
+]

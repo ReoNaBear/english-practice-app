@@ -179,6 +179,8 @@ export interface LabExam {
   reading?: number
   /** 正式成績:填寫當時的實力分,用來校正預估分數 */
   base?: number
+  /** 量尺模考的卷別;題目不會出現在平常練習 */
+  form?: 'A' | 'B'
 }
 
 /** 長期學習實驗的紀錄 */
@@ -240,4 +242,6 @@ export interface UserProgress {
   reports?: Record<string, QuestionReport>
   /** 選填:錯題的原因,題目 id → 原因;題目補起來後一起移除 */
   wrongWhy?: Record<string, WrongWhy>
+  /** 選填:做過的題組 id → 最近一次作答是第幾天(1970-01-01 起算),模擬考用來優先抽沒做過的 */
+  seenSets?: Record<string, number>
 }

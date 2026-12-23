@@ -66,7 +66,7 @@ def cues(item: dict) -> tuple[str, list[list[float]] | None, str]:
 
 
 if __name__ == "__main__":
-    items = [x for f in sorted(glob.glob("src/data/listening_*.json")) for x in json.load(open(f, encoding="utf-8"))]
+    items = [x for f in sorted(glob.glob("src/data/listening_*.json") + glob.glob("src/data/anchor/listening_*.json")) for x in json.load(open(f, encoding="utf-8"))]
     with ThreadPoolExecutor(6) as ex:
         res = list(ex.map(cues, items))
     bad = [(a, why) for a, c, why in res if c is None]

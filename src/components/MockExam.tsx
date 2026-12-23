@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { scoreMockExam, type MockMode, type MockQuestion } from '../lib/exam'
+import { scoreMockExam, type AnchorForm, type MockMode, type MockQuestion } from '../lib/exam'
 import { recordExamAnswers } from '../lib/gamify'
+import { logExam } from '../lib/lab'
 import { HALF_MAX_CAP, applyExam } from '../lib/score'
 import { saveMock, todayStr } from '../lib/storage'
 import { useProgress } from '../store/ProgressContext'
@@ -9,6 +10,10 @@ import { LETTERS, QuestionExplain, QuestionMedia } from './QuestionParts'
 
 export interface MockState {
   mode: MockMode
+  /** 量尺模考的卷別 */
+  form?: AnchorForm
+  /** 以前做過的題數 */
+  repeated?: number
   /** 計入段考(會調整預估分數上限);等待期間只能當練習 */
   counted: boolean
   questions: MockQuestion[]
@@ -82,7 +87,9 @@ export default function MockExam({ initial, onExit }: { initial: MockState; onEx
     finished.current = true
     const g = grade(s)
     update((p) => {
-      const base = s.counted
+      const base = s.form
+        ? logExam(p, { date: todayStr(), score: g.total, source: 'app', listening: g.listeningScore, reading: g.readingScore, form: s.form })
+        : s.counted
         ? applyExam(p, g.correct, s.questions.length, todayStr(), { listeningScore: g.listeningScore, readingScore: g.readingScore }, s.mode === 'half' ? HALF_MAX_CAP : 990)
         : p
       return recordExamAnswers(base, s.questions, s.answers, (i) => isRight(s, i), s.spentSec)
@@ -112,7 +119,7 @@ export default function MockExam({ initial, onExit }: { initial: MockState; onEx
   return (
     <section className="space-y-5 rounded-xl border border-line bg-surface p-5 md:p-8">
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-muted">
-        <span>{s.section === 'listening' ? '聽力' : '閱讀'}・Part {q.part}・第 {s.idx - from + 1} / {to - from} 題{!s.counted && '・練習'}</span>
+        <span>{s.section === 'listening' ? '聽力' : '閱讀'}・Part {q.part}・第 {s.idx - from + 1} / {to - from} 題{s.form ? `・量尺 ${s.form} 卷` : !s.counted && '・練習'}</span>
         <span className="font-mono text-base text-strong">剩餘 {fmtClock(s.secLeft)}</span>
       </div>
       <div className="h-2 overflow-hidden rounded-full bg-surface2">
@@ -189,7 +196,7 @@ function Report({ s }: { s: MockState }) {
             <div key={label} className="rounded-xl bg-accent-soft p-3"><p className="text-sm text-muted">{label}</p><p className="font-mono text-2xl text-strong">{v}</p></div>
           ))}
         </div>
-        <p className="text-base text-muted">{s.counted ? '這次有計入段考。' : '這次是練習，不影響段考與預估分數上限。'}作答用了 {Math.max(1, Math.round(s.spentSec / 60))} 分鐘。</p>
+        <p className="text-base text-muted">{s.form ? `這是量尺 ${s.form} 卷，成績已經記進你的英文實驗。` : s.counted ? '這次有計入段考。' : '這次是練習，不影響段考與預估分數上限。'}{!s.form && !!s.repeated && `有 ${s.repeated} 題以前練過，分數可能比實力高一點。`}作答用了 {Math.max(1, Math.round(s.spentSec / 60))} 分鐘。</p>
         <h2 className="text-strong">各題型答對率</h2>
         <div className="grid gap-2 sm:grid-cols-2">
           {parts.map((b) => (

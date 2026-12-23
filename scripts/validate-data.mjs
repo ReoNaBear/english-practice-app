@@ -9,12 +9,15 @@ const errs = []
 const err = (f, id, m) => errs.push(`${f} [${id}] ${m}`)
 const str = (v) => typeof v === 'string' && v.trim().length > 0
 const doms = (v) => Array.isArray(v) && v.length > 0 && v.every((x) => D.includes(x))
-const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
+const jsonIn = (d) => fs.readdirSync(d).filter((f) => f.endsWith('.json'))
+const anchorFiles = jsonIn(path.join(dir, 'anchor'))
+const files = [...jsonIn(dir), ...anchorFiles]
+const fileOf = (f) => path.join(dir, anchorFiles.includes(f) ? 'anchor' : '', f)
 const seen = new Set()
 const count = { vocab: 0, reading: 0, part5: 0, part6: 0, listening: 0 }
 for (const f of files) {
   let arr
-  try { arr = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) } catch (e) { err(f, '-', 'JSON 解析失敗 ' + e.message); continue }
+  try { arr = JSON.parse(fs.readFileSync(fileOf(f), 'utf8')) } catch (e) { err(f, '-', 'JSON 解析失敗 ' + e.message); continue }
   if (!Array.isArray(arr)) { err(f, '-', '最外層必須是陣列'); continue }
   for (const x of arr) {
     const id = x?.id ?? '?'
@@ -100,7 +103,7 @@ for (const f of files) {
   }
 }
 // 防止套版內容再次出現：同一題庫的開場白不可重複、正解不可集中在同一個選項、基礎單字都要有例句
-const load = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
+const load = (f) => JSON.parse(fs.readFileSync(fileOf(f), 'utf8'))
 for (const group of [['listening_p3_bank.json'], ['listening_p4_bank.json'], [1, 2, 3, 4].map((c) => `reading_ch${c}b.json`)]) {
   const items = group.flatMap(load)
   const openings = new Map()
@@ -142,6 +145,25 @@ for (const f of ['listening_p1_bank.json', 'listening_p2_bank.json', 'listening_
 const cues = JSON.parse(fs.readFileSync('src/lib/audioCues.json', 'utf8'))
 for (const f of files.filter((x) => x.startsWith('listening_'))) for (const x of load(f)) {
   if (cues[x.audio]?.length !== x.script.length) err(f, x.id, '逐句時間對不上，請重跑 scripts/gen-audio-cues.py')
+}
+// 量尺模考：兩卷的題數與難度要相同，而且題目不可以和平常練習重複，不然量不準
+{
+  const kinds = ['listening', 'part5', 'part6', 'reading']
+  const textOf = (x) => (x.sentence ?? x.content_en ?? (x.script ? x.script[0].text + (x.part === 1 ? x.script.map((l) => l.text).join() : '') : x.passages[0].content_en)).toLowerCase()
+  const shape = (form) => JSON.stringify(kinds.map((k) => load(`${k}_${form}.json`).map((x) => [x.part ?? k, x.difficulty, x.questions?.length ?? 1])))
+  if (shape('a') !== shape('b')) err('anchor', '-', 'A、B 卷的題數或難度不一致')
+  const used = new Map(files.filter((f) => !anchorFiles.includes(f) && !f.startsWith('vocab_')).flatMap(load).map((x) => [textOf(x), x.id]))
+  for (const f of anchorFiles) for (const x of load(f)) {
+    const key = textOf(x)
+    if (used.has(key)) err(f, x.id, `題目和 ${used.get(key)} 重複`)
+    used.set(key, x.id)
+    for (const file of [x.audio, x.image]) if (file && !fs.existsSync(path.resolve('public', file))) err(f, x.id, '缺檔案 ' + file)
+  }
+  for (const form of ['a', 'b']) {
+    const qs = kinds.flatMap((k) => load(`${k}_${form}.json`)).flatMap((x) => x.questions ?? [x])
+    const longest = qs.filter((q) => q.options.every((o, i) => i === q.answer_index || o.length < q.options[q.answer_index].length)).length
+    if (longest > qs.length * 0.4) err('anchor', form, `正解剛好最長的佔 ${longest}%，太好猜`)
+  }
 }
 for (const f of ['stage_0_01.json', 'stage_0_02.json']) {
   for (const w of JSON.parse(fs.readFileSync(path.resolve('public/data/vocab', f), 'utf8'))) {

@@ -1,5 +1,6 @@
 import type { MockQuestion } from './exam'
-import { getLab, logAnswer, setDaySeconds } from './lab'
+import { getLab, logAnswer, skillOf, setDaySeconds } from './lab'
+import { dayNumber, setIdOf } from './seen'
 import type { Domain, UserProgress } from '../types'
 import { todayStr } from './storage'
 import { computeEstScore } from './score'
@@ -130,7 +131,8 @@ export function recordAnswer(p: UserProgress, input: AnswerInput, now: Date = ne
   const today = todayStr(now)
   const heatmap = { ...p.heatmap, [today]: (p.heatmap[today] ?? 0) + 1 }
 
-  const withStats = logAnswer({ ...p, domainStats, typeStats, wrongItems, ...(wrongWhy ? { wrongWhy } : {}), heatmap }, input.itemId, input.correct, now)
+  const seenSets = skillOf(input.itemId) ? { ...p.seenSets, [setIdOf(input.itemId!)]: dayNumber(now) } : p.seenSets
+  const withStats = logAnswer({ ...p, ...(seenSets ? { seenSets } : {}), domainStats, typeStats, wrongItems, ...(wrongWhy ? { wrongWhy } : {}), heatmap }, input.itemId, input.correct, now)
   const { progress } = addXp(withStats, answerXp(input))
   return touchStreak(progress, now)
 }

@@ -1,0 +1,250 @@
+# 量尺模考 B 卷。這裡的題目不可以搬到一般題庫；有人考過之後也不要再改，不然兩次分數不能比
+## P2
+Who's responsible for ordering the paper?|誰負責訂紙？|Mr. Lindqvist, I think.|我想是 Lindqvist 先生。|Two boxes a month.|一個月兩箱。|It came in the morning mail.|早上隨郵件寄來的。|who 問人，回答人名
+When does the art class begin?|美術課什麼時候開始？|In about ten minutes.|大約十分鐘後。|She paints very well.|她畫得很好。|In the building across the street.|在對街的大樓。|when 問時間，回答十分鐘後
+Where can I get a visitor's badge?|訪客證在哪裡領？|From the guard at the gate.|向大門的警衛領。|I'll visit them in July.|我七月會去拜訪他們。|It has your name and photo on it.|上面有你的名字和照片。|where 問地點，回答向大門的警衛領
+Could you turn down the music a little?|音樂可以關小聲一點嗎？|Oh, sorry about that.|喔，不好意思。|Turn left at the corner.|在轉角左轉。|She plays the piano.|她會彈鋼琴。|對方請你關小聲，道歉就是答應
+How long have you worked at the hospital?|你在醫院工作多久了？|Since I finished school.|從我畢業開始。|About two miles from here.|離這裡大約兩英里。|The hospital has a new wing.|醫院有一棟新大樓。|how long 問多久，回答從畢業開始到現在
+Isn't Mr. Novak coming to dinner with us?|Novak 先生不跟我們去吃晚餐嗎？|He has a plane to catch.|他要趕飛機。|The fish was delicious.|魚很好吃。|Yes, I came by taxi.|對，我搭計程車來的。|否定問句；他要趕飛機，暗示不會來
+Do you want to pay by card or in cash?|您要刷卡還是付現？|My company will send you a check.|我們公司會寄支票給您。|Yes, I think that's the right price for it.|對，我覺得這個價格沒錯。|I left the card on your desk.|我把卡片放在你桌上了。|二選一的問句；兩個都不是，公司會寄支票
+Why did the meeting end so early?|會議怎麼這麼早結束？|You'd have to ask Teresa.|你得去問 Teresa。|At the end of the hall.|在走廊盡頭。|Until half past three.|到三點半。|why 問原因，回答自己不清楚、要問別人，是常見的間接回答
+This printer is easy to use, isn't it?|這台印表機很好用，對吧？|I still need the manual.|我到現在還要看說明書。|About fifty pages in color.|大約五十頁彩色的。|I used to live there.|我以前住那裡。|附加問句；還需要看說明書，暗示不好用
+Which of these jackets is yours?|這些外套哪件是你的？|I didn't bring one today.|我今天沒帶外套。|In a smaller size, please.|請給我小一號的。|It's getting cold outside.|外面變冷了。|which 問哪一件，回答今天沒帶，表示都不是
+The coffee machine is making a funny noise.|咖啡機發出奇怪的聲音。|Did you fill it with water?|你有加水嗎？|He told us a funny story.|他跟我們說了一個好笑的故事。|Two cups with milk, please.|請給我兩杯加牛奶的。|對方說機器有狀況，反問有沒有加水來找原因
+## P3
+= GB|CA|2
+A: Hello, I'd like to send this birthday cake to my mother. Do you deliver?|您好，我想把這個生日蛋糕送給我媽媽，你們有外送嗎？
+B: We do. Where does she live?|有的，她住哪裡？
+A: On King Street, near the train station. She'll be home after three.|King Street，火車站附近。她三點以後在家。
+B: That's fine. Would you like us to write something on the cake?|沒問題。要在蛋糕上寫字嗎？
+A: Yes, please. Just write, "Happy Birthday, Mom."|好，寫「媽媽生日快樂」就好。
+Q: Where does the conversation take place?|At a bakery|At a train station|At a post office|At a flower shop|女士要買蛋糕並外送，是在麵包店。
+Q: What does the man ask about?|An address|A phone number|A price|A recipe|Where does she live? 他問地址。
+Q: What will the man most likely do next?|Write a message on a cake|Call the woman's mother|Drive to the station|Bake some bread|女士請他在蛋糕上寫生日快樂。
+= US|AU|3
+B: Karen, did you finish painting the waiting room?|Karen，等候室漆好了嗎？
+A: Only one wall. The paint you ordered was the wrong color.|只漆了一面牆，你訂的油漆顏色不對。
+B: Really? I asked for light yellow.|真的嗎？我訂的是淡黃色。
+A: This looks more like orange. I called the shop, and they'll exchange it if we bring it back.|這看起來比較像橘色。我打給店家了，拿回去就可以換。
+B: I have to go past there at lunch. Leave the cans by the door, and I'll take them.|我午餐時會經過那裡，把油漆罐放門邊，我帶過去。
+Q: What problem does the woman mention?|An item is the wrong color.|A room is too small.|A shop has closed.|A wall was damaged by water.|訂來的油漆顏色不對。
+Q: What did the woman do?|She contacted a store.|She ordered some more yellow paint.|She painted every wall.|She visited a shop.|她打給店家，對方同意更換。
+Q: What does the man offer to do?|Take some cans to a shop|Finish painting the waiting room|Buy lunch for the woman|Clean the waiting room|他午餐時會順路帶過去換。
+= CA|GB|3
+A: Hi, I have a room booked for tonight, but I just realized I made a mistake. I need it for two nights.|嗨，我訂了今晚的房間，剛發現訂錯了，我需要兩晚。
+B: Let me look. We're full tomorrow because of the music festival.|我看看。明天因為音樂節全滿了。
+A: I see. Is there another hotel close by?|這樣啊。附近有別的飯店嗎？
+B: Our sister hotel is two streets away, and it still has a few rooms. The price is the same.|我們的姊妹飯店在兩條街外，還有幾間空房，價格一樣。
+A: Could you hold one for me?|可以幫我保留一間嗎？
+B: Certainly. We'll even take your bags over for you in the morning.|當然，早上我們還會幫您把行李送過去。
+Q: Who most likely is the man?|A hotel employee|A festival singer|A taxi driver|A travel writer|他查空房並協助訂房，是飯店員工。
+Q: Why is the hotel full tomorrow?|There is an event in the area.|Some of the rooms are being cleaned.|A tour group is arriving.|It will be closed for repairs.|因為音樂節，明天全滿。
+Q: What does the man say the hotel will do?|Move the woman's luggage|Lower the price|Send a car at night|Give her a free ticket to the festival|早上會幫她把行李送過去。
+= AU|US|4
+B: Simone, the bus company won't renew our contract unless we pay twenty percent more.|Simone，巴士公司說我們要多付兩成才肯續約。
+A: Twenty? The children's trips are already the most expensive part of our program.|兩成？兒童的校外行程本來就是我們最花錢的部分。
+B: I know. If we agree, we'll have to cut two trips this year.|我知道。如果答應，今年就得砍掉兩趟。
+A: Let's not do that. What about the train? The zoo and the science park are both next to stations.|不要這樣。火車呢？動物園和科學園區都在車站旁邊。
+B: We'd need more adults to walk with the groups, though.|不過這樣需要更多大人陪著走。
+A: Some of the parents have offered before. I'll write to them tonight.|有些家長之前說願意幫忙，我今晚寫信給他們。
+Q: What are the speakers worried about?|The higher price of a service|The safety of a zoo|The number of children|The length of a train trip|巴士公司要漲兩成。
+Q: What does the woman suggest?|Traveling in a different way|Cutting two of the children's trips|Signing a longer contract|Visiting only one place|她建議改搭火車。
+Q: What will the woman do tonight?|Ask some parents for help|Walk with the children to the zoo|Call the bus company|Buy some train tickets|她要寫信給願意幫忙的家長。
+= CA|US|4
+A: Hi, I'm here to pick up a computer for Dr. Weiss. I got a message that it's ready.|嗨，我來幫 Weiss 醫師拿電腦，我收到簡訊說好了。
+B: Yes, the screen has been replaced. Did she want us to clean the keyboard, too?|對，螢幕換好了。她有要我們順便清鍵盤嗎？
+A: No, but she did ask whether you could make it start faster.|沒有，不過她有問能不能讓它開機快一點。
+B: We could add more memory. It takes about an hour, and here's the price list.|可以加記憶體，大約一小時，這是價目表。
+A: She said to go ahead with anything under a hundred dollars.|她說一百元以下的都可以直接做。
+B: This one is, so I'll start now. You can wait at the cafe next door.|這項符合，我現在開始。您可以在隔壁咖啡店等。
+T: Repair Prices|Service,Price|Clean keyboard,$25|Add memory,$80|New battery,$110|New screen,$150
+Q: What has already been done to the computer?|Its screen was changed.|Its battery was changed.|Its keyboard was cleaned.|Its files were copied.|螢幕已經換好了。
+Q: Look at the graphic. How much will the additional service cost?|$80|$25|$110|$150|加做的是加記憶體，表格上是 80 元。
+Q: What does the man suggest the woman do?|Wait at a nearby place|Come back tomorrow|Call Dr. Weiss|Buy a new computer|他請她在隔壁咖啡店等。
+= US|GB|4
+A: Harry, have you read the first chapters of Lena's travel book?|Harry，你看了 Lena 旅遊書的前幾章嗎？
+B: I started it on the train last night, and I missed my stop.|我昨晚在火車上開始看，結果坐過站了。
+A: I know what you mean! I couldn't put it down either.|我懂！我也停不下來。
+B: The maps are a problem, though. They're too detailed for such small pages.|不過地圖是個問題，頁面這麼小，地圖太細了。
+A: We could put them on a large sheet that folds out at the back.|可以做成一大張，從書後面展開。
+B: That costs more, but readers would love it. Let me find out how much.|那比較貴，但讀者會喜歡。我問問看多少錢。
+Q: What are the speakers discussing?|A book that is being prepared|A train that was late|A map of the office|A trip they took together|他們在討論 Lena 旅遊書的稿子和地圖。
+Q: Why does the man say, "I missed my stop"?|To show that a book was interesting|To explain why he was late to work today|To complain about a train|To ask for directions|看得太入迷才坐過站，表示書很好看。
+Q: What does the man say he will do?|Check a cost|Draw a new map|Call the writer|Read the last chapter|Let me find out how much，他要問價錢。
+= GB|AU|5
+B: Alice, I hear the city has finally answered us about the rooftop garden.|Alice，聽說市政府終於回覆我們屋頂花園的事了。
+A: They have. All fourteen pages of it.|回了，整整十四頁。
+B: That doesn't sound like a yes.|聽起來不像是同意。
+A: It's a "yes, but." We can build it if we add a second set of stairs, for fire safety.|是「可以，但是」。只要為了消防安全加蓋第二座樓梯，就可以蓋。
+B: We drew one in the first version, remember? We took it out to save money.|我們第一版有畫，記得嗎？為了省錢才拿掉。
+A: Then half the work is already done. Can you find those drawings by tomorrow?|那就已經完成一半了。明天前可以找出那些圖嗎？
+B: They're on my old computer. I'll bring it in.|在我的舊電腦裡，我會帶來。
+Q: What does the man mean when he says, "That doesn't sound like a yes"?|He expects bad news from a long letter.|He could not hear what the woman said.|He does not want a garden.|He thinks that the letter is too short.|回覆長達十四頁，他猜應該不是單純同意。
+Q: What does the city require?|Another set of stairs|A smaller garden|A new fire alarm|A lower price|為了消防安全，要加蓋第二座樓梯。
+Q: What will the man most likely do tomorrow?|Bring in some old plans|Buy a new computer|Visit the city office|Plant some flowers|他要把有舊圖的電腦帶來。
+## P4
+= GB|2|F
+S: Good morning, passengers. This is the nine fifteen train to Brighton.|各位旅客早安，這是九點十五分開往 Brighton 的列車。
+S: The dining car is in the middle of the train. Hot drinks and sandwiches are served until eleven.|餐車在列車中間，熱飲和三明治供應到十一點。
+S: Please keep your bags off the seats, as the train is very full today.|今天列車很滿，請不要把行李放在座位上。
+S: We will arrive in Brighton at eleven forty. Thank you for traveling with us.|我們會在十一點四十分抵達 Brighton，謝謝您的搭乘。
+Q: Where is the announcement being made?|On a train|On a plane|In a restaurant|At a hotel|這是開往 Brighton 的列車廣播。
+Q: What are passengers asked to do?|Keep the seats clear|Show their tickets|Speak quietly|Close the windows|請不要把行李放在座位上。
+Q: What will happen at eleven o'clock?|Food service will end.|The train will arrive.|Lunch will begin.|A new driver will start.|餐車供應到十一點。
+= US|3|M
+S: Hi, this is a message for Mr. Bennett. It's Alan from Corner Books.|您好，這是給 Bennett 先生的留言，我是 Corner 書店的 Alan。
+S: The cookbook you ordered has arrived, but one corner of the cover is slightly bent.|您訂的食譜到了，不過封面有一角稍微折到。
+S: You can have this one for five dollars less, or we can order another copy. That would take about a week.|這本可以便宜五元給您，或是我們另外訂一本，大約要一星期。
+S: Please send me a text at this number and tell me what you'd like to do.|請傳簡訊到這個號碼，告訴我您想怎麼做。
+Q: What is the message mainly about?|A book that has arrived|A cooking class|A late payment|A store that is moving|他訂的食譜到了。
+Q: What is the problem with the item?|It is slightly damaged.|It is the wrong title.|It is too expensive.|It was sent to another store.|封面一角稍微折到。
+Q: What does the speaker ask Mr. Bennett to do?|Send a message|Visit the store today|Return a book|Pay five dollars|請他傳簡訊回覆。
+= AU|4|F
+S: This is Claire Dunn with your Thursday morning city update.|我是 Claire Dunn，為您播報星期四早晨的城市消息。
+S: The outdoor market will move inside the old post office this week, because heavy rain is expected all day tomorrow.|因為預計明天整天大雨，戶外市集這週會移到舊郵局裡面。
+S: Most of the sellers will be there, but there won't be any hot food, since cooking isn't allowed in the building.|多數攤商都會到，不過沒有熱食，因為建築物內不能煮東西。
+S: Parking nearby is limited. The city is offering free buses from Central Station every fifteen minutes.|附近停車位有限，市府提供中央車站出發的免費巴士，十五分鐘一班。
+S: Coming up next, Tom talks to a local farmer about this year's apples.|接下來，Tom 會和一位當地農夫聊今年的蘋果。
+Q: Why will the market be moved?|Because of bad weather|Because of road repairs|Because of a holiday|Because of a large crowd|預計明天整天大雨。
+Q: What will be different at the market this week?|Hot meals will not be sold.|It will open later than usual.|Visitors must buy a ticket.|Only farmers may sell there.|建築物內不能煮東西，所以沒有熱食。
+Q: What is the city providing?|Free transportation|Extra parking spaces|Free apples|Umbrellas|從中央車站有免費巴士。
+= CA|4|M
+S: Thank you for joining our cooking weekend. Today we're going to make four simple dishes.|謝謝參加我們的料理週末，今天要做四道簡單的菜。
+S: You'll work in pairs. The card on your table shows which dish you'll start with, and we'll change every forty minutes.|兩人一組，桌上的卡片寫著先做哪一道，每四十分鐘換一次。
+S: Everything has been washed already, so you can begin cutting right away.|食材都洗好了，可以直接開始切。
+S: Please be careful with the knives. They were sharpened this morning, and I'm the only doctor here. A doctor of history!|用刀請小心，今天早上才磨過，而這裡唯一的博士就是我，還是歷史博士！
+S: At one o'clock we'll sit down and eat what we've made.|一點鐘我們會坐下來吃自己做的菜。
+T: First Dish|Table,Dish|1,Tomato soup|2,Green salad|3,Fish pie|4,Apple cake
+Q: What are the listeners going to do?|Prepare some food|Wash some dishes|Visit a history museum|Buy some knives|他們今天要做四道菜。
+Q: Look at the graphic. What will the people at Table 3 make first?|Fish pie|Tomato soup|Green salad|Apple cake|表格上第 3 桌是 Fish pie。
+Q: Why does the speaker say, "A doctor of history"?|To warn people that he cannot treat a cut|To describe his favorite subject|To explain how old a dish is|To invite questions about the past|他開玩笑說自己不是醫生，提醒大家別切到手。
+= US|5|F
+S: Good evening. When we planned this concert hall, we were told that nobody would drive an hour to hear music in a village of nine hundred people.|大家晚安。規劃這座音樂廳時，有人告訴我們，沒有人會開一小時的車到九百人的村子聽音樂。
+S: Tonight, if you look behind you, you'll see people standing by the doors.|今晚您往後看，會看到有人站在門邊。
+S: We owe this to many people, but above all to the farmers next door, who let us use their field for parking.|這要感謝很多人，尤其是隔壁的農夫，讓我們用他們的田停車。
+S: Next year we'll add a second stage outside, so that schools can perform here for free.|明年我們會在戶外加一座舞台，讓學校可以免費來表演。
+S: But you didn't come to hear me. Please put away your phones, and welcome the Alden Quartet.|不過各位不是來聽我說話的。請收起手機，歡迎 Alden 四重奏。
+Q: What does the speaker imply when she says, "you'll see people standing by the doors"?|All the seats are taken.|Some guests want to leave.|The doors are being repaired.|Guards are checking tickets.|連門邊都站了人，表示座位全滿。
+Q: What did some farmers do?|They let visitors park on their land.|They built a stage.|They sold food at the concert.|They complained about the noise.|他們借出田地讓大家停車。
+Q: What will most likely happen next?|Some musicians will play.|A school will perform.|Dinner will be served.|The speaker will show a video.|她請大家歡迎 Alden 四重奏，接著就是演出。
+## P5
+= 時態：未來式|1
+The new bakery ____ its doors next Friday morning.|will open|opened|opening|has opened|next Friday 表示未來，用 will open|新的麵包店下星期五早上開幕。
+= 介系詞：地點與方向|1
+The meeting room is ____ the third floor.|on|in|at|to|在幾樓用 on|會議室在三樓。
+= 代名詞|2
+The company gives each worker ____ own locker.|their|them|they|theirs|own 前面用所有格|公司給每位員工自己的置物櫃。
+= 詞性：名詞|2
+The hotel made a quick ____ to change our room.|decision|decide|decisive|decisively|a quick 後面接名詞|飯店很快決定幫我們換房間。
+= 詞彙：動詞|2
+Please ____ off the lights when you leave the office.|turn|make|give|bring|關燈是 turn off|離開辦公室時請關燈。
+= 語態：被動|3
+The winner ____ by a team of five judges last night.|was chosen|chose|has chosen|choosing|得獎者是「被選出」，用被動 was chosen|得獎者昨晚由五位評審選出。
+= 連接詞：副詞子句|3
+____ it was raining heavily, the game continued.|Although|Despite|Because of|During|後面是完整句子，前後意思相反，用 Although|雖然雨下得很大，比賽還是繼續。
+= 詞性：副詞|3
+Please read the contract ____ before you sign it.|carefully|careful|care|caring|修飾動詞 read，用副詞|簽約前請仔細閱讀合約。
+= 詞彙：名詞|3
+The price includes breakfast and free ____ to the airport.|transportation|translation|transaction|transition|到機場的「接送」用 transportation|價格包含早餐和免費機場接送。
+= 關係代名詞|3
+The machine ____ we bought last year is already broken.|which|who|whose|where|前面是物品，後面缺受詞，用 which|我們去年買的機器已經壞了。
+= 動名詞|3
+The team finished ____ the new Web site on time.|building|to build|build|built|finish 後面接 V-ing|團隊準時完成新網站。
+= 詞彙：形容詞與副詞|4
+Tickets are ____ to change, so please check the price before you pay.|subject|subjective|suspect|sudden|be subject to change 是「可能會變動」|票價可能變動，付款前請先確認價格。
+= 時態：完成式|4
+When the fire truck arrived, the workers ____ the building.|had already left|have already left|will already leave|already leaving|消防車到之前就已經離開，用過去完成式|消防車抵達時，工人已經離開大樓了。
+= 分詞|4
+The report ____ by Ms. Okada contains several useful charts.|written|writing|wrote|writes|報告是「被寫」的，用過去分詞 written|Okada 女士寫的報告有幾張很實用的圖表。
+= 進階句型|5
+Only when the bill arrived ____ how much we had eaten.|did we realize|we realized|we did realize|have realized we|Only when 放句首，主要子句要倒裝|帳單來了，我們才發現自己吃了多少。
+## P6
+= Window Cleaning|Notice|3
+E: To all tenants of River House:\n\nThe outside of all windows will be cleaned [1] Wednesday, April 9. Work will begin at 8 a.m. and should be finished by 4 p.m.\n\nPlease keep your windows closed during this time. [2]. If you have plants or chairs on your balcony, they should be [3] inside before the workers arrive.\n\nThe workers will not need to enter your apartment, so you do not have to be at home. If you have any [4], please call the building office.
+Z: River House 全體住戶：\n\n所有窗戶的外側將在 4 月 9 日星期三清潔。早上八點開始，下午四點前應該會完成。\n\n這段時間請關好窗戶，不然水可能會流進屋裡。陽台上如果有植物或椅子，請在工人抵達前移到室內。\n\n工人不需要進入您的住處，所以您不必在家。如有任何問題，請打電話到管理室。
+Q: grammar|on|in|at|for|日期前面用 on
+Q: sentence_insertion|Otherwise, water may come into your rooms|The windows were put in ten years ago|Most tenants enjoy the view of the river|The workers will have lunch at noon|前一句請大家關窗，接著說明不關的後果
+Q: grammar|moved|moving|move|to move|植物和椅子是「被移」進去，用過去分詞 moved
+Q: vocab|questions|quarters|qualities|quantities|如有「問題」請來電，用 questions
+= Welcome to the Program|E-mail|4
+E: Dear Ms. Farrow,\n\nWelcome to the Skyline Rewards Program! From today, you will earn one point for [1] dollar you spend on our flights.\n\nYou already have 500 points in your account as a welcome gift. [2]. Points can also be used for a better seat or an extra bag.\n\nPlease note that points are good for two years. [3] they are not used within that time, they will be lost. We will send you a reminder one month before this [4].\n\nWe look forward to seeing you on board.\n\nSkyline Air
+Z: Farrow 女士您好：\n\n歡迎加入 Skyline 會員回饋計畫！從今天起，購買我們的機票每花一元就能得到一點。\n\n您的帳戶已經有 500 點迎新禮。這些點數足夠換一趟短程免費機票。點數也可以用來升等座位或多帶一件行李。\n\n請注意，點數效期兩年，期限內沒有使用就會失效。我們會在失效前一個月提醒您。\n\n期待您的搭乘。\n\nSkyline 航空
+Q: grammar|every|all|many|several|後面接單數名詞 dollar，用 every
+Q: sentence_insertion|That is enough for one short flight|Your bag was too heavy last time|Our planes were built two years ago|You will have to pay for your account|前一句說有 500 點，That 指的就是這些點數；後一句用 also 接著說其他用途
+Q: grammar|If|Although|Until|Whether|表示「如果沒有在期限內使用」，用 If
+Q: vocab|happens|holds|heads|hides|在這件事「發生」之前一個月提醒，用 happens
+## P7
+= Piano for Sale|2|90
+P: advertisement
+E: Piano for sale. Brown, twenty years old, and in very good condition. Our daughter played it for ten years, but she has now moved to another city. We are asking $400. You will need at least three strong people and a truck, because we live on the second floor and cannot help with moving. You are welcome to come and play it before you decide. Please call Ruth after 6 p.m. at 555-0126.
+Z: 鋼琴出售。棕色，二十年，狀況非常好。女兒彈了十年，現在搬到別的城市了。售價 400 元。我們住二樓，也沒辦法幫忙搬，所以您至少需要三個有力氣的人和一輛貨車。歡迎決定前先來彈彈看。請在晚上六點後打 555-0126 找 Ruth。
+H: she has now moved to another city => [S: she] [V: has moved] [Place: to another city]
+Q: detail_scan|Why is the piano being sold?|The person who played it has left.|It is too old and damaged to be played.|The family needs a truck.|It is too large for the room.|女兒搬到別的城市了。
+Q: detail_scan|What must a buyer do?|Arrange to move the piano|Pay before seeing it|Call in the morning|Come with a piano teacher|賣家沒辦法幫忙搬，要自己找人和貨車。
+Q: inference|What is suggested about Ruth?|She is not free to talk during the day.|She plays the piano for her family every evening.|She lives in a house with an elevator.|She is moving to another city.|請在晚上六點後打電話，表示白天不方便。
+= New Rules for Company Cars|3|150
+P: memo
+E: To: All staff. From: Dean Foley, Transport Office. Last year, eleven company cars came back with empty tanks, and four came back a day late. For this reason, a few things will change on May 1. Cars must be booked on the staff Web site, not by phone. Each car must be returned with at least half a tank of gas, and drivers will write down the distance they traveled in the book inside the car. The number of cars will also go up from six to eight, so it should be easier to find one on busy days. I am sorry to add more paperwork, but it will save all of us a headache.
+Z: 收件人：全體員工。寄件人：交通組 Dean Foley。去年有十一輛公務車還車時油箱是空的，四輛晚一天還。因此 5 月 1 日起有幾項改變：用車要在員工網站預約，不能打電話。還車時油箱至少要有一半，駕駛要在車內的本子寫下行駛里程。車輛也會從六輛增加到八輛，忙的日子應該比較容易借到。很抱歉增加大家的文書工作，但可以幫大家省去很多麻煩。
+H: Cars must be booked on the staff Web site => [S: Cars] [V: must be booked] [Place: on the staff Web site]
+Q: main_idea|What is the purpose of the memo?|To explain changes to a service|To sell some old cars|To thank careful drivers|To ask staff to drive less|說明公務車的新規定。
+Q: detail_scan|What will drivers have to do from May 1?|Record how far they drove|Call the Transport Office|Fill the tank completely|Return cars a day early|駕駛要在車內的本子寫下行駛里程。
+Q: vocab_in_context|What does Mr. Foley mean by "save all of us a headache"?|Prevent problems for everyone|Help sick workers|Make the cars quieter|Reduce the price of gas|意思是幫大家省去麻煩。
+= Text Messages: A Late Train|3|120
+P: text message chain
+E: Ravi Shah (8:12): My train has been standing outside Milton for twenty minutes. I may not be there when the doors open. Lucy Hart (8:13): Don't panic. I'm at the shop already. Is there anything I should do first? Ravi Shah (8:14): The bread comes at 8:30. Someone has to sign for it. Lucy Hart (8:15): Got it. And the cash for the register? Ravi Shah (8:16): It's in the safe. Only Nadia and I know the number. Lucy Hart (8:17): Nadia just walked in. Ravi Shah (8:17): You two don't need me at all! We're moving again now. I should be there by nine.
+Z: Ravi Shah（8:12）：我的火車在 Milton 外面停了二十分鐘，開店時我可能到不了。Lucy Hart（8:13）：別慌，我已經在店裡了。要先做什麼嗎？Ravi Shah（8:14）：麵包 8:30 到，要有人簽收。Lucy Hart（8:15）：知道了。那收銀機的現金呢？Ravi Shah（8:16）：在保險箱裡，只有 Nadia 和我知道密碼。Lucy Hart（8:17）：Nadia 剛走進來。Ravi Shah（8:17）：你們兩個根本不需要我嘛！車又動了，我九點前應該會到。
+H: Someone has to sign for it => [S: Someone] [V: has to sign for] [O: it]
+Q: inference|At 8:17, what does Ms. Hart imply when she writes, "Nadia just walked in"?|They will be able to open the safe.|Nadia is going to be late for work today.|The bread has been delivered.|Mr. Shah should call Nadia.|只有 Nadia 和 Ravi 知道密碼，她來了就能打開保險箱。
+Q: detail_scan|What will Ms. Hart most likely do at 8:30?|Receive a delivery|Open the shop doors|Meet Mr. Shah's train|Bake some bread|麵包 8:30 到，要有人簽收。
+Q: detail_scan|Why is Mr. Shah late?|His train stopped on the way.|He got off at the wrong station.|He forgot the number of a safe.|He was buying bread.|火車在 Milton 外面停了二十分鐘。
+= A Library Without Late Fees|4|240
+P: article
+E: For ninety years, readers in the town of Selby paid ten cents a day for every book they returned late. Last January, the town library stopped asking for the money. Some people warned that books would never come back. The opposite happened. In the first six months, more than three thousand missing books were returned, including one that had been borrowed in 1974. The change was suggested by a student, Kofi Boateng, who worked at the front desk on Saturdays. He noticed that some families stopped visiting after they received a large bill. "They weren't dishonest," he says. "They were embarrassed." The library looked at its numbers and found that the fees brought in less than one percent of its budget, while collecting them took nine hours of staff time each week. The new system is not perfect. Popular books are now kept a little longer, so the wait for them has grown by about three days. The library's answer has been to buy more copies. Two nearby towns plan to follow Selby's example next year.
+Z: 九十年來，Selby 鎮的讀者每晚還一天書就要付一角。去年一月，鎮上圖書館不再收這筆錢。有人警告書會一去不回，結果剛好相反。前六個月，有三千多本遺失的書被還回來，其中一本是 1974 年借的。這項改變是由星期六在櫃台打工的學生 Kofi Boateng 提議的。他注意到有些家庭收到高額帳單後就不來了。「他們不是不誠實，」他說，「他們是不好意思。」圖書館看了數字，發現逾期費不到預算的百分之一，收費卻每週花掉員工九小時。新制度並不完美，熱門書被借得久一點，等待時間多了大約三天，圖書館的做法是多買幾本。附近兩個鎮打算明年跟進。
+H: some families stopped visiting after they received a large bill => [S: some families] [V: stopped] [O: visiting] [Time: after they received a large bill]
+Q: main_idea|What is the article mainly about?|The results of ending a charge|The history of a small town|A book that was lost for years|A student who writes books|圖書館取消逾期費後的結果。
+Q: detail_scan|How did the idea begin?|A part-time worker noticed a pattern.|A family complained about a large bill.|Another town tried it first.|The library ran out of books.|在櫃台打工的學生注意到有些家庭不再來。
+Q: detail_scan|What is a disadvantage of the new system?|People wait longer for popular books.|Many books are never returned.|The staff work nine more hours.|The library has less space.|熱門書的等待時間多了大約三天。
+Q: inference|What is suggested about the late fees?|They cost a lot of effort to collect.|They were raised for the first time in 1974.|They paid for most new books.|They were higher in nearby towns.|收費每週花掉員工九小時，收入卻不到預算的百分之一。
+= The Watchmaker Who Sells Time|5|270
+P: article
+E: From the street, Hugo Lind's shop looks like any other watch store. Step inside, however, and you will notice that there are no prices, because nothing in the shop is for sale. People come to Mr. Lind to learn. For $90, a customer sits at a wooden table for three hours and takes an old watch apart. With luck, he or she also puts it back together. "Most people arrive with their phones in their hands," says Mr. Lind. "After ten minutes, they have forgotten that phones exist." He did not plan to become a teacher. When cheaper watches from abroad drove his repair business into the ground, he began to give lessons to pay the rent. His accountant told him that it was a hobby, not a business. Six years later, the lessons are booked until March, and large companies send whole departments. What do they hope to learn? Not how to fix watches, according to Mr. Lind. "They want to remember what it feels like to do only one thing." He could easily hire more teachers and open other shops. He has been asked many times. His answer is always to point to the clock on the wall, which has no hands.
+Z: 從街上看，Hugo Lind 的店和其他鐘錶店沒兩樣。但走進去會發現沒有標價，因為店裡沒有東西要賣。大家來找 Lind 先生是為了學習。付 90 元，客人就能在木桌前坐三小時，把一只舊錶拆開；運氣好的話，還能裝回去。「大部分的人來的時候手上拿著手機，」Lind 先生說，「十分鐘後，他們就忘了手機的存在。」他本來沒打算當老師。國外的便宜手錶讓他的修錶生意做不下去，他才開始教課付房租。會計師告訴他這是嗜好，不是生意。六年後，課程已經排到三月，大公司還會整個部門一起來。他們想學什麼？Lind 先生說，不是修錶，「他們想記起只做一件事是什麼感覺。」他大可多請老師、開分店，也被問過很多次，而他的回答永遠是指著牆上那個沒有指針的鐘。
+H: large companies send whole departments => [S: large companies] [V: send] [O: whole departments]
+Q: vocab_in_context|The phrase "drove his repair business into the ground" is closest in meaning to|caused it to fail|moved it to a new place|made it grow quickly|gave it more customers|便宜手錶讓他的修錶生意做不下去。
+Q: detail_scan|What did Mr. Lind's accountant think?|That the lessons would not earn enough|That the rent was too low|That the shop should sell phones instead of watches|That more teachers were needed|會計師說那是嗜好，不是生意，表示他不看好。
+Q: detail_scan|According to Mr. Lind, what do companies want from the lessons?|Practice in paying attention|Skill in fixing watches|Cheaper watches for staff|A place to hold meetings|他們想記起只做一件事的感覺，也就是專心。
+Q: inference|What does Mr. Lind's answer most likely suggest?|He is not in a hurry to expand.|He needs to repair his clock.|He plans to retire in March.|He does not understand the question.|他指著沒有指針的鐘，表示不想趕著擴大生意。
+= An Invitation and a Reply|4|300
+P: letter
+E: Dear Mr. Castillo, The Millbrook Business Club would like to invite you to speak at our monthly lunch on Tuesday, November 12. Our members, about sixty owners of small companies, have asked to hear how you turned your family's farm into a well-known jam business. The talk should last thirty minutes, followed by questions. We can offer you $300 and will pay for your train ticket. Lunch is served at 12:15, and speakers usually begin at 1:00. Please let me know by October 20 if you are able to join us. Sincerely, Joyce Tan, Events Secretary
+Z: Castillo 先生您好：Millbrook 企業社想邀請您在 11 月 12 日星期二的每月午餐會演講。社員大約六十位，都是小公司老闆，想聽您如何把家裡的農場變成知名果醬品牌。演講三十分鐘，之後是提問。我們會致贈 300 元並負擔火車票。12:15 用餐，講者通常 1:00 開始。請在 10 月 20 日前告訴我是否能參加。活動秘書 Joyce Tan 敬上
+H: The talk should last thirty minutes => [S: The talk] [V: should last] [Time: thirty minutes]
+P: e-mail
+E: Dear Ms. Tan, Thank you for your kind invitation. I would be glad to speak to your members, and the date suits me well. There is one small difficulty. The last train that would get me home in time to close the farm shop leaves Millbrook at 1:40. Could I begin my talk at 12:30, while people are still eating? As for the $300, please give it to the Millbrook food bank instead. My sister Elena, who runs our kitchen, would like to come too, and she promises to bring enough jam for everyone. Best wishes, Rafael Castillo
+Z: Tan 女士您好：謝謝您的邀請。我很樂意和社員分享，日期也很適合。只有一個小困難：能讓我趕回家關農場商店的最後一班火車，1:40 從 Millbrook 發車。我可以 12:30 就開始講嗎？大家可以邊吃邊聽。至於 300 元，請改捐給 Millbrook 食物銀行。負責廚房的姊姊 Elena 也想一起來，她保證會帶足夠的果醬給大家。Rafael Castillo 敬上
+H: the date suits me well => [S: the date] [V: suits] [O: me]
+Q: detail_scan|What does the club want Mr. Castillo to talk about?|How his business grew|How to cook with fruit|How to buy a farm|How to travel cheaply|社員想聽他如何把農場變成知名果醬品牌。
+Q: cross_passage|What part of the plan does Mr. Castillo want to change?|The time of his talk|The date of the lunch|The subject of his talk|The place of the event|講者通常 1:00 開始，他想改成 12:30。
+Q: detail_scan|Why does Mr. Castillo ask for the change?|He has to catch a train.|He does not eat lunch.|His sister arrives early.|He has another talk that day.|最後一班火車 1:40 發車。
+Q: cross_passage|What is suggested about the payment offered by the club?|It will go to a charity.|It is too low.|It will be sent to Elena.|It includes a hotel room.|他請對方把 300 元捐給食物銀行。
+Q: inference|What is suggested about the jam?|It will be shared at the lunch.|It is sold at the station.|It is made by the club.|It costs $300.|姊姊會帶足夠的果醬給大家。
+= A Boat Trip: Web Page, Confirmation, and Review|5|360
+P: web page
+E: Blue Fin Boat Trips. See the coast of Marren from the water! Our Island Trip (four hours) leaves daily at 10:00 and stops at Seal Island for a picnic lunch, which is included. Our Lighthouse Trip (two hours) leaves daily at 10:00 and 2:00; snacks are sold on board. Tickets are $80 for the Island Trip and $45 for the Lighthouse Trip. Groups of six or more save ten percent. Trips do not run in strong winds. In that case, you may choose another day or have your money back. Our boats are easy to board, but please tell us in advance if you need help.
+Z: Blue Fin 遊船。從海上欣賞 Marren 海岸！島嶼行程（四小時）每天 10:00 出發，停靠海豹島野餐，餐費已含。燈塔行程（兩小時）每天 10:00 和 2:00 出發，船上販售點心。島嶼行程 80 元，燈塔行程 45 元。六人以上打九折。風太大時不出船，您可以改天或退費。我們的船很容易上下，需要協助請事先告知。
+H: Trips do not run in strong winds => [S: Trips] [V: do not run] [C: in strong winds]
+P: confirmation
+E: Blue Fin Boat Trips. Booking number: 8816. Name: Helen Brandt. Date: Saturday, June 14. Number of people: 2. Total paid: $160. Please be at Pier 3 at least fifteen minutes before we leave. Bring a hat and sunscreen. If you need to change your booking, reply to this message by noon on June 13.
+Z: Blue Fin 遊船。預約編號：8816。姓名：Helen Brandt。日期：6 月 14 日星期六。人數：2。已付總額：160 元。請至少在出發前十五分鐘抵達 3 號碼頭。請帶帽子和防曬乳。如需更改，請在 6 月 13 日中午前回覆此訊息。
+H: Please be at Pier 3 => [S: (you)] [V: be] [Place: at Pier 3]
+P: review
+E: We were supposed to go on Saturday, but when we arrived at the pier, the captain was waiting to tell us that the wind was too strong. He was so apologetic that we could not be angry. We went the next day instead, and it was worth the wait. The sea was as flat as a mirror, and we counted more than forty seals. My father, who is eighty-six, had worried about getting on the boat, but two of the crew were ready for him before I could say a word. I had written about him when I booked, and somebody had clearly read it. My only regret is that I left my sunscreen on the kitchen table. Helen Brandt
+Z: 我們原本星期六要去，但到碼頭時，船長正等著告訴我們風太大。他一直道歉，我們實在沒辦法生氣。隔天才去，等待很值得。海面平得像鏡子，我們數到四十多隻海豹。我父親八十六歲，本來擔心上不了船，但我還沒開口，兩位船員就準備好扶他了。我訂位時有寫到他，顯然有人看了。唯一的遺憾是把防曬乳忘在廚房桌上。Helen Brandt
+H: we counted more than forty seals => [S: we] [V: counted] [O: more than forty seals]
+Q: cross_passage|What was included in Ms. Brandt's trip?|A meal|A hat|A night in a hotel|A visit to a lighthouse|兩人付 160 元，一人 80 元，是含野餐的島嶼行程。
+Q: cross_passage|On what day did Ms. Brandt take the boat trip?|Sunday|Friday|Saturday|Monday|原訂 6 月 14 日星期六，因為風大改到隔天，是星期日。
+Q: cross_passage|What did Ms. Brandt do as the Web page asked?|She told the company that help was needed.|She brought sunscreen with her.|She joined a group of six.|She asked for her money back in advance of the trip.|網頁請需要協助的人事先告知，她訂位時就寫了父親的狀況。
+Q: vocab_in_context|The phrase "as flat as a mirror" in the review is closest in meaning to|very calm|very cold|very clean|very dark|形容海面平靜無波。
+Q: inference|What most likely happened to Ms. Brandt during the trip?|She got too much sun.|She lost her camera.|She became sick.|She fell into the water.|她忘了帶防曬乳，還說這是唯一的遺憾，很可能曬傷了。
